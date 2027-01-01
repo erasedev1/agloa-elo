@@ -1,0 +1,398 @@
+                           2024 AGLOA National Tournament
+                      Elementary Division Current Events Standings as of 4/21/2024 2:00:24PM
+Section: A
+Rank     ID Team Name                                                        GEO       1         2     3           4 Total
+   1   3332 What Day Is It?                                                  PB      214       135                     349
+   2   3526 DPSCD Chrysler, Bunche, Edison Blended                           DT      230       110                     340
+   3   3143 SA Big Brainers                                                  CM      206       132                     338
+   4   3225 The Eras Tour                                                    WP      232        99                     331
+   5   3144 SA Cyclones                                                      CM      198       126                     324
+   6   3226 Threads                                                          WP      204       114                     318
+   7   3396 Get That Balloon!!                                               IU      200       110                     310
+   8   3232 2 WPAGL + 1 Grove + 1 Lakeview + 1 Marti                         WP      208        98                     306
+   9   3244 BCAGL Trainwrecks                                                BV      186       119                     305
+  10   3224 Barbenheimer                                                     WP      208        85                     293
+  11   3460 MNCCS OWO                                                        CC      214        74                     288
+  12   3378 The Croissants                                                   PH      198        88                     286
+  13   3228 El Nino                                                          WP      198        87                     285
+  14   3330 The Current Champions                                            PB      202        76                     278
+  15   3245 BCAGL On Strike                                                  BV      192        80                     272
+  16   3231 ChatGPT                                                          WP      171        99                     270
+  17   3333 Wassup World?                                                    PB      174        95                     269
+  18   3550 SA Jaguars - Current Events                                      ZZ      188        74                     262
+  19   3461 MNCCS WiFi Routers                                               CC      192        62                     254
+  20   3230 Spy Balloons                                                     WP      194        54                     248
+  21   3249 BCAGL Wildfires                                                  BV      180        66                     246
+  22   3229 Kansas City Chiefs                                               WP      202        43                     245
+  23   3250 BCAGL Blame Canada                                               BV      182        60                     242
+  24   3145 SA G.O.A.T.s                                                     CM      156        74                     230
+  25   3376 The Rizzlers                                                     PH      166        58                     224
+  26   3463 MNCCS/Combo Bingchilling                                         CC      134        86                     220
+  27   3227 From Twitter to X                                                WP      170        47                     217
+  28   3533 DPSCD The Edison/Chrysler Galactic Five                          DT      166        47                     213
+  29   3252 BCAGL Swifties                                                   BV      134        47                     181
+  30   3377 Fluffy Clouds                                                    PH      148        -6                     142
+
+
+
+
+                                                                                                     Page 1 of 7
+                                  2024 AGLOA National Tournament
+                             Elementary Division Current Events Standings as of 4/21/2024 2:00:24PM
+Rank    ID LAST                 FIRST              GEO     1     2     3     4 Total Team
+   1   9472 Maran               Matheus           PB     64    41                105   What Day Is It?
+   2   8765 kaye                brennan           SV     50    42                 92   Barbenheimer
+   3   9466 Chowdhury           Mahd              PB     52    36                 88   Wassup World?
+   4   9625 Whitfield           Kayode            DT     58    29                 87   DPSCD Chrysler, Bunche, Edison Blended
+   4   9230 Sims                Charron           BF     48    39                 87   BCAGL On Strike
+   4   8825 Wible               Matthew           HI     46    41                 87   Get That Balloon!!
+   7   9356 Luster              Landin            MA     44    42                 86   ChatGPT
+   8   9270 Sinha               Ananya            CM     38    47                 85   SA Big Brainers
+   8   8805 Kumaresan           Yakshitha         CM     36    49                 85   SA Cyclones
+  10   9184 Junker              Thomas            ML     54    30                 84   The Eras Tour
+  11   8781 Jin                 Yiheng            CC     56    27                 83   MNCCS WiFi Routers
+  11   8873 Prosser             Logan             ML     44    39                 83   Threads
+  11   8826 Wible               Ryan              HI     52    31                 83   Get That Balloon!!
+  14   8890 Chan                Katherine         PB     52    30                 82   The Current Champions
+  15   9265 Sharma              Ayanna            CM     54    27                 81   SA Jaguars - Current Events
+  16   8694 PaterGriggle        Tony              AV     42    38                 80   Threads
+  17   9501 Glover              Kennedy           PH     42    36                 78   The Rizzlers
+  17   9348 Johnson             Luke              LV     40    38                 78   2 WPAGL + 1 Grove + 1 Lakeview + 1 Marti
+  17   8661 Murphy              Lincoln           FR     56    22                 78   BCAGL Trainwrecks
+  20   9326 Yu                  Bo                CC     42    34                 76   MNCCS/Combo Bingchilling
+  20   8617 DeCola              Charlotte         MN     50    26                 76   El Nino
+  22   9243 Bryer               Georgia           SV     52    21                 73   The Eras Tour
+  22   9182 Guadagnino          Frank             ML     40    33                 73   Kansas City Chiefs
+  22   9395 Poplin              Wyatt             RO     46    27                 73   BCAGL Wildfires
+  25   9318 Wang                Michael           CC     42    30                 72   MNCCS OWO
+  25   8864 Brooks              Dominick          SM     40    32                 72   BCAGL Blame Canada
+  27   9259 Gokulakrishnan      Adithan           CM     48    22                 70   SA Cyclones
+  27   9693 Best                Rayzerra          MS     56    14                 70   2 WPAGL + 1 Grove + 1 Lakeview + 1 Marti
+  27   8813 Barski              Lew               MR     48    22                 70   2 WPAGL + 1 Grove + 1 Lakeview + 1 Marti
+  27   8802 Vimal               Ashwath           CM     54    16                 70   SA Big Brainers
+  31   9266 Raval               Hetvi             CM     42    27                 69   SA Big Brainers
+  31   9504 Reuter              Trey              PH     54    15                 69   The Croissants
+  31   9638 Granger             Aubrey            DT     44    25                 69   DPSCD Chrysler, Bunche, Edison Blended
+  34   9471 Iyer                Jay               PB     38    30                 68   What Day Is It?
+  34   9475 Shandalingam        Diya              PB     44    24                 68   What Day Is It?
+  36   9319 Tu                  Leo               CC     52    15                 67   MNCCS OWO
+  36   9148 Ewing               Teagan            HK     42    25                 67   ChatGPT
+  36   9321 Shi                 Gavin             CC     46    21                 67   MNCCS OWO
+  36   9160 Perri               Luciano           HK     46    21                 67   The Eras Tour
+  36   8801 Jaganathan          Aayush            CM     38    29                 67   SA Cyclones
+  36   8889 Chacon              Zoe               PB     46    21                 67   The Current Champions
+  42   8858 Peabody             Mason             BE     50    16                 66   BCAGL Wildfires
+  43   9622 Howard              Mekhi             DT     50    15                 65   DPSCD Chrysler, Bunche, Edison Blended
+  43   8803 Vignesh             Kavin             CM     40    25                 65   SA Big Brainers
+  43   9155 Arora-Jain          Drishti           MN     50    15                 65   El Nino
+  43   8849 Farmer              Julian            BE     38    27                 65   BCAGL Trainwrecks
+  47   9624 McCall              Brendan           DT     52    12                 64   DPSCD The Edison/Chrysler Galactic Five
+  47   9217 Talpas              Nicky             RW     39    25                 64   ChatGPT
+  47   9046 Slinin              Ellie             PH     50    14                 64   The Rizzlers
+  50   9465 Abrams              Micah             PB     34    29                 63   What Day Is It?
+  50   9183 Bloomburg           Preston           ML     48    15                 63   Barbenheimer
+  50   9156 Kim                 Vincent           MN     52    11                 63   Spy Balloons
+  50   9363 Bruce               Eli               FR     52    11                 63   BCAGL Blame Canada
+  54   8862 O'Leary             Owen              BE     40    22                 62   BCAGL Swifties
+  54   9455 Musser              Landon            AM     36    26                 62   BCAGL Swifties
+  54   9623 West                Mariah            DT     36    26                 62   DPSCD Chrysler, Bunche, Edison Blended
+  57   9181 Evan                Garren            ML     44    17                 61   Spy Balloons
+  57   9457 Fodor               Britney           AM     38    23                 61   BCAGL Trainwrecks
+  57   9397 Richard             Keziah            RO     36    25                 61   BCAGL Trainwrecks
+  60   9298 Raatz               Owen              HI     38    22                 60   Get That Balloon!!
+  60   9320 Sun                 Antonio           CC     58     2                 60   MNCCS WiFi Routers
+  62   9273 Duba                Vishal            CM     40    19                 59   SA G.O.A.T.s
+  62   8749 Sambol              Rohn              MO     48    11                 59   SA Jaguars - Current Events
+  62   9503 Skott               Nathan            PH     36    23                 59   The Croissants
+  62   8334 Chowdhary           Rishi             CM     42    17                 59   SA G.O.A.T.s
+  66   9242 Zezza               Zach              SV     40    18                 58   Barbenheimer
+  67   9250 Shiflett            Jack              SV     40    17                 57   El Nino
+  67   9621 Dinkins             Courtney          DT     42    15                 57   DPSCD Chrysler, Bunche, Edison Blended
+  67   9172 Swope               Cameron           SV     38    19                 57   The Eras Tour
+  70   9204 Galasso             Matteo            AV     46    10                 56   Kansas City Chiefs
+  70   9171 Rumbaugh            Elliot            SV     52     4                 56   Kansas City Chiefs
+  72   9262 Nishar              Nivaan            CM     36    18                 54   SA Jaguars - Current Events
+  72   9476 Spinosi             Paolo             PB     40    14                 54   Wassup World?
+  72   9252 Weinreich           Courtney          SV     40    14                 54   Threads
+                                                                                                        Page 2 of 7
+                             2024 AGLOA National Tournament
+                        Elementary Division Current Events Standings as of 4/21/2024 2:00:24PM
+ 72   8806 Radeev          Mahathi           CM     48     6                 54   SA Cyclones
+ 72   8854 Kuntz           Micah             BE     44    10                 54   BCAGL On Strike
+ 72   9506 Hackney         Tristan           PH     32    22                 54   The Croissants
+ 78   9238 Culley          Brooks            SV     48     5                 53   Threads
+ 78   9505 Brown           Donavon           PH     40    13                 53   The Croissants
+ 80   9203 Mansour         Landon            AV     42    10                 52   From Twitter to X
+ 81   9316 Xia             Leo               CC     46     5                 51   MNCCS OWO
+ 81   9045 Craig           Jules             PH     36    15                 51   The Croissants
+ 83   8763 sloan           luke              SV     42     8                 50   The Eras Tour
+ 83   9470 Gurram          Kethan            PB     30    20                 50   Wassup World?
+ 85   8847 Rodgers         Henry             BE     32    17                 49   BCAGL On Strike
+ 85   9477 Sundaram        Talinn            PB     50    -1                 49   The Current Champions
+ 85   9261 Rasi            Neal              CM     30    19                 49   SA G.O.A.T.s
+ 85   9260 Goyal           Kabir             CM     32    17                 49   SA Big Brainers
+ 89   9245 Houk            Katelyn           SV     34    14                 48   El Nino
+ 89   8796 Dasu            Gita              CM     28    20                 48   SA Cyclones
+ 89   9249 Schuster        Cameron           SV     38    10                 48   2 WPAGL + 1 Grove + 1 Lakeview + 1 Marti
+ 89   9146 Cook            Logan             HK     30    18                 48   Threads
+ 93   9209 Bowie           Rome're           MS     46     1                 47   Spy Balloons
+ 93   9044 White           Allie             PH     42     5                 47   Fluffy Clouds
+ 93   8780 Gu              Jasper            CC     44     3                 47   MNCCS WiFi Routers
+ 93   9278 Vimalnath       Ritvik            CM     30    17                 47   SA Jaguars - Current Events
+ 97   8135 Malhi           Kabir             HI     36    10                 46   Get That Balloon!!
+ 97   9264 Saxena          Adhrit            CM     26    20                 46   SA G.O.A.T.s
+ 97   9322 Yang            Dana              CC     24    22                 46   MNCCS/Combo Bingchilling
+100   9444 Circle          Evan              NB     46    -1                 45   BCAGL On Strike
+100   9208 Gibbs           Skye              MS     30    15                 45   From Twitter to X
+100   9180 Eshenbaugh      Dylan             ML     34    11                 45   From Twitter to X
+100   9467 Elshenawy       Noreena           PB     34    11                 45   What Day Is It?
+104   9635 Scott           Maranda           DT     28    16                 44   DPSCD The Edison/Chrysler Galactic Five
+104   9415 Milko           Timothy           BE     40     4                 44   BCAGL Swifties
+104   8764 sbrolla         alexander         SV     38     6                 44   Barbenheimer
+107   9240 Roy             John              SV     32    11                 43   From Twitter to X
+107   9043 Brantley        Morgan            PH     42     1                 43   Fluffy Clouds
+107   9474 Sauveur         Matthew           PB     30    13                 43   The Current Champions
+110   8896 Muvuti          Zane              PB     28    14                 42   Wassup World?
+111   9205 Durdyyeva       Soyli             AV     28    13                 41   Spy Balloons
+111   9364 Glass           Viktoria          FR     36     5                 41   BCAGL Blame Canada
+111   9405 Boyd            Bryce             CV     32     9                 41   BCAGL Wildfires
+114   8819 Martin          Layla             BL     18    22                 40   BCAGL Trainwrecks
+114   9219 Guiney          Willa             GC     26    14                 40   2 WPAGL + 1 Grove + 1 Lakeview + 1 Marti
+114   9041 Tonda           Mara              PH     26    14                 40   The Rizzlers
+117   8916 Maharajan       Moorthy           SV     24    15                 39   El Nino
+117   9154 Neilson         Katie             MN     32     7                 39   ChatGPT
+119   9412 Kachur          Eliana            BE     24    14                 38   MNCCS/Combo Bingchilling
+119   9637 Gholson         Donovan           DT     30     8                 38   DPSCD The Edison/Chrysler Galactic Five
+121   8895 Mishra          Aadiv             PB     24    13                 37   The Current Champions
+121   9639 Gholson         Isaac             DT     30     7                 37   DPSCD The Edison/Chrysler Galactic Five
+121   9459 Zaraspe         Joco              AM     22    15                 37   BCAGL On Strike
+121   8846 Daskalakis      Gia               BE     32     5                 37   BCAGL Blame Canada
+125   8769 takac           kathryn           SV     32     4                 36   Barbenheimer
+125   9159 Naughton        Keegan            HK     24    12                 36   Spy Balloons
+125   9438 Cao             Claire            CC     26    10                 36   MNCCS/Combo Bingchilling
+125   9445 Carson          Kit               NB     28     8                 36   BCAGL Wildfires
+129   9473 Rajan           Jayani            PB     24    11                 35   Wassup World?
+130   9314 Liu             Lucas             CC     14    20                 34   MNCCS WiFi Routers
+130   9300 Gibb            Henry             HI     28     6                 34   Get That Balloon!!
+132   9157 Wilson          Ethan             MN     30     2                 32   Kansas City Chiefs
+132   8772 browne          emily             SV     32     0                 32   From Twitter to X
+134   9313 Liu             Emma              CC     28     3                 31   MNCCS OWO
+135   9452 Palmer          Jayda             AM     24     6                 30   BCAGL Wildfires
+135   8778 Cao             Rosie             CC     20    10                 30   MNCCS WiFi Routers
+135   9636 Rosa            Ariel             DT     26     4                 30   DPSCD The Edison/Chrysler Galactic Five
+138   9398 Baughman        Cameron           RO     22     7                 29   BCAGL Blame Canada
+139   9153 Annready        Manasvik          MN     34    -6                 28   Kansas City Chiefs
+140   9317 Wu              Max               CC     18     6                 24   MNCCS/Combo Bingchilling
+141   9039 Prather         Jonethan          PH     28    -5                 23   The Rizzlers
+142   9263 Samatam         Abhaysai          CM     20     1                 21   SA Jaguars - Current Events
+143   9500 Chen            Chloe             PH     20    -1                 19   The Rizzlers
+144   9040 Barber          Clark             PH     20    -2                 18   Fluffy Clouds
+144   9115 Prather         Sarah             PH     18     0                 18   Fluffy Clouds
+146   9258 Srivastava      Aayansh           CM     18    -1                 17   SA G.O.A.T.s
+147   9042 Tonda           Sara              PH     26   -10                 16   Fluffy Clouds
+148   8615 Jack            Denton            MN     14     0                 14   ChatGPT
+149   9458 Loftus          Briella           AM     18    -5                 13   BCAGL Swifties
+                                                                                                   Page 3 of 7
+                           2024 AGLOA National Tournament
+                      Elementary Division Current Events Standings as of 4/21/2024 2:00:24PM
+Section: A
+Rank     ID Team Name                                                        GEO       1         2     3           4 Total
+   1   3332 What Day Is It?                                                  PB      214       135                     349
+   2   3526 DPSCD Chrysler, Bunche, Edison Blended                           DT      230       110                     340
+   3   3143 SA Big Brainers                                                  CM      206       132                     338
+   4   3225 The Eras Tour                                                    WP      232        99                     331
+   5   3144 SA Cyclones                                                      CM      198       126                     324
+   6   3226 Threads                                                          WP      204       114                     318
+   7   3396 Get That Balloon!!                                               IU      200       110                     310
+   8   3232 2 WPAGL + 1 Grove + 1 Lakeview + 1 Marti                         WP      208        98                     306
+   9   3244 BCAGL Trainwrecks                                                BV      186       119                     305
+  10   3224 Barbenheimer                                                     WP      208        85                     293
+  11   3460 MNCCS OWO                                                        CC      214        74                     288
+  12   3378 The Croissants                                                   PH      198        88                     286
+  13   3228 El Nino                                                          WP      198        87                     285
+  14   3330 The Current Champions                                            PB      202        76                     278
+  15   3245 BCAGL On Strike                                                  BV      192        80                     272
+  16   3231 ChatGPT                                                          WP      171        99                     270
+  17   3333 Wassup World?                                                    PB      174        95                     269
+  18   3550 SA Jaguars - Current Events                                      ZZ      188        74                     262
+  19   3461 MNCCS WiFi Routers                                               CC      192        62                     254
+  20   3230 Spy Balloons                                                     WP      194        54                     248
+  21   3249 BCAGL Wildfires                                                  BV      180        66                     246
+  22   3229 Kansas City Chiefs                                               WP      202        43                     245
+  23   3250 BCAGL Blame Canada                                               BV      182        60                     242
+  24   3145 SA G.O.A.T.s                                                     CM      156        74                     230
+  25   3376 The Rizzlers                                                     PH      166        58                     224
+  26   3463 MNCCS/Combo Bingchilling                                         CC      134        86                     220
+  27   3227 From Twitter to X                                                WP      170        47                     217
+  28   3533 DPSCD The Edison/Chrysler Galactic Five                          DT      166        47                     213
+  29   3252 BCAGL Swifties                                                   BV      134        47                     181
+  30   3377 Fluffy Clouds                                                    PH      148        -6                     142
+
+
+
+
+                                                                                                     Page 4 of 7
+                                  2024 AGLOA National Tournament
+                             Elementary Division Current Events Standings as of 4/21/2024 2:00:24PM
+Rank    ID LAST                 FIRST              GEO     1     2     3     4 Total Team
+   1   9472 Maran               Matheus           PB     64    41                105   What Day Is It?
+   2   8765 kaye                brennan           SV     50    42                 92   Barbenheimer
+   3   9466 Chowdhury           Mahd              PB     52    36                 88   Wassup World?
+   4   9625 Whitfield           Kayode            DT     58    29                 87   DPSCD Chrysler, Bunche, Edison Blended
+   4   9230 Sims                Charron           BF     48    39                 87   BCAGL On Strike
+   4   8825 Wible               Matthew           HI     46    41                 87   Get That Balloon!!
+   7   9356 Luster              Landin            MA     44    42                 86   ChatGPT
+   8   9270 Sinha               Ananya            CM     38    47                 85   SA Big Brainers
+   8   8805 Kumaresan           Yakshitha         CM     36    49                 85   SA Cyclones
+  10   9184 Junker              Thomas            ML     54    30                 84   The Eras Tour
+  11   8781 Jin                 Yiheng            CC     56    27                 83   MNCCS WiFi Routers
+  11   8873 Prosser             Logan             ML     44    39                 83   Threads
+  11   8826 Wible               Ryan              HI     52    31                 83   Get That Balloon!!
+  14   8890 Chan                Katherine         PB     52    30                 82   The Current Champions
+  15   9265 Sharma              Ayanna            CM     54    27                 81   SA Jaguars - Current Events
+  16   8694 PaterGriggle        Tony              AV     42    38                 80   Threads
+  17   9501 Glover              Kennedy           PH     42    36                 78   The Rizzlers
+  17   9348 Johnson             Luke              LV     40    38                 78   2 WPAGL + 1 Grove + 1 Lakeview + 1 Marti
+  17   8661 Murphy              Lincoln           FR     56    22                 78   BCAGL Trainwrecks
+  20   9326 Yu                  Bo                CC     42    34                 76   MNCCS/Combo Bingchilling
+  20   8617 DeCola              Charlotte         MN     50    26                 76   El Nino
+  22   9243 Bryer               Georgia           SV     52    21                 73   The Eras Tour
+  22   9182 Guadagnino          Frank             ML     40    33                 73   Kansas City Chiefs
+  22   9395 Poplin              Wyatt             RO     46    27                 73   BCAGL Wildfires
+  25   9318 Wang                Michael           CC     42    30                 72   MNCCS OWO
+  25   8864 Brooks              Dominick          SM     40    32                 72   BCAGL Blame Canada
+  27   9259 Gokulakrishnan      Adithan           CM     48    22                 70   SA Cyclones
+  27   9693 Best                Rayzerra          MS     56    14                 70   2 WPAGL + 1 Grove + 1 Lakeview + 1 Marti
+  27   8813 Barski              Lew               MR     48    22                 70   2 WPAGL + 1 Grove + 1 Lakeview + 1 Marti
+  27   8802 Vimal               Ashwath           CM     54    16                 70   SA Big Brainers
+  31   9266 Raval               Hetvi             CM     42    27                 69   SA Big Brainers
+  31   9504 Reuter              Trey              PH     54    15                 69   The Croissants
+  31   9638 Granger             Aubrey            DT     44    25                 69   DPSCD Chrysler, Bunche, Edison Blended
+  34   9471 Iyer                Jay               PB     38    30                 68   What Day Is It?
+  34   9475 Shandalingam        Diya              PB     44    24                 68   What Day Is It?
+  36   9319 Tu                  Leo               CC     52    15                 67   MNCCS OWO
+  36   9148 Ewing               Teagan            HK     42    25                 67   ChatGPT
+  36   9321 Shi                 Gavin             CC     46    21                 67   MNCCS OWO
+  36   9160 Perri               Luciano           HK     46    21                 67   The Eras Tour
+  36   8801 Jaganathan          Aayush            CM     38    29                 67   SA Cyclones
+  36   8889 Chacon              Zoe               PB     46    21                 67   The Current Champions
+  42   8858 Peabody             Mason             BE     50    16                 66   BCAGL Wildfires
+  43   9622 Howard              Mekhi             DT     50    15                 65   DPSCD Chrysler, Bunche, Edison Blended
+  43   8803 Vignesh             Kavin             CM     40    25                 65   SA Big Brainers
+  43   9155 Arora-Jain          Drishti           MN     50    15                 65   El Nino
+  43   8849 Farmer              Julian            BE     38    27                 65   BCAGL Trainwrecks
+  47   9624 McCall              Brendan           DT     52    12                 64   DPSCD The Edison/Chrysler Galactic Five
+  47   9217 Talpas              Nicky             RW     39    25                 64   ChatGPT
+  47   9046 Slinin              Ellie             PH     50    14                 64   The Rizzlers
+  50   9465 Abrams              Micah             PB     34    29                 63   What Day Is It?
+  50   9183 Bloomburg           Preston           ML     48    15                 63   Barbenheimer
+  50   9156 Kim                 Vincent           MN     52    11                 63   Spy Balloons
+  50   9363 Bruce               Eli               FR     52    11                 63   BCAGL Blame Canada
+  54   8862 O'Leary             Owen              BE     40    22                 62   BCAGL Swifties
+  54   9455 Musser              Landon            AM     36    26                 62   BCAGL Swifties
+  54   9623 West                Mariah            DT     36    26                 62   DPSCD Chrysler, Bunche, Edison Blended
+  57   9181 Evan                Garren            ML     44    17                 61   Spy Balloons
+  57   9457 Fodor               Britney           AM     38    23                 61   BCAGL Trainwrecks
+  57   9397 Richard             Keziah            RO     36    25                 61   BCAGL Trainwrecks
+  60   9298 Raatz               Owen              HI     38    22                 60   Get That Balloon!!
+  60   9320 Sun                 Antonio           CC     58     2                 60   MNCCS WiFi Routers
+  62   9273 Duba                Vishal            CM     40    19                 59   SA G.O.A.T.s
+  62   8749 Sambol              Rohn              MO     48    11                 59   SA Jaguars - Current Events
+  62   9503 Skott               Nathan            PH     36    23                 59   The Croissants
+  62   8334 Chowdhary           Rishi             CM     42    17                 59   SA G.O.A.T.s
+  66   9242 Zezza               Zach              SV     40    18                 58   Barbenheimer
+  67   9250 Shiflett            Jack              SV     40    17                 57   El Nino
+  67   9621 Dinkins             Courtney          DT     42    15                 57   DPSCD Chrysler, Bunche, Edison Blended
+  67   9172 Swope               Cameron           SV     38    19                 57   The Eras Tour
+  70   9204 Galasso             Matteo            AV     46    10                 56   Kansas City Chiefs
+  70   9171 Rumbaugh            Elliot            SV     52     4                 56   Kansas City Chiefs
+  72   9262 Nishar              Nivaan            CM     36    18                 54   SA Jaguars - Current Events
+  72   9476 Spinosi             Paolo             PB     40    14                 54   Wassup World?
+  72   9252 Weinreich           Courtney          SV     40    14                 54   Threads
+                                                                                                        Page 5 of 7
+                             2024 AGLOA National Tournament
+                        Elementary Division Current Events Standings as of 4/21/2024 2:00:24PM
+ 72   8806 Radeev          Mahathi           CM     48     6                 54   SA Cyclones
+ 72   8854 Kuntz           Micah             BE     44    10                 54   BCAGL On Strike
+ 72   9506 Hackney         Tristan           PH     32    22                 54   The Croissants
+ 78   9238 Culley          Brooks            SV     48     5                 53   Threads
+ 78   9505 Brown           Donavon           PH     40    13                 53   The Croissants
+ 80   9203 Mansour         Landon            AV     42    10                 52   From Twitter to X
+ 81   9316 Xia             Leo               CC     46     5                 51   MNCCS OWO
+ 81   9045 Craig           Jules             PH     36    15                 51   The Croissants
+ 83   8763 sloan           luke              SV     42     8                 50   The Eras Tour
+ 83   9470 Gurram          Kethan            PB     30    20                 50   Wassup World?
+ 85   8847 Rodgers         Henry             BE     32    17                 49   BCAGL On Strike
+ 85   9477 Sundaram        Talinn            PB     50    -1                 49   The Current Champions
+ 85   9261 Rasi            Neal              CM     30    19                 49   SA G.O.A.T.s
+ 85   9260 Goyal           Kabir             CM     32    17                 49   SA Big Brainers
+ 89   9245 Houk            Katelyn           SV     34    14                 48   El Nino
+ 89   8796 Dasu            Gita              CM     28    20                 48   SA Cyclones
+ 89   9249 Schuster        Cameron           SV     38    10                 48   2 WPAGL + 1 Grove + 1 Lakeview + 1 Marti
+ 89   9146 Cook            Logan             HK     30    18                 48   Threads
+ 93   9209 Bowie           Rome're           MS     46     1                 47   Spy Balloons
+ 93   9044 White           Allie             PH     42     5                 47   Fluffy Clouds
+ 93   8780 Gu              Jasper            CC     44     3                 47   MNCCS WiFi Routers
+ 93   9278 Vimalnath       Ritvik            CM     30    17                 47   SA Jaguars - Current Events
+ 97   8135 Malhi           Kabir             HI     36    10                 46   Get That Balloon!!
+ 97   9264 Saxena          Adhrit            CM     26    20                 46   SA G.O.A.T.s
+ 97   9322 Yang            Dana              CC     24    22                 46   MNCCS/Combo Bingchilling
+100   9444 Circle          Evan              NB     46    -1                 45   BCAGL On Strike
+100   9208 Gibbs           Skye              MS     30    15                 45   From Twitter to X
+100   9180 Eshenbaugh      Dylan             ML     34    11                 45   From Twitter to X
+100   9467 Elshenawy       Noreena           PB     34    11                 45   What Day Is It?
+104   9635 Scott           Maranda           DT     28    16                 44   DPSCD The Edison/Chrysler Galactic Five
+104   9415 Milko           Timothy           BE     40     4                 44   BCAGL Swifties
+104   8764 sbrolla         alexander         SV     38     6                 44   Barbenheimer
+107   9240 Roy             John              SV     32    11                 43   From Twitter to X
+107   9043 Brantley        Morgan            PH     42     1                 43   Fluffy Clouds
+107   9474 Sauveur         Matthew           PB     30    13                 43   The Current Champions
+110   8896 Muvuti          Zane              PB     28    14                 42   Wassup World?
+111   9205 Durdyyeva       Soyli             AV     28    13                 41   Spy Balloons
+111   9364 Glass           Viktoria          FR     36     5                 41   BCAGL Blame Canada
+111   9405 Boyd            Bryce             CV     32     9                 41   BCAGL Wildfires
+114   8819 Martin          Layla             BL     18    22                 40   BCAGL Trainwrecks
+114   9219 Guiney          Willa             GC     26    14                 40   2 WPAGL + 1 Grove + 1 Lakeview + 1 Marti
+114   9041 Tonda           Mara              PH     26    14                 40   The Rizzlers
+117   8916 Maharajan       Moorthy           SV     24    15                 39   El Nino
+117   9154 Neilson         Katie             MN     32     7                 39   ChatGPT
+119   9412 Kachur          Eliana            BE     24    14                 38   MNCCS/Combo Bingchilling
+119   9637 Gholson         Donovan           DT     30     8                 38   DPSCD The Edison/Chrysler Galactic Five
+121   8895 Mishra          Aadiv             PB     24    13                 37   The Current Champions
+121   9639 Gholson         Isaac             DT     30     7                 37   DPSCD The Edison/Chrysler Galactic Five
+121   9459 Zaraspe         Joco              AM     22    15                 37   BCAGL On Strike
+121   8846 Daskalakis      Gia               BE     32     5                 37   BCAGL Blame Canada
+125   8769 takac           kathryn           SV     32     4                 36   Barbenheimer
+125   9159 Naughton        Keegan            HK     24    12                 36   Spy Balloons
+125   9438 Cao             Claire            CC     26    10                 36   MNCCS/Combo Bingchilling
+125   9445 Carson          Kit               NB     28     8                 36   BCAGL Wildfires
+129   9473 Rajan           Jayani            PB     24    11                 35   Wassup World?
+130   9314 Liu             Lucas             CC     14    20                 34   MNCCS WiFi Routers
+130   9300 Gibb            Henry             HI     28     6                 34   Get That Balloon!!
+132   9157 Wilson          Ethan             MN     30     2                 32   Kansas City Chiefs
+132   8772 browne          emily             SV     32     0                 32   From Twitter to X
+134   9313 Liu             Emma              CC     28     3                 31   MNCCS OWO
+135   9452 Palmer          Jayda             AM     24     6                 30   BCAGL Wildfires
+135   8778 Cao             Rosie             CC     20    10                 30   MNCCS WiFi Routers
+135   9636 Rosa            Ariel             DT     26     4                 30   DPSCD The Edison/Chrysler Galactic Five
+138   9398 Baughman        Cameron           RO     22     7                 29   BCAGL Blame Canada
+139   9153 Annready        Manasvik          MN     34    -6                 28   Kansas City Chiefs
+140   9317 Wu              Max               CC     18     6                 24   MNCCS/Combo Bingchilling
+141   9039 Prather         Jonethan          PH     28    -5                 23   The Rizzlers
+142   9263 Samatam         Abhaysai          CM     20     1                 21   SA Jaguars - Current Events
+143   9500 Chen            Chloe             PH     20    -1                 19   The Rizzlers
+144   9040 Barber          Clark             PH     20    -2                 18   Fluffy Clouds
+144   9115 Prather         Sarah             PH     18     0                 18   Fluffy Clouds
+146   9258 Srivastava      Aayansh           CM     18    -1                 17   SA G.O.A.T.s
+147   9042 Tonda           Sara              PH     26   -10                 16   Fluffy Clouds
+148   8615 Jack            Denton            MN     14     0                 14   ChatGPT
+149   9458 Loftus          Briella           AM     18    -5                 13   BCAGL Swifties
+                                                                                                   Page 6 of 7
+     2024 AGLOA National Tournament
+Elementary Division Current Events Standings as of 4/21/2024 2:00:24PM
+
+
+
+
+                                                                         Page 7 of 7
+

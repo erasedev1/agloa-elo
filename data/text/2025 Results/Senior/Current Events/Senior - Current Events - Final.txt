@@ -1,0 +1,369 @@
+                          2025 AGLOA National Tournament
+                       Senior Division Current Events Standings as of 4/27/2025 1:19:39PM
+Section: A
+Rank     ID Team Name                                                        GEO      1       2     3           4 Total
+   1   3801 Trade Warriors                                                   WP     180     135                     315
+   2   4123 we exist in the context                                          PB     172     140                     312
+   3   3751 BCAGL Diplomatic Disruptors                                      BV     138     159                     297
+   4   3800 Tour-NATOs                                                       WP     184     111                     295
+   5   4122 JustFellOutOfACoconutTree                                        PB     184     108                     292
+   6   3927 RIP JEM                                                          IU     166     114                     280
+   7   3933 If We Lose, It's John's Fault                                    IU     170     103                     273
+   8   3802 Mars Rovers                                                      WP     136     136                     272
+   9   3926 Carlito and The Rat Pack                                         IU     154      89                     243
+  10   3995 NBA Bryce Youngboys                                              AA     156      79                     235
+  11   3803 Current Currants                                                 WP     158      70                     228
+  12   3805 4 PA + 1 LA CE Senior Combo                                      WP     142      85                     227
+  13   3972 Northville LeBongo                                               NR     140      70                     210
+  14   3994 Quad Aces, Jack Kicker                                           AA     132      75                     207
+  15   4016 Cass Tech Multiple Opps                                          DT     144      44                     188
+  16   3804 Swifties on Tour                                                 WP     144      37                     181
+  17   3934 Four Large Lads                                                  IU     132      36                     168
+  17   4005 RRHS Teen Titans                                                 RR     114      54                     168
+  19   4027 Renaissance Goooooooaaaall Set!!!                                DT     126      32                     158
+  20   4129 4 PA + 1 DT SR CE Combo                                          DT     112      43                     155
+  21   3959 Detroit UPAD Why So Serious                                      UH     124      10                     134
+  22   3967 MNCCS Zhangerangs                                                CC      94      36                     130
+  23   3971 Detroit UPAD Brainstormers                                       UH     138     -17                     121
+  24   4014 RRHS Justice League                                              RR     130     -12                     118
+  25   4019 Cass/Southeastern You good, Bro?                                 DT     126     -15                     111
+  26   3978 Detroit UPAD Say Cheese                                          UH     104      -5                      99
+  27   4015 RRHS Doom Patrol                                                 RR     100     -25                      75
+  28   4018 RRHS Infiity Inc                                                 RR      45      -8                      37
+
+
+
+
+                                                                                                  Page 1 of 6
+                                  2025 AGLOA National Tournament
+                               Senior Division Current Events Standings as of 4/27/2025 1:19:39PM
+Rank     ID LAST                   FIRST               GEO     1     2     3     4 Total Team
+   1    9177   Byrne               Owen              ML     52    51                103    Tour-NATOs
+   2    9872   Scarvel             Jacob             HI     42    45                 87    If We Lose, It's John's Fault
+   3    2675   Gao                 Kai               PB     40    39                 79    we exist in the context
+   4    8035   Howlett             Shayne            BL     22    54                 76    BCAGL Diplomatic Disruptors
+   4    7619   McKinney            Mark              MO     40    36                 76    RIP JEM
+   6    7484   Haas                Sam               BF     36    39                 75    BCAGL Diplomatic Disruptors
+   6    8132   Yorns               Peyton            MO     36    39                 75    RIP JEM
+   8    7669   Geyer               Rogan             AA     38    36                 74    NBA Bryce Youngboys
+   8    9486   Ho                  Olivia            PB     44    30                 74    we exist in the context
+  10    7919   Grupp               Maddox            SV     44    27                 71    Trade Warriors
+  11    9187   Koren               Josh              MA     34    36                 70    Trade Warriors
+  12    8503   Horne               Shaun             DT     30    39                 69    4 PA + 1 DT SR CE Combo
+  12    7927   Contreras           Connor            MO     30    39                 69    we exist in the context
+  14    7929   Gangone             Trey              MO     38    30                 68    RIP JEM
+  14    7382   Robbert             Daniel            PB     38    30                 68    JustFellOutOfACoconutTree
+  16    8267   Mandani             Samarth           MA     34    33                 67    Current Currants
+  16    8176   Maxim               Sam               ML     34    33                 67    Mars Rovers
+  18    7909   Esni                Arvand            SV     44    22                 66    Tour-NATOs
+  19    8467   Alondra             Jeremiah          PB     50    15                 65    JustFellOutOfACoconutTree
+  19    9719   Novosel             Mirko             MN     40    25                 65    Trade Warriors
+  19    7228   Xu                  Andy              AA     44    21                 65    NBA Bryce Youngboys
+  22    8478   Brown               Rocco             RW     40    21                 61    4 PA + 1 LA CE Senior Combo
+  23    7512   Braidic             Mitchell          MN     42    18                 60    Swifties on Tour
+  23    9759   Pompili             Chris             MA     30    30                 60    Trade Warriors
+  23    7489   Hemmerlin           Deckoda           GC     24    36                 60    Carlito and The Rat Pack
+  26    8299   Iyengar             Sanyog            NR     26    33                 59    Northville LeBongo
+  27    9493   Winton              Olivia            PB     42    15                 57    JustFellOutOfACoconutTree
+  27    9874   Jones               Alivia            HI     32    25                 57    If We Lose, It's John's Fault
+  27    9018   Saeed               Zahid             DT     42    15                 57    Cass Tech Multiple Opps
+  30    9771   Wagner              Zane              HK     20    36                 56    Mars Rovers
+  31    2099   Gibson              Sam               BF     22    33                 55    BCAGL Diplomatic Disruptors
+  31    9979   Richmond            Grant             AA     40    15                 55    Quad Aces, Jack Kicker
+  33    8264   Kapoor              Shaurya           MA     34    20                 54    Swifties on Tour
+  33    8831   Tonty               Adam              HI     36    18                 54    If We Lose, It's John's Fault
+  33    8537   McKinney            Donovan           RR     34    20                 54    RRHS Teen Titans
+  36    7465   Rodgers             Liam              KC     46     7                 53    Four Large Lads
+  36    7487   Shaw                Christopher       GC     28    25                 53    Carlito and The Rat Pack
+  38    9188   Lal                 Krish             MA     26    26                 52    Tour-NATOs
+  38    9145   Antol               Hunter            HK     28    24                 52    Mars Rovers
+  38    8380   Akinyemi            Iyi               NR     38    14                 52    Northville LeBongo
+  41    9765   Watt                Kian              SV     32    19                 51    Mars Rovers
+  41    7912   Lippert             Eli               SV     38    13                 51    Current Currants
+  41   10130   Bogue               Parker            PB     18    33                 51    JustFellOutOfACoconutTree
+  41    8908   Spence              Ameera            PB     36    15                 51    JustFellOutOfACoconutTree
+  45    7385   Tadiaman            Jana Belle        PB     34    16                 50    we exist in the context
+  46    8134   Rumelfanger         John              HI     34    15                 49    If We Lose, It's John's Fault
+  46    7853   Cunningham          Abby              GC     42     7                 49    Carlito and The Rat Pack
+  46    8015   Chen                Ethan             AA     28    21                 49    Quad Aces, Jack Kicker
+  46    9758   Dengel              Fin               MA     32    17                 49    Trade Warriors
+  50    9992   Williams            Vincent           UH     46     2                 48    Detroit UPAD Brainstormers
+  50    9448   Miller              Isaac             BF     24    24                 48    BCAGL Diplomatic Disruptors
+  50    7821   Rowles              Dominic           ML     30    18                 48    Current Currants
+  50    7626   Wood                Maxwell           HK     36    12                 48    Tour-NATOs
+  54    9340   Shay                Reagan            MO     26    21                 47    RIP JEM
+  55    8511   Ukomadu             Jeniffer          DT     10    36                 46    Renaissance Goooooooaaaall Set!!!
+  55    7483   Miller              Isaac             MA     22    24                 46    Mars Rovers
+  55    7518   Arora-Jain          Divye             MN     32    14                 46    4 PA + 1 LA CE Senior Combo
+  55    9105   Pitts               Jaylen            RR     30    16                 46    RRHS Teen Titans
+  55    7817   Lampus              Jack              KC     32    14                 46    Four Large Lads
+  60    8265   Kranyak             Nicholas          MA     20    24                 44    4 PA + 1 LA CE Senior Combo
+  61    9080   Nelson              Aiden             UH     26    17                 43    Detroit UPAD Why So Serious
+  61    1300   Vukovcan            Ryan              HO     34     9                 43    BCAGL Diplomatic Disruptors
+  61    8634   Krenzer             Brayden           GC     28    15                 43    Carlito and The Rat Pack
+  64    9629   Rafa                Jannathul         DT     22    20                 42    Cass Tech Multiple Opps
+  65    8306   Chattopadhyay       Rehaan            NR     36     5                 41    Northville LeBongo
+  66    7718   Ye                  Huawei            CC     36     4                 40    MNCCS Zhangerangs
+  66    8542   Lian                Winnie            JA     24    16                 40    Quad Aces, Jack Kicker
+  66    9490   Lee                 Alain             PB     24    16                 40    we exist in the context
+  66    9016   Jacy                Onanna            DT     20    20                 40    Cass Tech Multiple Opps
+  66    7914   Lyon                Heath             SV     18    22                 40    4 PA + 1 LA CE Senior Combo
+  71    8504   Kimbrough           Nadia             DT     32     7                 39    Cass/Southeastern You good, Bro?
+  72    9968   Foster              Aniyah            UH     40    -2                 38    Detroit UPAD Say Cheese
+  72    8930   Wang                Jeffrey           AA     38     0                 38    NBA Bryce Youngboys
+  72    8635   Mertz               Mia               GC     32     6                 38    Carlito and The Rat Pack
+                                                                                                         Page 2 of 6
+                                2025 AGLOA National Tournament
+                            Senior Division Current Events Standings as of 4/27/2025 1:19:39PM
+ 72    8507   Piper             Darius          DT       32     6                 38    Renaissance Goooooooaaaall Set!!!
+ 76    8493   Caldwell          Jyon            RR       34     3                 37    RRHS Justice League
+ 76    8843   Rodgers           Cora            BE       34     3                 37    4 PA + 1 DT SR CE Combo
+ 78    9973   Sterling          Kenneth         UH       32     4                 36    Detroit UPAD Why So Serious
+ 78    8414   Tandon            Neal            JF       32     4                 36    4 PA + 1 LA CE Senior Combo
+ 78    9837   Shingledecker     Travis          FK       24    12                 36    4 PA + 1 DT SR CE Combo
+ 81   10078   Gaddy             Dereck          RR       34     0                 34    RRHS Justice League
+ 81    9109   Reese             Parris          RR       26     8                 34    RRHS Teen Titans
+ 81    7670   Wu                Jessica         AA       18    16                 34    NBA Bryce Youngboys
+ 84    7469   Bell              Mason           KC       24     9                 33    Four Large Lads
+ 84    7908   Kravec            Michael         SV       36    -3                 33    Current Currants
+ 86    8527   Tang              Jennifer        AA       14    18                 32    Quad Aces, Jack Kicker
+ 86    8494   Williams-Watson   Trevarus        RR       28     4                 32    RRHS Justice League
+ 88    8307   Reddy             Rohit           NR       24     7                 31    Northville LeBongo
+ 88    8528   McConico          Ava             DT       34    -3                 31    Renaissance Goooooooaaaall Set!!!
+ 88    9114   Smith             Dhondre         RR       24     7                 31    RRHS Doom Patrol
+ 88   10024   Yimer             Mike            AA       26     5                 31    Quad Aces, Jack Kicker
+ 92    9662   Meadows           Toluwaleyi      DT       28     2                 30    Renaissance Goooooooaaaall Set!!!
+ 92    8053   Cao               Iris            CC       12    18                 30    MNCCS Zhangerangs
+ 94    7175   Walker            Nadia           UH       26     3                 29    Detroit UPAD Brainstormers
+ 94    8262   Schmitz           Nicholas        MA       20     9                 29    Current Currants
+ 94   10010   Taylor            Arlaesia        UH       26     3                 29    Detroit UPAD Say Cheese
+ 97    7516   Alarcon           Ethan           MN       26     2                 28    Swifties on Tour
+ 98    9010   Dallas            Brandee         DT       36    -9                 27    Cass Tech Multiple Opps
+ 98    7641   Budaraju          Ramya           NR       16    11                 27    Northville LeBongo
+100   10075   Steele            Sakari          RR       16    10                 26    RRHS Teen Titans
+100    9199   Perdue            Brady           MA       26     0                 26    Tour-NATOs
+100    9873   Coxe              Abigail         HI       26     0                 26    If We Lose, It's John's Fault
+103    8736   Bischof           Jarod           HK       28    -3                 25    Swifties on Tour
+103    9967   Manica            Kaivon          UH       24     1                 25    Detroit UPAD Why So Serious
+103    7717   Zhang             Ella            CC       28    -3                 25    MNCCS Zhangerangs
+103    9999   Hawkins           Kobe            DT       38   -13                 25    Cass/Southeastern You good, Bro?
+107    8426   Lee               Jayeun          AA       18     6                 24    NBA Bryce Youngboys
+108    7728   Lee               Victoria        CC       10    13                 23    MNCCS Zhangerangs
+109    9019   Young             Morgan          DT       24    -2                 22    Cass Tech Multiple Opps
+109    7791   Orozco            Benjamin        KC       18     4                 22    Four Large Lads
+109   10070   Harten            Tiye            RR       28    -6                 22    RRHS Infiity Inc
+112    9998   Crigler           Keyteana        DT       22    -2                 20    Cass/Southeastern You good, Bro?
+113    9972   Merriweather      Saniyah         UH       20    -1                 19    Detroit UPAD Why So Serious
+113    9991   Gentry            Samerah         UH       26    -7                 19    Detroit UPAD Brainstormers
+115    9976   Smith             Keyona          UH       18     0                 18    Detroit UPAD Brainstormers
+116    9517   DeLoach           Christopher     RR       16     1                 17    RRHS Doom Patrol
+117    9011   Gomez             Keiry           DT       26   -10                 16    Cass/Southeastern You good, Bro?
+118   10071   Wiggins           Faith           RR       17    -2                 15    RRHS Infiity Inc
+119    7466   Maurer            Ashley          KC       12     2                 14    Four Large Lads
+119    8293   Manteau           Clayton (Katie) HK       14     0                 14    Swifties on Tour
+119    7925   Freet             Taylor          MO       26   -12                 14    RIP JEM
+122   10076   Thomas            Tavion          RR       14    -1                 13    RRHS Doom Patrol
+122    9974   Crowder           Andrea          UH       12     1                 13    Detroit UPAD Say Cheese
+122    7851   Jackson           Amelia          GC       24   -11                 13    4 PA + 1 DT SR CE Combo
+122    9660   Clement           Olaoluwa        DT       22    -9                 13    Renaissance Goooooooaaaall Set!!!
+126    9975   Crowder           Alona           UH       16    -4                 12    Detroit UPAD Say Cheese
+126    8063   Meng              Xuncheng        CC        8     4                 12    MNCCS Zhangerangs
+128    9971   Kamps-Baker       Tajinee         UH       22   -11                 11    Detroit UPAD Why So Serious
+128   10000   Lillard           Malik           DT        8     3                 11    Cass/Southeastern You good, Bro?
+128    9110   Dickerson         Carnell         RR       18    -7                 11    RRHS Justice League
+131     351   Williams          Brandon         RR       30   -22                  8    RRHS Doom Patrol
+131    9111   Williams-Watson   Tabyius         RR        8     0                  8    RRHS Teen Titans
+133    9970   Carson            Xariah          UH       10    -3                  7    Detroit UPAD Say Cheese
+133    9977   Bishop            Moriah          UH       22   -15                  7    Detroit UPAD Brainstormers
+135   10077   Peoples           Amir            RR       16   -10                  6    RRHS Doom Patrol
+136   10068   Scott             Shanea          RR       16   -12                  4    RRHS Justice League
+
+
+
+
+                                                                                                      Page 3 of 6
+                          2025 AGLOA National Tournament
+                       Senior Division Current Events Standings as of 4/27/2025 1:19:39PM
+Section: A
+Rank     ID Team Name                                                        GEO      1       2     3           4 Total
+   1   3801 Trade Warriors                                                   WP     180     135                     315
+   2   4123 we exist in the context                                          PB     172     140                     312
+   3   3751 BCAGL Diplomatic Disruptors                                      BV     138     159                     297
+   4   3800 Tour-NATOs                                                       WP     184     111                     295
+   5   4122 JustFellOutOfACoconutTree                                        PB     184     108                     292
+   6   3927 RIP JEM                                                          IU     166     114                     280
+   7   3933 If We Lose, It's John's Fault                                    IU     170     103                     273
+   8   3802 Mars Rovers                                                      WP     136     136                     272
+   9   3926 Carlito and The Rat Pack                                         IU     154      89                     243
+  10   3995 NBA Bryce Youngboys                                              AA     156      79                     235
+  11   3803 Current Currants                                                 WP     158      70                     228
+  12   3805 4 PA + 1 LA CE Senior Combo                                      WP     142      85                     227
+  13   3972 Northville LeBongo                                               NR     140      70                     210
+  14   3994 Quad Aces, Jack Kicker                                           AA     132      75                     207
+  15   4016 Cass Tech Multiple Opps                                          DT     144      44                     188
+  16   3804 Swifties on Tour                                                 WP     144      37                     181
+  17   3934 Four Large Lads                                                  IU     132      36                     168
+  17   4005 RRHS Teen Titans                                                 RR     114      54                     168
+  19   4027 Renaissance Goooooooaaaall Set!!!                                DT     126      32                     158
+  20   4129 4 PA + 1 DT SR CE Combo                                          DT     112      43                     155
+  21   3959 Detroit UPAD Why So Serious                                      UH     124      10                     134
+  22   3967 MNCCS Zhangerangs                                                CC      94      36                     130
+  23   3971 Detroit UPAD Brainstormers                                       UH     138     -17                     121
+  24   4014 RRHS Justice League                                              RR     130     -12                     118
+  25   4019 Cass/Southeastern You good, Bro?                                 DT     126     -15                     111
+  26   3978 Detroit UPAD Say Cheese                                          UH     104      -5                      99
+  27   4015 RRHS Doom Patrol                                                 RR     100     -25                      75
+  28   4018 RRHS Infiity Inc                                                 RR      45      -8                      37
+
+
+
+
+                                                                                                  Page 4 of 6
+                                  2025 AGLOA National Tournament
+                               Senior Division Current Events Standings as of 4/27/2025 1:19:39PM
+Rank     ID LAST                   FIRST               GEO     1     2     3     4 Total Team
+   1    9177   Byrne               Owen              ML     52    51                103    Tour-NATOs
+   2    9872   Scarvel             Jacob             HI     42    45                 87    If We Lose, It's John's Fault
+   3    2675   Gao                 Kai               PB     40    39                 79    we exist in the context
+   4    8035   Howlett             Shayne            BL     22    54                 76    BCAGL Diplomatic Disruptors
+   4    7619   McKinney            Mark              MO     40    36                 76    RIP JEM
+   6    7484   Haas                Sam               BF     36    39                 75    BCAGL Diplomatic Disruptors
+   6    8132   Yorns               Peyton            MO     36    39                 75    RIP JEM
+   8    7669   Geyer               Rogan             AA     38    36                 74    NBA Bryce Youngboys
+   8    9486   Ho                  Olivia            PB     44    30                 74    we exist in the context
+  10    7919   Grupp               Maddox            SV     44    27                 71    Trade Warriors
+  11    9187   Koren               Josh              MA     34    36                 70    Trade Warriors
+  12    8503   Horne               Shaun             DT     30    39                 69    4 PA + 1 DT SR CE Combo
+  12    7927   Contreras           Connor            MO     30    39                 69    we exist in the context
+  14    7929   Gangone             Trey              MO     38    30                 68    RIP JEM
+  14    7382   Robbert             Daniel            PB     38    30                 68    JustFellOutOfACoconutTree
+  16    8267   Mandani             Samarth           MA     34    33                 67    Current Currants
+  16    8176   Maxim               Sam               ML     34    33                 67    Mars Rovers
+  18    7909   Esni                Arvand            SV     44    22                 66    Tour-NATOs
+  19    8467   Alondra             Jeremiah          PB     50    15                 65    JustFellOutOfACoconutTree
+  19    9719   Novosel             Mirko             MN     40    25                 65    Trade Warriors
+  19    7228   Xu                  Andy              AA     44    21                 65    NBA Bryce Youngboys
+  22    8478   Brown               Rocco             RW     40    21                 61    4 PA + 1 LA CE Senior Combo
+  23    7512   Braidic             Mitchell          MN     42    18                 60    Swifties on Tour
+  23    9759   Pompili             Chris             MA     30    30                 60    Trade Warriors
+  23    7489   Hemmerlin           Deckoda           GC     24    36                 60    Carlito and The Rat Pack
+  26    8299   Iyengar             Sanyog            NR     26    33                 59    Northville LeBongo
+  27    9493   Winton              Olivia            PB     42    15                 57    JustFellOutOfACoconutTree
+  27    9874   Jones               Alivia            HI     32    25                 57    If We Lose, It's John's Fault
+  27    9018   Saeed               Zahid             DT     42    15                 57    Cass Tech Multiple Opps
+  30    9771   Wagner              Zane              HK     20    36                 56    Mars Rovers
+  31    2099   Gibson              Sam               BF     22    33                 55    BCAGL Diplomatic Disruptors
+  31    9979   Richmond            Grant             AA     40    15                 55    Quad Aces, Jack Kicker
+  33    8264   Kapoor              Shaurya           MA     34    20                 54    Swifties on Tour
+  33    8831   Tonty               Adam              HI     36    18                 54    If We Lose, It's John's Fault
+  33    8537   McKinney            Donovan           RR     34    20                 54    RRHS Teen Titans
+  36    7465   Rodgers             Liam              KC     46     7                 53    Four Large Lads
+  36    7487   Shaw                Christopher       GC     28    25                 53    Carlito and The Rat Pack
+  38    9188   Lal                 Krish             MA     26    26                 52    Tour-NATOs
+  38    9145   Antol               Hunter            HK     28    24                 52    Mars Rovers
+  38    8380   Akinyemi            Iyi               NR     38    14                 52    Northville LeBongo
+  41    9765   Watt                Kian              SV     32    19                 51    Mars Rovers
+  41    7912   Lippert             Eli               SV     38    13                 51    Current Currants
+  41   10130   Bogue               Parker            PB     18    33                 51    JustFellOutOfACoconutTree
+  41    8908   Spence              Ameera            PB     36    15                 51    JustFellOutOfACoconutTree
+  45    7385   Tadiaman            Jana Belle        PB     34    16                 50    we exist in the context
+  46    8134   Rumelfanger         John              HI     34    15                 49    If We Lose, It's John's Fault
+  46    7853   Cunningham          Abby              GC     42     7                 49    Carlito and The Rat Pack
+  46    8015   Chen                Ethan             AA     28    21                 49    Quad Aces, Jack Kicker
+  46    9758   Dengel              Fin               MA     32    17                 49    Trade Warriors
+  50    9992   Williams            Vincent           UH     46     2                 48    Detroit UPAD Brainstormers
+  50    9448   Miller              Isaac             BF     24    24                 48    BCAGL Diplomatic Disruptors
+  50    7821   Rowles              Dominic           ML     30    18                 48    Current Currants
+  50    7626   Wood                Maxwell           HK     36    12                 48    Tour-NATOs
+  54    9340   Shay                Reagan            MO     26    21                 47    RIP JEM
+  55    8511   Ukomadu             Jeniffer          DT     10    36                 46    Renaissance Goooooooaaaall Set!!!
+  55    7483   Miller              Isaac             MA     22    24                 46    Mars Rovers
+  55    7518   Arora-Jain          Divye             MN     32    14                 46    4 PA + 1 LA CE Senior Combo
+  55    9105   Pitts               Jaylen            RR     30    16                 46    RRHS Teen Titans
+  55    7817   Lampus              Jack              KC     32    14                 46    Four Large Lads
+  60    8265   Kranyak             Nicholas          MA     20    24                 44    4 PA + 1 LA CE Senior Combo
+  61    9080   Nelson              Aiden             UH     26    17                 43    Detroit UPAD Why So Serious
+  61    1300   Vukovcan            Ryan              HO     34     9                 43    BCAGL Diplomatic Disruptors
+  61    8634   Krenzer             Brayden           GC     28    15                 43    Carlito and The Rat Pack
+  64    9629   Rafa                Jannathul         DT     22    20                 42    Cass Tech Multiple Opps
+  65    8306   Chattopadhyay       Rehaan            NR     36     5                 41    Northville LeBongo
+  66    7718   Ye                  Huawei            CC     36     4                 40    MNCCS Zhangerangs
+  66    8542   Lian                Winnie            JA     24    16                 40    Quad Aces, Jack Kicker
+  66    9490   Lee                 Alain             PB     24    16                 40    we exist in the context
+  66    9016   Jacy                Onanna            DT     20    20                 40    Cass Tech Multiple Opps
+  66    7914   Lyon                Heath             SV     18    22                 40    4 PA + 1 LA CE Senior Combo
+  71    8504   Kimbrough           Nadia             DT     32     7                 39    Cass/Southeastern You good, Bro?
+  72    9968   Foster              Aniyah            UH     40    -2                 38    Detroit UPAD Say Cheese
+  72    8930   Wang                Jeffrey           AA     38     0                 38    NBA Bryce Youngboys
+  72    8635   Mertz               Mia               GC     32     6                 38    Carlito and The Rat Pack
+                                                                                                         Page 5 of 6
+                                2025 AGLOA National Tournament
+                            Senior Division Current Events Standings as of 4/27/2025 1:19:39PM
+ 72    8507   Piper             Darius          DT       32     6                 38    Renaissance Goooooooaaaall Set!!!
+ 76    8493   Caldwell          Jyon            RR       34     3                 37    RRHS Justice League
+ 76    8843   Rodgers           Cora            BE       34     3                 37    4 PA + 1 DT SR CE Combo
+ 78    9973   Sterling          Kenneth         UH       32     4                 36    Detroit UPAD Why So Serious
+ 78    8414   Tandon            Neal            JF       32     4                 36    4 PA + 1 LA CE Senior Combo
+ 78    9837   Shingledecker     Travis          FK       24    12                 36    4 PA + 1 DT SR CE Combo
+ 81   10078   Gaddy             Dereck          RR       34     0                 34    RRHS Justice League
+ 81    9109   Reese             Parris          RR       26     8                 34    RRHS Teen Titans
+ 81    7670   Wu                Jessica         AA       18    16                 34    NBA Bryce Youngboys
+ 84    7469   Bell              Mason           KC       24     9                 33    Four Large Lads
+ 84    7908   Kravec            Michael         SV       36    -3                 33    Current Currants
+ 86    8527   Tang              Jennifer        AA       14    18                 32    Quad Aces, Jack Kicker
+ 86    8494   Williams-Watson   Trevarus        RR       28     4                 32    RRHS Justice League
+ 88    8307   Reddy             Rohit           NR       24     7                 31    Northville LeBongo
+ 88    8528   McConico          Ava             DT       34    -3                 31    Renaissance Goooooooaaaall Set!!!
+ 88    9114   Smith             Dhondre         RR       24     7                 31    RRHS Doom Patrol
+ 88   10024   Yimer             Mike            AA       26     5                 31    Quad Aces, Jack Kicker
+ 92    9662   Meadows           Toluwaleyi      DT       28     2                 30    Renaissance Goooooooaaaall Set!!!
+ 92    8053   Cao               Iris            CC       12    18                 30    MNCCS Zhangerangs
+ 94    7175   Walker            Nadia           UH       26     3                 29    Detroit UPAD Brainstormers
+ 94    8262   Schmitz           Nicholas        MA       20     9                 29    Current Currants
+ 94   10010   Taylor            Arlaesia        UH       26     3                 29    Detroit UPAD Say Cheese
+ 97    7516   Alarcon           Ethan           MN       26     2                 28    Swifties on Tour
+ 98    9010   Dallas            Brandee         DT       36    -9                 27    Cass Tech Multiple Opps
+ 98    7641   Budaraju          Ramya           NR       16    11                 27    Northville LeBongo
+100   10075   Steele            Sakari          RR       16    10                 26    RRHS Teen Titans
+100    9199   Perdue            Brady           MA       26     0                 26    Tour-NATOs
+100    9873   Coxe              Abigail         HI       26     0                 26    If We Lose, It's John's Fault
+103    8736   Bischof           Jarod           HK       28    -3                 25    Swifties on Tour
+103    9967   Manica            Kaivon          UH       24     1                 25    Detroit UPAD Why So Serious
+103    7717   Zhang             Ella            CC       28    -3                 25    MNCCS Zhangerangs
+103    9999   Hawkins           Kobe            DT       38   -13                 25    Cass/Southeastern You good, Bro?
+107    8426   Lee               Jayeun          AA       18     6                 24    NBA Bryce Youngboys
+108    7728   Lee               Victoria        CC       10    13                 23    MNCCS Zhangerangs
+109    9019   Young             Morgan          DT       24    -2                 22    Cass Tech Multiple Opps
+109    7791   Orozco            Benjamin        KC       18     4                 22    Four Large Lads
+109   10070   Harten            Tiye            RR       28    -6                 22    RRHS Infiity Inc
+112    9998   Crigler           Keyteana        DT       22    -2                 20    Cass/Southeastern You good, Bro?
+113    9972   Merriweather      Saniyah         UH       20    -1                 19    Detroit UPAD Why So Serious
+113    9991   Gentry            Samerah         UH       26    -7                 19    Detroit UPAD Brainstormers
+115    9976   Smith             Keyona          UH       18     0                 18    Detroit UPAD Brainstormers
+116    9517   DeLoach           Christopher     RR       16     1                 17    RRHS Doom Patrol
+117    9011   Gomez             Keiry           DT       26   -10                 16    Cass/Southeastern You good, Bro?
+118   10071   Wiggins           Faith           RR       17    -2                 15    RRHS Infiity Inc
+119    7466   Maurer            Ashley          KC       12     2                 14    Four Large Lads
+119    8293   Manteau           Clayton (Katie) HK       14     0                 14    Swifties on Tour
+119    7925   Freet             Taylor          MO       26   -12                 14    RIP JEM
+122   10076   Thomas            Tavion          RR       14    -1                 13    RRHS Doom Patrol
+122    9974   Crowder           Andrea          UH       12     1                 13    Detroit UPAD Say Cheese
+122    7851   Jackson           Amelia          GC       24   -11                 13    4 PA + 1 DT SR CE Combo
+122    9660   Clement           Olaoluwa        DT       22    -9                 13    Renaissance Goooooooaaaall Set!!!
+126    9975   Crowder           Alona           UH       16    -4                 12    Detroit UPAD Say Cheese
+126    8063   Meng              Xuncheng        CC        8     4                 12    MNCCS Zhangerangs
+128    9971   Kamps-Baker       Tajinee         UH       22   -11                 11    Detroit UPAD Why So Serious
+128   10000   Lillard           Malik           DT        8     3                 11    Cass/Southeastern You good, Bro?
+128    9110   Dickerson         Carnell         RR       18    -7                 11    RRHS Justice League
+131     351   Williams          Brandon         RR       30   -22                  8    RRHS Doom Patrol
+131    9111   Williams-Watson   Tabyius         RR        8     0                  8    RRHS Teen Titans
+133    9970   Carson            Xariah          UH       10    -3                  7    Detroit UPAD Say Cheese
+133    9977   Bishop            Moriah          UH       22   -15                  7    Detroit UPAD Brainstormers
+135   10077   Peoples           Amir            RR       16   -10                  6    RRHS Doom Patrol
+136   10068   Scott             Shanea          RR       16   -12                  4    RRHS Justice League
+
+
+
+
+                                                                                                      Page 6 of 6
+

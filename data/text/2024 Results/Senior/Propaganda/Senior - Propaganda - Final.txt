@@ -1,0 +1,329 @@
+                          2024 AGLOA National Tournament
+                        Senior Division Propaganda Standings as of 4/29/2024 8:08:04AM
+Section: A
+Rank     ID Team Name                                                      GEO      1      2     3       4 Total
+   1   3090 Propped on our Heads                                           WP     122    132   140     122   516
+   2   3362 Mr. Beard is Awesome                                           PB     136    108   152     116   512
+   3   3439 Don't Ask Don't Tell Our Scores                                SB     124    126   156     104   510
+   4   3234 What's 4+4?                                                    NO     126    132   136     112   506
+   5   3400 *Prop Pun*                                                     ZZ     124    132   134      90   480
+   6   3291 BCAGL Line Drawers                                             BV     130    114   114     112   470
+   7   3495 We Don't Talk About Bruno                                      AA     122    106   128     100   456
+   8   3444 Haynes SeniorA                                                 JF     118    122   120      84   444
+   9   3402 Pittsburgh Perfection                                          IU     102    130   124      86   442
+  10   3235 The Silly Geese (TM)                                           NO      86    128   130      86   430
+  11   3091 Prop Dusters                                                   WP     114    110   100      82   406
+  12   3363 Stop Prop and Drop                                             PB     120     94   104      74   392
+  13   3092 The Know Techniques!                                           WP      98    110   104      78   390
+  14   3401 Insert Team Name Here                                          IU      98    126   106      52   382
+  15   3098 4 NOAGL + 1 WPAGL SR PROP Combo                                WP      86    104    98      66   354
+  16   3545 DPSCD Renaissance Lucky Charms                                 DT      52     92    78      58   280
+  17   3093 The Panel admits they are wrong                                WP      72     88    96      22   278
+  18   3536 DPSCD Cass Code Red                                            DT      54     84    82      52   272
+  19   3547 Detroit UPAD Krew X                                            UH      50     98    70      28   246
+  20   3364 Section What?                                                  PB      54     70    60      40   224
+  21   3477 RR Commodores                                                  RR      48     60    68      34   210
+  22   3548 Detroit UPAD Standing on Business                              UH      28     52    42      30   152
+  23   3476 RR Boys to Men                                                 RR      22     56    52      10   140
+  23   3478 RR Impressions                                                 RR      12     36    64      28   140
+
+
+
+
+                                                                                               Page 1 of 6
+                                 2024 AGLOA National Tournament
+                               Senior Division Propaganda Standings as of 4/29/2024 8:08:04AM
+Rank    ID LAST                FIRST              GEO    1     2     3     4 Total Team
+   1   6880 Sridhar            Akshita          NO     36    36   30    24    126    What's 4+4?
+   2   6816 Woods              Andrew           BL     24    30   30    36    120    BCAGL Line Drawers
+   3   6991 Miller             Lydia            SV     22    28   30    34    114    Propped on our Heads
+   3   7421 Chen               Eric             SV     30    36   36    12    114    4 NOAGL + 1 WPAGL SR PROP Combo
+   5   2673 Grave de Peralta   Ava              PB     32    18   36    26    112    Mr. Beard is Awesome
+   6   6993 Ranaweera          Lihini           SV     28    24   28    30    110    Prop Dusters
+   6   6977 Hazy               Simon            GC     24    30   30    26    110    *Prop Pun*
+   6   2245 Li                 Selina           SB     28    32   34    16    110    Don't Ask Don't Tell Our Scores
+   6   2063 Pears              Haley            ME     34    26   34    16    110    *Prop Pun*
+  10   8414 Tandon             Neal             JF     24    24   30    30    108    Haynes SeniorA
+  10   2244 White              Tania            SB     26    28   28    26    108    Don't Ask Don't Tell Our Scores
+  10   2055 Ash                Adam             ML     30    24   30    24    108    Propped on our Heads
+  10   7474 Seaman             Eli              ML     26    30   30    22    108    Propped on our Heads
+  10   8207 Becker             Mason            NO     24    24   36    24    108    What's 4+4?
+  15   8912 Narayanan          Aditya           PB     32    14   30    30    106    Mr. Beard is Awesome
+  15   6988 Mack               Katie            SV     24    28   28    26    106    Prop Dusters
+  17   8712 Hiles              Tyler            KC     22    32   26    24    104    Pittsburgh Perfection
+  18   7580 Quintanilla        Kimberly         SB     28    30   30    14    102    Don't Ask Don't Tell Our Scores
+  18   8434 Chen               Ryan             AA     28    20   24    30    102    We Don't Talk About Bruno
+  20   2102 Grim               Joshua           LV     30    32   30     8    100    Insert Team Name Here
+  20   9490 Lee                Alain            PB     22    28   30    20    100    Mr. Beard is Awesome
+  22   8204 Alig               Parker           NO     30    20   26    22     98    What's 4+4?
+  22   1813 Truxillo           CC               NO     24    28   26    20     98    What's 4+4?
+  22   6861 Rice               Nora             BX     30    28   20    20     98    BCAGL Line Drawers
+  22   7048 Chakravarty        Unmesh           JF     30    20   34    14     98    Haynes SeniorA
+  22   7228 Xu                 Andy             AA     24    20   36    18     98    We Don't Talk About Bruno
+  22   9489 Kakushadze         Mirabelle        PB     20    24   32    22     98    Mr. Beard is Awesome
+  22   8129 Kauffman           Jared            MO     18    32   30    18     98    Insert Team Name Here
+  29   7579 Meyers             Trey             SB     26    18   28    24     96    Don't Ask Don't Tell Our Scores
+  29   8915 Villacrusis        Caitlin          PB     18    24   24    30     96    Stop Prop and Drop
+  29   9050 Dermody            Alexander        NO     18    18   36    24     96    The Silly Geese (TM)
+  29   8468 Browning           Jaden            PB     30    24   24    18     96    Mr. Beard is Awesome
+  33   8673 Quach              Kenny            SB     16    18   36    24     94    Don't Ask Don't Tell Our Scores
+  33   8248 Taulli             Andrew           NO     16    30   32    16     94    The Silly Geese (TM)
+  33   9221 Dilks              Jackson          OC     24    34   24    12     94    *Prop Pun*
+  33   9347 Devereaux          Cydney           LV     24    20   28    22     94    Pittsburgh Perfection
+  33   7518 Arora-Jain         Divye            MN     18    24   24    28     94    Propped on our Heads
+  33   6985 Holby              Megan            SV     20    32   18    24     94    The Know Techniques!
+  39   7482 Girish             Keerthi          ML     26    26   26    14     92    Propped on our Heads
+  39   7225 Chen               David            AA     28    22   22    20     92    We Don't Talk About Bruno
+  39   8018 Knight             Julian           BF     32    16   30    14     92    BCAGL Line Drawers
+  39   8435 Garcia             Bruno            AA     24    20   28    20     92    We Don't Talk About Bruno
+  39   7465 Rodgers            Liam             KC     24    24   20    24     92    *Prop Pun*
+  44   6876 Bartlett           Max              NO     18    32   20    18     88    The Silly Geese (TM)
+  44   2675 Gao                Kai              PB     36    12   22    18     88    Stop Prop and Drop
+  46   7558 Cheema             Musa             JF     30    24   18    14     86    Haynes SeniorA
+  46   8711 Codispot           Trey             KC     18    24   28    16     86    Pittsburgh Perfection
+  46   8699 Sahoo              Shivank          MA     28    26   10    22     86    The Know Techniques!
+  49   9229 Gilmore            Abigail          KN     20    26   18    20     84    Pittsburgh Perfection
+  49   7078 Ramage             Daniel           MO     22    20   24    18     84    Insert Team Name Here
+  51   9491 McLean             Evan             PB     16    22   30    14     82    Section What?
+  52   7597 Sutter             Ava              BE     26    18   14    22     80    BCAGL Line Drawers
+  52   2006 Michalik           Audrey           BX     18    22   20    20     80    BCAGL Line Drawers
+  52   9201 Tatala             Ben              MA     16    18   28    18     80    The Know Techniques!
+  52   8245 Siegel             Samuel           NO     20    18   20    22     80    The Silly Geese (TM)
+  56   8971 Bhakta             Anurup           JF     10    30   24    14     78    Haynes SeniorA
+  56   8249 Taulli             Peter            NO     16    24   22    16     78    4 NOAGL + 1 WPAGL SR PROP Combo
+  58   9492 Rajanala           Atharva          PB     30    18   16    12     76    Stop Prop and Drop
+  58   2617 Anderson           Isabelle         NO     12    24   18    22     76    What's 4+4?
+  58   9488 Green              Dante            PB     20    24   20    12     76    Section What?
+  58   8908 Spence             Ameera           PB     24    22   24     6     76    Stop Prop and Drop
+  58   9109 Reese              Parris           RR     18    14   28    16     76    RR Commodores
+  63   7466 Maurer             Ashley           KC     18    28   24     4     74    Pittsburgh Perfection
+  63   7562 Kim                Timothy          JF     24    24   14    12     74    Haynes SeniorA
+  63   9010 Dallas             Brandee          DT     18    20   22    14     74    DPSCD Cass Code Red
+  63   8033 DiCerbo            Gianna           EL     18    18   26    12     74    *Prop Pun*
+  63   9187 Koren              Josh             MA     14    20   24    16     74    The Panel admits they are wrong
+  68   8436 Holst              Mason            AA     18    24   18    12     72    We Don't Talk About Bruno
+  68   2594 Smith              Christian        NO     14    30   22     6     72    The Silly Geese (TM)
+  70   9665 Whitney            Nadia            DT      6    14   32    18     70    DPSCD Renaissance Lucky Charms
+  70   9200 Pulivarthi         Vaishav          MA     18    22   18    12     70    Prop Dusters
+  72   9493 Winton             Olivia           PB     18    24   10    14     66    Section What?
+  72   9188 Lal                Krish            MA     22    16   20     8     66    The Panel admits they are wrong
+  72   7516 Alarcon            Ethan            MN     22    20   12    12     66    The Know Techniques!
+
+                                                                                                      Page 2 of 6
+                               2024 AGLOA National Tournament
+                             Senior Division Propaganda Standings as of 4/29/2024 8:08:04AM
+ 72   8380 Akinyemi          Iyi              NR     16    16   16    18     66    DPSCD Cass Code Red
+ 76   7120 SMALL             AMARA            DT      8    22   18    16     64    DPSCD Renaissance Lucky Charms
+ 76   8262 Schmitz           Nicholas         MA     16    20   18    10     64    Prop Dusters
+ 76   7508 Altenhof          Ryan             MN     12    14   36     2     64    The Know Techniques!
+ 79   9186 Farabaugh         Michael          MA      8    16   22    16     62
+ 79   9113 Baker             Tess             NO     18    12   16    16     62    4 NOAGL + 1 WPAGL SR PROP Combo
+ 81   9089 Farrell           Kourtney         UH     14    16   20    10     60    Detroit UPAD Krew X
+ 81   8537 McKinney          Donovan          RR     10    20   12    18     60    RR Commodores
+ 83   9101 Slaughter         Kelvin           UH     14    32   10     0     56    Detroit UPAD Krew X
+ 83   7381 Oodal             Veenya           PB     12    18   18     8     56    Stop Prop and Drop
+ 83   8266 Raghavan          Anish            MA     28    16    8     4     56    Prop Dusters
+ 86   7129 Holman            Byron            DT     18    12   16     8     54    DPSCD Renaissance Lucky Charms
+ 86   9189 McCullough        Lochlan          MA     18    18   14     4     54    The Panel admits they are wrong
+ 88   8239 Patel             Dylan            NO     12    12   12    16     52    4 NOAGL + 1 WPAGL SR PROP Combo
+ 88   9340 Shay              Reagan           MO      8    20   16     8     52    Insert Team Name Here
+ 88   2467 Lacey-Lindsey     Antonio          DT     20    18    0    14     52    DPSCD Renaissance Lucky Charms
+ 91   9626 Asomugha          Charlene         DT     10    16   22     2     50    DPSCD Cass Code Red
+ 91   9096 Jones             Akil             UH     12    20   14     4     50    Detroit UPAD Krew X
+ 93   7925 Freet             Taylor           MO     20    22    6     0     48    Insert Team Name Here
+ 93   8233 McGuire           Maddie           NO     10    20   12     6     48    4 NOAGL + 1 WPAGL SR PROP Combo
+ 95   9598 Jones             Olivia           UH     10    18   10     6     44    Detroit UPAD Krew X
+ 95   9199 Perdue            Brady            MA      0    16   26     2     44    The Panel admits they are wrong
+ 95   9085 Gardner           Aryona           UH      6    16   12    10     44    Detroit UPAD Standing on Business
+ 98   9630 Richardson        Audrey           DT      6    10   14    12     42    DPSCD Cass Code Red
+ 98   9086 McClendon II      `Cedric          UH     10    10   14     8     42    Detroit UPAD Standing on Business
+ 98   9114 Smith             Dhondre          RR     12    10   18     2     42    RR Commodores
+101   9011 Gomez             Keiry            DT      4    22    8     6     40    DPSCD Cass Code Red
+101   9662 Meadows           Toluwaleyi       DT      0    26   12     2     40    DPSCD Renaissance Lucky Charms
+101   7483 Miller            Isaac            MA     18    18   12    -8     40    The Panel admits they are wrong
+101   9517 DeLoach           Christopher      RR     10    10   16     4     40    RR Boys to Men
+105   9523 Radford           Kyndal           RR      4     6   18     8     36    RR Impressions
+105   9112 Moore             Lamar            RR      2    20   12     2     36    RR Boys to Men
+105   9104 Enoex             Joshua           UH      0    12   16     8     36    Detroit UPAD Krew X
+108   9562 Jackson           NaTasha          RR      4     6   14     8     32    RR Impressions
+108   9105 Pitts             Jaylen           RR      4    10   16     2     32    RR Impressions
+110   8493 Caldwell          Jyon             RR      4    10   10     2     26    RR Boys to Men
+110   9088 Gordon-Brooks     Alayjah          UH      2     8    8     8     26    Detroit UPAD Standing on Business
+112   9561 Johnson           Keviana          RR      0    12    8     4     24    RR Impressions
+113   9110 Dickerson         Carnell          RR      4    12    4     2     22    RR Boys to Men
+113   9097 Earl-Golden       Jayton           UH      6    12    4     0     22    Detroit UPAD Standing on Business
+115    351 Williams          Brandon          RR      4    14    2     0     20    RR Commodores
+116   9102 Edwards           Marcus           UH      4     6    4     4     18    Detroit UPAD Standing on Business
+117   9111 Williams-Watson   Tabyius          RR      0     2    8     6     16    RR Impressions
+117   8494 Williams-Watson   Trevarus         RR      2     4   10     0     16    RR Boys to Men
+119   9560 Trotter           Thomas           RR      4     2    8    -2     12    RR Commodores
+
+
+
+
+                                                                                                    Page 3 of 6
+                          2024 AGLOA National Tournament
+                        Senior Division Propaganda Standings as of 4/29/2024 8:08:04AM
+Section: A
+Rank     ID Team Name                                                      GEO      1      2     3       4 Total
+   1   3090 Propped on our Heads                                           WP     122    132   140     122   516
+   2   3362 Mr. Beard is Awesome                                           PB     136    108   152     116   512
+   3   3439 Don't Ask Don't Tell Our Scores                                SB     124    126   156     104   510
+   4   3234 What's 4+4?                                                    NO     126    132   136     112   506
+   5   3400 *Prop Pun*                                                     ZZ     124    132   134      90   480
+   6   3291 BCAGL Line Drawers                                             BV     130    114   114     112   470
+   7   3495 We Don't Talk About Bruno                                      AA     122    106   128     100   456
+   8   3444 Haynes SeniorA                                                 JF     118    122   120      84   444
+   9   3402 Pittsburgh Perfection                                          IU     102    130   124      86   442
+  10   3235 The Silly Geese (TM)                                           NO      86    128   130      86   430
+  11   3091 Prop Dusters                                                   WP     114    110   100      82   406
+  12   3363 Stop Prop and Drop                                             PB     120     94   104      74   392
+  13   3092 The Know Techniques!                                           WP      98    110   104      78   390
+  14   3401 Insert Team Name Here                                          IU      98    126   106      52   382
+  15   3098 4 NOAGL + 1 WPAGL SR PROP Combo                                WP      86    104    98      66   354
+  16   3545 DPSCD Renaissance Lucky Charms                                 DT      52     92    78      58   280
+  17   3093 The Panel admits they are wrong                                WP      72     88    96      22   278
+  18   3536 DPSCD Cass Code Red                                            DT      54     84    82      52   272
+  19   3547 Detroit UPAD Krew X                                            UH      50     98    70      28   246
+  20   3364 Section What?                                                  PB      54     70    60      40   224
+  21   3477 RR Commodores                                                  RR      48     60    68      34   210
+  22   3548 Detroit UPAD Standing on Business                              UH      28     52    42      30   152
+  23   3476 RR Boys to Men                                                 RR      22     56    52      10   140
+  23   3478 RR Impressions                                                 RR      12     36    64      28   140
+
+
+
+
+                                                                                               Page 4 of 6
+                                 2024 AGLOA National Tournament
+                               Senior Division Propaganda Standings as of 4/29/2024 8:08:04AM
+Rank    ID LAST                FIRST              GEO    1     2     3     4 Total Team
+   1   6880 Sridhar            Akshita          NO     36    36   30    24    126    What's 4+4?
+   2   6816 Woods              Andrew           BL     24    30   30    36    120    BCAGL Line Drawers
+   3   6991 Miller             Lydia            SV     22    28   30    34    114    Propped on our Heads
+   3   7421 Chen               Eric             SV     30    36   36    12    114    4 NOAGL + 1 WPAGL SR PROP Combo
+   5   2673 Grave de Peralta   Ava              PB     32    18   36    26    112    Mr. Beard is Awesome
+   6   6993 Ranaweera          Lihini           SV     28    24   28    30    110    Prop Dusters
+   6   6977 Hazy               Simon            GC     24    30   30    26    110    *Prop Pun*
+   6   2245 Li                 Selina           SB     28    32   34    16    110    Don't Ask Don't Tell Our Scores
+   6   2063 Pears              Haley            ME     34    26   34    16    110    *Prop Pun*
+  10   8414 Tandon             Neal             JF     24    24   30    30    108    Haynes SeniorA
+  10   2244 White              Tania            SB     26    28   28    26    108    Don't Ask Don't Tell Our Scores
+  10   2055 Ash                Adam             ML     30    24   30    24    108    Propped on our Heads
+  10   7474 Seaman             Eli              ML     26    30   30    22    108    Propped on our Heads
+  10   8207 Becker             Mason            NO     24    24   36    24    108    What's 4+4?
+  15   8912 Narayanan          Aditya           PB     32    14   30    30    106    Mr. Beard is Awesome
+  15   6988 Mack               Katie            SV     24    28   28    26    106    Prop Dusters
+  17   8712 Hiles              Tyler            KC     22    32   26    24    104    Pittsburgh Perfection
+  18   7580 Quintanilla        Kimberly         SB     28    30   30    14    102    Don't Ask Don't Tell Our Scores
+  18   8434 Chen               Ryan             AA     28    20   24    30    102    We Don't Talk About Bruno
+  20   2102 Grim               Joshua           LV     30    32   30     8    100    Insert Team Name Here
+  20   9490 Lee                Alain            PB     22    28   30    20    100    Mr. Beard is Awesome
+  22   8204 Alig               Parker           NO     30    20   26    22     98    What's 4+4?
+  22   1813 Truxillo           CC               NO     24    28   26    20     98    What's 4+4?
+  22   6861 Rice               Nora             BX     30    28   20    20     98    BCAGL Line Drawers
+  22   7048 Chakravarty        Unmesh           JF     30    20   34    14     98    Haynes SeniorA
+  22   7228 Xu                 Andy             AA     24    20   36    18     98    We Don't Talk About Bruno
+  22   9489 Kakushadze         Mirabelle        PB     20    24   32    22     98    Mr. Beard is Awesome
+  22   8129 Kauffman           Jared            MO     18    32   30    18     98    Insert Team Name Here
+  29   7579 Meyers             Trey             SB     26    18   28    24     96    Don't Ask Don't Tell Our Scores
+  29   8915 Villacrusis        Caitlin          PB     18    24   24    30     96    Stop Prop and Drop
+  29   9050 Dermody            Alexander        NO     18    18   36    24     96    The Silly Geese (TM)
+  29   8468 Browning           Jaden            PB     30    24   24    18     96    Mr. Beard is Awesome
+  33   8673 Quach              Kenny            SB     16    18   36    24     94    Don't Ask Don't Tell Our Scores
+  33   8248 Taulli             Andrew           NO     16    30   32    16     94    The Silly Geese (TM)
+  33   9221 Dilks              Jackson          OC     24    34   24    12     94    *Prop Pun*
+  33   9347 Devereaux          Cydney           LV     24    20   28    22     94    Pittsburgh Perfection
+  33   7518 Arora-Jain         Divye            MN     18    24   24    28     94    Propped on our Heads
+  33   6985 Holby              Megan            SV     20    32   18    24     94    The Know Techniques!
+  39   7482 Girish             Keerthi          ML     26    26   26    14     92    Propped on our Heads
+  39   7225 Chen               David            AA     28    22   22    20     92    We Don't Talk About Bruno
+  39   8018 Knight             Julian           BF     32    16   30    14     92    BCAGL Line Drawers
+  39   8435 Garcia             Bruno            AA     24    20   28    20     92    We Don't Talk About Bruno
+  39   7465 Rodgers            Liam             KC     24    24   20    24     92    *Prop Pun*
+  44   6876 Bartlett           Max              NO     18    32   20    18     88    The Silly Geese (TM)
+  44   2675 Gao                Kai              PB     36    12   22    18     88    Stop Prop and Drop
+  46   7558 Cheema             Musa             JF     30    24   18    14     86    Haynes SeniorA
+  46   8711 Codispot           Trey             KC     18    24   28    16     86    Pittsburgh Perfection
+  46   8699 Sahoo              Shivank          MA     28    26   10    22     86    The Know Techniques!
+  49   9229 Gilmore            Abigail          KN     20    26   18    20     84    Pittsburgh Perfection
+  49   7078 Ramage             Daniel           MO     22    20   24    18     84    Insert Team Name Here
+  51   9491 McLean             Evan             PB     16    22   30    14     82    Section What?
+  52   7597 Sutter             Ava              BE     26    18   14    22     80    BCAGL Line Drawers
+  52   2006 Michalik           Audrey           BX     18    22   20    20     80    BCAGL Line Drawers
+  52   9201 Tatala             Ben              MA     16    18   28    18     80    The Know Techniques!
+  52   8245 Siegel             Samuel           NO     20    18   20    22     80    The Silly Geese (TM)
+  56   8971 Bhakta             Anurup           JF     10    30   24    14     78    Haynes SeniorA
+  56   8249 Taulli             Peter            NO     16    24   22    16     78    4 NOAGL + 1 WPAGL SR PROP Combo
+  58   9492 Rajanala           Atharva          PB     30    18   16    12     76    Stop Prop and Drop
+  58   2617 Anderson           Isabelle         NO     12    24   18    22     76    What's 4+4?
+  58   9488 Green              Dante            PB     20    24   20    12     76    Section What?
+  58   8908 Spence             Ameera           PB     24    22   24     6     76    Stop Prop and Drop
+  58   9109 Reese              Parris           RR     18    14   28    16     76    RR Commodores
+  63   7466 Maurer             Ashley           KC     18    28   24     4     74    Pittsburgh Perfection
+  63   7562 Kim                Timothy          JF     24    24   14    12     74    Haynes SeniorA
+  63   9010 Dallas             Brandee          DT     18    20   22    14     74    DPSCD Cass Code Red
+  63   8033 DiCerbo            Gianna           EL     18    18   26    12     74    *Prop Pun*
+  63   9187 Koren              Josh             MA     14    20   24    16     74    The Panel admits they are wrong
+  68   8436 Holst              Mason            AA     18    24   18    12     72    We Don't Talk About Bruno
+  68   2594 Smith              Christian        NO     14    30   22     6     72    The Silly Geese (TM)
+  70   9665 Whitney            Nadia            DT      6    14   32    18     70    DPSCD Renaissance Lucky Charms
+  70   9200 Pulivarthi         Vaishav          MA     18    22   18    12     70    Prop Dusters
+  72   9493 Winton             Olivia           PB     18    24   10    14     66    Section What?
+  72   9188 Lal                Krish            MA     22    16   20     8     66    The Panel admits they are wrong
+  72   7516 Alarcon            Ethan            MN     22    20   12    12     66    The Know Techniques!
+
+                                                                                                      Page 5 of 6
+                               2024 AGLOA National Tournament
+                             Senior Division Propaganda Standings as of 4/29/2024 8:08:04AM
+ 72   8380 Akinyemi          Iyi              NR     16    16   16    18     66    DPSCD Cass Code Red
+ 76   7120 SMALL             AMARA            DT      8    22   18    16     64    DPSCD Renaissance Lucky Charms
+ 76   8262 Schmitz           Nicholas         MA     16    20   18    10     64    Prop Dusters
+ 76   7508 Altenhof          Ryan             MN     12    14   36     2     64    The Know Techniques!
+ 79   9186 Farabaugh         Michael          MA      8    16   22    16     62
+ 79   9113 Baker             Tess             NO     18    12   16    16     62    4 NOAGL + 1 WPAGL SR PROP Combo
+ 81   9089 Farrell           Kourtney         UH     14    16   20    10     60    Detroit UPAD Krew X
+ 81   8537 McKinney          Donovan          RR     10    20   12    18     60    RR Commodores
+ 83   9101 Slaughter         Kelvin           UH     14    32   10     0     56    Detroit UPAD Krew X
+ 83   7381 Oodal             Veenya           PB     12    18   18     8     56    Stop Prop and Drop
+ 83   8266 Raghavan          Anish            MA     28    16    8     4     56    Prop Dusters
+ 86   7129 Holman            Byron            DT     18    12   16     8     54    DPSCD Renaissance Lucky Charms
+ 86   9189 McCullough        Lochlan          MA     18    18   14     4     54    The Panel admits they are wrong
+ 88   8239 Patel             Dylan            NO     12    12   12    16     52    4 NOAGL + 1 WPAGL SR PROP Combo
+ 88   9340 Shay              Reagan           MO      8    20   16     8     52    Insert Team Name Here
+ 88   2467 Lacey-Lindsey     Antonio          DT     20    18    0    14     52    DPSCD Renaissance Lucky Charms
+ 91   9626 Asomugha          Charlene         DT     10    16   22     2     50    DPSCD Cass Code Red
+ 91   9096 Jones             Akil             UH     12    20   14     4     50    Detroit UPAD Krew X
+ 93   7925 Freet             Taylor           MO     20    22    6     0     48    Insert Team Name Here
+ 93   8233 McGuire           Maddie           NO     10    20   12     6     48    4 NOAGL + 1 WPAGL SR PROP Combo
+ 95   9598 Jones             Olivia           UH     10    18   10     6     44    Detroit UPAD Krew X
+ 95   9199 Perdue            Brady            MA      0    16   26     2     44    The Panel admits they are wrong
+ 95   9085 Gardner           Aryona           UH      6    16   12    10     44    Detroit UPAD Standing on Business
+ 98   9630 Richardson        Audrey           DT      6    10   14    12     42    DPSCD Cass Code Red
+ 98   9086 McClendon II      `Cedric          UH     10    10   14     8     42    Detroit UPAD Standing on Business
+ 98   9114 Smith             Dhondre          RR     12    10   18     2     42    RR Commodores
+101   9011 Gomez             Keiry            DT      4    22    8     6     40    DPSCD Cass Code Red
+101   9662 Meadows           Toluwaleyi       DT      0    26   12     2     40    DPSCD Renaissance Lucky Charms
+101   7483 Miller            Isaac            MA     18    18   12    -8     40    The Panel admits they are wrong
+101   9517 DeLoach           Christopher      RR     10    10   16     4     40    RR Boys to Men
+105   9523 Radford           Kyndal           RR      4     6   18     8     36    RR Impressions
+105   9112 Moore             Lamar            RR      2    20   12     2     36    RR Boys to Men
+105   9104 Enoex             Joshua           UH      0    12   16     8     36    Detroit UPAD Krew X
+108   9562 Jackson           NaTasha          RR      4     6   14     8     32    RR Impressions
+108   9105 Pitts             Jaylen           RR      4    10   16     2     32    RR Impressions
+110   8493 Caldwell          Jyon             RR      4    10   10     2     26    RR Boys to Men
+110   9088 Gordon-Brooks     Alayjah          UH      2     8    8     8     26    Detroit UPAD Standing on Business
+112   9561 Johnson           Keviana          RR      0    12    8     4     24    RR Impressions
+113   9110 Dickerson         Carnell          RR      4    12    4     2     22    RR Boys to Men
+113   9097 Earl-Golden       Jayton           UH      6    12    4     0     22    Detroit UPAD Standing on Business
+115    351 Williams          Brandon          RR      4    14    2     0     20    RR Commodores
+116   9102 Edwards           Marcus           UH      4     6    4     4     18    Detroit UPAD Standing on Business
+117   9111 Williams-Watson   Tabyius          RR      0     2    8     6     16    RR Impressions
+117   8494 Williams-Watson   Trevarus         RR      2     4   10     0     16    RR Boys to Men
+119   9560 Trotter           Thomas           RR      4     2    8    -2     12    RR Commodores
+
+
+
+
+                                                                                                    Page 6 of 6
+

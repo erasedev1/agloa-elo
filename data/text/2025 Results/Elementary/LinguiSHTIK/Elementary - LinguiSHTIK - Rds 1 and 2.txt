@@ -1,0 +1,401 @@
+                           2025 AGLOA National Tournament
+                      Elementary Division LinguiSHTIK Standings as of 4/26/2025 10:21:21AM
+Section: A
+Rank     ID Team Name                                                       GEO       1       2     3           4 Total
+   1   3866 Ling is Our Thing                                               IU       22      26                      48
+   2   4071 i cant spel                                                     PB       26      21                      47
+   3   3970 MNCCS Factorials                                                CC       22      22                      44
+   4   3960 Chicken Sigma Masala                                            AA       16      27                      43
+   5   3997 Northville Sigma Alphas                                         NR       26      15                      41
+   6   3868 Ding-A-Lings                                                    IU       22      17                      39
+   7   3654 To Infinitive and Beyond!                                       WP       18      18                      36
+   8   3657 Superlatives!                                                   WP       17      16                      33
+   9   3689 BCAGL Syntax Squad                                              BV       11      18                      29
+
+Section: B
+Rank     ID Team Name                                                       GEO       1       2     3           4 Total
+   1   3954 Butter Chicken Curie                                            AA       25      29                      54
+   2   3865 Bring Back Inverted                                             IU       25      25                      50
+   3   3969 MNCCS Overweight Donuts                                         CC       25      21                      46
+   4   3655 Busy Prepositions                                               WP       19      26                      45
+   5   3659 Must Contain PIT!                                               WP       22      15                      37
+   5   3957 Get Your Pi On                                                  AA       18      19                      37
+   7   4072 Grammer Fixers                                                  PB       16      20                      36
+   8   3693 BCAGL Lexicon Legends                                           BV       20      15                      35
+
+Section: C
+Rank     ID Team Name                                                       GEO       1       2     3           4 Total
+   1   3968 MNCCS Kec Outs                                                  CC       30      28                      58
+   2   3996 Northville Six Sevennn                                          NR       26      25                      51
+   3   4073 U cant spelll                                                   PB       23      26                      49
+   4   3867 Me Win                                                          IU       24      24                      48
+   5   3653 SV!-IO-DO                                                       WP       22      23                      45
+   6   3955 The Albert Finesteins                                           AA       22      18                      40
+   7   3869 We're Over Prepositions                                         IU       18      18                      36
+   8   3660 WPAGL Ling                                                      WP       13      19                      32
+   9   3656 Unpacked Adjectives                                             WP       18      13                      31
+  10   3697 BCAGL Consonant Crew                                            BV       12      18                      30
+  11   3691 BCAGL Phoneme Phenoms                                           BV       15      12                      27
+  12   4137 1 MNCCS + 1 Hickory + 1 Islamic League E                                 11      10                      21
+
+
+
+
+                                                                                                  Page 1 of 6
+                                2025 AGLOA National Tournament
+                           Elementary Division LinguiSHTIK Standings as of 4/26/2025 10:21:21AM
+Rank   ID LAST                FIRST              GEO    1     2    3     4 Total Team
+   1 9220 Verbois            Elise             GC      6     6                 12   Bring Back Inverted
+   1 10102 Foldes            Alexander (AJ)    PB      6     6                 12   U cant spelll
+   1 9475 Shandalingam       Diya              PB      6     6                 12   i cant spel
+   1 9894 Komlos             Phoebe            SV      6     6                 12   SV!-IO-DO
+   1 10099 Bartolini         Micah             PB      6     6                 12   U cant spelll
+   1 9956 Subbu Arumugam     Jyothsana         AA      6     6                 12   Butter Chicken Curie
+   1 9804 Greleski           Ayla              GC      6     6                 12   Ling is Our Thing
+   1 9953 Chen               Alex              AA      6     6                 12   Butter Chicken Curie
+   1 9319 Tu                 Leo               CC      6     6                 12   MNCCS Kec Outs
+   1 9590 Yang               Grace             NR      6     6                 12   Northville Six Sevennn
+   1 9985 Liu                Elaine            NR      6     6                 12   Northville Sigma Alphas
+   1 9299 Raatz              Connor            HI      6     6                 12   Me Win
+   1 9313 Liu                Emma              CC      6     6                 12   MNCCS Kec Outs
+   1 9315 Xu                 Annie             CC      6     6                 12   MNCCS Kec Outs
+   1 9948 Tan                Andy              AA      6     6                 12   Chicken Sigma Masala
+   1 9914 Tang               Allen             CC      6     6                 12   MNCCS Factorials
+   1 9889 Roth               Jace              SV      6     6                 12   Busy Prepositions
+   1 9321 Shi                Gavin             CC      6     6                 12   MNCCS Kec Outs
+  19 10110 Pandit            Kavya             PB      6     5                 11   i cant spel
+  19 9954 Yim                Olivia            AA      6     5                 11   Butter Chicken Curie
+  19 9955 Zhu                Shaun             AA      5     6                 11   Butter Chicken Curie
+  19 9890 Duggal             Japas             SV      5     6                 11   To Infinitive and Beyond!
+  19 9913 Lou                Chelsea           CC      6     5                 11   MNCCS Overweight Donuts
+  19 9219 Guiney             Willa             GC      5     6                 11   Bring Back Inverted
+  19 9298 Raatz              Owen              HI      5     6                 11   Bring Back Inverted
+  19 9878 Collar             Xander            HI      6     5                 11   Me Win
+  19 9588 Jakka              Risha             NR      6     5                 11   Northville Six Sevennn
+  19 9899 Grider             Nora              SV      5     6                 11   Busy Prepositions
+  29 9895 Hauck              Ella              SV      4     6                 10   Busy Prepositions
+  29 9891 Jacobs             Josh              SV      6     4                 10   To Infinitive and Beyond!
+  29 9957 Zuo                Jamie             AA      6     4                 10   The Albert Finesteins
+  29 9949 Chen               Easton            AA      4     6                 10   Chicken Sigma Masala
+  29 9982 Yan                Ethan             NR      4     6                 10   Northville Six Sevennn
+  29 10113 Shah              Aria              PB      6     4                 10   U cant spelll
+  29 9817 Powers             Tanner            LV      6     4                 10   Ling is Our Thing
+  29 10109 Orejarena         Christopher       PB      4     6                 10   Grammer Fixers
+  29 9592 Ling               Beiyi             NR      4     6                 10   Northville Six Sevennn
+  29 9945 Jeong              Ian               AA      6     4                 10   Get Your Pi On
+  29 9928 Gedman             Teddy             BE      6     4                 10   BCAGL Lexicon Legends
+  29 9349 Becki              Anderson          LV      4     6                 10   Ling is Our Thing
+  29 10009 Wu                Elaine            AA      6     4                 10   The Albert Finesteins
+  29 9912 Li                 Aiden             CC      6     4                 10   MNCCS Overweight Donuts
+  29 9898 Kazmarek           Ashlynn           SV      6     4                 10   SV!-IO-DO
+  29 9869 Tanner             Haley             MO      4     6                 10   Ding-A-Lings
+  29 9316 Xia                Leo               CC      6     4                 10   MNCCS Kec Outs
+  29 9917 Xia                Avery             CC      4     6                 10   MNCCS Overweight Donuts
+  29 9474 Sauveur            Matthew           PB      5     5                 10   Grammer Fixers
+  29 9181 Evan               Garren            ML      6     4                 10   Must Contain PIT!
+  29 8826 Wible              Ryan              HI      6     4                 10   Me Win
+  29 8825 Wible              Matthew           HI      4     6                 10   Me Win
+  51 9784 Tennant            Zachary           WM      3     6                  9   WPAGL Ling
+  51 9864 Nelson             Levi              BX      3     6                  9   BCAGL Consonant Crew
+  51 9838 Baldwin            Cadock            ME      3     6                  9   Ling is Our Thing
+  51 9962 Park               Ryan              AA      4     5                  9   The Albert Finesteins
+  51 9961 Zheng              Sabrina           AA      4     5                  9   Get Your Pi On
+  51 9876 Logue              Caleb             HI      4     5                  9   1 MNCCS + 1 Hickory + 1 Islamic League E
+  51 9879 Sciaretta          Vincenzo          HI      5     4                  9   Bring Back Inverted
+  51 8645 Williams           Airam             HO      6     3                  9   BCAGL Lexicon Legends
+  51 9884 Estock             Hailey            SV      6     3                  9   Unpacked Adjectives
+  51 9854 Patterson          Thomas            CV      3     6                  9   BCAGL Consonant Crew
+  51 10114 Siddiqui          Arham             PB      3     6                  9   U cant spelll
+  51 9908 Chen               Bizhen            CC      4     5                  9   MNCCS Factorials
+  51 9839 Madsen             James             ME      3     6                  9   We're Over Prepositions
+  51 10111 Pasad             Vivaan            PB      6     3                  9   i cant spel
+  65 9986 Kancharla          Yudhish           NR      6     2                  8   Northville Sigma Alphas
+  65 9769 Violet             Rudy              HK      4     4                  8   Must Contain PIT!
+  65 9581 Saichandran        Sia               NR      6     2                  8   Northville Six Sevennn
+  65 9718 Dombrowksi         Connor            MN      2     6                  8   Busy Prepositions
+  65 9902 Donaldson          Landon            SV      4     4                  8   SV!-IO-DO
+  65 9762 Sepos              Jacqueline        GV      4     4                  8   We're Over Prepositions
+  65 9815 Keeling            Jackson           GV      6     2                  8   We're Over Prepositions
+  65 9893 Guzzo              Nico              SV      2     6                  8   SV!-IO-DO
+  65 9984 Chitti             Shriyan           NR      6     2                  8   Northville Sigma Alphas
+  65 9896 Pallikkattil       Akshaye           SV      4     4                  8   Superlatives!
+                                                                                                     Page 2 of 6
+                             2025 AGLOA National Tournament
+                        Elementary Division LinguiSHTIK Standings as of 4/26/2025 10:21:21AM
+ 65 9910 Ji               Jason             CC      6     2                  8   MNCCS Overweight Donuts
+ 65 9923 Ziegler          Haylee            BE      4     4                  8   BCAGL Phoneme Phenoms
+ 65 9916 Zhou             Michelle          CC      5     3                  8   MNCCS Factorials
+ 65 9868 Akin             Aubrey            BX      4     4                  8   BCAGL Lexicon Legends
+ 65 9915 Xie              Joshua            CC      2     6                  8   MNCCS Factorials
+ 65 9846 Conti            Lydia             MO      6     2                  8   Ding-A-Lings
+ 65 9925 Kudritz          Jonah             BE      2     6                  8   BCAGL Syntax Squad
+ 65 9951 Fu               Curtis            AA      2     6                  8   Chicken Sigma Masala
+ 65 9443 Kwidis           Eleni             NB      4     4                  8
+ 65 9789 Santucci         Max               AV      5     3                  8   Superlatives!
+ 65 9781 Johns            Ethan             WM      4     4                  8   Ding-A-Lings
+ 65 9952 Lu               Alexander         AA      2     6                  8   Butter Chicken Curie
+ 65 10112 Ramallo         Renzo             PB      6     2                  8   i cant spel
+ 88 9816 Sadhu            Kristin           MZ      3     4                  7   Ling is Our Thing
+ 88 9880 Alsinnawi        Qasem             HI      4     3                  7   Bring Back Inverted
+ 88 9958 Ross             Thomas            AA      2     5                  7   Chicken Sigma Masala
+ 88 9845 Schooley         Sloan             MO      4     3                  7   Ding-A-Lings
+ 88 9892 Kirchhof         Lillian           SV      3     4                  7   Unpacked Adjectives
+ 88 9911 King             Kate              CC      4     3                  7   1 MNCCS + 1 Hickory + 1 Islamic League E
+ 88 9903 Iesue            Lucas             SV      4     3                  7   Must Contain PIT!
+ 88 9909 Hu               Yunke (Lily)      CC      5     2                  7   MNCCS Factorials
+ 88 9803 Gildersleeve     Leo               GC      3     4                  7   BCAGL Syntax Squad
+ 88 9981 Gogna            Neil              NR      4     3                  7   Northville Sigma Alphas
+ 88 9770 Perri            Rosalie           HK      4     3                  7   WPAGL Ling
+ 88 9438 Cao              Claire            CC      3     4                  7   MNCCS Overweight Donuts
+ 88 10101 Deshpande       Abha              PB      2     5                  7   i cant spel
+ 88 9901 Fleeher          Gavin             SV      4     3                  7   SV!-IO-DO
+ 88 9980 Shi              Janie             AA      4     3                  7   The Albert Finesteins
+103 9882 Budney           Max               SV      2     4                  6   WPAGL Ling
+103 9946 Dong             Shuyu             AA      2     4                  6   Get Your Pi On
+103 9750 Webler           Charles           ML      4     2                  6   Must Contain PIT!
+103 9887 Mossor           Alyssa            SV      2     4                  6   To Infinitive and Beyond!
+103 9881 Piccirilli       Reese             HI      2     4                  6   WPAGL Ling
+103 9883 Hewlett          Jack              SV      2     4                  6   Superlatives!
+103 9983 Yendrapalli      Diya              NR      4     2                  6   Northville Sigma Alphas
+103 9148 Ewing            Teagan            HK      4     2                  6   Must Contain PIT!
+103 9950 Chen             Austin            AA      2     4                  6   Chicken Sigma Masala
+103 10103 Ginn            Connor            PB      2     4                  6   U cant spelll
+103 9900 Vogan            Quinn             SV      4     2                  6   Superlatives!
+103 10107 Maram           Hasya Reddy       PB      2     4                  6   Grammer Fixers
+103 9805 Moore            Simon             GC      2     4                  6   We're Over Prepositions
+103 9924 Meyer            Jacoby            BE      4     2                  6   BCAGL Phoneme Phenoms
+103 9944 Muthyala         Eli               AA      2     4                  6   Get Your Pi On
+103 10108 Nemzer          Joseph            PB      3     3                  6   Grammer Fixers
+103 9767 Pipher           Landyn            SR      4     2                  6   Ding-A-Lings
+103 9943 Pierne           Leo               AA      4     2                  6   Get Your Pi On
+103 9920 Milko            Brody             BE      2     4                  6   BCAGL Syntax Squad
+122 9788 Gassner          Wyatt             SH      3     2                  5   We're Over Prepositions
+122 9886 Kandipuppa       Anaya             SV      3     2                  5   Unpacked Adjectives
+122 9877 Long             Seraphina         HI      2     3                  5   Me Win
+122 9752 Workman          Henry             ML      3     2                  5   To Infinitive and Beyond!
+122 9714 Clermont         Cosette           MN      3     2                  5   Unpacked Adjectives
+122 9713 Zeiler           Vincent           MN      2     3                  5   Superlatives!
+122 9885 Johns            Lily              SV      3     2                  5   Unpacked Adjectives
+122 9978 Mohieldin        Sayid             IL      3     2                  5   1 MNCCS + 1 Hickory + 1 Islamic League E
+122 9410 Rietscha         Charisma          BE      3     2                  5   BCAGL Phoneme Phenoms
+131 9774 Phillips         Austin            HK      2     2                  4   WPAGL Ling
+131 9904 Humphries        Addison           SV      2     2                  4   To Infinitive and Beyond!
+131 9906 Godfrey          Connor            NB      2     2                  4   BCAGL Consonant Crew
+131 10104 Kamal           Fayyad            PB      2     2                  4   Grammer Fixers
+131 9921 Grimm            Dyer              BE      2     2                  4   BCAGL Lexicon Legends
+131 9823 Baumgartel       Maddox            BF      2     2                  4   BCAGL Phoneme Phenoms
+131 9963 Murali           Ardra             AA      2     2                  4   The Albert Finesteins
+131 9927 Goerdt           Lilliana          BE      2     2                  4   BCAGL Phoneme Phenoms
+131 9422 Bovalino         Evan              BE      2     2                  4
+131 9423 Jeffers          Grant             BE      2     2                  4   BCAGL Consonant Crew
+131 9926 O'Leary          Liam              BE      2     2                  4   BCAGL Lexicon Legends
+131 9919 Ramsey           Alex              BE      2     2                  4   BCAGL Syntax Squad
+131 9866 Mayer            Luke              BX      2     2                  4   BCAGL Syntax Squad
+131 9749 Tokarczyk        Stas              ML      2     2                  4   Busy Prepositions
+131 9416 Bauman           Emmett            BE      2     2                  4   BCAGL Consonant Crew
+
+
+
+
+                                                                                                  Page 3 of 6
+                           2025 AGLOA National Tournament
+                      Elementary Division LinguiSHTIK Standings as of 4/26/2025 10:21:21AM
+Section: A
+Rank     ID Team Name                                                       GEO       1       2     3           4 Total
+   1   3866 Ling is Our Thing                                               IU       22      26                      48
+   2   4071 i cant spel                                                     PB       26      21                      47
+   3   3970 MNCCS Factorials                                                CC       22      22                      44
+   4   3960 Chicken Sigma Masala                                            AA       16      27                      43
+   5   3997 Northville Sigma Alphas                                         NR       26      15                      41
+   6   3868 Ding-A-Lings                                                    IU       22      17                      39
+   7   3654 To Infinitive and Beyond!                                       WP       18      18                      36
+   8   3657 Superlatives!                                                   WP       17      16                      33
+   9   3689 BCAGL Syntax Squad                                              BV       11      18                      29
+
+Section: B
+Rank     ID Team Name                                                       GEO       1       2     3           4 Total
+   1   3954 Butter Chicken Curie                                            AA       25      29                      54
+   2   3865 Bring Back Inverted                                             IU       25      25                      50
+   3   3969 MNCCS Overweight Donuts                                         CC       25      21                      46
+   4   3655 Busy Prepositions                                               WP       19      26                      45
+   5   3659 Must Contain PIT!                                               WP       22      15                      37
+   5   3957 Get Your Pi On                                                  AA       18      19                      37
+   7   4072 Grammer Fixers                                                  PB       16      20                      36
+   8   3693 BCAGL Lexicon Legends                                           BV       20      15                      35
+
+Section: C
+Rank     ID Team Name                                                       GEO       1       2     3           4 Total
+   1   3968 MNCCS Kec Outs                                                  CC       30      28                      58
+   2   3996 Northville Six Sevennn                                          NR       26      25                      51
+   3   4073 U cant spelll                                                   PB       23      26                      49
+   4   3867 Me Win                                                          IU       24      24                      48
+   5   3653 SV!-IO-DO                                                       WP       22      23                      45
+   6   3955 The Albert Finesteins                                           AA       22      18                      40
+   7   3869 We're Over Prepositions                                         IU       18      18                      36
+   8   3660 WPAGL Ling                                                      WP       13      19                      32
+   9   3656 Unpacked Adjectives                                             WP       18      13                      31
+  10   3697 BCAGL Consonant Crew                                            BV       12      18                      30
+  11   3691 BCAGL Phoneme Phenoms                                           BV       15      12                      27
+  12   4137 1 MNCCS + 1 Hickory + 1 Islamic League E                                 11      10                      21
+
+
+
+
+                                                                                                  Page 4 of 6
+                                2025 AGLOA National Tournament
+                           Elementary Division LinguiSHTIK Standings as of 4/26/2025 10:21:21AM
+Rank   ID LAST                FIRST              GEO    1     2    3     4 Total Team
+   1 9220 Verbois            Elise             GC      6     6                 12   Bring Back Inverted
+   1 10102 Foldes            Alexander (AJ)    PB      6     6                 12   U cant spelll
+   1 9475 Shandalingam       Diya              PB      6     6                 12   i cant spel
+   1 9894 Komlos             Phoebe            SV      6     6                 12   SV!-IO-DO
+   1 10099 Bartolini         Micah             PB      6     6                 12   U cant spelll
+   1 9956 Subbu Arumugam     Jyothsana         AA      6     6                 12   Butter Chicken Curie
+   1 9804 Greleski           Ayla              GC      6     6                 12   Ling is Our Thing
+   1 9953 Chen               Alex              AA      6     6                 12   Butter Chicken Curie
+   1 9319 Tu                 Leo               CC      6     6                 12   MNCCS Kec Outs
+   1 9590 Yang               Grace             NR      6     6                 12   Northville Six Sevennn
+   1 9985 Liu                Elaine            NR      6     6                 12   Northville Sigma Alphas
+   1 9299 Raatz              Connor            HI      6     6                 12   Me Win
+   1 9313 Liu                Emma              CC      6     6                 12   MNCCS Kec Outs
+   1 9315 Xu                 Annie             CC      6     6                 12   MNCCS Kec Outs
+   1 9948 Tan                Andy              AA      6     6                 12   Chicken Sigma Masala
+   1 9914 Tang               Allen             CC      6     6                 12   MNCCS Factorials
+   1 9889 Roth               Jace              SV      6     6                 12   Busy Prepositions
+   1 9321 Shi                Gavin             CC      6     6                 12   MNCCS Kec Outs
+  19 10110 Pandit            Kavya             PB      6     5                 11   i cant spel
+  19 9954 Yim                Olivia            AA      6     5                 11   Butter Chicken Curie
+  19 9955 Zhu                Shaun             AA      5     6                 11   Butter Chicken Curie
+  19 9890 Duggal             Japas             SV      5     6                 11   To Infinitive and Beyond!
+  19 9913 Lou                Chelsea           CC      6     5                 11   MNCCS Overweight Donuts
+  19 9219 Guiney             Willa             GC      5     6                 11   Bring Back Inverted
+  19 9298 Raatz              Owen              HI      5     6                 11   Bring Back Inverted
+  19 9878 Collar             Xander            HI      6     5                 11   Me Win
+  19 9588 Jakka              Risha             NR      6     5                 11   Northville Six Sevennn
+  19 9899 Grider             Nora              SV      5     6                 11   Busy Prepositions
+  29 9895 Hauck              Ella              SV      4     6                 10   Busy Prepositions
+  29 9891 Jacobs             Josh              SV      6     4                 10   To Infinitive and Beyond!
+  29 9957 Zuo                Jamie             AA      6     4                 10   The Albert Finesteins
+  29 9949 Chen               Easton            AA      4     6                 10   Chicken Sigma Masala
+  29 9982 Yan                Ethan             NR      4     6                 10   Northville Six Sevennn
+  29 10113 Shah              Aria              PB      6     4                 10   U cant spelll
+  29 9817 Powers             Tanner            LV      6     4                 10   Ling is Our Thing
+  29 10109 Orejarena         Christopher       PB      4     6                 10   Grammer Fixers
+  29 9592 Ling               Beiyi             NR      4     6                 10   Northville Six Sevennn
+  29 9945 Jeong              Ian               AA      6     4                 10   Get Your Pi On
+  29 9928 Gedman             Teddy             BE      6     4                 10   BCAGL Lexicon Legends
+  29 9349 Becki              Anderson          LV      4     6                 10   Ling is Our Thing
+  29 10009 Wu                Elaine            AA      6     4                 10   The Albert Finesteins
+  29 9912 Li                 Aiden             CC      6     4                 10   MNCCS Overweight Donuts
+  29 9898 Kazmarek           Ashlynn           SV      6     4                 10   SV!-IO-DO
+  29 9869 Tanner             Haley             MO      4     6                 10   Ding-A-Lings
+  29 9316 Xia                Leo               CC      6     4                 10   MNCCS Kec Outs
+  29 9917 Xia                Avery             CC      4     6                 10   MNCCS Overweight Donuts
+  29 9474 Sauveur            Matthew           PB      5     5                 10   Grammer Fixers
+  29 9181 Evan               Garren            ML      6     4                 10   Must Contain PIT!
+  29 8826 Wible              Ryan              HI      6     4                 10   Me Win
+  29 8825 Wible              Matthew           HI      4     6                 10   Me Win
+  51 9784 Tennant            Zachary           WM      3     6                  9   WPAGL Ling
+  51 9864 Nelson             Levi              BX      3     6                  9   BCAGL Consonant Crew
+  51 9838 Baldwin            Cadock            ME      3     6                  9   Ling is Our Thing
+  51 9962 Park               Ryan              AA      4     5                  9   The Albert Finesteins
+  51 9961 Zheng              Sabrina           AA      4     5                  9   Get Your Pi On
+  51 9876 Logue              Caleb             HI      4     5                  9   1 MNCCS + 1 Hickory + 1 Islamic League E
+  51 9879 Sciaretta          Vincenzo          HI      5     4                  9   Bring Back Inverted
+  51 8645 Williams           Airam             HO      6     3                  9   BCAGL Lexicon Legends
+  51 9884 Estock             Hailey            SV      6     3                  9   Unpacked Adjectives
+  51 9854 Patterson          Thomas            CV      3     6                  9   BCAGL Consonant Crew
+  51 10114 Siddiqui          Arham             PB      3     6                  9   U cant spelll
+  51 9908 Chen               Bizhen            CC      4     5                  9   MNCCS Factorials
+  51 9839 Madsen             James             ME      3     6                  9   We're Over Prepositions
+  51 10111 Pasad             Vivaan            PB      6     3                  9   i cant spel
+  65 9986 Kancharla          Yudhish           NR      6     2                  8   Northville Sigma Alphas
+  65 9769 Violet             Rudy              HK      4     4                  8   Must Contain PIT!
+  65 9581 Saichandran        Sia               NR      6     2                  8   Northville Six Sevennn
+  65 9718 Dombrowksi         Connor            MN      2     6                  8   Busy Prepositions
+  65 9902 Donaldson          Landon            SV      4     4                  8   SV!-IO-DO
+  65 9762 Sepos              Jacqueline        GV      4     4                  8   We're Over Prepositions
+  65 9815 Keeling            Jackson           GV      6     2                  8   We're Over Prepositions
+  65 9893 Guzzo              Nico              SV      2     6                  8   SV!-IO-DO
+  65 9984 Chitti             Shriyan           NR      6     2                  8   Northville Sigma Alphas
+  65 9896 Pallikkattil       Akshaye           SV      4     4                  8   Superlatives!
+                                                                                                     Page 5 of 6
+                             2025 AGLOA National Tournament
+                        Elementary Division LinguiSHTIK Standings as of 4/26/2025 10:21:21AM
+ 65 9910 Ji               Jason             CC      6     2                  8   MNCCS Overweight Donuts
+ 65 9923 Ziegler          Haylee            BE      4     4                  8   BCAGL Phoneme Phenoms
+ 65 9916 Zhou             Michelle          CC      5     3                  8   MNCCS Factorials
+ 65 9868 Akin             Aubrey            BX      4     4                  8   BCAGL Lexicon Legends
+ 65 9915 Xie              Joshua            CC      2     6                  8   MNCCS Factorials
+ 65 9846 Conti            Lydia             MO      6     2                  8   Ding-A-Lings
+ 65 9925 Kudritz          Jonah             BE      2     6                  8   BCAGL Syntax Squad
+ 65 9951 Fu               Curtis            AA      2     6                  8   Chicken Sigma Masala
+ 65 9443 Kwidis           Eleni             NB      4     4                  8
+ 65 9789 Santucci         Max               AV      5     3                  8   Superlatives!
+ 65 9781 Johns            Ethan             WM      4     4                  8   Ding-A-Lings
+ 65 9952 Lu               Alexander         AA      2     6                  8   Butter Chicken Curie
+ 65 10112 Ramallo         Renzo             PB      6     2                  8   i cant spel
+ 88 9816 Sadhu            Kristin           MZ      3     4                  7   Ling is Our Thing
+ 88 9880 Alsinnawi        Qasem             HI      4     3                  7   Bring Back Inverted
+ 88 9958 Ross             Thomas            AA      2     5                  7   Chicken Sigma Masala
+ 88 9845 Schooley         Sloan             MO      4     3                  7   Ding-A-Lings
+ 88 9892 Kirchhof         Lillian           SV      3     4                  7   Unpacked Adjectives
+ 88 9911 King             Kate              CC      4     3                  7   1 MNCCS + 1 Hickory + 1 Islamic League E
+ 88 9903 Iesue            Lucas             SV      4     3                  7   Must Contain PIT!
+ 88 9909 Hu               Yunke (Lily)      CC      5     2                  7   MNCCS Factorials
+ 88 9803 Gildersleeve     Leo               GC      3     4                  7   BCAGL Syntax Squad
+ 88 9981 Gogna            Neil              NR      4     3                  7   Northville Sigma Alphas
+ 88 9770 Perri            Rosalie           HK      4     3                  7   WPAGL Ling
+ 88 9438 Cao              Claire            CC      3     4                  7   MNCCS Overweight Donuts
+ 88 10101 Deshpande       Abha              PB      2     5                  7   i cant spel
+ 88 9901 Fleeher          Gavin             SV      4     3                  7   SV!-IO-DO
+ 88 9980 Shi              Janie             AA      4     3                  7   The Albert Finesteins
+103 9882 Budney           Max               SV      2     4                  6   WPAGL Ling
+103 9946 Dong             Shuyu             AA      2     4                  6   Get Your Pi On
+103 9750 Webler           Charles           ML      4     2                  6   Must Contain PIT!
+103 9887 Mossor           Alyssa            SV      2     4                  6   To Infinitive and Beyond!
+103 9881 Piccirilli       Reese             HI      2     4                  6   WPAGL Ling
+103 9883 Hewlett          Jack              SV      2     4                  6   Superlatives!
+103 9983 Yendrapalli      Diya              NR      4     2                  6   Northville Sigma Alphas
+103 9148 Ewing            Teagan            HK      4     2                  6   Must Contain PIT!
+103 9950 Chen             Austin            AA      2     4                  6   Chicken Sigma Masala
+103 10103 Ginn            Connor            PB      2     4                  6   U cant spelll
+103 9900 Vogan            Quinn             SV      4     2                  6   Superlatives!
+103 10107 Maram           Hasya Reddy       PB      2     4                  6   Grammer Fixers
+103 9805 Moore            Simon             GC      2     4                  6   We're Over Prepositions
+103 9924 Meyer            Jacoby            BE      4     2                  6   BCAGL Phoneme Phenoms
+103 9944 Muthyala         Eli               AA      2     4                  6   Get Your Pi On
+103 10108 Nemzer          Joseph            PB      3     3                  6   Grammer Fixers
+103 9767 Pipher           Landyn            SR      4     2                  6   Ding-A-Lings
+103 9943 Pierne           Leo               AA      4     2                  6   Get Your Pi On
+103 9920 Milko            Brody             BE      2     4                  6   BCAGL Syntax Squad
+122 9788 Gassner          Wyatt             SH      3     2                  5   We're Over Prepositions
+122 9886 Kandipuppa       Anaya             SV      3     2                  5   Unpacked Adjectives
+122 9877 Long             Seraphina         HI      2     3                  5   Me Win
+122 9752 Workman          Henry             ML      3     2                  5   To Infinitive and Beyond!
+122 9714 Clermont         Cosette           MN      3     2                  5   Unpacked Adjectives
+122 9713 Zeiler           Vincent           MN      2     3                  5   Superlatives!
+122 9885 Johns            Lily              SV      3     2                  5   Unpacked Adjectives
+122 9978 Mohieldin        Sayid             IL      3     2                  5   1 MNCCS + 1 Hickory + 1 Islamic League E
+122 9410 Rietscha         Charisma          BE      3     2                  5   BCAGL Phoneme Phenoms
+131 9774 Phillips         Austin            HK      2     2                  4   WPAGL Ling
+131 9904 Humphries        Addison           SV      2     2                  4   To Infinitive and Beyond!
+131 9906 Godfrey          Connor            NB      2     2                  4   BCAGL Consonant Crew
+131 10104 Kamal           Fayyad            PB      2     2                  4   Grammer Fixers
+131 9921 Grimm            Dyer              BE      2     2                  4   BCAGL Lexicon Legends
+131 9823 Baumgartel       Maddox            BF      2     2                  4   BCAGL Phoneme Phenoms
+131 9963 Murali           Ardra             AA      2     2                  4   The Albert Finesteins
+131 9927 Goerdt           Lilliana          BE      2     2                  4   BCAGL Phoneme Phenoms
+131 9422 Bovalino         Evan              BE      2     2                  4
+131 9423 Jeffers          Grant             BE      2     2                  4   BCAGL Consonant Crew
+131 9926 O'Leary          Liam              BE      2     2                  4   BCAGL Lexicon Legends
+131 9919 Ramsey           Alex              BE      2     2                  4   BCAGL Syntax Squad
+131 9866 Mayer            Luke              BX      2     2                  4   BCAGL Syntax Squad
+131 9749 Tokarczyk        Stas              ML      2     2                  4   Busy Prepositions
+131 9416 Bauman           Emmett            BE      2     2                  4   BCAGL Consonant Crew
+
+
+
+
+                                                                                                  Page 6 of 6
+

@@ -1,0 +1,593 @@
+                          2024 AGLOA National Tournament
+                       Elementary Division Equations Standings as of 4/22/2024 3:42:51PM
+Section: A
+Rank     ID Team Name                                                       GEO       1     2     3       4 Total
+   1   3499 Northville Southville                                           NR       28    28    24      30   110
+   2   3196 We're in the Upsidedown                                         WP       28    22    27      24   101
+   2   3461 MNCCS WiFi Routers                                              CC       23    24    28      26   101
+   4   3388 2 + 2 = Fish                                                    IU       25    26    19      24    94
+   5   3327 n we'll beat U 2                                                NO       22    19    16      21    78
+   6   3147 SA Math Pandas                                                  CM       14    23    24      13    74
+   7   3200 More than Average                                               WP       16    14    20      20    70
+   8   3378 The Croissants                                                  PH       14    14    12      12    52
+
+Section: B
+Rank     ID Team Name                                                       GEO       1     2     3       4 Total
+   1   3458 MNCCS GoTouchGrass                                              CC       29    29    28      30   116
+   2   3448 Yuuup                                                           SB       24    28    26      25   103
+   3   3500 Northville Eastville                                            NR       28    27    18      25    98
+   4   3148 SA Math Whizzes                                                 CM       24    19    22      21    86
+   5   3447 WHAXS                                                           JF       16    18    21      22    77
+   6   3201 Largest Composite                                               WP       14    14    24      21    73
+   7   3564 PA Elem Equations Combo                                         IU       21    18    14      14    67
+   8   3251 BCAGL is Wild                                                   BV       12    15    17      14    58
+
+Section: C
+Rank     ID Team Name                                                       GEO       1     2     3       4 Total
+   1   3498 Northville Soap Dispensers                                      NR       30    30    24      27   111
+   2   3459 MNCCS Get Grammarly                                             CC       23    28    30      28   109
+   3   3325 Frank-WIN Roosevelt                                             NO       29    19    20      17    85
+   4   3197 Inside Out Cube                                                 WP       20    21    23      20    84
+   5   3390 To the Power of Winning                                         IU       22    22    16      22    82
+   6   3322 Floridian Flubz                                                 PB       17    16    18      20    71
+   7   3243 BCAGL It DoesnΓÇÖt Add Up                                       BV       12    15    22      19    68
+   8   3202 WPAGL ELEM EQ Individuals                                       WP       15    14    13      15    57
+   9   3377 Fluffy Clouds                                                   PH       12    15    14      12    53
+
+Section: D
+Rank     ID Team Name                                                       GEO       1     2     3       4 Total
+   1   3465 EggLOA                                                          AA       30    27    30      30   117
+   2   3320 1 + 1 = 3                                                       PB       23    22    24      24    93
+   3   3387 To The Power of Greatness                                       IU       18    23    24      24    89
+   4   3526 DPSCD Chrysler, Bunche, Edison              Blended             DT       18    20    19      18    75
+   5   3462 MNCCS/Northville Bingchilling                                   CC       19    21    15      18    73
+   5   3199 How Many Operations?                                            WP       19    20    20      14    73
+   7   3329 the NO Nothing Party                                            NO       18    21    19      13    71
+   8   3149 SA Factorial Friends                                            CM       17    12    18      21    68
+   9   3247 BCAGL Sideways                                                  BV       18    14    11      18    61
+
+
+
+
+                                                                                                Page 1 of 10
+                          2024 AGLOA National Tournament
+                       Elementary Division Equations Standings as of 4/22/2024 3:42:51PM
+Section: E
+Rank     ID Team Name                                                       GEO       1     2     3       4 Total
+   1   3460 MNCCS OWO                                                       CC       30    30    30      30   120
+   2   3198 Radical Sign Wild                                               WP       22    21    28      24    95
+   3   3389 Skibbity Rizzlers                                               IU       20    25    21      27    93
+   4   3488 Cracked Eggs                                                    AA       23    26    19      20    88
+   5   3457 NOAGL EL 4                                                      NO       21    18    15      18    72
+   6   3533 DPSCD The Edison/Chrysler Galactic Five                         DT       15    18    16      19    68
+   7   3248 BCAGL Upside-down                                               BV       20    16    20      11    67
+   8   3376 The Rizzlers                                                    PH       16    12    13      13    54
+   9   3565 3 LA + 1 Martin County El EQ Individuals                        ZZ        9     8    10      10    37
+
+
+
+
+                                                                                                Page 2 of 10
+                                  2024 AGLOA National Tournament
+                               Elementary Division Equations Standings as of 4/22/2024 3:42:51PM
+Rank    ID LAST                 FIRST              GEO     1    2     3      4 Total Team
+   1   8999 Geng                Landen           NR       6    6     6     6     24   Northville Southville
+   1   8784 Ma                  George           CC       6    6     6     6     24   MNCCS GoTouchGrass
+   1   8789 Tang                Sophie           CC       6    6     6     6     24   MNCCS GoTouchGrass
+   1   8790 Wang                Brian            CC       6    6     6     6     24   MNCCS Get Grammarly
+   1   9550 Dewey               Grace            SB       6    6     6     6     24   Yuuup
+   1   8997 Liang               Andrew           NR       6    6     6     6     24   Northville Soap Dispensers
+   1   8995 He                  Heidi            NR       6    6     6     6     24   Northville Soap Dispensers
+   1   8928 Chowdhury           Priyam           AA       6    6     6     6     24   EggLOA
+   1   8927 Sivaramakrishnan    Siddharth        AA       6    6     6     6     24   EggLOA
+   1   9313 Liu                 Emma             CC       6    6     6     6     24   MNCCS OWO
+   1   9316 Xia                 Leo              CC       6    6     6     6     24   MNCCS OWO
+   1   9318 Wang                Michael          CC       6    6     6     6     24   MNCCS OWO
+   1   9319 Tu                  Leo              CC       6    6     6     6     24   MNCCS OWO
+   1   9321 Shi                 Gavin            CC       6    6     6     6     24   MNCCS OWO
+   1   9587 Gandhe              Vaishnavi        NR       6    6     6     6     24   Northville Soap Dispensers
+   1   8925 Lee                 Jaeyoung         AA       6    6     6     6     24   EggLOA
+   1   8926 Sharma              Vihaan           AA       6    6     6     6     24   EggLOA
+  18   8794 Xie                 Ella             CC       6    5     6     6     23   MNCCS GoTouchGrass
+  18   8998 Patel               Vindhya          NR       5    6     6     6     23   Northville Southville
+  18   9588 Jakka               Risha            NR       6    6     5     6     23   Northville Southville
+  18   8135 Malhi               Kabir            HI       6    6     5     6     23   2 + 2 = Fish
+  18   8111 McMullin            Jack             SB       5    6     6     6     23   Yuuup
+  18   8778 Cao                 Rosie            CC       5    6     6     6     23   MNCCS WiFi Routers
+  18   8791 Wu                  Brian            CC       5    6     6     6     23   MNCCS GoTouchGrass
+  25   8895 Mishra              Aadiv            PB       6    6     4     6     22   1 + 1 = 3
+  25   9552 Do                  Andy             SB       6    4     6     6     22   3 LA + 1 Martin County El EQ Individuals
+  25   8666 Tustin              Alexander        SR       6    6     6     4     22   Skibbity Rizzlers
+  25   9246 Polas               Briele           SV       6    6     4     6     22   Inside Out Cube
+  25   8788 Su                  Justin           CC       4    6     6     6     22   MNCCS Get Grammarly
+  25   8775 Bai                 Chloe            CC       6    6     4     6     22   MNCCS GoTouchGrass
+  25   9574 Bian                Roy              AA       6    6     6     4     22   Cracked Eggs
+  25   8769 takac               kathryn          SV       4    6     6     6     22   Radical Sign Wild
+  25   9320 Sun                 Antonio          CC       4    6     6     6     22   MNCCS WiFi Routers
+  25   9592 Ling                Beiyi            NR       6    5     6     5     22   Northville Eastville
+  25   9243 Bryer               Georgia          SV       6    4     6     6     22   We're in the Upsidedown
+  25   8793 Wu                  Jayden           CC       4    6     6     6     22   MNCCS Get Grammarly
+  25   8781 Jin                 Yiheng           CC       6    6     6     4     22   MNCCS WiFi Routers
+  25   9591 Huang               William          NR       6    6     4     6     22   Northville Soap Dispensers
+  39   8777 Cao                 Callie           CC       5    6     6     4     21   MNCCS Get Grammarly
+  39   8803 Vignesh             Kavin            CM       6    3     6     6     21   SA Math Whizzes
+  39   8916 Maharajan           Moorthy          SV       5    6     4     6     21   We're in the Upsidedown
+  39   9462 Li                  Boqian           AA       6    3     6     6     21   EggLOA
+  39   9470 Gurram              Kethan           PB       5    4     6     6     21   1 + 1 = 3
+  39   9472 Maran               Matheus          PB       5    4     6     6     21   Floridian Flubz
+  39   9549 Bauer               Tyler            SB       5    4     6     6     21   Yuuup
+  39   9299 Raatz               Connor           HI       5    5     5     6     21   2 + 2 = Fish
+  47   8772 browne              emily            SV       5    3     6     6     20   We're in the Upsidedown
+  47   9638 Granger             Aubrey           DT       4    6     4     6     20   DPSCD Chrysler, Bunche, Edison Blended
+  47   8764 sbrolla             alexander        SV       6    6     6     2     20   We're in the Upsidedown
+  47   8782 Kou                 Jessica          CC       4    4     6     6     20   MNCCS Get Grammarly
+  47   8780 Gu                  Jasper           CC       4    4     6     6     20   MNCCS WiFi Routers
+  47   9465 Abrams              Micah            PB       5    5     6     4     20   1 + 1 = 3
+  47   9202 Paglia              Sylvan           ME       4    4     6     6     20   To the Power of Winning
+  47   9581 Saichandran         Sia              NR       6    4     4     6     20   Northville Eastville
+  47   9583 Nagoji              Eshaan           NR       5    6     3     6     20   Northville Southville
+  47   9585 Nyilas              Emma             NR       6    6     2     6     20   Northville Eastville
+  47   9586 Undyala             Medha            NR       6    6     4     4     20   Northville Eastville
+  47   9350 Fry-Stutzman        Cylas            LV       6    4     4     6     20   To The Power of Greatness
+  47   9590 Yang                Grace            NR       6    4     4     6     20   Northville Southville
+  47   9599 Jayakumar           Akshanth         AA       6    6     4     4     20   Cracked Eggs
+  47   9228 Schandelmeier       Paige            BU       3    5     6     6     20   To The Power of Greatness
+  47   9066 Piazza              Nicholas         NO       6    6     6     2     20   the NO Nothing Party
+  47   9155 Arora-Jain          Drishti          MN       6    2     6     6     20   Radical Sign Wild
+  64   9328 Piccirillo          JR               MO       4    6     3     6     19   Skibbity Rizzlers
+  64   9317 Wu                  Max              CC       5    6     4     4     19   MNCCS/Northville Bingchilling
+  64   8826 Wible               Ryan             HI       5    4     6     4     19   PA Elem Equations Combo
+  64   9551 Lindheim            Devin            SB       4    6     4     5     19   Yuuup
+  64   9219 Guiney              Willa            GC       5    4     4     6     19   To the Power of Winning
+  64   9250 Shiflett            Jack             SV       6    5     6     2     19   Radical Sign Wild
+  64   9298 Raatz               Owen             HI       6    6     3     4     19   2 + 2 = Fish
+  64   9434 LeBouef             Connor           NO       5    4     5     5     19   NOAGL EL 4
+  64   8750 Bshero              Molly            MO       4    5     4     6     19   Skibbity Rizzlers
+  64   9412 Kachur              Eliana           BE       5    6     2     6     19   BCAGL Sideways
+  64   9393 Gabriel             Roman            MO       4    6     4     5     19   Skibbity Rizzlers
+                                                                                                       Page 3 of 10
+                               2024 AGLOA National Tournament
+                            Elementary Division Equations Standings as of 4/22/2024 3:42:51PM
+ 75   9290 Davis             Henry            NO       6    6     2     4     18   n we'll beat U 2
+ 75   8206 Bartlett          Lucie            NO       6    2     6     4     18   Frank-WIN Roosevelt
+ 75   9224 Kovach            Lian             BU       2    6     6     4     18   To The Power of Greatness
+ 75   9217 Talpas            Nicky            RW       6    6     4     2     18   How Many Operations?
+ 75   9475 Shandalingam      Diya             PB       4    2     6     6     18   1 + 1 = 3
+ 75   9069 Morice            Monticello       NO       6    2     6     4     18   Frank-WIN Roosevelt
+ 75   9249 Schuster          Cameron          SV       6    3     5     4     18   We're in the Upsidedown
+ 75   9260 Goyal             Kabir            CM       6    6     4     2     18   SA Math Whizzes
+ 75   9289 Stein             Elliot           NO       6    6     2     4     18   Frank-WIN Roosevelt
+ 75   8765 kaye              brennan          SV       4    6     4     4     18   Radical Sign Wild
+ 75   8763 sloan             luke             SV       4    2     6     6     18   Inside Out Cube
+ 75   8136 Lowry             Kaleb            HI       4    6     4     4     18   2 + 2 = Fish
+ 75   9265 Sharma            Ayanna           CM       4    4     6     4     18   SA Math Whizzes
+ 88   8858 Peabody           Mason            BE       4    6     4     3     17   BCAGL It DoesnΓÇÖt Add Up
+ 88   9589 Wu                Joshua           NR       6    6     2     3     17   Northville Soap Dispensers
+ 88   8240 Petrov            Evangelina       NO       4    4     5     4     17   the NO Nothing Party
+ 88   9653 Lee               Lenaya           AA       6    4     3     4     17   Cracked Eggs
+ 88   9639 Gholson           Isaac            DT       4    6     2     5     17   DPSCD The Edison/Chrysler Galactic Five
+ 88   8334 Chowdhary         Rishi            CM       4    4     4     5     17   SA Math Whizzes
+ 88   9266 Raval             Hetvi            CM       4    4     4     5     17   SA Math Pandas
+ 88   9371 Phillips          Max              SR       5    4     2     6     17   To The Power of Greatness
+ 96   9245 Houk              Katelyn          SV       2    6     4     4     16   Largest Composite
+ 96   9252 Weinreich         Courtney         SV       4    2     4     6     16   More than Average
+ 96   9622 Howard            Mekhi            DT       5    4     5     2     16   DPSCD Chrysler, Bunche, Edison Blended
+ 96   8214 Delbert           Holden           NO       6    3     4     3     16   Frank-WIN Roosevelt
+ 96   9157 Wilson            Ethan            MN       2    2     6     6     16   Radical Sign Wild
+ 96   8801 Jaganathan        Aayush           CM       2    6     6     2     16   SA Math Pandas
+ 96   9172 Swope             Cameron          SV       5    4     5     2     16   Inside Out Cube
+ 96   9287 Kirchem           Charles          NO       4    2     6     4     16   n we'll beat U 2
+ 96   9542 White             Cody             JF       6    6     2     2     16   WHAXS
+ 96   9541 Xu                Jennifer         JF       2    4     6     4     16   WHAXS
+ 96   9584 Nyilas            Laura            NR       4    6     2     4     16   Northville Eastville
+ 96   9355 Ettiene           Athaliah         MA       4    2     6     4     16   Largest Composite
+ 96   8695 Innocent          Rania            AV       4    2     4     6     16   Largest Composite
+ 96   9540 Ashad             Saffat           JF       2    4     4     6     16   WHAXS
+ 96   9184 Junker            Thomas           ML       4    6     2     4     16   How Many Operations?
+ 96   9548 Bastoe            Micah            SB       4    6     4     2     16   Yuuup
+ 96   9046 Slinin            Ellie            PH       4    4     4     4     16   The Rizzlers
+ 96   9461 Fu                Emma             AA       3    4     4     5     16   Cracked Eggs
+ 96   9070 Spreen            Aubrey           NO       6    4     2     4     16   n we'll beat U 2
+115   9071 Wiggins           Trip             NO       5    6     2     2     15   Frank-WIN Roosevelt
+115   9259 Gokulakrishnan    Adithan          CM       3    2     6     4     15   SA Factorial Friends
+115   9326 Yu                Bo               CC       5    4     2     4     15   MNCCS/Northville Bingchilling
+115   9466 Chowdhury         Mahd             PB       4    2     5     4     15   WPAGL ELEM EQ Individuals
+115   9635 Scott             Maranda          DT       5    4     2     4     15   DPSCD The Edison/Chrysler Galactic Five
+115   8802 Vimal             Ashwath          CM       2    5     6     2     15   SA Math Pandas
+115   9526 Goertz            Ross             NO       6    3     2     4     15   NOAGL EL 4
+115   9582 Nanthabalan       Nivashni         NR       2    6     3     4     15   MNCCS/Northville Bingchilling
+115   9544 Shin              Lea              JF       4    2     5     4     15   WHAXS
+115   9621 Dinkins           Courtney         DT       5    2     4     4     15   DPSCD Chrysler, Bunche, Edison Blended
+115   9238 Culley            Brooks           SV       2    6     4     3     15   Inside Out Cube
+115   9435 Lowry             Cohen            NO       4    4     4     3     15   NOAGL EL 4
+115   9468 Mohammed          Danish           IL       3    4     4     4     15   3 LA + 1 Martin County El EQ Individuals
+115   9421 Davis             Kenzington       BE       4    4     4     3     15   BCAGL Upside-down
+115   9349 Becki             Anderson         LV       6    4     2     3     15   To the Power of Winning
+130   8806 Radeev            Mahathi          CM       2    2     4     6     14   SA Factorial Friends
+130   9156 Kim               Vincent          MN       2    2     6     4     14   More than Average
+130   9410 Rietscha          Charisma         BE       6    2     4     2     14   BCAGL Upside-down
+130   9288 Morice            Nicolo           NO       2    3     4     5     14   n we'll beat U 2
+130   9314 Liu               Lucas            CC       4    2     4     4     14   MNCCS WiFi Routers
+130   9181 Evan              Garren           ML       4    4     4     2     14   Largest Composite
+130   9330 McDowell          James            MO       2    2     4     6     14   Skibbity Rizzlers
+130   9477 Sundaram          Talinn           PB       4    2     4     4     14   Floridian Flubz
+130   9374 Caton             Ivy              SR       6    4     2     2     14   PA Elem Equations Combo
+130   9220 Verbois           Elise            GC       2    6     2     4     14   To the Power of Winning
+130   9637 Gholson           Donovan          DT       2    4     6     2     14   DPSCD The Edison/Chrysler Galactic Five
+130   9539 Henry             Samuel           JF       2    2     4     6     14   WHAXS
+130   9467 Elshenawy         Noreena          PB       2    4     2     6     14   Floridian Flubz
+130   8873 Prosser           Logan            ML       5    2     5     2     14   How Many Operations?
+130   9476 Spinosi           Paolo            PB       4    4     2     4     14   WPAGL ELEM EQ Individuals
+130   9348 Johnson           Luke             LV       5    4     2     3     14   To the Power of Winning
+130   9501 Glover            Kennedy          PH       4    2     5     3     14   The Rizzlers
+130   9431 Necaster          Anna             BX       2    2     4     6     14   BCAGL It DoesnΓÇÖt Add Up
+130   9423 Jeffers           Grant            BE       4    2     2     6     14   BCAGL Sideways
+130   2094 Williams          Michael          RO       4    4     4     2     14   BCAGL Upside-down
+                                                                                                    Page 4 of 10
+                            2024 AGLOA National Tournament
+                         Elementary Division Equations Standings as of 4/22/2024 3:42:51PM
+130   9227 Szul           Lucas            BU       2    4     6     2     14   To The Power of Greatness
+130   9237 Dostilio       Joseph           SV       4    4     4     2     14   More than Average
+130   9153 Annready       Manasvik         MN       4    4     2     4     14   More than Average
+130   9291 Collord        Aidan            NO       4    4     2     4     14   n we'll beat U 2
+130   9261 Rasi           Neal             CM       5    2     3     4     14   SA Factorial Friends
+130   9278 Vimalnath      Ritvik           CM       4    4     4     2     14   SA Math Pandas
+156   9294 Saquet         Veronica         NO       2    4     4     3     13   the NO Nothing Party
+156   9295 Grieshaber     Domenick         NO       4    3     2     4     13   NOAGL EL 4
+156   9292 Hafford        Hunter           NO       4    5     2     2     13   the NO Nothing Party
+156   9460 Giddu          Rohit            AA       2    6     2     3     13   Cracked Eggs
+156   9240 Roy            John             SV       3    3     4     3     13   Inside Out Cube
+156   8825 Wible          Matthew          HI       4    3     2     4     13   2 + 2 = Fish
+156   8854 Kuntz          Micah            BE       2    2     5     4     13   BCAGL It DoesnΓÇÖt Add Up
+156   9414 Hale           Xavier           BE       2    2     5     4     13   BCAGL is Wild
+156   9625 Whitfield      Kayode           DT       2    4     3     4     13   DPSCD Chrysler, Bunche, Edison Blended
+156   9203 Mansour        Landon           AV       2    2     5     4     13   How Many Operations?
+156   9438 Cao            Claire           CC       4    2     4     3     13   MNCCS/Northville Bingchilling
+156   9415 Milko          Timothy          BE       2    3     6     2     13   BCAGL Upside-down
+156   9262 Nishar         Nivaan           CM       5    2     2     4     13   SA Factorial Friends
+169   9624 McCall         Brendan          DT       2    2     2     6     12   DPSCD The Edison/Chrysler Galactic Five
+169   9424 Rowse          Linden           BE       4    4     2     2     12   PA Elem Equations Combo
+169   9273 Duba           Vishal           CM       2    4     4     2     12   SA Math Pandas
+169   9452 Palmer         Jayda            AM       4    2     2     4     12   PA Elem Equations Combo
+169   9469 Gandla         Shaila           PB       2    4     4     2     12   Floridian Flubz
+169   9263 Samatam        Abhaysai         CM       4    2     2     4     12   SA Math Whizzes
+169   8847 Rodgers        Henry            BE       2    3     5     2     12   BCAGL It DoesnΓÇÖt Add Up
+169   9264 Saxena         Adhrit           CM       2    4     3     3     12   SA Factorial Friends
+169   8896 Muvuti         Zane             PB       3    5     2     2     12   1 + 1 = 3
+169   9413 Cothen         Margie           BE       2    4     4     2     12   BCAGL is Wild
+169   8615 Jack           Denton           MN       2    4     4     2     12   How Many Operations?
+169   8862 O'Leary        Owen             BE       2    2     4     4     12   BCAGL It DoesnΓÇÖt Add Up
+169   9411 Hanton         Chase            BE       4    2     4     2     12   BCAGL is Wild
+169   9171 Rumbaugh       Elliot           SV       2    2     4     4     12   More than Average
+169   9115 Prather        Sarah            PH       2    3     4     3     12   Fluffy Clouds
+169   9406 Haugh          Liam             CV       5    2     3     2     12   BCAGL Sideways
+185   9042 Tonda          Sara             PH       2    4     2     3     11   Fluffy Clouds
+185   9504 Reuter         Trey             PH       2    3     4     2     11   The Croissants
+185   9322 Yang           Dana             CC       3    3     2     3     11   MNCCS/Northville Bingchilling
+185   9623 West           Mariah           DT       2    4     3     2     11   DPSCD Chrysler, Bunche, Edison Blended
+185   9503 Skott          Nathan           PH       4    3     2     2     11   The Croissants
+185   9183 Bloomburg      Preston          ML       2    4     2     3     11   WPAGL ELEM EQ Individuals
+185   9356 Luster         Landin           MA       0    0     6     5     11   Largest Composite
+185   9445 Carson         Kit              NB       4    3     2     2     11   BCAGL Upside-down
+185   9417 Bechtel        Alexander        BE       2    3     2     4     11   BCAGL is Wild
+194   9505 Brown          Donavon          PH       2    2     2     4     10   The Croissants
+194   9554 Christensen    Ayden            NO       2    4     2     2     10   NOAGL EL 4
+194   9636 Rosa           Ariel            DT       2    2     4     2     10   DPSCD The Edison/Chrysler Galactic Five
+194   9043 Brantley       Morgan           PH       2    2     4     2     10   Fluffy Clouds
+194   9040 Barber         Clark            PH       2    4     2     2     10   Fluffy Clouds
+194   9471 Iyer           Jay              PB       4    2     2     2     10   Floridian Flubz
+194   9044 White          Allie            PH       4    2     2     2     10   Fluffy Clouds
+194   9039 Prather        Jonethan         PH       2    2     2     4     10   The Rizzlers
+194   9500 Chen           Chloe            PH       4    2     2     2     10   The Rizzlers
+194   9422 Bovalino       Evan             BE       2    4     2     2     10   PA Elem Equations Combo
+194   9506 Hackney        Tristan          PH       4    2     2     2     10   The Croissants
+194   9416 Bauman         Emmett           BE       2    4     2     2     10   BCAGL is Wild
+194   9045 Craig          Jules            PH       2    4     2     2     10   The Croissants
+207   9182 Guadagnino     Frank            ML       3    2     2     2      9   WPAGL ELEM EQ Individuals
+208   9180 Eshenbaugh     Dylan            ML       2    2     2     2      8   WPAGL ELEM EQ Individuals
+208   9397 Richard        Keziah           RO       2    2     2     2      8   BCAGL Sideways
+208   9409 Courteau       Brooklynn        BE       2    2     2     2      8   BCAGL Sideways
+208   9285 Jones          Langston         NO       2    2     2     2      8   the NO Nothing Party
+212   9041 Tonda          Mara             PH       2    2                  4   The Rizzlers
+
+
+
+
+                                                                                                 Page 5 of 10
+                          2024 AGLOA National Tournament
+                       Elementary Division Equations Standings as of 4/22/2024 3:42:51PM
+Section: A
+Rank     ID Team Name                                                       GEO       1     2     3       4 Total
+   1   3499 Northville Southville                                           NR       28    28    24      30   110
+   2   3196 We're in the Upsidedown                                         WP       28    22    27      24   101
+   2   3461 MNCCS WiFi Routers                                              CC       23    24    28      26   101
+   4   3388 2 + 2 = Fish                                                    IU       25    26    19      24    94
+   5   3327 n we'll beat U 2                                                NO       22    19    16      21    78
+   6   3147 SA Math Pandas                                                  CM       14    23    24      13    74
+   7   3200 More than Average                                               WP       16    14    20      20    70
+   8   3378 The Croissants                                                  PH       14    14    12      12    52
+
+Section: B
+Rank     ID Team Name                                                       GEO       1     2     3       4 Total
+   1   3458 MNCCS GoTouchGrass                                              CC       29    29    28      30   116
+   2   3448 Yuuup                                                           SB       24    28    26      25   103
+   3   3500 Northville Eastville                                            NR       28    27    18      25    98
+   4   3148 SA Math Whizzes                                                 CM       24    19    22      21    86
+   5   3447 WHAXS                                                           JF       16    18    21      22    77
+   6   3201 Largest Composite                                               WP       14    14    24      21    73
+   7   3564 PA Elem Equations Combo                                         IU       21    18    14      14    67
+   8   3251 BCAGL is Wild                                                   BV       12    15    17      14    58
+
+Section: C
+Rank     ID Team Name                                                       GEO       1     2     3       4 Total
+   1   3498 Northville Soap Dispensers                                      NR       30    30    24      27   111
+   2   3459 MNCCS Get Grammarly                                             CC       23    28    30      28   109
+   3   3325 Frank-WIN Roosevelt                                             NO       29    19    20      17    85
+   4   3197 Inside Out Cube                                                 WP       20    21    23      20    84
+   5   3390 To the Power of Winning                                         IU       22    22    16      22    82
+   6   3322 Floridian Flubz                                                 PB       17    16    18      20    71
+   7   3243 BCAGL It DoesnΓÇÖt Add Up                                       BV       12    15    22      19    68
+   8   3202 WPAGL ELEM EQ Individuals                                       WP       15    14    13      15    57
+   9   3377 Fluffy Clouds                                                   PH       12    15    14      12    53
+
+Section: D
+Rank     ID Team Name                                                       GEO       1     2     3       4 Total
+   1   3465 EggLOA                                                          AA       30    27    30      30   117
+   2   3320 1 + 1 = 3                                                       PB       23    22    24      24    93
+   3   3387 To The Power of Greatness                                       IU       18    23    24      24    89
+   4   3526 DPSCD Chrysler, Bunche, Edison              Blended             DT       18    20    19      18    75
+   5   3462 MNCCS/Northville Bingchilling                                   CC       19    21    15      18    73
+   5   3199 How Many Operations?                                            WP       19    20    20      14    73
+   7   3329 the NO Nothing Party                                            NO       18    21    19      13    71
+   8   3149 SA Factorial Friends                                            CM       17    12    18      21    68
+   9   3247 BCAGL Sideways                                                  BV       18    14    11      18    61
+
+
+
+
+                                                                                                Page 6 of 10
+                          2024 AGLOA National Tournament
+                       Elementary Division Equations Standings as of 4/22/2024 3:42:51PM
+Section: E
+Rank     ID Team Name                                                       GEO       1     2     3       4 Total
+   1   3460 MNCCS OWO                                                       CC       30    30    30      30   120
+   2   3198 Radical Sign Wild                                               WP       22    21    28      24    95
+   3   3389 Skibbity Rizzlers                                               IU       20    25    21      27    93
+   4   3488 Cracked Eggs                                                    AA       23    26    19      20    88
+   5   3457 NOAGL EL 4                                                      NO       21    18    15      18    72
+   6   3533 DPSCD The Edison/Chrysler Galactic Five                         DT       15    18    16      19    68
+   7   3248 BCAGL Upside-down                                               BV       20    16    20      11    67
+   8   3376 The Rizzlers                                                    PH       16    12    13      13    54
+   9   3565 3 LA + 1 Martin County El EQ Individuals                        ZZ        9     8    10      10    37
+
+
+
+
+                                                                                                Page 7 of 10
+                                  2024 AGLOA National Tournament
+                               Elementary Division Equations Standings as of 4/22/2024 3:42:51PM
+Rank    ID LAST                 FIRST              GEO     1    2     3      4 Total Team
+   1   8999 Geng                Landen           NR       6    6     6     6     24   Northville Southville
+   1   8784 Ma                  George           CC       6    6     6     6     24   MNCCS GoTouchGrass
+   1   8789 Tang                Sophie           CC       6    6     6     6     24   MNCCS GoTouchGrass
+   1   8790 Wang                Brian            CC       6    6     6     6     24   MNCCS Get Grammarly
+   1   9550 Dewey               Grace            SB       6    6     6     6     24   Yuuup
+   1   8997 Liang               Andrew           NR       6    6     6     6     24   Northville Soap Dispensers
+   1   8995 He                  Heidi            NR       6    6     6     6     24   Northville Soap Dispensers
+   1   8928 Chowdhury           Priyam           AA       6    6     6     6     24   EggLOA
+   1   8927 Sivaramakrishnan    Siddharth        AA       6    6     6     6     24   EggLOA
+   1   9313 Liu                 Emma             CC       6    6     6     6     24   MNCCS OWO
+   1   9316 Xia                 Leo              CC       6    6     6     6     24   MNCCS OWO
+   1   9318 Wang                Michael          CC       6    6     6     6     24   MNCCS OWO
+   1   9319 Tu                  Leo              CC       6    6     6     6     24   MNCCS OWO
+   1   9321 Shi                 Gavin            CC       6    6     6     6     24   MNCCS OWO
+   1   9587 Gandhe              Vaishnavi        NR       6    6     6     6     24   Northville Soap Dispensers
+   1   8925 Lee                 Jaeyoung         AA       6    6     6     6     24   EggLOA
+   1   8926 Sharma              Vihaan           AA       6    6     6     6     24   EggLOA
+  18   8794 Xie                 Ella             CC       6    5     6     6     23   MNCCS GoTouchGrass
+  18   8998 Patel               Vindhya          NR       5    6     6     6     23   Northville Southville
+  18   9588 Jakka               Risha            NR       6    6     5     6     23   Northville Southville
+  18   8135 Malhi               Kabir            HI       6    6     5     6     23   2 + 2 = Fish
+  18   8111 McMullin            Jack             SB       5    6     6     6     23   Yuuup
+  18   8778 Cao                 Rosie            CC       5    6     6     6     23   MNCCS WiFi Routers
+  18   8791 Wu                  Brian            CC       5    6     6     6     23   MNCCS GoTouchGrass
+  25   8895 Mishra              Aadiv            PB       6    6     4     6     22   1 + 1 = 3
+  25   9552 Do                  Andy             SB       6    4     6     6     22   3 LA + 1 Martin County El EQ Individuals
+  25   8666 Tustin              Alexander        SR       6    6     6     4     22   Skibbity Rizzlers
+  25   9246 Polas               Briele           SV       6    6     4     6     22   Inside Out Cube
+  25   8788 Su                  Justin           CC       4    6     6     6     22   MNCCS Get Grammarly
+  25   8775 Bai                 Chloe            CC       6    6     4     6     22   MNCCS GoTouchGrass
+  25   9574 Bian                Roy              AA       6    6     6     4     22   Cracked Eggs
+  25   8769 takac               kathryn          SV       4    6     6     6     22   Radical Sign Wild
+  25   9320 Sun                 Antonio          CC       4    6     6     6     22   MNCCS WiFi Routers
+  25   9592 Ling                Beiyi            NR       6    5     6     5     22   Northville Eastville
+  25   9243 Bryer               Georgia          SV       6    4     6     6     22   We're in the Upsidedown
+  25   8793 Wu                  Jayden           CC       4    6     6     6     22   MNCCS Get Grammarly
+  25   8781 Jin                 Yiheng           CC       6    6     6     4     22   MNCCS WiFi Routers
+  25   9591 Huang               William          NR       6    6     4     6     22   Northville Soap Dispensers
+  39   8777 Cao                 Callie           CC       5    6     6     4     21   MNCCS Get Grammarly
+  39   8803 Vignesh             Kavin            CM       6    3     6     6     21   SA Math Whizzes
+  39   8916 Maharajan           Moorthy          SV       5    6     4     6     21   We're in the Upsidedown
+  39   9462 Li                  Boqian           AA       6    3     6     6     21   EggLOA
+  39   9470 Gurram              Kethan           PB       5    4     6     6     21   1 + 1 = 3
+  39   9472 Maran               Matheus          PB       5    4     6     6     21   Floridian Flubz
+  39   9549 Bauer               Tyler            SB       5    4     6     6     21   Yuuup
+  39   9299 Raatz               Connor           HI       5    5     5     6     21   2 + 2 = Fish
+  47   8772 browne              emily            SV       5    3     6     6     20   We're in the Upsidedown
+  47   9638 Granger             Aubrey           DT       4    6     4     6     20   DPSCD Chrysler, Bunche, Edison Blended
+  47   8764 sbrolla             alexander        SV       6    6     6     2     20   We're in the Upsidedown
+  47   8782 Kou                 Jessica          CC       4    4     6     6     20   MNCCS Get Grammarly
+  47   8780 Gu                  Jasper           CC       4    4     6     6     20   MNCCS WiFi Routers
+  47   9465 Abrams              Micah            PB       5    5     6     4     20   1 + 1 = 3
+  47   9202 Paglia              Sylvan           ME       4    4     6     6     20   To the Power of Winning
+  47   9581 Saichandran         Sia              NR       6    4     4     6     20   Northville Eastville
+  47   9583 Nagoji              Eshaan           NR       5    6     3     6     20   Northville Southville
+  47   9585 Nyilas              Emma             NR       6    6     2     6     20   Northville Eastville
+  47   9586 Undyala             Medha            NR       6    6     4     4     20   Northville Eastville
+  47   9350 Fry-Stutzman        Cylas            LV       6    4     4     6     20   To The Power of Greatness
+  47   9590 Yang                Grace            NR       6    4     4     6     20   Northville Southville
+  47   9599 Jayakumar           Akshanth         AA       6    6     4     4     20   Cracked Eggs
+  47   9228 Schandelmeier       Paige            BU       3    5     6     6     20   To The Power of Greatness
+  47   9066 Piazza              Nicholas         NO       6    6     6     2     20   the NO Nothing Party
+  47   9155 Arora-Jain          Drishti          MN       6    2     6     6     20   Radical Sign Wild
+  64   9328 Piccirillo          JR               MO       4    6     3     6     19   Skibbity Rizzlers
+  64   9317 Wu                  Max              CC       5    6     4     4     19   MNCCS/Northville Bingchilling
+  64   8826 Wible               Ryan             HI       5    4     6     4     19   PA Elem Equations Combo
+  64   9551 Lindheim            Devin            SB       4    6     4     5     19   Yuuup
+  64   9219 Guiney              Willa            GC       5    4     4     6     19   To the Power of Winning
+  64   9250 Shiflett            Jack             SV       6    5     6     2     19   Radical Sign Wild
+  64   9298 Raatz               Owen             HI       6    6     3     4     19   2 + 2 = Fish
+  64   9434 LeBouef             Connor           NO       5    4     5     5     19   NOAGL EL 4
+  64   8750 Bshero              Molly            MO       4    5     4     6     19   Skibbity Rizzlers
+  64   9412 Kachur              Eliana           BE       5    6     2     6     19   BCAGL Sideways
+  64   9393 Gabriel             Roman            MO       4    6     4     5     19   Skibbity Rizzlers
+                                                                                                       Page 8 of 10
+                               2024 AGLOA National Tournament
+                            Elementary Division Equations Standings as of 4/22/2024 3:42:51PM
+ 75   9290 Davis             Henry            NO       6    6     2     4     18   n we'll beat U 2
+ 75   8206 Bartlett          Lucie            NO       6    2     6     4     18   Frank-WIN Roosevelt
+ 75   9224 Kovach            Lian             BU       2    6     6     4     18   To The Power of Greatness
+ 75   9217 Talpas            Nicky            RW       6    6     4     2     18   How Many Operations?
+ 75   9475 Shandalingam      Diya             PB       4    2     6     6     18   1 + 1 = 3
+ 75   9069 Morice            Monticello       NO       6    2     6     4     18   Frank-WIN Roosevelt
+ 75   9249 Schuster          Cameron          SV       6    3     5     4     18   We're in the Upsidedown
+ 75   9260 Goyal             Kabir            CM       6    6     4     2     18   SA Math Whizzes
+ 75   9289 Stein             Elliot           NO       6    6     2     4     18   Frank-WIN Roosevelt
+ 75   8765 kaye              brennan          SV       4    6     4     4     18   Radical Sign Wild
+ 75   8763 sloan             luke             SV       4    2     6     6     18   Inside Out Cube
+ 75   8136 Lowry             Kaleb            HI       4    6     4     4     18   2 + 2 = Fish
+ 75   9265 Sharma            Ayanna           CM       4    4     6     4     18   SA Math Whizzes
+ 88   8858 Peabody           Mason            BE       4    6     4     3     17   BCAGL It DoesnΓÇÖt Add Up
+ 88   9589 Wu                Joshua           NR       6    6     2     3     17   Northville Soap Dispensers
+ 88   8240 Petrov            Evangelina       NO       4    4     5     4     17   the NO Nothing Party
+ 88   9653 Lee               Lenaya           AA       6    4     3     4     17   Cracked Eggs
+ 88   9639 Gholson           Isaac            DT       4    6     2     5     17   DPSCD The Edison/Chrysler Galactic Five
+ 88   8334 Chowdhary         Rishi            CM       4    4     4     5     17   SA Math Whizzes
+ 88   9266 Raval             Hetvi            CM       4    4     4     5     17   SA Math Pandas
+ 88   9371 Phillips          Max              SR       5    4     2     6     17   To The Power of Greatness
+ 96   9245 Houk              Katelyn          SV       2    6     4     4     16   Largest Composite
+ 96   9252 Weinreich         Courtney         SV       4    2     4     6     16   More than Average
+ 96   9622 Howard            Mekhi            DT       5    4     5     2     16   DPSCD Chrysler, Bunche, Edison Blended
+ 96   8214 Delbert           Holden           NO       6    3     4     3     16   Frank-WIN Roosevelt
+ 96   9157 Wilson            Ethan            MN       2    2     6     6     16   Radical Sign Wild
+ 96   8801 Jaganathan        Aayush           CM       2    6     6     2     16   SA Math Pandas
+ 96   9172 Swope             Cameron          SV       5    4     5     2     16   Inside Out Cube
+ 96   9287 Kirchem           Charles          NO       4    2     6     4     16   n we'll beat U 2
+ 96   9542 White             Cody             JF       6    6     2     2     16   WHAXS
+ 96   9541 Xu                Jennifer         JF       2    4     6     4     16   WHAXS
+ 96   9584 Nyilas            Laura            NR       4    6     2     4     16   Northville Eastville
+ 96   9355 Ettiene           Athaliah         MA       4    2     6     4     16   Largest Composite
+ 96   8695 Innocent          Rania            AV       4    2     4     6     16   Largest Composite
+ 96   9540 Ashad             Saffat           JF       2    4     4     6     16   WHAXS
+ 96   9184 Junker            Thomas           ML       4    6     2     4     16   How Many Operations?
+ 96   9548 Bastoe            Micah            SB       4    6     4     2     16   Yuuup
+ 96   9046 Slinin            Ellie            PH       4    4     4     4     16   The Rizzlers
+ 96   9461 Fu                Emma             AA       3    4     4     5     16   Cracked Eggs
+ 96   9070 Spreen            Aubrey           NO       6    4     2     4     16   n we'll beat U 2
+115   9071 Wiggins           Trip             NO       5    6     2     2     15   Frank-WIN Roosevelt
+115   9259 Gokulakrishnan    Adithan          CM       3    2     6     4     15   SA Factorial Friends
+115   9326 Yu                Bo               CC       5    4     2     4     15   MNCCS/Northville Bingchilling
+115   9466 Chowdhury         Mahd             PB       4    2     5     4     15   WPAGL ELEM EQ Individuals
+115   9635 Scott             Maranda          DT       5    4     2     4     15   DPSCD The Edison/Chrysler Galactic Five
+115   8802 Vimal             Ashwath          CM       2    5     6     2     15   SA Math Pandas
+115   9526 Goertz            Ross             NO       6    3     2     4     15   NOAGL EL 4
+115   9582 Nanthabalan       Nivashni         NR       2    6     3     4     15   MNCCS/Northville Bingchilling
+115   9544 Shin              Lea              JF       4    2     5     4     15   WHAXS
+115   9621 Dinkins           Courtney         DT       5    2     4     4     15   DPSCD Chrysler, Bunche, Edison Blended
+115   9238 Culley            Brooks           SV       2    6     4     3     15   Inside Out Cube
+115   9435 Lowry             Cohen            NO       4    4     4     3     15   NOAGL EL 4
+115   9468 Mohammed          Danish           IL       3    4     4     4     15   3 LA + 1 Martin County El EQ Individuals
+115   9421 Davis             Kenzington       BE       4    4     4     3     15   BCAGL Upside-down
+115   9349 Becki             Anderson         LV       6    4     2     3     15   To the Power of Winning
+130   8806 Radeev            Mahathi          CM       2    2     4     6     14   SA Factorial Friends
+130   9156 Kim               Vincent          MN       2    2     6     4     14   More than Average
+130   9410 Rietscha          Charisma         BE       6    2     4     2     14   BCAGL Upside-down
+130   9288 Morice            Nicolo           NO       2    3     4     5     14   n we'll beat U 2
+130   9314 Liu               Lucas            CC       4    2     4     4     14   MNCCS WiFi Routers
+130   9181 Evan              Garren           ML       4    4     4     2     14   Largest Composite
+130   9330 McDowell          James            MO       2    2     4     6     14   Skibbity Rizzlers
+130   9477 Sundaram          Talinn           PB       4    2     4     4     14   Floridian Flubz
+130   9374 Caton             Ivy              SR       6    4     2     2     14   PA Elem Equations Combo
+130   9220 Verbois           Elise            GC       2    6     2     4     14   To the Power of Winning
+130   9637 Gholson           Donovan          DT       2    4     6     2     14   DPSCD The Edison/Chrysler Galactic Five
+130   9539 Henry             Samuel           JF       2    2     4     6     14   WHAXS
+130   9467 Elshenawy         Noreena          PB       2    4     2     6     14   Floridian Flubz
+130   8873 Prosser           Logan            ML       5    2     5     2     14   How Many Operations?
+130   9476 Spinosi           Paolo            PB       4    4     2     4     14   WPAGL ELEM EQ Individuals
+130   9348 Johnson           Luke             LV       5    4     2     3     14   To the Power of Winning
+130   9501 Glover            Kennedy          PH       4    2     5     3     14   The Rizzlers
+130   9431 Necaster          Anna             BX       2    2     4     6     14   BCAGL It DoesnΓÇÖt Add Up
+130   9423 Jeffers           Grant            BE       4    2     2     6     14   BCAGL Sideways
+130   2094 Williams          Michael          RO       4    4     4     2     14   BCAGL Upside-down
+                                                                                                    Page 9 of 10
+                            2024 AGLOA National Tournament
+                         Elementary Division Equations Standings as of 4/22/2024 3:42:51PM
+130   9227 Szul           Lucas            BU       2    4     6     2     14   To The Power of Greatness
+130   9237 Dostilio       Joseph           SV       4    4     4     2     14   More than Average
+130   9153 Annready       Manasvik         MN       4    4     2     4     14   More than Average
+130   9291 Collord        Aidan            NO       4    4     2     4     14   n we'll beat U 2
+130   9261 Rasi           Neal             CM       5    2     3     4     14   SA Factorial Friends
+130   9278 Vimalnath      Ritvik           CM       4    4     4     2     14   SA Math Pandas
+156   9294 Saquet         Veronica         NO       2    4     4     3     13   the NO Nothing Party
+156   9295 Grieshaber     Domenick         NO       4    3     2     4     13   NOAGL EL 4
+156   9292 Hafford        Hunter           NO       4    5     2     2     13   the NO Nothing Party
+156   9460 Giddu          Rohit            AA       2    6     2     3     13   Cracked Eggs
+156   9240 Roy            John             SV       3    3     4     3     13   Inside Out Cube
+156   8825 Wible          Matthew          HI       4    3     2     4     13   2 + 2 = Fish
+156   8854 Kuntz          Micah            BE       2    2     5     4     13   BCAGL It DoesnΓÇÖt Add Up
+156   9414 Hale           Xavier           BE       2    2     5     4     13   BCAGL is Wild
+156   9625 Whitfield      Kayode           DT       2    4     3     4     13   DPSCD Chrysler, Bunche, Edison Blended
+156   9203 Mansour        Landon           AV       2    2     5     4     13   How Many Operations?
+156   9438 Cao            Claire           CC       4    2     4     3     13   MNCCS/Northville Bingchilling
+156   9415 Milko          Timothy          BE       2    3     6     2     13   BCAGL Upside-down
+156   9262 Nishar         Nivaan           CM       5    2     2     4     13   SA Factorial Friends
+169   9624 McCall         Brendan          DT       2    2     2     6     12   DPSCD The Edison/Chrysler Galactic Five
+169   9424 Rowse          Linden           BE       4    4     2     2     12   PA Elem Equations Combo
+169   9273 Duba           Vishal           CM       2    4     4     2     12   SA Math Pandas
+169   9452 Palmer         Jayda            AM       4    2     2     4     12   PA Elem Equations Combo
+169   9469 Gandla         Shaila           PB       2    4     4     2     12   Floridian Flubz
+169   9263 Samatam        Abhaysai         CM       4    2     2     4     12   SA Math Whizzes
+169   8847 Rodgers        Henry            BE       2    3     5     2     12   BCAGL It DoesnΓÇÖt Add Up
+169   9264 Saxena         Adhrit           CM       2    4     3     3     12   SA Factorial Friends
+169   8896 Muvuti         Zane             PB       3    5     2     2     12   1 + 1 = 3
+169   9413 Cothen         Margie           BE       2    4     4     2     12   BCAGL is Wild
+169   8615 Jack           Denton           MN       2    4     4     2     12   How Many Operations?
+169   8862 O'Leary        Owen             BE       2    2     4     4     12   BCAGL It DoesnΓÇÖt Add Up
+169   9411 Hanton         Chase            BE       4    2     4     2     12   BCAGL is Wild
+169   9171 Rumbaugh       Elliot           SV       2    2     4     4     12   More than Average
+169   9115 Prather        Sarah            PH       2    3     4     3     12   Fluffy Clouds
+169   9406 Haugh          Liam             CV       5    2     3     2     12   BCAGL Sideways
+185   9042 Tonda          Sara             PH       2    4     2     3     11   Fluffy Clouds
+185   9504 Reuter         Trey             PH       2    3     4     2     11   The Croissants
+185   9322 Yang           Dana             CC       3    3     2     3     11   MNCCS/Northville Bingchilling
+185   9623 West           Mariah           DT       2    4     3     2     11   DPSCD Chrysler, Bunche, Edison Blended
+185   9503 Skott          Nathan           PH       4    3     2     2     11   The Croissants
+185   9183 Bloomburg      Preston          ML       2    4     2     3     11   WPAGL ELEM EQ Individuals
+185   9356 Luster         Landin           MA       0    0     6     5     11   Largest Composite
+185   9445 Carson         Kit              NB       4    3     2     2     11   BCAGL Upside-down
+185   9417 Bechtel        Alexander        BE       2    3     2     4     11   BCAGL is Wild
+194   9505 Brown          Donavon          PH       2    2     2     4     10   The Croissants
+194   9554 Christensen    Ayden            NO       2    4     2     2     10   NOAGL EL 4
+194   9636 Rosa           Ariel            DT       2    2     4     2     10   DPSCD The Edison/Chrysler Galactic Five
+194   9043 Brantley       Morgan           PH       2    2     4     2     10   Fluffy Clouds
+194   9040 Barber         Clark            PH       2    4     2     2     10   Fluffy Clouds
+194   9471 Iyer           Jay              PB       4    2     2     2     10   Floridian Flubz
+194   9044 White          Allie            PH       4    2     2     2     10   Fluffy Clouds
+194   9039 Prather        Jonethan         PH       2    2     2     4     10   The Rizzlers
+194   9500 Chen           Chloe            PH       4    2     2     2     10   The Rizzlers
+194   9422 Bovalino       Evan             BE       2    4     2     2     10   PA Elem Equations Combo
+194   9506 Hackney        Tristan          PH       4    2     2     2     10   The Croissants
+194   9416 Bauman         Emmett           BE       2    4     2     2     10   BCAGL is Wild
+194   9045 Craig          Jules            PH       2    4     2     2     10   The Croissants
+207   9182 Guadagnino     Frank            ML       3    2     2     2      9   WPAGL ELEM EQ Individuals
+208   9180 Eshenbaugh     Dylan            ML       2    2     2     2      8   WPAGL ELEM EQ Individuals
+208   9397 Richard        Keziah           RO       2    2     2     2      8   BCAGL Sideways
+208   9409 Courteau       Brooklynn        BE       2    2     2     2      8   BCAGL Sideways
+208   9285 Jones          Langston         NO       2    2     2     2      8   the NO Nothing Party
+212   9041 Tonda          Mara             PH       2    2                  4   The Rizzlers
+
+
+
+
+                                                                                                 Page 10 of 10
+

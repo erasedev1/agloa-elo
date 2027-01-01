@@ -1,0 +1,37 @@
+                                              Academic Games National Championships
+              Senior DIVISION SWEEPTAKES RESULTS
+#Teams Playing Each game: E(24) O(21) L(12) P(30) M(19) A(24) W(0) C(28)
+
+Place ID     GEO   Team Name(s)                           Math (Score)    LA (Score)   SS (Score)   4th (Score)   Total
+    1 3982   (JF) Rod's Beard                             E(2)            L(1)         M(1)         A(1)           5.0
+                   Amr Mohieldin
+                   Timothy Kim
+                   Riya Reddy
+                   Christine Tseng
+                   Will Triplett
+    2 3967   (CC) MNCCS Zhangerangs                       E(1)            P(2)         A(3)         O(1)           7.0
+                   Ella Zhang
+                   Huawei Ye
+                   Victoria Lee
+                   Iris Cao
+                   Xuncheng Meng
+    3 3995   (AA) NBA Bryce Youngboys                     E(3)            L(2)         M(7)         O(3)          15.0
+                   Andy Xu
+                   Rogan Geyer
+                   Jessica Wu
+                   Jayeun Lee
+                   Jeffrey Wang
+    4 3994   (AA) Quad Aces, Jack Kicker                  O(7)            L(4.5)       A(4.5)       P(6)          22.0
+    5 3983   (JF) Appeal to Practical Lebronsequences
+                                                  O(6)                    L(6)         M(5)         A(7)          24.0
+    6 4012   (SB) Teddy's Rough Riders                    O(4.5)          L(8)         M(9)         E(7)          28.5
+    6 3604   (NO) NOAGL SR                                O(4.5)          P(1)         M(10)        E(13)         28.5
+    8 4027   (DT) Renaissance Goooooooaaaall Set!!!
+                                                  E(8.5)                  L(4.5)       A(18)        O(9)          40.0
+    9 3972   (NR) Northville LeBongo                      O(8)            P(13)        A(10)        E(11)         42.0
+   10 4005   (RR) RRHS Teen Titans                        O(19)           P(24)        A(19)        C(17.5)       79.5
+   11 4019   (DT) Cass/Southeastern You good, Bro?O(16)                   P(26)        M(19)        E(19)         80.0
+   12 4014   (RR) RRHS Justice League                     O(16)           P(29)        A(22)        E(22)         89.0
+   13 4015   (RR) RRHS Doom Patrol                        O(20)           P(28)        A(23)        E(23)         94.0
+   14 4018   (RR) RRHS Infiity Inc                        O(21)           P(30)        A(24)        E(24)         99.0
+

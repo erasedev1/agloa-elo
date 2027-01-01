@@ -1,0 +1,361 @@
+                           2024 AGLOA National Tournament
+                      Elementary Division LinguiSHTIK Standings as of 4/21/2024 10:10:16AM
+Section: A
+Rank     ID Team Name                                                       GEO       1       2     3       4 Total
+   1   3465 EggLOA                                                          AA       30      30    28      28   116
+   2   3460 MNCCS OWO                                                       CC       21      27    28      28   104
+   3   3185 Peculiar Prepositions                                           WP       26      21    27      19    93
+   4   3499 Northville Southville                                           NR       18      26    17      26    87
+   5   3384 It's Ryan's Fault                                               IU       21      21    19      23    84
+   6   3296 BCAGL Peaches                                                   BV       20      12    17      15    64
+   7   3188 Nutty Nouns                                                     WP       15      16    16      14    61
+   8   3563 Elem Ling Individuals                                           ZZ       12      15    14      15    56
+   9   3299 BCAGL Devils                                                    BV       15      12    14      12    53
+
+Section: B
+Rank     ID Team Name                                                       GEO       1       2     3       4 Total
+   1   3459 MNCCS Get Grammarly                                             CC       29      27    25      29   110
+   2   3184 SV-IO-DO                                                        WP       25      24    29      27   105
+   3   3326 I Forgo How 2 Spel                                              PB       19      26    21      22    88
+   4   3461 MNCCS WiFi Routers                                              CC       26      17    22      20    85
+   5   3187 Vivid Verbs                                                     WP       16      21    22      23    82
+   6   3386 The Action Packed Verbs                                         IU       23      21    19      15    78
+   7   3500 Northville Eastville                                            NR       20      20    18      19    77
+   8   3294 BCAGL Vowel Obstruction                                         BV       12      14    14      15    55
+
+Section: C
+Rank     ID Team Name                                                       GEO       1       2     3       4 Total
+   1   3498 Northville Soap Dispensers                                      NR       30      30    30      24   114
+   2   3458 MNCCS GoTouchGrass                                              CC       30      25    26      29   110
+   3   3385 Word Wizards                                                    IU       17      23    18      24    82
+   3   3447 WHAXS                                                           JF       17      18    23      24    82
+   5   3488 Cracked Eggs                                                    AA       18      20    19      22    79
+   6   3328 Comma Commons                                                   PB       21      19    22      15    77
+   7   3186 Preposterous Pronouns                                           WP       22      16    15      17    70
+   8   3292 BCAGL Vowel Trouble                                             BV       12      16    14      15    57
+   9   3189 WPAGL ELEM Ling Individuals                                     WP        9       9     9       6    33
+
+
+
+
+                                                                                                  Page 1 of 6
+                                    2024 AGLOA National Tournament
+                               Elementary Division LinguiSHTIK Standings as of 4/21/2024 10:10:16AM
+Rank    ID LAST                   FIRST              GEO    1     2    3     4 Total Team
+   1   8794 Xie                  Ella              CC      6     6    6     6      24   MNCCS GoTouchGrass
+   1   8995 He                   Heidi             NR      6     6    6     6      24   Northville Soap Dispensers
+   1   8926 Sharma               Vihaan            AA      6     6    6     6      24   EggLOA
+   1   8775 Bai                  Chloe             CC      6     6    6     6      24   MNCCS GoTouchGrass
+   1   8788 Su                   Justin            CC      6     6    6     6      24   MNCCS Get Grammarly
+   1   8791 Wu                   Brian             CC      6     6    6     6      24   MNCCS GoTouchGrass
+   1   8927 Sivaramakrishnan     Siddharth         AA      6     6    6     6      24   EggLOA
+   1   8928 Chowdhury            Priyam            AA      6     6    6     6      24   EggLOA
+   1   9587 Gandhe               Vaishnavi         NR      6     6    6     6      24   Northville Soap Dispensers
+  10   8765 kaye                 brennan           SV      5     6    6     6      23   SV-IO-DO
+  10   8793 Wu                   Jayden            CC      6     6    6     5      23   MNCCS Get Grammarly
+  10   9319 Tu                   Leo               CC      5     6    6     6      23   MNCCS OWO
+  10   8790 Wang                 Brian             CC      5     6    6     6      23   MNCCS Get Grammarly
+  10   8764 sbrolla              alexander         SV      6     5    6     6      23   SV-IO-DO
+  15   9462 Li                   Boqian            AA      6     6    6     4      22   EggLOA
+  15   8997 Liang                Andrew            NR      6     6    6     4      22   Northville Soap Dispensers
+  15   9318 Wang                 Michael           CC      6     6    6     4      22   MNCCS OWO
+  15   9316 Xia                  Leo               CC      4     6    6     6      22   MNCCS OWO
+  15   9591 Huang                William           NR      6     6    6     4      22   Northville Soap Dispensers
+  15   9219 Guiney               Willa             GC      4     6    6     6      22   Word Wizards
+  15   9589 Wu                   Joshua            NR      6     6    6     4      22   Northville Soap Dispensers
+  15   8925 Lee                  Jaeyoung          AA      6     6    4     6      22   EggLOA
+  23   9475 Shandalingam         Diya              PB      6     5    4     6      21   I Forgo How 2 Spel
+  23   8763 sloan                luke              SV      5     4    6     6      21   Peculiar Prepositions
+  23   8769 takac                kathryn           SV      6     6    6     3      21   Peculiar Prepositions
+  26   9474 Sauveur              Matthew           PB      6     4    4     6      20   Comma Commons
+  26   9461 Fu                   Emma              AA      6     4    4     6      20   Cracked Eggs
+  26   8999 Geng                 Landen            NR      2     6    6     6      20   Northville Southville
+  26   9544 Shin                 Lea               JF      6     4    4     6      20   WHAXS
+  26   9243 Bryer                Georgia           SV      5     4    6     5      20   Peculiar Prepositions
+  26   8777 Cao                  Callie            CC      6     3    5     6      20   MNCCS Get Grammarly
+  26   8896 Muvuti               Zane              PB      4     6    4     6      20   I Forgo How 2 Spel
+  26   9246 Polas                Briele            SV      5     6    5     4      20   SV-IO-DO
+  26   9476 Spinosi              Paolo             PB      4     6    4     6      20   I Forgo How 2 Spel
+  26   8782 Kou                  Jessica           CC      6     6    2     6      20   MNCCS Get Grammarly
+  26   8772 browne               emily             SV      4     4    6     6      20   SV-IO-DO
+  26   9313 Liu                  Emma              CC      4     6    4     6      20   MNCCS OWO
+  26   9298 Raatz                Owen              HI      6     4    4     6      20   It's Ryan's Fault
+  39   8781 Jin                  Yiheng            CC      6     2    6     5      19   MNCCS WiFi Routers
+  39   9592 Ling                 Beiyi             NR      5     6    4     4      19   Northville Eastville
+  39   8789 Tang                 Sophie            CC      6     4    3     6      19   MNCCS GoTouchGrass
+  39   9539 Henry                Samuel            JF      2     6    5     6      19   WHAXS
+  39   8784 Ma                   George            CC      6     3    5     5      19   MNCCS GoTouchGrass
+  39   9172 Swope                Cameron           SV      5     3    6     5      19   SV-IO-DO
+  39   9574 Bian                 Roy               AA      4     5    5     5      19   Cracked Eggs
+  46   9238 Culley               Brooks            SV      4     3    5     6      18   Vivid Verbs
+  46   8826 Wible                Ryan              HI      2     6    4     6      18   It's Ryan's Fault
+  46   9227 Szul                 Lucas             BU      4     6    2     6      18   Word Wizards
+  46   9590 Yang                 Grace             NR      3     6    5     4      18   Northville Southville
+  46   8778 Cao                  Rosie             CC      6     4    4     4      18   MNCCS WiFi Routers
+  46   8617 DeCola               Charlotte         MN      4     6    4     4      18   Vivid Verbs
+  46   8780 Gu                   Jasper            CC      6     5    2     5      18   MNCCS WiFi Routers
+  53   9321 Shi                  Gavin             CC      2     3    6     6      17   MNCCS OWO
+  53   9588 Jakka                Risha             NR      6     4    2     5      17   Northville Southville
+  53   8135 Malhi                Kabir             HI      2     4    6     5      17   It's Ryan's Fault
+  53   8916 Maharajan            Moorthy           SV      6     5    2     4      17   Preposterous Pronouns
+  53   9252 Weinreich            Courtney          SV      6     4    4     3      17   Peculiar Prepositions
+  53   9467 Elshenawy            Noreena           PB      4     6    5     2      17   Comma Commons
+  59   9249 Schuster             Cameron           SV      4     5    4     3      16   Vivid Verbs
+  59   9349 Becki                Anderson          LV      6     4    4     2      16   The Action Packed Verbs
+  59   8998 Patel                Vindhya           NR      5     4    2     5      16   Northville Southville
+  59   9240 Roy                  John              SV      2     3    5     6      16   Vivid Verbs
+  59   8825 Wible                Matthew           HI      6     4    2     4      16   It's Ryan's Fault
+  59   9202 Paglia               Sylvan            ME      5     5    2     4      16   The Action Packed Verbs
+  59   9581 Saichandran          Sia               NR      4     5    4     3      16   Northville Eastville
+  59   9224 Kovach               Lian              BU      2     4    6     4      16   The Action Packed Verbs
+  59   9469 Gandla               Shaila            PB      3     6    5     2      16   I Forgo How 2 Spel
+  59   9540 Ashad                Saffat            JF      4     3    5     4      16   WHAXS
+  59   9542 White                Cody              JF      2     2    6     6      16   WHAXS
+  59   8858 Peabody              Mason             BE      4     4    4     4      16   BCAGL Vowel Trouble
+  59   9314 Liu                  Lucas             CC      4     4    4     4      16   MNCCS WiFi Routers
+  59   9583 Nagoji               Eshaan            NR      2     6    2     6      16   Northville Southville
+  73   9299 Raatz                Connor            HI      6     2    5     2      15   The Action Packed Verbs
+  73   9477 Sundaram             Talinn            PB      4     4    5     2      15   Comma Commons
+                                                                                                         Page 2 of 6
+                                2024 AGLOA National Tournament
+                           Elementary Division LinguiSHTIK Standings as of 4/21/2024 10:10:16AM
+ 73   9220 Verbois           Elise             GC      4     6    2     3      15   The Action Packed Verbs
+ 73   9374 Caton             Ivy               SR      2     3    4     6      15   Word Wizards
+ 73   9586 Undyala           Medha             NR      2     3    4     6      15   Northville Eastville
+ 73   9599 Jayakumar         Akshanth          AA      2     6    4     3      15   Cracked Eggs
+ 73   9585 Nyilas            Emma              NR      6     4    2     3      15   Northville Eastville
+ 73   9242 Zezza             Zach              SV      4     2    5     4      15   Preposterous Pronouns
+ 81   8615 Jack              Denton            MN      4     3    5     2      14   Peculiar Prepositions
+ 81   9356 Luster            Landin            MA      3     4    5     2      14   WPAGL ELEM Ling Individuals
+ 81   8813 Barski            Lew               MR      3     4    4     3      14   Elem Ling Individuals
+ 81   9171 Rumbaugh          Elliot            SV      6     2    2     4      14   Preposterous Pronouns
+ 81   9355 Ettiene           Athaliah          MA      3     5    2     4      14   Nutty Nouns
+ 81   9160 Perri             Luciano           HK      2     4    4     4      14   Vivid Verbs
+ 81   9406 Haugh             Liam              CV      2     4    6     2      14   BCAGL Peaches
+ 81   9330 McDowell          James             MO      4     6    2     2      14   Word Wizards
+ 81   9417 Bechtel           Alexander         BE      4     2    4     4      14   BCAGL Peaches
+ 81   9472 Maran             Matheus           PB      3     2    6     3      14   Comma Commons
+ 81   9154 Neilson           Katie             MN      4     2    4     4      14   Nutty Nouns
+ 81   9320 Sun               Antonio           CC      4     2    6     2      14   MNCCS WiFi Routers
+ 81   9653 Lee               Lenaya            AA      4     2    4     4      14   Cracked Eggs
+ 94   9245 Houk              Katelyn           SV      4     3    4     2      13   Nutty Nouns
+ 94   9468 Mohammed          Danish            IL      2     5    2     4      13   Elem Ling Individuals
+ 94   9146 Cook              Logan             HK      2     4    4     3      13   Preposterous Pronouns
+ 94   9424 Rowse             Linden            BE      4     2    3     4      13   BCAGL Devils
+ 94   9228 Schandelmeier     Paige             BU      3     2    4     4      13   Word Wizards
+ 94   9414 Hale              Xavier            BE      2     4    4     3      13   BCAGL Vowel Obstruction
+ 94   8136 Lowry             Kaleb             HI      5     3    3     2      13   It's Ryan's Fault
+101   9409 Courteau          Brooklynn         BE      3     2    3     4      12   BCAGL Peaches
+101   9413 Cothen            Margie            BE      4     2    2     4      12   BCAGL Vowel Obstruction
+101   9442 Berger            Brooke            NB      5     2    2     3      12   BCAGL Peaches
+101   8847 Rodgers           Henry             BE      6     2    2     2      12   BCAGL Peaches
+101   9250 Shiflett          Jack              SV      2     4    4     2      12   Nutty Nouns
+101   9584 Nyilas            Laura             NR      3     2    4     3      12   Northville Eastville
+107   9443 Kwidis            Eleni             NB      2     3    4     2      11   BCAGL Vowel Trouble
+107   9411 Hanton            Chase             BE      4     2    3     2      11   BCAGL Devils
+107   9237 Dostilio          Joseph            SV      4     3    2     2      11   Preposterous Pronouns
+107   9541 Xu                Jennifer          JF      3     3    3     2      11   WHAXS
+107   9429 Witterman         Phillip           BX      2     3    2     4      11   BCAGL Vowel Trouble
+107   9421 Davis             Kenzington        BE      2     4    2     3      11   BCAGL Vowel Trouble
+107   9470 Gurram            Kethan            PB      2     3    4     2      11   I Forgo How 2 Spel
+107   9460 Giddu             Rohit             AA      2     3    2     4      11   Cracked Eggs
+107   9471 Iyer              Jay               PB      4     3    2     2      11   Comma Commons
+116   9422 Bovalino          Evan              BE      2     2    2     4      10   BCAGL Vowel Obstruction
+116   9582 Nanthabalan       Nivashni          NR      2     2    4     2      10   Elem Ling Individuals
+116   8750 Bshero            Molly             MO      2     2    2     4      10   Elem Ling Individuals
+116   8862 O'Leary           Owen              BE      2     4    2     2      10   BCAGL Devils
+116   9416 Bauman            Emmett            BE      2     4    2     2      10   BCAGL Vowel Obstruction
+116   9423 Jeffers           Grant             BE      2     2    4     2      10   BCAGL Devils
+116   9148 Ewing             Teagan            HK      4     2    2     2      10   WPAGL ELEM Ling Individuals
+116   9410 Rietscha          Charisma          BE      2     2    4     2      10   BCAGL Vowel Obstruction
+124   9473 Rajan             Jayani            PB      2     3    2     2       9   WPAGL ELEM Ling Individuals
+124   9393 Gabriel           Roman             MO      3     2    2     2       9   Elem Ling Individuals
+124   9445 Carson            Kit               NB      3     2    2     2       9   BCAGL Devils
+127   9412 Kachur            Eliana            BE      2     2    2     2       8   BCAGL Vowel Trouble
+127   9159 Naughton          Keegan            HK      2     2    2     2       8   Nutty Nouns
+
+
+
+
+                                                                                                     Page 3 of 6
+                           2024 AGLOA National Tournament
+                      Elementary Division LinguiSHTIK Standings as of 4/21/2024 10:10:16AM
+Section: A
+Rank     ID Team Name                                                       GEO       1       2     3       4 Total
+   1   3465 EggLOA                                                          AA       30      30    28      28   116
+   2   3460 MNCCS OWO                                                       CC       21      27    28      28   104
+   3   3185 Peculiar Prepositions                                           WP       26      21    27      19    93
+   4   3499 Northville Southville                                           NR       18      26    17      26    87
+   5   3384 It's Ryan's Fault                                               IU       21      21    19      23    84
+   6   3296 BCAGL Peaches                                                   BV       20      12    17      15    64
+   7   3188 Nutty Nouns                                                     WP       15      16    16      14    61
+   8   3563 Elem Ling Individuals                                           ZZ       12      15    14      15    56
+   9   3299 BCAGL Devils                                                    BV       15      12    14      12    53
+
+Section: B
+Rank     ID Team Name                                                       GEO       1       2     3       4 Total
+   1   3459 MNCCS Get Grammarly                                             CC       29      27    25      29   110
+   2   3184 SV-IO-DO                                                        WP       25      24    29      27   105
+   3   3326 I Forgo How 2 Spel                                              PB       19      26    21      22    88
+   4   3461 MNCCS WiFi Routers                                              CC       26      17    22      20    85
+   5   3187 Vivid Verbs                                                     WP       16      21    22      23    82
+   6   3386 The Action Packed Verbs                                         IU       23      21    19      15    78
+   7   3500 Northville Eastville                                            NR       20      20    18      19    77
+   8   3294 BCAGL Vowel Obstruction                                         BV       12      14    14      15    55
+
+Section: C
+Rank     ID Team Name                                                       GEO       1       2     3       4 Total
+   1   3498 Northville Soap Dispensers                                      NR       30      30    30      24   114
+   2   3458 MNCCS GoTouchGrass                                              CC       30      25    26      29   110
+   3   3385 Word Wizards                                                    IU       17      23    18      24    82
+   3   3447 WHAXS                                                           JF       17      18    23      24    82
+   5   3488 Cracked Eggs                                                    AA       18      20    19      22    79
+   6   3328 Comma Commons                                                   PB       21      19    22      15    77
+   7   3186 Preposterous Pronouns                                           WP       22      16    15      17    70
+   8   3292 BCAGL Vowel Trouble                                             BV       12      16    14      15    57
+   9   3189 WPAGL ELEM Ling Individuals                                     WP        9       9     9       6    33
+
+
+
+
+                                                                                                  Page 4 of 6
+                                    2024 AGLOA National Tournament
+                               Elementary Division LinguiSHTIK Standings as of 4/21/2024 10:10:16AM
+Rank    ID LAST                   FIRST              GEO    1     2    3     4 Total Team
+   1   8794 Xie                  Ella              CC      6     6    6     6      24   MNCCS GoTouchGrass
+   1   8995 He                   Heidi             NR      6     6    6     6      24   Northville Soap Dispensers
+   1   8926 Sharma               Vihaan            AA      6     6    6     6      24   EggLOA
+   1   8775 Bai                  Chloe             CC      6     6    6     6      24   MNCCS GoTouchGrass
+   1   8788 Su                   Justin            CC      6     6    6     6      24   MNCCS Get Grammarly
+   1   8791 Wu                   Brian             CC      6     6    6     6      24   MNCCS GoTouchGrass
+   1   8927 Sivaramakrishnan     Siddharth         AA      6     6    6     6      24   EggLOA
+   1   8928 Chowdhury            Priyam            AA      6     6    6     6      24   EggLOA
+   1   9587 Gandhe               Vaishnavi         NR      6     6    6     6      24   Northville Soap Dispensers
+  10   8765 kaye                 brennan           SV      5     6    6     6      23   SV-IO-DO
+  10   8793 Wu                   Jayden            CC      6     6    6     5      23   MNCCS Get Grammarly
+  10   9319 Tu                   Leo               CC      5     6    6     6      23   MNCCS OWO
+  10   8790 Wang                 Brian             CC      5     6    6     6      23   MNCCS Get Grammarly
+  10   8764 sbrolla              alexander         SV      6     5    6     6      23   SV-IO-DO
+  15   9462 Li                   Boqian            AA      6     6    6     4      22   EggLOA
+  15   8997 Liang                Andrew            NR      6     6    6     4      22   Northville Soap Dispensers
+  15   9318 Wang                 Michael           CC      6     6    6     4      22   MNCCS OWO
+  15   9316 Xia                  Leo               CC      4     6    6     6      22   MNCCS OWO
+  15   9591 Huang                William           NR      6     6    6     4      22   Northville Soap Dispensers
+  15   9219 Guiney               Willa             GC      4     6    6     6      22   Word Wizards
+  15   9589 Wu                   Joshua            NR      6     6    6     4      22   Northville Soap Dispensers
+  15   8925 Lee                  Jaeyoung          AA      6     6    4     6      22   EggLOA
+  23   9475 Shandalingam         Diya              PB      6     5    4     6      21   I Forgo How 2 Spel
+  23   8763 sloan                luke              SV      5     4    6     6      21   Peculiar Prepositions
+  23   8769 takac                kathryn           SV      6     6    6     3      21   Peculiar Prepositions
+  26   9474 Sauveur              Matthew           PB      6     4    4     6      20   Comma Commons
+  26   9461 Fu                   Emma              AA      6     4    4     6      20   Cracked Eggs
+  26   8999 Geng                 Landen            NR      2     6    6     6      20   Northville Southville
+  26   9544 Shin                 Lea               JF      6     4    4     6      20   WHAXS
+  26   9243 Bryer                Georgia           SV      5     4    6     5      20   Peculiar Prepositions
+  26   8777 Cao                  Callie            CC      6     3    5     6      20   MNCCS Get Grammarly
+  26   8896 Muvuti               Zane              PB      4     6    4     6      20   I Forgo How 2 Spel
+  26   9246 Polas                Briele            SV      5     6    5     4      20   SV-IO-DO
+  26   9476 Spinosi              Paolo             PB      4     6    4     6      20   I Forgo How 2 Spel
+  26   8782 Kou                  Jessica           CC      6     6    2     6      20   MNCCS Get Grammarly
+  26   8772 browne               emily             SV      4     4    6     6      20   SV-IO-DO
+  26   9313 Liu                  Emma              CC      4     6    4     6      20   MNCCS OWO
+  26   9298 Raatz                Owen              HI      6     4    4     6      20   It's Ryan's Fault
+  39   8781 Jin                  Yiheng            CC      6     2    6     5      19   MNCCS WiFi Routers
+  39   9592 Ling                 Beiyi             NR      5     6    4     4      19   Northville Eastville
+  39   8789 Tang                 Sophie            CC      6     4    3     6      19   MNCCS GoTouchGrass
+  39   9539 Henry                Samuel            JF      2     6    5     6      19   WHAXS
+  39   8784 Ma                   George            CC      6     3    5     5      19   MNCCS GoTouchGrass
+  39   9172 Swope                Cameron           SV      5     3    6     5      19   SV-IO-DO
+  39   9574 Bian                 Roy               AA      4     5    5     5      19   Cracked Eggs
+  46   9238 Culley               Brooks            SV      4     3    5     6      18   Vivid Verbs
+  46   8826 Wible                Ryan              HI      2     6    4     6      18   It's Ryan's Fault
+  46   9227 Szul                 Lucas             BU      4     6    2     6      18   Word Wizards
+  46   9590 Yang                 Grace             NR      3     6    5     4      18   Northville Southville
+  46   8778 Cao                  Rosie             CC      6     4    4     4      18   MNCCS WiFi Routers
+  46   8617 DeCola               Charlotte         MN      4     6    4     4      18   Vivid Verbs
+  46   8780 Gu                   Jasper            CC      6     5    2     5      18   MNCCS WiFi Routers
+  53   9321 Shi                  Gavin             CC      2     3    6     6      17   MNCCS OWO
+  53   9588 Jakka                Risha             NR      6     4    2     5      17   Northville Southville
+  53   8135 Malhi                Kabir             HI      2     4    6     5      17   It's Ryan's Fault
+  53   8916 Maharajan            Moorthy           SV      6     5    2     4      17   Preposterous Pronouns
+  53   9252 Weinreich            Courtney          SV      6     4    4     3      17   Peculiar Prepositions
+  53   9467 Elshenawy            Noreena           PB      4     6    5     2      17   Comma Commons
+  59   9249 Schuster             Cameron           SV      4     5    4     3      16   Vivid Verbs
+  59   9349 Becki                Anderson          LV      6     4    4     2      16   The Action Packed Verbs
+  59   8998 Patel                Vindhya           NR      5     4    2     5      16   Northville Southville
+  59   9240 Roy                  John              SV      2     3    5     6      16   Vivid Verbs
+  59   8825 Wible                Matthew           HI      6     4    2     4      16   It's Ryan's Fault
+  59   9202 Paglia               Sylvan            ME      5     5    2     4      16   The Action Packed Verbs
+  59   9581 Saichandran          Sia               NR      4     5    4     3      16   Northville Eastville
+  59   9224 Kovach               Lian              BU      2     4    6     4      16   The Action Packed Verbs
+  59   9469 Gandla               Shaila            PB      3     6    5     2      16   I Forgo How 2 Spel
+  59   9540 Ashad                Saffat            JF      4     3    5     4      16   WHAXS
+  59   9542 White                Cody              JF      2     2    6     6      16   WHAXS
+  59   8858 Peabody              Mason             BE      4     4    4     4      16   BCAGL Vowel Trouble
+  59   9314 Liu                  Lucas             CC      4     4    4     4      16   MNCCS WiFi Routers
+  59   9583 Nagoji               Eshaan            NR      2     6    2     6      16   Northville Southville
+  73   9299 Raatz                Connor            HI      6     2    5     2      15   The Action Packed Verbs
+  73   9477 Sundaram             Talinn            PB      4     4    5     2      15   Comma Commons
+                                                                                                         Page 5 of 6
+                                2024 AGLOA National Tournament
+                           Elementary Division LinguiSHTIK Standings as of 4/21/2024 10:10:16AM
+ 73   9220 Verbois           Elise             GC      4     6    2     3      15   The Action Packed Verbs
+ 73   9374 Caton             Ivy               SR      2     3    4     6      15   Word Wizards
+ 73   9586 Undyala           Medha             NR      2     3    4     6      15   Northville Eastville
+ 73   9599 Jayakumar         Akshanth          AA      2     6    4     3      15   Cracked Eggs
+ 73   9585 Nyilas            Emma              NR      6     4    2     3      15   Northville Eastville
+ 73   9242 Zezza             Zach              SV      4     2    5     4      15   Preposterous Pronouns
+ 81   8615 Jack              Denton            MN      4     3    5     2      14   Peculiar Prepositions
+ 81   9356 Luster            Landin            MA      3     4    5     2      14   WPAGL ELEM Ling Individuals
+ 81   8813 Barski            Lew               MR      3     4    4     3      14   Elem Ling Individuals
+ 81   9171 Rumbaugh          Elliot            SV      6     2    2     4      14   Preposterous Pronouns
+ 81   9355 Ettiene           Athaliah          MA      3     5    2     4      14   Nutty Nouns
+ 81   9160 Perri             Luciano           HK      2     4    4     4      14   Vivid Verbs
+ 81   9406 Haugh             Liam              CV      2     4    6     2      14   BCAGL Peaches
+ 81   9330 McDowell          James             MO      4     6    2     2      14   Word Wizards
+ 81   9417 Bechtel           Alexander         BE      4     2    4     4      14   BCAGL Peaches
+ 81   9472 Maran             Matheus           PB      3     2    6     3      14   Comma Commons
+ 81   9154 Neilson           Katie             MN      4     2    4     4      14   Nutty Nouns
+ 81   9320 Sun               Antonio           CC      4     2    6     2      14   MNCCS WiFi Routers
+ 81   9653 Lee               Lenaya            AA      4     2    4     4      14   Cracked Eggs
+ 94   9245 Houk              Katelyn           SV      4     3    4     2      13   Nutty Nouns
+ 94   9468 Mohammed          Danish            IL      2     5    2     4      13   Elem Ling Individuals
+ 94   9146 Cook              Logan             HK      2     4    4     3      13   Preposterous Pronouns
+ 94   9424 Rowse             Linden            BE      4     2    3     4      13   BCAGL Devils
+ 94   9228 Schandelmeier     Paige             BU      3     2    4     4      13   Word Wizards
+ 94   9414 Hale              Xavier            BE      2     4    4     3      13   BCAGL Vowel Obstruction
+ 94   8136 Lowry             Kaleb             HI      5     3    3     2      13   It's Ryan's Fault
+101   9409 Courteau          Brooklynn         BE      3     2    3     4      12   BCAGL Peaches
+101   9413 Cothen            Margie            BE      4     2    2     4      12   BCAGL Vowel Obstruction
+101   9442 Berger            Brooke            NB      5     2    2     3      12   BCAGL Peaches
+101   8847 Rodgers           Henry             BE      6     2    2     2      12   BCAGL Peaches
+101   9250 Shiflett          Jack              SV      2     4    4     2      12   Nutty Nouns
+101   9584 Nyilas            Laura             NR      3     2    4     3      12   Northville Eastville
+107   9443 Kwidis            Eleni             NB      2     3    4     2      11   BCAGL Vowel Trouble
+107   9411 Hanton            Chase             BE      4     2    3     2      11   BCAGL Devils
+107   9237 Dostilio          Joseph            SV      4     3    2     2      11   Preposterous Pronouns
+107   9541 Xu                Jennifer          JF      3     3    3     2      11   WHAXS
+107   9429 Witterman         Phillip           BX      2     3    2     4      11   BCAGL Vowel Trouble
+107   9421 Davis             Kenzington        BE      2     4    2     3      11   BCAGL Vowel Trouble
+107   9470 Gurram            Kethan            PB      2     3    4     2      11   I Forgo How 2 Spel
+107   9460 Giddu             Rohit             AA      2     3    2     4      11   Cracked Eggs
+107   9471 Iyer              Jay               PB      4     3    2     2      11   Comma Commons
+116   9422 Bovalino          Evan              BE      2     2    2     4      10   BCAGL Vowel Obstruction
+116   9582 Nanthabalan       Nivashni          NR      2     2    4     2      10   Elem Ling Individuals
+116   8750 Bshero            Molly             MO      2     2    2     4      10   Elem Ling Individuals
+116   8862 O'Leary           Owen              BE      2     4    2     2      10   BCAGL Devils
+116   9416 Bauman            Emmett            BE      2     4    2     2      10   BCAGL Vowel Obstruction
+116   9423 Jeffers           Grant             BE      2     2    4     2      10   BCAGL Devils
+116   9148 Ewing             Teagan            HK      4     2    2     2      10   WPAGL ELEM Ling Individuals
+116   9410 Rietscha          Charisma          BE      2     2    4     2      10   BCAGL Vowel Obstruction
+124   9473 Rajan             Jayani            PB      2     3    2     2       9   WPAGL ELEM Ling Individuals
+124   9393 Gabriel           Roman             MO      3     2    2     2       9   Elem Ling Individuals
+124   9445 Carson            Kit               NB      3     2    2     2       9   BCAGL Devils
+127   9412 Kachur            Eliana            BE      2     2    2     2       8   BCAGL Vowel Trouble
+127   9159 Naughton          Keegan            HK      2     2    2     2       8   Nutty Nouns
+
+
+
+
+                                                                                                     Page 6 of 6
+

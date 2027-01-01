@@ -1,0 +1,478 @@
+                        2026 AGLOA National Tournament
+                   Elementary Division Current Events Standings as of 4/27/2026 2:16:40PM
+Section: A
+Rank     ID Team Name                                                   GEO  1   2            3       4 Total
+  1     427 PBS Kidstein                                                PB 190 256                        446
+  2      44 The Eagles are OK.                                          WP 174 258                        432
+  3      67 MNCCS Dino Nuggets                                          CC 164 256                        420
+  4     237 Newsies                                                     IU 168 210                        378
+  5     522 Tiger Ambush                                                UM 170 206                        376
+  6     619 Detroit Goal Setters                                        DT 172 192                        364
+  7      45 Artemis Moon Mission Crew                                   WP 184 172                        356
+  8     657 Golden Gamers CE                                            ZZ 186 162                        348
+  9     392 Haw Haw He                                                  AA 142 176                        318
+  9     258 BC Storm Trackers                                           BE 142 176                        318
+ 11     428 Win with Obits/Disasters                                    PB 140 176                        316
+ 12     614 CharMeck Trend Tracker                                      CM 158 142                        300
+ 13     543 Det. Guardians of the Galaxy                                DT 150 148                        298
+ 14      48 Is the government open?                                     WP 122 170                        292
+ 14     265 BC Individual EL                                            ZZ 140 152                        292
+ 16      49 The CRISPR Crew                                             WP 126 162                        288
+ 17     530 Bates The Avengers'                                         DT 126 156                        282
+ 18     554 U Can Run But U Can't Hide                                  UE 136 141                        277
+ 19     262 BC Pixel Champions                                          BE  94 180                        274
+ 20      51 GPT-ing Things Done                                         WP 128 142                        270
+ 21     254 Elem CE WPAGL Individuals                                   ZZ 136 128                        264
+ 22     259 BC Global Diplomats                                         BE 116 144                        260
+ 23     260 BC Capital Analysts                                         BE 122 126                        248
+ 24     264 BC Spotlight Stars                                          BE  62 120                        182
+
+
+
+
+                                                                                            Page 1 of 9
+                             2026 AGLOA National Tournament
+                        Elementary Division Current Events Standings as of 4/27/2026 2:16:40PM
+Rank     ID LAST                 FIRST            GEO     1    2    3     4 Total Team
+  1    10115   Unnam             Shaurya        PB     52   60               112   PBS Kidstein
+  2    10346   Zhang             Baowen         CC     44   68               112   MNCCS Dino Nuggets
+  3    10102   Foldes            Alexander (AJ) PB     44   66               110   PBS Kidstein
+  4    10184   Krishna           Satvik         ML     54   54               108   The Eagles are OK.
+  5     9260   Goyal             Kabir          CM     60   46               106   CharMeck Trend Tracker
+  6     9746   Stoner            Jack           ML     36   62                98   The Eagles are OK.
+  7    10400   Rush              Micah          BE     38   56                94   BC Storm Trackers
+  7    10489   Das               Sahas          CM     42   52                94   Elem CE WPAGL Individuals
+  9     9745   Prosser           Liam           ML     42   50                92   The Eagles are OK.
+ 10    10152   Velander          Alice          NO     46   44                90   BC Individual EL
+ 10     9899   Grider            Nora           SV     44   46                90   The CRISPR Crew
+ 10    10146   Hasney            Juliette       NO     46   44                90   Golden Gamers CE
+ 13    10207   Dilla             Wiley          MN     56   32                88   Artemis Moon Mission Crew
+ 13    10499   Jones             Jackson        UM     40   48                88   Tiger Ambush
+ 15    10272   Tunstall          Madison        SV     36   50                86   GPT-ing Things Done
+ 15    10361   Yim               Roy            AA     32   54                86   Haw Haw He
+ 15    10496   Parker            Jaiden         UM     34   52                86   Tiger Ambush
+ 15     9761   Menold            Giovanni       GV     40   46                86   Newsies
+ 15    10039   Thomas            Kacy           DT     56   30                86   Det. Guardians of the Galaxy
+ 20     9940   King              Carlos         DT     36   48                84   Detroit Goal Setters
+ 21     9471   Iyer              Jay            PB     50   32                82   Golden Gamers CE
+ 21    10343   Song              Brandon        CC     34   48                82   MNCCS Dino Nuggets
+ 21     9506   Hackney           Tristan        PH     44   38                82   Golden Gamers CE
+ 21     9300   Gibb              Henry          HI     48   34                82   Newsies
+ 25    10300   Tanen             Micah          PB     36   44                80   PBS Kidstein
+ 25    10201   Verbois           Peter          GC     38   42                80   Newsies
+ 25    10342   Moerland          Henry          CC     24   56                80   MNCCS Dino Nuggets
+ 25    10344   Yu                Emma           CC     34   46                80   MNCCS Dino Nuggets
+ 29    10457   Hill              Mia            UE     44   35                79   U Can Run But U Can't Hide
+ 30    10104   Kamal             Fayyad         PB     30   48                78   Win with Obits/Disasters
+ 30    10209   Ogurchak          Levi           MN     30   48                78   Artemis Moon Mission Crew
+ 30    10276   Montgomery        Maddie         SV     26   52                78   The Eagles are OK.
+ 30     9748   Tedesco           Dominic        ML     34   44                78   Is the government open?
+ 34    10417   Anderson          Alyssa         DT     36   40                76   Bates The Avengers'
+ 34    10428   Richards          Christian      DT     32   44                76   Detroit Goal Setters
+ 36    10274   Johns             Anna           SV     40   34                74   Artemis Moon Mission Crew
+ 36    10431   Joyner            Royce          DT     38   36                74   Detroit Goal Setters
+ 36    10421   Polk              Windsor        DT     32   42                74   Bates The Avengers'
+ 36    10382   Doughty           Jackson        BE     34   40                74   BC Global Diplomats
+ 36    10109   Orejarena         Christopher    PB     28   46                74   PBS Kidstein
+ 36     9855   Schweikert        Mason          AM     34   40                74   BC Capital Analysts
+ 36    10355   Guzo              Lachlan        NB     28   46                74   BC Pixel Champions
+ 36     9740   Dutta             Aadit          ML     36   38                74   The CRISPR Crew
+ 44    10040   Williamson        Mila           DT     32   40                72   Det. Guardians of the Galaxy
+ 44     9938   Jackson           Lyric          DT     38   34                72   Det. Guardians of the Galaxy
+ 44    10302   Tirumala          Reyansh        PB     40   32                72   Win with Obits/Disasters
+ 44    10430   Coleman           Chase          DT     34   38                72   Detroit Goal Setters
+ 44    10495   Horne             Lyric          UM     34   38                72   Tiger Ambush
+ 44     9888   Schwartz          Reed           SV     30   42                72   Is the government open?
+ 50    10099   Bartolini         Micah          PB     36   34                70   Win with Obits/Disasters
+ 50    10486   Chowdhary         Avik           CM     32   38                70   Elem CE WPAGL Individuals
+ 50    10363   Li                Brayden        AA     32   38                70   Haw Haw He
+ 50    10297   Hammad            Dean           PB     30   40                70   PBS Kidstein
+ 50    10212   Nyeholt           Ezra           BF     32   38                70   BC Storm Trackers
+ 50    10325   Weyandt           Mason          FR     32   38                70   BC Global Diplomats
+ 56     9924   Meyer             Jacoby         BE     38   30                68   BC Global Diplomats
+ 56    10377   Fetrow            Austin         BE     42   26                68   BC Capital Analysts
+ 58    10294   Bshero            David          MO     26   40                66   Newsies
+ 58    10347   Gonzalez          Eric           CC     28   38                66   MNCCS Dino Nuggets
+ 58    10497   Asberry           Slyvester      UM     30   36                66   Tiger Ambush
+ 58    10228   Pielin            Jimmy          AM     30   36                66   BC Capital Analysts
+ 58     9747   Strauss           Fritz          ML     36   30                66   GPT-ing Things Done
+ 63    10202   Bestwick          Cameron        GC     16   48                64   Newsies
+ 63    10498   Dorsey            Noah           UM     32   32                64   Tiger Ambush
+ 63    10386   Abraham           Reese          SV     28   36                64   GPT-ing Things Done
+ 66     9715   Johnson           Greta          MN     20   42                62   Artemis Moon Mission Crew
+ 67    10379   Vassallo          Chase          BE     32   28                60   BC Individual EL
+ 67    10353   Felger            Hayden         NB     30   30                60   BC Individual EL
+ 69     9995   Raval             Anshvi         CM     34   24                58   CharMeck Trend Tracker
+ 69    10453   Callahan          Austin         UE     28   30                58   U Can Run But U Can't Hide
+ 69     9115   Prather           Sarah          PH     30   28                58   Golden Gamers CE
+ 69    10485   Deepak            Laksh          CM     18   40                58   CharMeck Trend Tracker
+ 69    10521   Vinson            Devon          DT     32   26                58   Detroit Goal Setters
+ 69    10356   Hough             Nathan         NB     16   42                58   BC Pixel Champions
+                                                                                                 Page 2 of 9
+                               2026 AGLOA National Tournament
+                       Elementary Division Current Events Standings as of 4/27/2026 2:16:40PM
+ 69    9713   Zeiler            Vincent         MN    30   28                58   Is the government open?
+ 69   10389   Yu                Jasmine         AA    40   18                58   Haw Haw He
+ 77    9891   Jacobs            Josh            SV    16   40                56   The Eagles are OK.
+ 77   10364   Boopathi          Prasanna        AA    24   32                56   Haw Haw He
+ 77   10388   Duca              Eva             BX    26   30                56   BC Individual EL
+ 80   10420   Parks             Bailey          DT    26   28                54   Bates The Avengers'
+ 80   10208   Kim               Kaitlin         MN    36   18                54   Elem CE WPAGL Individuals
+ 80    9833   Kaskalavich       Naomi           FR    26   28                54   BC Storm Trackers
+ 80    9883   Hewlett           Jack            SV    18   36                54   The CRISPR Crew
+ 80   10277   Morton            Eloise          SV    38   16                54   Artemis Moon Mission Crew
+ 80   10275   Perry             Danika          SV    28   26                54   GPT-ing Things Done
+ 86   10165   Walton            Jacob           NB    12   40                52   BC Pixel Champions
+ 86   10391   Love              Colette         RV    22   30                52   BC Storm Trackers
+ 86   10378   Swogger           Austin          BE    22   30                52   BC Pixel Champions
+ 89    9925   Kudritz           Jonah           BE    12   38                50   BC Spotlight Stars
+ 89   10304   Vishnuvardhan     Dhruv           PB    16   34                50   Win with Obits/Disasters
+ 91   10456   Kesington         Skylar          UE    26   22                48   U Can Run But U Can't Hide
+ 91   10242   Brobeck           Braxtyn         CV    24   24                48   BC Storm Trackers
+ 91   10354   Hough             Joseph          NB    28   20                48   BC Spotlight Stars
+ 91   10397   Davis             Logan           BL    12   36                48   BC Global Diplomats
+ 91   10455   Buchanan          Sean            UE    26   22                48   U Can Run But U Can't Hide
+ 91   10362   Lee               Sunshin         AA    14   34                48   Haw Haw He
+ 97   10295   Jones             Zachary         MO    26   20                46   Elem CE WPAGL Individuals
+ 97    9714   Clermont          Cosette         MN    18   28                46   Is the government open?
+ 97   10298   Oudadsse          Lina            PB    18   28                46   Win with Obits/Disasters
+100   10454   Fulton            Carlei          UE    12   32                44   U Can Run But U Can't Hide
+100   10349   Wistuk-Hirst      Alivia          NB    12   32                44   BC Spotlight Stars
+102   10419   Dixon             Simone          DT    20   22                42   Bates The Avengers'
+103    9259   Gokulakrishnan    Adithan         CM    22   18                40   CharMeck Trend Tracker
+103    9755   Dunbar            William         ML    18   22                40   The CRISPR Crew
+103    9926   O'Leary           Liam            BE    16   24                40   BC Capital Analysts
+103   10393   Zewe              Evelyn          RV    10   30                40   BC Spotlight Stars
+107   10487   Yeruva            Nathan          CM    24   14                38   CharMeck Trend Tracker
+107    9742   Lortz             Brody           ML    10   28                38   Is the government open?
+107   10041   Williamson        Mina            DT    14   24                38   Det. Guardians of the Galaxy
+107    9823   Baumgartel        Maddox          BF    16   22                38   BC Pixel Champions
+111   10359   Zurn              Annabelle       PH    16   20                36   Golden Gamers CE
+111   10424   Ross              Christina       DT    12   24                36   Bates The Avengers'
+113   10425   Walker            Victoria        DT    10   20                30   Det. Guardians of the Galaxy
+113    9884   Estock            Hailey          SV    10   20                30   The CRISPR Crew
+115   10458   Woods             Madison         UE     6   20                26   BC Individual EL
+
+
+
+
+                                                                                                Page 3 of 9
+                        2026 AGLOA National Tournament
+                   Elementary Division Current Events Standings as of 4/27/2026 2:16:40PM
+Section: A
+Rank     ID Team Name                                                   GEO  1   2            3       4 Total
+  1     427 PBS Kidstein                                                PB 190 256                        446
+  2      44 The Eagles are OK.                                          WP 174 258                        432
+  3      67 MNCCS Dino Nuggets                                          CC 164 256                        420
+  4     237 Newsies                                                     IU 168 210                        378
+  5     522 Tiger Ambush                                                UM 170 206                        376
+  6     619 Detroit Goal Setters                                        DT 172 192                        364
+  7      45 Artemis Moon Mission Crew                                   WP 184 172                        356
+  8     657 Golden Gamers CE                                            ZZ 186 162                        348
+  9     392 Haw Haw He                                                  AA 142 176                        318
+  9     258 BC Storm Trackers                                           BE 142 176                        318
+ 11     428 Win with Obits/Disasters                                    PB 140 176                        316
+ 12     614 CharMeck Trend Tracker                                      CM 158 142                        300
+ 13     543 Det. Guardians of the Galaxy                                DT 150 148                        298
+ 14      48 Is the government open?                                     WP 122 170                        292
+ 14     265 BC Individual EL                                            ZZ 140 152                        292
+ 16      49 The CRISPR Crew                                             WP 126 162                        288
+ 17     530 Bates The Avengers'                                         DT 126 156                        282
+ 18     554 U Can Run But U Can't Hide                                  UE 136 141                        277
+ 19     262 BC Pixel Champions                                          BE  94 180                        274
+ 20      51 GPT-ing Things Done                                         WP 128 142                        270
+ 21     254 Elem CE WPAGL Individuals                                   ZZ 136 128                        264
+ 22     259 BC Global Diplomats                                         BE 116 144                        260
+ 23     260 BC Capital Analysts                                         BE 122 126                        248
+ 24     264 BC Spotlight Stars                                          BE  62 120                        182
+
+
+
+
+                                                                                            Page 4 of 9
+                             2026 AGLOA National Tournament
+                        Elementary Division Current Events Standings as of 4/27/2026 2:16:40PM
+Rank     ID LAST                 FIRST            GEO     1    2    3     4 Total Team
+  1    10115   Unnam             Shaurya        PB     52   60               112   PBS Kidstein
+  2    10346   Zhang             Baowen         CC     44   68               112   MNCCS Dino Nuggets
+  3    10102   Foldes            Alexander (AJ) PB     44   66               110   PBS Kidstein
+  4    10184   Krishna           Satvik         ML     54   54               108   The Eagles are OK.
+  5     9260   Goyal             Kabir          CM     60   46               106   CharMeck Trend Tracker
+  6     9746   Stoner            Jack           ML     36   62                98   The Eagles are OK.
+  7    10400   Rush              Micah          BE     38   56                94   BC Storm Trackers
+  7    10489   Das               Sahas          CM     42   52                94   Elem CE WPAGL Individuals
+  9     9745   Prosser           Liam           ML     42   50                92   The Eagles are OK.
+ 10    10152   Velander          Alice          NO     46   44                90   BC Individual EL
+ 10     9899   Grider            Nora           SV     44   46                90   The CRISPR Crew
+ 10    10146   Hasney            Juliette       NO     46   44                90   Golden Gamers CE
+ 13    10207   Dilla             Wiley          MN     56   32                88   Artemis Moon Mission Crew
+ 13    10499   Jones             Jackson        UM     40   48                88   Tiger Ambush
+ 15    10272   Tunstall          Madison        SV     36   50                86   GPT-ing Things Done
+ 15    10361   Yim               Roy            AA     32   54                86   Haw Haw He
+ 15    10496   Parker            Jaiden         UM     34   52                86   Tiger Ambush
+ 15     9761   Menold            Giovanni       GV     40   46                86   Newsies
+ 15    10039   Thomas            Kacy           DT     56   30                86   Det. Guardians of the Galaxy
+ 20     9940   King              Carlos         DT     36   48                84   Detroit Goal Setters
+ 21     9471   Iyer              Jay            PB     50   32                82   Golden Gamers CE
+ 21    10343   Song              Brandon        CC     34   48                82   MNCCS Dino Nuggets
+ 21     9506   Hackney           Tristan        PH     44   38                82   Golden Gamers CE
+ 21     9300   Gibb              Henry          HI     48   34                82   Newsies
+ 25    10300   Tanen             Micah          PB     36   44                80   PBS Kidstein
+ 25    10201   Verbois           Peter          GC     38   42                80   Newsies
+ 25    10342   Moerland          Henry          CC     24   56                80   MNCCS Dino Nuggets
+ 25    10344   Yu                Emma           CC     34   46                80   MNCCS Dino Nuggets
+ 29    10457   Hill              Mia            UE     44   35                79   U Can Run But U Can't Hide
+ 30    10104   Kamal             Fayyad         PB     30   48                78   Win with Obits/Disasters
+ 30    10209   Ogurchak          Levi           MN     30   48                78   Artemis Moon Mission Crew
+ 30    10276   Montgomery        Maddie         SV     26   52                78   The Eagles are OK.
+ 30     9748   Tedesco           Dominic        ML     34   44                78   Is the government open?
+ 34    10417   Anderson          Alyssa         DT     36   40                76   Bates The Avengers'
+ 34    10428   Richards          Christian      DT     32   44                76   Detroit Goal Setters
+ 36    10274   Johns             Anna           SV     40   34                74   Artemis Moon Mission Crew
+ 36    10431   Joyner            Royce          DT     38   36                74   Detroit Goal Setters
+ 36    10421   Polk              Windsor        DT     32   42                74   Bates The Avengers'
+ 36    10382   Doughty           Jackson        BE     34   40                74   BC Global Diplomats
+ 36    10109   Orejarena         Christopher    PB     28   46                74   PBS Kidstein
+ 36     9855   Schweikert        Mason          AM     34   40                74   BC Capital Analysts
+ 36    10355   Guzo              Lachlan        NB     28   46                74   BC Pixel Champions
+ 36     9740   Dutta             Aadit          ML     36   38                74   The CRISPR Crew
+ 44    10040   Williamson        Mila           DT     32   40                72   Det. Guardians of the Galaxy
+ 44     9938   Jackson           Lyric          DT     38   34                72   Det. Guardians of the Galaxy
+ 44    10302   Tirumala          Reyansh        PB     40   32                72   Win with Obits/Disasters
+ 44    10430   Coleman           Chase          DT     34   38                72   Detroit Goal Setters
+ 44    10495   Horne             Lyric          UM     34   38                72   Tiger Ambush
+ 44     9888   Schwartz          Reed           SV     30   42                72   Is the government open?
+ 50    10099   Bartolini         Micah          PB     36   34                70   Win with Obits/Disasters
+ 50    10486   Chowdhary         Avik           CM     32   38                70   Elem CE WPAGL Individuals
+ 50    10363   Li                Brayden        AA     32   38                70   Haw Haw He
+ 50    10297   Hammad            Dean           PB     30   40                70   PBS Kidstein
+ 50    10212   Nyeholt           Ezra           BF     32   38                70   BC Storm Trackers
+ 50    10325   Weyandt           Mason          FR     32   38                70   BC Global Diplomats
+ 56     9924   Meyer             Jacoby         BE     38   30                68   BC Global Diplomats
+ 56    10377   Fetrow            Austin         BE     42   26                68   BC Capital Analysts
+ 58    10294   Bshero            David          MO     26   40                66   Newsies
+ 58    10347   Gonzalez          Eric           CC     28   38                66   MNCCS Dino Nuggets
+ 58    10497   Asberry           Slyvester      UM     30   36                66   Tiger Ambush
+ 58    10228   Pielin            Jimmy          AM     30   36                66   BC Capital Analysts
+ 58     9747   Strauss           Fritz          ML     36   30                66   GPT-ing Things Done
+ 63    10202   Bestwick          Cameron        GC     16   48                64   Newsies
+ 63    10498   Dorsey            Noah           UM     32   32                64   Tiger Ambush
+ 63    10386   Abraham           Reese          SV     28   36                64   GPT-ing Things Done
+ 66     9715   Johnson           Greta          MN     20   42                62   Artemis Moon Mission Crew
+ 67    10379   Vassallo          Chase          BE     32   28                60   BC Individual EL
+ 67    10353   Felger            Hayden         NB     30   30                60   BC Individual EL
+ 69     9995   Raval             Anshvi         CM     34   24                58   CharMeck Trend Tracker
+ 69    10453   Callahan          Austin         UE     28   30                58   U Can Run But U Can't Hide
+ 69     9115   Prather           Sarah          PH     30   28                58   Golden Gamers CE
+ 69    10485   Deepak            Laksh          CM     18   40                58   CharMeck Trend Tracker
+ 69    10521   Vinson            Devon          DT     32   26                58   Detroit Goal Setters
+ 69    10356   Hough             Nathan         NB     16   42                58   BC Pixel Champions
+                                                                                                 Page 5 of 9
+                               2026 AGLOA National Tournament
+                       Elementary Division Current Events Standings as of 4/27/2026 2:16:40PM
+ 69    9713   Zeiler            Vincent         MN    30   28                58   Is the government open?
+ 69   10389   Yu                Jasmine         AA    40   18                58   Haw Haw He
+ 77    9891   Jacobs            Josh            SV    16   40                56   The Eagles are OK.
+ 77   10364   Boopathi          Prasanna        AA    24   32                56   Haw Haw He
+ 77   10388   Duca              Eva             BX    26   30                56   BC Individual EL
+ 80   10420   Parks             Bailey          DT    26   28                54   Bates The Avengers'
+ 80   10208   Kim               Kaitlin         MN    36   18                54   Elem CE WPAGL Individuals
+ 80    9833   Kaskalavich       Naomi           FR    26   28                54   BC Storm Trackers
+ 80    9883   Hewlett           Jack            SV    18   36                54   The CRISPR Crew
+ 80   10277   Morton            Eloise          SV    38   16                54   Artemis Moon Mission Crew
+ 80   10275   Perry             Danika          SV    28   26                54   GPT-ing Things Done
+ 86   10165   Walton            Jacob           NB    12   40                52   BC Pixel Champions
+ 86   10391   Love              Colette         RV    22   30                52   BC Storm Trackers
+ 86   10378   Swogger           Austin          BE    22   30                52   BC Pixel Champions
+ 89    9925   Kudritz           Jonah           BE    12   38                50   BC Spotlight Stars
+ 89   10304   Vishnuvardhan     Dhruv           PB    16   34                50   Win with Obits/Disasters
+ 91   10456   Kesington         Skylar          UE    26   22                48   U Can Run But U Can't Hide
+ 91   10242   Brobeck           Braxtyn         CV    24   24                48   BC Storm Trackers
+ 91   10354   Hough             Joseph          NB    28   20                48   BC Spotlight Stars
+ 91   10397   Davis             Logan           BL    12   36                48   BC Global Diplomats
+ 91   10455   Buchanan          Sean            UE    26   22                48   U Can Run But U Can't Hide
+ 91   10362   Lee               Sunshin         AA    14   34                48   Haw Haw He
+ 97   10295   Jones             Zachary         MO    26   20                46   Elem CE WPAGL Individuals
+ 97    9714   Clermont          Cosette         MN    18   28                46   Is the government open?
+ 97   10298   Oudadsse          Lina            PB    18   28                46   Win with Obits/Disasters
+100   10454   Fulton            Carlei          UE    12   32                44   U Can Run But U Can't Hide
+100   10349   Wistuk-Hirst      Alivia          NB    12   32                44   BC Spotlight Stars
+102   10419   Dixon             Simone          DT    20   22                42   Bates The Avengers'
+103    9259   Gokulakrishnan    Adithan         CM    22   18                40   CharMeck Trend Tracker
+103    9755   Dunbar            William         ML    18   22                40   The CRISPR Crew
+103    9926   O'Leary           Liam            BE    16   24                40   BC Capital Analysts
+103   10393   Zewe              Evelyn          RV    10   30                40   BC Spotlight Stars
+107   10487   Yeruva            Nathan          CM    24   14                38   CharMeck Trend Tracker
+107    9742   Lortz             Brody           ML    10   28                38   Is the government open?
+107   10041   Williamson        Mina            DT    14   24                38   Det. Guardians of the Galaxy
+107    9823   Baumgartel        Maddox          BF    16   22                38   BC Pixel Champions
+111   10359   Zurn              Annabelle       PH    16   20                36   Golden Gamers CE
+111   10424   Ross              Christina       DT    12   24                36   Bates The Avengers'
+113   10425   Walker            Victoria        DT    10   20                30   Det. Guardians of the Galaxy
+113    9884   Estock            Hailey          SV    10   20                30   The CRISPR Crew
+115   10458   Woods             Madison         UE     6   20                26   BC Individual EL
+
+
+
+
+                                                                                                Page 6 of 9
+                        2026 AGLOA National Tournament
+                   Elementary Division Current Events Standings as of 4/27/2026 2:16:40PM
+Section: A
+Rank     ID Team Name                                                   GEO  1   2            3       4 Total
+  1     427 PBS Kidstein                                                PB 190 256                        446
+  2      44 The Eagles are OK.                                          WP 174 258                        432
+  3      67 MNCCS Dino Nuggets                                          CC 164 256                        420
+  4     237 Newsies                                                     IU 168 210                        378
+  5     522 Tiger Ambush                                                UM 170 206                        376
+  6     619 Detroit Goal Setters                                        DT 172 192                        364
+  7      45 Artemis Moon Mission Crew                                   WP 184 172                        356
+  8     657 Golden Gamers CE                                            ZZ 186 162                        348
+  9     392 Haw Haw He                                                  AA 142 176                        318
+  9     258 BC Storm Trackers                                           BE 142 176                        318
+ 11     428 Win with Obits/Disasters                                    PB 140 176                        316
+ 12     614 CharMeck Trend Tracker                                      CM 158 142                        300
+ 13     543 Det. Guardians of the Galaxy                                DT 150 148                        298
+ 14      48 Is the government open?                                     WP 122 170                        292
+ 14     265 BC Individual EL                                            ZZ 140 152                        292
+ 16      49 The CRISPR Crew                                             WP 126 162                        288
+ 17     530 Bates The Avengers'                                         DT 126 156                        282
+ 18     554 U Can Run But U Can't Hide                                  UE 136 141                        277
+ 19     262 BC Pixel Champions                                          BE  94 180                        274
+ 20      51 GPT-ing Things Done                                         WP 128 142                        270
+ 21     254 Elem CE WPAGL Individuals                                   ZZ 136 128                        264
+ 22     259 BC Global Diplomats                                         BE 116 144                        260
+ 23     260 BC Capital Analysts                                         BE 122 126                        248
+ 24     264 BC Spotlight Stars                                          BE  62 120                        182
+
+
+
+
+                                                                                            Page 7 of 9
+                             2026 AGLOA National Tournament
+                        Elementary Division Current Events Standings as of 4/27/2026 2:16:40PM
+Rank     ID LAST                 FIRST            GEO     1    2    3     4 Total Team
+  1    10115   Unnam             Shaurya        PB     52   60               112   PBS Kidstein
+  2    10346   Zhang             Baowen         CC     44   68               112   MNCCS Dino Nuggets
+  3    10102   Foldes            Alexander (AJ) PB     44   66               110   PBS Kidstein
+  4    10184   Krishna           Satvik         ML     54   54               108   The Eagles are OK.
+  5     9260   Goyal             Kabir          CM     60   46               106   CharMeck Trend Tracker
+  6     9746   Stoner            Jack           ML     36   62                98   The Eagles are OK.
+  7    10400   Rush              Micah          BE     38   56                94   BC Storm Trackers
+  7    10489   Das               Sahas          CM     42   52                94   Elem CE WPAGL Individuals
+  9     9745   Prosser           Liam           ML     42   50                92   The Eagles are OK.
+ 10    10152   Velander          Alice          NO     46   44                90   BC Individual EL
+ 10     9899   Grider            Nora           SV     44   46                90   The CRISPR Crew
+ 10    10146   Hasney            Juliette       NO     46   44                90   Golden Gamers CE
+ 13    10207   Dilla             Wiley          MN     56   32                88   Artemis Moon Mission Crew
+ 13    10499   Jones             Jackson        UM     40   48                88   Tiger Ambush
+ 15    10272   Tunstall          Madison        SV     36   50                86   GPT-ing Things Done
+ 15    10361   Yim               Roy            AA     32   54                86   Haw Haw He
+ 15    10496   Parker            Jaiden         UM     34   52                86   Tiger Ambush
+ 15     9761   Menold            Giovanni       GV     40   46                86   Newsies
+ 15    10039   Thomas            Kacy           DT     56   30                86   Det. Guardians of the Galaxy
+ 20     9940   King              Carlos         DT     36   48                84   Detroit Goal Setters
+ 21     9471   Iyer              Jay            PB     50   32                82   Golden Gamers CE
+ 21    10343   Song              Brandon        CC     34   48                82   MNCCS Dino Nuggets
+ 21     9506   Hackney           Tristan        PH     44   38                82   Golden Gamers CE
+ 21     9300   Gibb              Henry          HI     48   34                82   Newsies
+ 25    10300   Tanen             Micah          PB     36   44                80   PBS Kidstein
+ 25    10201   Verbois           Peter          GC     38   42                80   Newsies
+ 25    10342   Moerland          Henry          CC     24   56                80   MNCCS Dino Nuggets
+ 25    10344   Yu                Emma           CC     34   46                80   MNCCS Dino Nuggets
+ 29    10457   Hill              Mia            UE     44   35                79   U Can Run But U Can't Hide
+ 30    10104   Kamal             Fayyad         PB     30   48                78   Win with Obits/Disasters
+ 30    10209   Ogurchak          Levi           MN     30   48                78   Artemis Moon Mission Crew
+ 30    10276   Montgomery        Maddie         SV     26   52                78   The Eagles are OK.
+ 30     9748   Tedesco           Dominic        ML     34   44                78   Is the government open?
+ 34    10417   Anderson          Alyssa         DT     36   40                76   Bates The Avengers'
+ 34    10428   Richards          Christian      DT     32   44                76   Detroit Goal Setters
+ 36    10274   Johns             Anna           SV     40   34                74   Artemis Moon Mission Crew
+ 36    10431   Joyner            Royce          DT     38   36                74   Detroit Goal Setters
+ 36    10421   Polk              Windsor        DT     32   42                74   Bates The Avengers'
+ 36    10382   Doughty           Jackson        BE     34   40                74   BC Global Diplomats
+ 36    10109   Orejarena         Christopher    PB     28   46                74   PBS Kidstein
+ 36     9855   Schweikert        Mason          AM     34   40                74   BC Capital Analysts
+ 36    10355   Guzo              Lachlan        NB     28   46                74   BC Pixel Champions
+ 36     9740   Dutta             Aadit          ML     36   38                74   The CRISPR Crew
+ 44    10040   Williamson        Mila           DT     32   40                72   Det. Guardians of the Galaxy
+ 44     9938   Jackson           Lyric          DT     38   34                72   Det. Guardians of the Galaxy
+ 44    10302   Tirumala          Reyansh        PB     40   32                72   Win with Obits/Disasters
+ 44    10430   Coleman           Chase          DT     34   38                72   Detroit Goal Setters
+ 44    10495   Horne             Lyric          UM     34   38                72   Tiger Ambush
+ 44     9888   Schwartz          Reed           SV     30   42                72   Is the government open?
+ 50    10099   Bartolini         Micah          PB     36   34                70   Win with Obits/Disasters
+ 50    10486   Chowdhary         Avik           CM     32   38                70   Elem CE WPAGL Individuals
+ 50    10363   Li                Brayden        AA     32   38                70   Haw Haw He
+ 50    10297   Hammad            Dean           PB     30   40                70   PBS Kidstein
+ 50    10212   Nyeholt           Ezra           BF     32   38                70   BC Storm Trackers
+ 50    10325   Weyandt           Mason          FR     32   38                70   BC Global Diplomats
+ 56     9924   Meyer             Jacoby         BE     38   30                68   BC Global Diplomats
+ 56    10377   Fetrow            Austin         BE     42   26                68   BC Capital Analysts
+ 58    10294   Bshero            David          MO     26   40                66   Newsies
+ 58    10347   Gonzalez          Eric           CC     28   38                66   MNCCS Dino Nuggets
+ 58    10497   Asberry           Slyvester      UM     30   36                66   Tiger Ambush
+ 58    10228   Pielin            Jimmy          AM     30   36                66   BC Capital Analysts
+ 58     9747   Strauss           Fritz          ML     36   30                66   GPT-ing Things Done
+ 63    10202   Bestwick          Cameron        GC     16   48                64   Newsies
+ 63    10498   Dorsey            Noah           UM     32   32                64   Tiger Ambush
+ 63    10386   Abraham           Reese          SV     28   36                64   GPT-ing Things Done
+ 66     9715   Johnson           Greta          MN     20   42                62   Artemis Moon Mission Crew
+ 67    10379   Vassallo          Chase          BE     32   28                60   BC Individual EL
+ 67    10353   Felger            Hayden         NB     30   30                60   BC Individual EL
+ 69     9995   Raval             Anshvi         CM     34   24                58   CharMeck Trend Tracker
+ 69    10453   Callahan          Austin         UE     28   30                58   U Can Run But U Can't Hide
+ 69     9115   Prather           Sarah          PH     30   28                58   Golden Gamers CE
+ 69    10485   Deepak            Laksh          CM     18   40                58   CharMeck Trend Tracker
+ 69    10521   Vinson            Devon          DT     32   26                58   Detroit Goal Setters
+ 69    10356   Hough             Nathan         NB     16   42                58   BC Pixel Champions
+                                                                                                 Page 8 of 9
+                               2026 AGLOA National Tournament
+                       Elementary Division Current Events Standings as of 4/27/2026 2:16:40PM
+ 69    9713   Zeiler            Vincent         MN    30   28                58   Is the government open?
+ 69   10389   Yu                Jasmine         AA    40   18                58   Haw Haw He
+ 77    9891   Jacobs            Josh            SV    16   40                56   The Eagles are OK.
+ 77   10364   Boopathi          Prasanna        AA    24   32                56   Haw Haw He
+ 77   10388   Duca              Eva             BX    26   30                56   BC Individual EL
+ 80   10420   Parks             Bailey          DT    26   28                54   Bates The Avengers'
+ 80   10208   Kim               Kaitlin         MN    36   18                54   Elem CE WPAGL Individuals
+ 80    9833   Kaskalavich       Naomi           FR    26   28                54   BC Storm Trackers
+ 80    9883   Hewlett           Jack            SV    18   36                54   The CRISPR Crew
+ 80   10277   Morton            Eloise          SV    38   16                54   Artemis Moon Mission Crew
+ 80   10275   Perry             Danika          SV    28   26                54   GPT-ing Things Done
+ 86   10165   Walton            Jacob           NB    12   40                52   BC Pixel Champions
+ 86   10391   Love              Colette         RV    22   30                52   BC Storm Trackers
+ 86   10378   Swogger           Austin          BE    22   30                52   BC Pixel Champions
+ 89    9925   Kudritz           Jonah           BE    12   38                50   BC Spotlight Stars
+ 89   10304   Vishnuvardhan     Dhruv           PB    16   34                50   Win with Obits/Disasters
+ 91   10456   Kesington         Skylar          UE    26   22                48   U Can Run But U Can't Hide
+ 91   10242   Brobeck           Braxtyn         CV    24   24                48   BC Storm Trackers
+ 91   10354   Hough             Joseph          NB    28   20                48   BC Spotlight Stars
+ 91   10397   Davis             Logan           BL    12   36                48   BC Global Diplomats
+ 91   10455   Buchanan          Sean            UE    26   22                48   U Can Run But U Can't Hide
+ 91   10362   Lee               Sunshin         AA    14   34                48   Haw Haw He
+ 97   10295   Jones             Zachary         MO    26   20                46   Elem CE WPAGL Individuals
+ 97    9714   Clermont          Cosette         MN    18   28                46   Is the government open?
+ 97   10298   Oudadsse          Lina            PB    18   28                46   Win with Obits/Disasters
+100   10454   Fulton            Carlei          UE    12   32                44   U Can Run But U Can't Hide
+100   10349   Wistuk-Hirst      Alivia          NB    12   32                44   BC Spotlight Stars
+102   10419   Dixon             Simone          DT    20   22                42   Bates The Avengers'
+103    9259   Gokulakrishnan    Adithan         CM    22   18                40   CharMeck Trend Tracker
+103    9755   Dunbar            William         ML    18   22                40   The CRISPR Crew
+103    9926   O'Leary           Liam            BE    16   24                40   BC Capital Analysts
+103   10393   Zewe              Evelyn          RV    10   30                40   BC Spotlight Stars
+107   10487   Yeruva            Nathan          CM    24   14                38   CharMeck Trend Tracker
+107    9742   Lortz             Brody           ML    10   28                38   Is the government open?
+107   10041   Williamson        Mina            DT    14   24                38   Det. Guardians of the Galaxy
+107    9823   Baumgartel        Maddox          BF    16   22                38   BC Pixel Champions
+111   10359   Zurn              Annabelle       PH    16   20                36   Golden Gamers CE
+111   10424   Ross              Christina       DT    12   24                36   Bates The Avengers'
+113   10425   Walker            Victoria        DT    10   20                30   Det. Guardians of the Galaxy
+113    9884   Estock            Hailey          SV    10   20                30   The CRISPR Crew
+115   10458   Woods             Madison         UE     6   20                26   BC Individual EL
+
+
+
+
+                                                                                                Page 9 of 9
+

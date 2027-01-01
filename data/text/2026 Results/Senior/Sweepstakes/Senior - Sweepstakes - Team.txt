@@ -1,0 +1,34 @@
+                                              Academic Games National Championships
+              Senior DIVISION SWEEPTAKES RESULTS
+#Teams Playing Each game: E(19) O(19) L(15) P(25) M(17) A(21) W(0) C(21)
+
+Place ID     GEO   Team Name(s)                           Math (Score)    LA (Score)   SS (Score)   4th (Score)   Total
+    1 362   (AA) Ginnickgagap                             E(1)            L(1)         M(2)         P(1)           5.0
+                  Rogan Geyer
+                  Jessica Wu
+                  Jayeun Lee
+                  Jennifer Tang
+                  Jeffrey Wang
+    2 390   (CC) MNCCS Kaboom                             O(1)            L(3)         A(5)         E(3)          12.0
+                  Ada Gong
+                  Ella Zhang
+                  Huawei Ye
+                  Haochen Tian
+                  Victoria Lee
+    3 552   (JF) The AvenGers                             O(3)            L(4)         M(3)         E(5)          15.0
+                  Will Triplett
+                  Ujesh Chakravarty
+                  Amr Mohieldin
+                  Riya Reddy
+                  Christine Tseng
+    4 644   (NR) Northville Odin Din Done                 E(4)            P(2)         A(6)         O(6)          18.0
+    5 363   (AA) Tarun Tarun Tarun Sahur                  O(4.5)          L(5)         M(4)         E(7)          20.5
+    6 438   (SB) Not Curious Anymore                      O(7.5)          P(5)         M(5)         E(8)          25.5
+    7 618   (JA) High Cortisol                            E(2)            L(9)         M(13)        O(2)          26.0
+    8 639   (NR) Northville Sonic No More Knuckles
+                                                 O(7.5)                   L(8)         A(3.5)       E(11)         30.0
+    9 391   (CC) Kablaow                                  E(11)           L(6)         A(7)         C(7)          31.0
+   10 621   (DT) Cass No Technique; All Skill             O(9)            P(4)         A(11)        E(13)         37.0
+   11 6     (NO) Krewe de Cubes                           E(9)            P(13.5)      M(7)         C(10)         39.5
+   12 553   (JF) EQ Tastes Better than Prop               O(10.5)         L(12)        M(8)         E(14)         44.5
+

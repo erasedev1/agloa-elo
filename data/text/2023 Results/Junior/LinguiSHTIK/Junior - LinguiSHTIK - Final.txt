@@ -1,0 +1,95 @@
+                          2023 AGLOA National Tournament
+                        Junior Division LinguiSHTIK Standings as of 4/24/2023 8:52:52AM
+Section: A
+Rank     ID Team Name                                                       GEO       1    2     3       4 Total
+   1   2663 MNCCS Elliptical Clause                                         CC       29   28    28      30   115
+   2   2730 3 BCAGL + Mercer + NO LingJ                                     BV       20   26    24      26    96
+   3   2972 Prop is an Opp                                                  JF       20   24    26      23    93
+   4   3006 Detroit Renaissance The Next Chapter                            DT       17   28    25      22    92
+   5   2990 Detroit Cass No Way Home                                        DT       19   24    21      27    91
+   6   2861 Misplaced Modifiers                                             WP       13   16    20      18    67
+
+Section: B
+Rank     ID Team Name                                                       GEO       1    2     3       4 Total
+   1   2831 One Jennifer Short                                              AA       28   30    28      30   116
+   2   3000 DR. WAC                                                         JF       27   27    25      28   107
+   3   3001 Think It Off                                                    JF       23   22    25      24    94
+   4   2795 Anti-fragile                                                    PB       20   21    25      18    84
+   5   2860 The Wild Cubes                                                  WP       20   19    22      18    79
+   6   2991 Detroit Cass Far From Home                                      DT       11   20    18      18    67
+   7   2863 Galloping Gerunds                                               WP        7   11     9       8    35
+
+
+
+
+                                                                                               Page 1 of 2
+                                 2023 AGLOA National Tournament
+                               Junior Division LinguiSHTIK Standings as of 4/24/2023 8:52:52AM
+Rank    ID LAST                FIRST               GEO    1     2     3     4 Total Team
+   1   7670 Wu                 Jessica          AA      6     6     6     6     24    One Jennifer Short
+   2   7719 Deng               Shenhao          CC      6     6     6     6     24    MNCCS Elliptical Clause
+   2   8426 Lee                Jayeun           AA      6     6     6     6     24    One Jennifer Short
+   4   7349 Mohieldin          Amr              JF      6     6     6     6     24    DR. WAC
+   4   7228 Xu                 Andy             AA      6     6     6     6     24    One Jennifer Short
+   6   7720 Tian               Haochen          CC      6     6     6     6     24    MNCCS Elliptical Clause
+   6   6880 Sridhar            Akshita          NO      6     6     6     6     24    3 BCAGL + Mercer + NO LingJ
+   8   7718 Ye                 Huawei           CC      6     6     6     6     24    MNCCS Elliptical Clause
+   9   8982 Triplett           Will             JF      6     6     4     6     22    DR. WAC
+   9   7669 Geyer              Rogan            AA      4     6     6     6     22    One Jennifer Short
+   9   7673 Long               Lucas            AA      6     6     4     6     22    One Jennifer Short
+   9   7717 Zhang              Ella             CC      6     6     4     6     22    MNCCS Elliptical Clause
+   9   8978 Wen                Hannah           JF      5     6     6     5     22    Prop is an Opp
+   9   7596 Childers           Luke             ME      4     6     6     6     22    3 BCAGL + Mercer + NO LingJ
+   9   9010 Dallas             Brandee          DT      6     6     4     6     22    Detroit Cass No Way Home
+   9   7161 Russo              David            JF      6     6     4     6     22    DR. WAC
+  17   8401 Tseng              Christine        JF      6     3     6     6     21    DR. WAC
+  17   9048 Thomas             Chasiti          DT      3     6     6     6     21    Detroit Renaissance The Next Chapter
+  17   7716 Gong               Ada              CC      5     4     6     6     21    MNCCS Elliptical Clause
+  20   8971 Bhakta             Anurup           JF      6     4     6     4     20    Think It Off
+  20   7159 Lin                Jeremy           JF      4     4     6     6     20    Prop is an Opp
+  20   7914 Lyon               Heath            SV      4     4     6     6     20    The Wild Cubes
+  20   8970 Cheema             Musa             JF      6     4     6     4     20    Think It Off
+  20   7425 jayaraman          Rohin            SV      4     4     6     6     20    Misplaced Modifiers
+  20   7562 Kim                Timothy          JF      4     6     4     6     20    Think It Off
+  26   7626 Wood               Maxwell          HK      6     3     6     4     19    The Wild Cubes
+  26   8511 Ukomadu            Jeniffer         DT      5     6     4     4     19    Detroit Renaissance The Next Chapter
+  28   8930 Wang               Jeffrey          AA      4     5     5     4     18    Galloping Gerunds
+  28   7703 Reddy              Riya             JF      3     6     5     4     18    DR. WAC
+  28   8528 McConico           Ava              DT      2     6     6     4     18    Detroit Renaissance The Next Chapter
+  28   7701 Gandhi             Arav             JF      3     4     5     6     18    Think It Off
+  28   7529 McMahon            Adelaide         BL      2     6     4     6     18    3 BCAGL + Mercer + NO LingJ
+  28   6846 Good               Samuel           BE      6     4     4     4     18    3 BCAGL + Mercer + NO LingJ
+  28   9018 Saeed              Zahid            DT      3     5     4     6     18    Detroit Cass No Way Home
+  28   2675 Gao                Kai              PB      4     4     4     6     18    Anti-fragile
+  28   9016 Jacy               Onanna           DT      5     4     4     5     18    Detroit Cass No Way Home
+  28   8907 Hakkarainen        Mia              PB      3     5     6     4     18    Anti-fragile
+  28   9014 Harris             Patricia         DT      2     5     5     6     18    Detroit Cass No Way Home
+  28   8908 Spence             Ameera           PB      4     4     6     4     18    Anti-fragile
+  40   8507 Piper              Darius           DT      3     6     4     4     17    Detroit Renaissance The Next Chapter
+  40   9019 Young              Morgan           DT      3     6     4     4     17    Detroit Cass Far From Home
+  40   8406 Chen               Veronica         JF      4     5     4     4     17    Prop is an Opp
+  40   7698 Baig               Sumaiyya         JF      3     4     6     4     17    Prop is an Opp
+  40   7489 Hemmerlin          Deckoda          GC      6     4     5     2     17    Anti-fragile
+  40   8882 Bond               Mason            JF      4     5     4     4     17    Prop is an Opp
+  40   7421 Chen               Eric             SV      3     6     4     4     17    Galloping Gerunds
+  40   8503 Horne              Shaun            DT      4     4     5     4     17    Detroit Renaissance The Next Chapter
+  48   7919 Grupp              Maddox           SV      4     4     4     4     16    Misplaced Modifiers
+  48   8994 Ali                Fahima           DT      2     6     4     4     16    Detroit Cass Far From Home
+  48   7908 Kravec             Michael          SV      2     4     6     4     16    Misplaced Modifiers
+  48   8414 Tandon             Neal             JF      4     4     4     4     16    Think It Off
+  52   8504 Kimbrough          Nadia            DT      3     4     4     4     15    Detroit Cass No Way Home
+  52   8269 Ghaffar            Sarah            SV      3     4     4     4     15    Misplaced Modifiers
+  54   8736 Bischof            Jarod            HK      2     4     4     4     14    The Wild Cubes
+  54   7621 Bissett            Leanna           HK      4     4     4     2     14    The Wild Cubes
+  54   9011 Gomez              Keiry            DT      2     4     4     4     14    Detroit Cass Far From Home
+  54   8646 Zito               Kylie            HW      2     4     4     4     14    3 BCAGL + Mercer + NO LingJ
+  58   7385 Tadiaman           Jana             PB      3     4     4     2     13    Anti-fragile
+  59   7912 Lippert            Eli              SV      4     4     2     2     12    The Wild Cubes
+  59   9012 Gonzales-Riviera   Brizait          DT      2     2     4     4     12    Detroit Cass Far From Home
+  61   9015 Hunter             Celes            DT      2     2     2     2      8    Detroit Cass Far From Home
+
+
+
+
+                                                                                                       Page 2 of 2
+

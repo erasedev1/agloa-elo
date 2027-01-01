@@ -1,0 +1,395 @@
+                         2026 AGLOA National Tournament
+                         Senior Division On-Sets Standings as of 4/25/2026 12:43:08PM
+Section:
+Rank        ID Team Name                                                 GEO       1     2     3       4 Total
+  1        654 Required Card KC                                          IU        2     3                   5
+
+Section: A
+Rank        ID Team Name                                                 GEO      1      2     3       4 Total
+  1        552 The AvenGers                                              JF      25     26                  51
+  1        618 High Cortisol                                             JA      26     25                  51
+  3        621 Cass No Technique; All Skill                              DT      20     23                  43
+  3        362 Ginnickgagap                                              AA      21     22                  43
+  5        182 Our Name Got Rejected                                     IU      19     22                  41
+  6        639 Northville Sonic No More Knuckles                         NR      22     18                  40
+  7        113 Not a Null Moment                                         WP      15     16                  31
+  8        391 Kablaow                                                   CC      16     13                  29
+  9        667 River Rouge Roar OS                                       RR      14     12                  26
+
+Section: B
+Rank        ID Team Name                                                 GEO      1      2     3       4 Total
+  1        390 MNCCS Kaboom                                              CC      23     30                  53
+  2        438 Not Curious Anymore                                       SB      21     23                  44
+  3        553 EQ Tastes Better than Prop                                JF      21     22                  43
+  4        633 Ren Flokirkenuinely                                       DT      22     20                  42
+  5        363 Tarun Tarun Tarun Sahur                                   AA      19     22                  41
+  5        644 Northville Odin Din Done                                  NR      25     16                  41
+  7          6 Krewe de Cubes                                            NO      20     18                  38
+  8        114 Better Call Null                                          WP      16     15                  31
+  9        175 WPAGL SENIOR OS Individuals                               ZZ      13     14                  27
+
+
+
+
+                                                                                             Page 1 of 7
+                               2026 AGLOA National Tournament
+                               Senior Division On-Sets Standings as of 4/25/2026 12:43:08PM
+Rank     ID LAST                   FIRST            GEO    1     2     3    4 Total Team
+  1     7717   Zhang               Ella            CC     6     6               12   MNCCS Kaboom
+  1     9577   Wu                  Vincent         JA     6     6               12   High Cortisol
+  1     7923   Whippo              Joey            MO     6     6               12   Our Name Got Rejected
+  1     8547   Nguyen              Leo             JA     6     6               12   High Cortisol
+  1     7718   Ye                  Huawei          CC     6     6               12   MNCCS Kaboom
+  1     9054   Matthews            Benjamin        NO     6     6               12   Krewe de Cubes
+  1     7890   Dewey               Connor          SB     6     6               12   Not Curious Anymore
+  1     7669   Geyer               Rogan           AA     6     6               12   Ginnickgagap
+  9     7720   Tian                Haochen         CC     5     6               11   MNCCS Kaboom
+  9     8528   McConico            Ava             DT     6     5               11   Ren Flokirkenuinely
+  9     8507   Piper               Darius          DT     5     6               11   Ren Flokirkenuinely
+  9     8937   Zheng               Sophia          AA     5     6               11   Tarun Tarun Tarun Sahur
+  9    10475   Mohieldin           Amr             JF     6     5               11   The AvenGers
+  9    10471   Lieu                Hanson          JF     5     6               11   EQ Tastes Better than Prop
+  9     7821   Rowles              Dominic         ML     5     6               11   Better Call Null
+  9    10466   Gandhi              Arav            JF     6     5               11   EQ Tastes Better than Prop
+ 17    10414   Vu                  Alvin           SB     5     5               10   Not Curious Anymore
+ 17     8300   Karanth             Puneet          NR     6     4               10   Northville Odin Din Done
+ 17     7670   Wu                  Jessica         AA     5     5               10   Ginnickgagap
+ 17     7716   Gong                Ada             CC     4     6               10   MNCCS Kaboom
+ 17     9633   Sarkar              Mrittika        DT     6     4               10   Cass No Technique; All Skill
+ 17    10461   Chakravarty         Ujesh           JF     4     6               10   The AvenGers
+ 17     8542   Lian                Winnie          JA     4     6               10   High Cortisol
+ 17    10482   Tseng               Christine       JF     6     4               10   The AvenGers
+ 17     8982   Triplett            Will            JF     5     5               10   The AvenGers
+ 17     7641   Budaraju            Ramya           NR     6     4               10   Northville Odin Din Done
+ 17     7159   Lin                 Jeremy          JF     5     5               10   EQ Tastes Better than Prop
+ 17     7619   McKinney            Mark            MO     4     6               10   Our Name Got Rejected
+ 17     7487   Shaw                Christopher     GC     4     6               10   Our Name Got Rejected
+ 17    10439   Reason              Dante           DT     6     4               10   Cass No Technique; All Skill
+ 17     8151   Rayathatha          Ashni           NR     5     5               10   Northville Sonic No More Knuckles
+ 17    10479   Reddy               Riya            JF     4     6               10   The AvenGers
+ 33     2528   Lee                 Caleb           AA     3     6                9   Tarun Tarun Tarun Sahur
+ 33    10011   Krosuru             Ishaan          JA     5     4                9   High Cortisol
+ 33     7887   Miller              Christian       SB     4     5                9   Not Curious Anymore
+ 33     8147   Pochhareddy         Anvesh          NR     3     6                9   Northville Sonic No More Knuckles
+ 33     8527   Tang                Jennifer        AA     6     3                9   Ginnickgagap
+ 33     8232   McCammon            Cate            NO     5     4                9   Krewe de Cubes
+ 39     7889   Roussell            Kevin           SB     4     4                8   Not Curious Anymore
+ 39     8148   Akinyemi            Ayo             NR     6     2                8   Northville Sonic No More Knuckles
+ 39     9578   Roy                 Jayden          JA     5     3                8   High Cortisol
+ 39     7728   Lee                 Victoria        CC     2     6                8   MNCCS Kaboom
+ 39     8218   Farnsworth          Jane            NO     4     4                8   Krewe de Cubes
+ 39     8057   Bai                 Yushi           CC     4     4                8   Kablaow
+ 39     9018   Saeed               Zahid           DT     2     6                8   Cass No Technique; All Skill
+ 39     9019   Young               Morgan          DT     3     5                8   Cass No Technique; All Skill
+ 39     9580   Saichandran         Vansh           NR     6     2                8   Northville Sonic No More Knuckles
+ 39     8808   Zhao                Diane           CC     3     5                8   Kablaow
+ 39     8511   Ukomadu             Jeniffer        DT     6     2                8   Ren Flokirkenuinely
+ 39     8430   Iyer                Tarun           AA     4     4                8   Tarun Tarun Tarun Sahur
+ 39     8294   Prescott            Annelise        NR     6     2                8   Northville Odin Din Done
+ 52     9016   Jacy                Onanna          DT     3     4                7   Cass No Technique; All Skill
+ 52    10170   Bischof             Jarod           HK     4     3                7   Not a Null Moment
+ 52     8366   Watterson           Ben             ML     3     4                7   WPAGL SENIOR OS Individuals
+ 52     9660   Clement             Olaoluwa        DT     2     5                7   Ren Flokirkenuinely
+ 52    10452   Lillard             Malik           DT     3     4                7   WPAGL SENIOR OS Individuals
+ 52     7699   White               Caleb           JF     3     4                7   EQ Tastes Better than Prop
+ 52     8052   Li                  Yitong          CC     5     2                7   Kablaow
+ 52    10403   Turner              Jakari          RR     3     4                7   River Rouge Roar OS
+ 52     9602   Aricioglu           Burak           AA     5     2                7   Tarun Tarun Tarun Sahur
+ 52     8306   Chattopadhyay       Rehaan          NR     5     2                7   Northville Odin Din Done
+ 62     8186   Calderon            Gabriela        NR     2     4                6   Northville Odin Din Done
+ 62     8431   Jovanovic           Luka            AA     2     4                6   Tarun Tarun Tarun Sahur
+ 62     8426   Lee                 Jayeun          AA     2     4                6   Ginnickgagap
+ 62    10172   Manteau             Clayton         HK     2     4                6   Not a Null Moment
+ 62    10174   Sikora              Andrew          HK     3     3                6   Not a Null Moment
+ 62    10169   Burket              Jenna           HK     3     3                6   Not a Null Moment
+ 62     9177   Byrne               Owen            ML     3     3                6   Not a Null Moment
+ 62     8176   Maxim               Sam             ML     4     2                6   Better Call Null
+ 62    10402   Grant               Christian       RR     4     2                6   River Rouge Roar OS
+ 62     8930   Wang                Jeffrey         AA     2     4                6   Ginnickgagap
+ 62    10175   Cooper              Josh            HK     3     3                6   Better Call Null
+
+                                                                                                  Page 2 of 7
+                                2026 AGLOA National Tournament
+                            Senior Division On-Sets Standings as of 4/25/2026 12:43:08PM
+  62    8063   Meng              Xuncheng       CC     4     2                6   Kablaow
+  74    9003   Jamadagni         Pradyumna      NR     2     3                5   Northville Sonic No More Knuckles
+  74    8114   Jamhour           Jenna          SB     2     3                5   Not Curious Anymore
+  74    8247   Stein             Amelia         NO     3     2                5   Krewe de Cubes
+  74    7817   Lampus            Jack           KC     2     3                5   Required Card KC
+  74   10399   Daniels-McNair    Autumn         RR     3     2                5   River Rouge Roar OS
+  74    7853   Cunningham        Abby           GC     3     2                5   WPAGL SENIOR OS Individuals
+  74    9339   Conti             Angelo         MO     3     2                5   Our Name Got Rejected
+  74    9664   Roberts           Elise          DT     3     2                5   Ren Flokirkenuinely
+  82   10171   Antol             Hunter         HK     2     2                4   Better Call Null
+  82   10467   He                Keren          JF     2     2                4   EQ Tastes Better than Prop
+  82    9192   Portoulas         Felicity       LP     2     2                4   Better Call Null
+  82   10404   Jones             DeQuan         RR     2     2                4   River Rouge Roar OS
+  82   10398   Young             Alaura         RR     2     2                4   River Rouge Roar OS
+  82    7928   Kauffman          Seth           MO     2     2                4   Our Name Got Rejected
+  82   10173   Wagner            Zane           HK     2     2                4   WPAGL SENIOR OS Individuals
+  82    8503   Horne             Shaun          DT     2     2                4   WPAGL SENIOR OS Individuals
+  82    7448   Ledet             Cruz           NO     2     2                4   Krewe de Cubes
+Section:
+Rank        ID Team Name                                                    GEO       1     2     3       4 Total
+  1        654 Required Card KC                                             IU        2     3                   5
+
+Section: A
+Rank        ID Team Name                                                    GEO      1      2     3       4 Total
+  1        552 The AvenGers                                                 JF      25     26                  51
+  1        618 High Cortisol                                                JA      26     25                  51
+  3        621 Cass No Technique; All Skill                                 DT      20     23                  43
+  3        362 Ginnickgagap                                                 AA      21     22                  43
+  5        182 Our Name Got Rejected                                        IU      19     22                  41
+  6        639 Northville Sonic No More Knuckles                            NR      22     18                  40
+  7        113 Not a Null Moment                                            WP      15     16                  31
+  8        391 Kablaow                                                      CC      16     13                  29
+  9        667 River Rouge Roar OS                                          RR      14     12                  26
+
+Section: B
+Rank        ID Team Name                                                    GEO      1      2     3       4 Total
+  1        390 MNCCS Kaboom                                                 CC      23     30                  53
+  2        438 Not Curious Anymore                                          SB      21     23                  44
+  3        553 EQ Tastes Better than Prop                                   JF      21     22                  43
+  4        633 Ren Flokirkenuinely                                          DT      22     20                  42
+  5        363 Tarun Tarun Tarun Sahur                                      AA      19     22                  41
+  5        644 Northville Odin Din Done                                     NR      25     16                  41
+  7          6 Krewe de Cubes                                               NO      20     18                  38
+  8        114 Better Call Null                                             WP      16     15                  31
+  9        175 WPAGL SENIOR OS Individuals                                  ZZ      13     14                  27
+
+
+
+
+                                                                                                Page 3 of 7
+                               2026 AGLOA National Tournament
+                               Senior Division On-Sets Standings as of 4/25/2026 12:43:08PM
+Rank     ID LAST                   FIRST            GEO    1     2     3    4 Total Team
+  1     7717   Zhang               Ella            CC     6     6               12   MNCCS Kaboom
+  1     9577   Wu                  Vincent         JA     6     6               12   High Cortisol
+  1     7923   Whippo              Joey            MO     6     6               12   Our Name Got Rejected
+  1     8547   Nguyen              Leo             JA     6     6               12   High Cortisol
+  1     7718   Ye                  Huawei          CC     6     6               12   MNCCS Kaboom
+  1     9054   Matthews            Benjamin        NO     6     6               12   Krewe de Cubes
+  1     7890   Dewey               Connor          SB     6     6               12   Not Curious Anymore
+  1     7669   Geyer               Rogan           AA     6     6               12   Ginnickgagap
+  9     7720   Tian                Haochen         CC     5     6               11   MNCCS Kaboom
+  9     8528   McConico            Ava             DT     6     5               11   Ren Flokirkenuinely
+  9     8507   Piper               Darius          DT     5     6               11   Ren Flokirkenuinely
+  9     8937   Zheng               Sophia          AA     5     6               11   Tarun Tarun Tarun Sahur
+  9    10475   Mohieldin           Amr             JF     6     5               11   The AvenGers
+  9    10471   Lieu                Hanson          JF     5     6               11   EQ Tastes Better than Prop
+  9     7821   Rowles              Dominic         ML     5     6               11   Better Call Null
+  9    10466   Gandhi              Arav            JF     6     5               11   EQ Tastes Better than Prop
+ 17    10414   Vu                  Alvin           SB     5     5               10   Not Curious Anymore
+ 17     8300   Karanth             Puneet          NR     6     4               10   Northville Odin Din Done
+ 17     7670   Wu                  Jessica         AA     5     5               10   Ginnickgagap
+ 17     7716   Gong                Ada             CC     4     6               10   MNCCS Kaboom
+ 17     9633   Sarkar              Mrittika        DT     6     4               10   Cass No Technique; All Skill
+ 17    10461   Chakravarty         Ujesh           JF     4     6               10   The AvenGers
+ 17     8542   Lian                Winnie          JA     4     6               10   High Cortisol
+ 17    10482   Tseng               Christine       JF     6     4               10   The AvenGers
+ 17     8982   Triplett            Will            JF     5     5               10   The AvenGers
+ 17     7641   Budaraju            Ramya           NR     6     4               10   Northville Odin Din Done
+ 17     7159   Lin                 Jeremy          JF     5     5               10   EQ Tastes Better than Prop
+ 17     7619   McKinney            Mark            MO     4     6               10   Our Name Got Rejected
+ 17     7487   Shaw                Christopher     GC     4     6               10   Our Name Got Rejected
+ 17    10439   Reason              Dante           DT     6     4               10   Cass No Technique; All Skill
+ 17     8151   Rayathatha          Ashni           NR     5     5               10   Northville Sonic No More Knuckles
+ 17    10479   Reddy               Riya            JF     4     6               10   The AvenGers
+ 33     2528   Lee                 Caleb           AA     3     6                9   Tarun Tarun Tarun Sahur
+ 33    10011   Krosuru             Ishaan          JA     5     4                9   High Cortisol
+ 33     7887   Miller              Christian       SB     4     5                9   Not Curious Anymore
+ 33     8147   Pochhareddy         Anvesh          NR     3     6                9   Northville Sonic No More Knuckles
+ 33     8527   Tang                Jennifer        AA     6     3                9   Ginnickgagap
+ 33     8232   McCammon            Cate            NO     5     4                9   Krewe de Cubes
+ 39     7889   Roussell            Kevin           SB     4     4                8   Not Curious Anymore
+ 39     8148   Akinyemi            Ayo             NR     6     2                8   Northville Sonic No More Knuckles
+ 39     9578   Roy                 Jayden          JA     5     3                8   High Cortisol
+ 39     7728   Lee                 Victoria        CC     2     6                8   MNCCS Kaboom
+ 39     8218   Farnsworth          Jane            NO     4     4                8   Krewe de Cubes
+ 39     8057   Bai                 Yushi           CC     4     4                8   Kablaow
+ 39     9018   Saeed               Zahid           DT     2     6                8   Cass No Technique; All Skill
+ 39     9019   Young               Morgan          DT     3     5                8   Cass No Technique; All Skill
+ 39     9580   Saichandran         Vansh           NR     6     2                8   Northville Sonic No More Knuckles
+ 39     8808   Zhao                Diane           CC     3     5                8   Kablaow
+ 39     8511   Ukomadu             Jeniffer        DT     6     2                8   Ren Flokirkenuinely
+ 39     8430   Iyer                Tarun           AA     4     4                8   Tarun Tarun Tarun Sahur
+ 39     8294   Prescott            Annelise        NR     6     2                8   Northville Odin Din Done
+ 52     9016   Jacy                Onanna          DT     3     4                7   Cass No Technique; All Skill
+ 52    10170   Bischof             Jarod           HK     4     3                7   Not a Null Moment
+ 52     8366   Watterson           Ben             ML     3     4                7   WPAGL SENIOR OS Individuals
+ 52     9660   Clement             Olaoluwa        DT     2     5                7   Ren Flokirkenuinely
+ 52    10452   Lillard             Malik           DT     3     4                7   WPAGL SENIOR OS Individuals
+ 52     7699   White               Caleb           JF     3     4                7   EQ Tastes Better than Prop
+ 52     8052   Li                  Yitong          CC     5     2                7   Kablaow
+ 52    10403   Turner              Jakari          RR     3     4                7   River Rouge Roar OS
+ 52     9602   Aricioglu           Burak           AA     5     2                7   Tarun Tarun Tarun Sahur
+ 52     8306   Chattopadhyay       Rehaan          NR     5     2                7   Northville Odin Din Done
+ 62     8186   Calderon            Gabriela        NR     2     4                6   Northville Odin Din Done
+ 62     8431   Jovanovic           Luka            AA     2     4                6   Tarun Tarun Tarun Sahur
+ 62     8426   Lee                 Jayeun          AA     2     4                6   Ginnickgagap
+ 62    10172   Manteau             Clayton         HK     2     4                6   Not a Null Moment
+ 62    10174   Sikora              Andrew          HK     3     3                6   Not a Null Moment
+ 62    10169   Burket              Jenna           HK     3     3                6   Not a Null Moment
+ 62     9177   Byrne               Owen            ML     3     3                6   Not a Null Moment
+ 62     8176   Maxim               Sam             ML     4     2                6   Better Call Null
+ 62    10402   Grant               Christian       RR     4     2                6   River Rouge Roar OS
+ 62     8930   Wang                Jeffrey         AA     2     4                6   Ginnickgagap
+ 62    10175   Cooper              Josh            HK     3     3                6   Better Call Null
+
+                                                                                                  Page 4 of 7
+                                2026 AGLOA National Tournament
+                            Senior Division On-Sets Standings as of 4/25/2026 12:43:08PM
+  62    8063   Meng              Xuncheng       CC     4     2                6   Kablaow
+  74    9003   Jamadagni         Pradyumna      NR     2     3                5   Northville Sonic No More Knuckles
+  74    8114   Jamhour           Jenna          SB     2     3                5   Not Curious Anymore
+  74    8247   Stein             Amelia         NO     3     2                5   Krewe de Cubes
+  74    7817   Lampus            Jack           KC     2     3                5   Required Card KC
+  74   10399   Daniels-McNair    Autumn         RR     3     2                5   River Rouge Roar OS
+  74    7853   Cunningham        Abby           GC     3     2                5   WPAGL SENIOR OS Individuals
+  74    9339   Conti             Angelo         MO     3     2                5   Our Name Got Rejected
+  74    9664   Roberts           Elise          DT     3     2                5   Ren Flokirkenuinely
+  82   10171   Antol             Hunter         HK     2     2                4   Better Call Null
+  82   10467   He                Keren          JF     2     2                4   EQ Tastes Better than Prop
+  82    9192   Portoulas         Felicity       LP     2     2                4   Better Call Null
+  82   10404   Jones             DeQuan         RR     2     2                4   River Rouge Roar OS
+  82   10398   Young             Alaura         RR     2     2                4   River Rouge Roar OS
+  82    7928   Kauffman          Seth           MO     2     2                4   Our Name Got Rejected
+  82   10173   Wagner            Zane           HK     2     2                4   WPAGL SENIOR OS Individuals
+  82    8503   Horne             Shaun          DT     2     2                4   WPAGL SENIOR OS Individuals
+  82    7448   Ledet             Cruz           NO     2     2                4   Krewe de Cubes
+Section:
+Rank        ID Team Name                                                    GEO       1     2     3       4 Total
+  1        654 Required Card KC                                             IU        2     3                   5
+
+Section: A
+Rank        ID Team Name                                                    GEO      1      2     3       4 Total
+  1        552 The AvenGers                                                 JF      25     26                  51
+  1        618 High Cortisol                                                JA      26     25                  51
+  3        621 Cass No Technique; All Skill                                 DT      20     23                  43
+  3        362 Ginnickgagap                                                 AA      21     22                  43
+  5        182 Our Name Got Rejected                                        IU      19     22                  41
+  6        639 Northville Sonic No More Knuckles                            NR      22     18                  40
+  7        113 Not a Null Moment                                            WP      15     16                  31
+  8        391 Kablaow                                                      CC      16     13                  29
+  9        667 River Rouge Roar OS                                          RR      14     12                  26
+
+Section: B
+Rank        ID Team Name                                                    GEO      1      2     3       4 Total
+  1        390 MNCCS Kaboom                                                 CC      23     30                  53
+  2        438 Not Curious Anymore                                          SB      21     23                  44
+  3        553 EQ Tastes Better than Prop                                   JF      21     22                  43
+  4        633 Ren Flokirkenuinely                                          DT      22     20                  42
+  5        363 Tarun Tarun Tarun Sahur                                      AA      19     22                  41
+  5        644 Northville Odin Din Done                                     NR      25     16                  41
+  7          6 Krewe de Cubes                                               NO      20     18                  38
+  8        114 Better Call Null                                             WP      16     15                  31
+  9        175 WPAGL SENIOR OS Individuals                                  ZZ      13     14                  27
+
+
+
+
+                                                                                                Page 5 of 7
+                               2026 AGLOA National Tournament
+                               Senior Division On-Sets Standings as of 4/25/2026 12:43:08PM
+Rank     ID LAST                   FIRST            GEO    1     2     3    4 Total Team
+  1     7717   Zhang               Ella            CC     6     6               12   MNCCS Kaboom
+  1     9577   Wu                  Vincent         JA     6     6               12   High Cortisol
+  1     7923   Whippo              Joey            MO     6     6               12   Our Name Got Rejected
+  1     8547   Nguyen              Leo             JA     6     6               12   High Cortisol
+  1     7718   Ye                  Huawei          CC     6     6               12   MNCCS Kaboom
+  1     9054   Matthews            Benjamin        NO     6     6               12   Krewe de Cubes
+  1     7890   Dewey               Connor          SB     6     6               12   Not Curious Anymore
+  1     7669   Geyer               Rogan           AA     6     6               12   Ginnickgagap
+  9     7720   Tian                Haochen         CC     5     6               11   MNCCS Kaboom
+  9     8528   McConico            Ava             DT     6     5               11   Ren Flokirkenuinely
+  9     8507   Piper               Darius          DT     5     6               11   Ren Flokirkenuinely
+  9     8937   Zheng               Sophia          AA     5     6               11   Tarun Tarun Tarun Sahur
+  9    10475   Mohieldin           Amr             JF     6     5               11   The AvenGers
+  9    10471   Lieu                Hanson          JF     5     6               11   EQ Tastes Better than Prop
+  9     7821   Rowles              Dominic         ML     5     6               11   Better Call Null
+  9    10466   Gandhi              Arav            JF     6     5               11   EQ Tastes Better than Prop
+ 17    10414   Vu                  Alvin           SB     5     5               10   Not Curious Anymore
+ 17     8300   Karanth             Puneet          NR     6     4               10   Northville Odin Din Done
+ 17     7670   Wu                  Jessica         AA     5     5               10   Ginnickgagap
+ 17     7716   Gong                Ada             CC     4     6               10   MNCCS Kaboom
+ 17     9633   Sarkar              Mrittika        DT     6     4               10   Cass No Technique; All Skill
+ 17    10461   Chakravarty         Ujesh           JF     4     6               10   The AvenGers
+ 17     8542   Lian                Winnie          JA     4     6               10   High Cortisol
+ 17    10482   Tseng               Christine       JF     6     4               10   The AvenGers
+ 17     8982   Triplett            Will            JF     5     5               10   The AvenGers
+ 17     7641   Budaraju            Ramya           NR     6     4               10   Northville Odin Din Done
+ 17     7159   Lin                 Jeremy          JF     5     5               10   EQ Tastes Better than Prop
+ 17     7619   McKinney            Mark            MO     4     6               10   Our Name Got Rejected
+ 17     7487   Shaw                Christopher     GC     4     6               10   Our Name Got Rejected
+ 17    10439   Reason              Dante           DT     6     4               10   Cass No Technique; All Skill
+ 17     8151   Rayathatha          Ashni           NR     5     5               10   Northville Sonic No More Knuckles
+ 17    10479   Reddy               Riya            JF     4     6               10   The AvenGers
+ 33     2528   Lee                 Caleb           AA     3     6                9   Tarun Tarun Tarun Sahur
+ 33    10011   Krosuru             Ishaan          JA     5     4                9   High Cortisol
+ 33     7887   Miller              Christian       SB     4     5                9   Not Curious Anymore
+ 33     8147   Pochhareddy         Anvesh          NR     3     6                9   Northville Sonic No More Knuckles
+ 33     8527   Tang                Jennifer        AA     6     3                9   Ginnickgagap
+ 33     8232   McCammon            Cate            NO     5     4                9   Krewe de Cubes
+ 39     7889   Roussell            Kevin           SB     4     4                8   Not Curious Anymore
+ 39     8148   Akinyemi            Ayo             NR     6     2                8   Northville Sonic No More Knuckles
+ 39     9578   Roy                 Jayden          JA     5     3                8   High Cortisol
+ 39     7728   Lee                 Victoria        CC     2     6                8   MNCCS Kaboom
+ 39     8218   Farnsworth          Jane            NO     4     4                8   Krewe de Cubes
+ 39     8057   Bai                 Yushi           CC     4     4                8   Kablaow
+ 39     9018   Saeed               Zahid           DT     2     6                8   Cass No Technique; All Skill
+ 39     9019   Young               Morgan          DT     3     5                8   Cass No Technique; All Skill
+ 39     9580   Saichandran         Vansh           NR     6     2                8   Northville Sonic No More Knuckles
+ 39     8808   Zhao                Diane           CC     3     5                8   Kablaow
+ 39     8511   Ukomadu             Jeniffer        DT     6     2                8   Ren Flokirkenuinely
+ 39     8430   Iyer                Tarun           AA     4     4                8   Tarun Tarun Tarun Sahur
+ 39     8294   Prescott            Annelise        NR     6     2                8   Northville Odin Din Done
+ 52     9016   Jacy                Onanna          DT     3     4                7   Cass No Technique; All Skill
+ 52    10170   Bischof             Jarod           HK     4     3                7   Not a Null Moment
+ 52     8366   Watterson           Ben             ML     3     4                7   WPAGL SENIOR OS Individuals
+ 52     9660   Clement             Olaoluwa        DT     2     5                7   Ren Flokirkenuinely
+ 52    10452   Lillard             Malik           DT     3     4                7   WPAGL SENIOR OS Individuals
+ 52     7699   White               Caleb           JF     3     4                7   EQ Tastes Better than Prop
+ 52     8052   Li                  Yitong          CC     5     2                7   Kablaow
+ 52    10403   Turner              Jakari          RR     3     4                7   River Rouge Roar OS
+ 52     9602   Aricioglu           Burak           AA     5     2                7   Tarun Tarun Tarun Sahur
+ 52     8306   Chattopadhyay       Rehaan          NR     5     2                7   Northville Odin Din Done
+ 62     8186   Calderon            Gabriela        NR     2     4                6   Northville Odin Din Done
+ 62     8431   Jovanovic           Luka            AA     2     4                6   Tarun Tarun Tarun Sahur
+ 62     8426   Lee                 Jayeun          AA     2     4                6   Ginnickgagap
+ 62    10172   Manteau             Clayton         HK     2     4                6   Not a Null Moment
+ 62    10174   Sikora              Andrew          HK     3     3                6   Not a Null Moment
+ 62    10169   Burket              Jenna           HK     3     3                6   Not a Null Moment
+ 62     9177   Byrne               Owen            ML     3     3                6   Not a Null Moment
+ 62     8176   Maxim               Sam             ML     4     2                6   Better Call Null
+ 62    10402   Grant               Christian       RR     4     2                6   River Rouge Roar OS
+ 62     8930   Wang                Jeffrey         AA     2     4                6   Ginnickgagap
+ 62    10175   Cooper              Josh            HK     3     3                6   Better Call Null
+
+                                                                                                  Page 6 of 7
+                              2026 AGLOA National Tournament
+                          Senior Division On-Sets Standings as of 4/25/2026 12:43:08PM
+62    8063   Meng              Xuncheng       CC     4     2                6   Kablaow
+74    9003   Jamadagni         Pradyumna      NR     2     3                5   Northville Sonic No More Knuckles
+74    8114   Jamhour           Jenna          SB     2     3                5   Not Curious Anymore
+74    8247   Stein             Amelia         NO     3     2                5   Krewe de Cubes
+74    7817   Lampus            Jack           KC     2     3                5   Required Card KC
+74   10399   Daniels-McNair    Autumn         RR     3     2                5   River Rouge Roar OS
+74    7853   Cunningham        Abby           GC     3     2                5   WPAGL SENIOR OS Individuals
+74    9339   Conti             Angelo         MO     3     2                5   Our Name Got Rejected
+74    9664   Roberts           Elise          DT     3     2                5   Ren Flokirkenuinely
+82   10171   Antol             Hunter         HK     2     2                4   Better Call Null
+82   10467   He                Keren          JF     2     2                4   EQ Tastes Better than Prop
+82    9192   Portoulas         Felicity       LP     2     2                4   Better Call Null
+82   10404   Jones             DeQuan         RR     2     2                4   River Rouge Roar OS
+82   10398   Young             Alaura         RR     2     2                4   River Rouge Roar OS
+82    7928   Kauffman          Seth           MO     2     2                4   Our Name Got Rejected
+82   10173   Wagner            Zane           HK     2     2                4   WPAGL SENIOR OS Individuals
+82    8503   Horne             Shaun          DT     2     2                4   WPAGL SENIOR OS Individuals
+82    7448   Ledet             Cruz           NO     2     2                4   Krewe de Cubes
+
+
+
+
+                                                                                             Page 7 of 7
+

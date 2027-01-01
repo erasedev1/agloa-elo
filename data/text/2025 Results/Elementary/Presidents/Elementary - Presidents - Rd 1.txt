@@ -1,0 +1,545 @@
+                          2025 AGLOA National Tournament
+                       Elementary Division Presidents Standings as of 4/26/2025 5:17:07PM
+Section: A
+Rank     ID Team Name                                                       GEO       1     2     3           4 Total
+   1   3614 NOAGL Appeal to Victory                                         NO      278                           278
+   2   4080 Chief Executives                                                PB      242                           242
+   3   3661 IΓÇÖll Think About It                                           NO      232                           232
+   4   3870 Kennedy's Revenge                                               IU      198                           198
+   5   4001 Scholars GOAT                                                   CM      182                           182
+   5   3871 Watergate Winners                                               IU      182                           182
+   7   3954 Butter Chicken Curie                                            AA      180                           180
+   8   3780 Buchanan's Bunch                                                WP      176                           176
+   9   3616 Atomic Bombs                                                    NO      164                           164
+  10   3960 Chicken Sigma Masala                                            AA      162                           162
+  11   3958 Steam Supreme                                                   AA      156                           156
+  12   4081 President #48                                                   PB      152                           152
+  13   3969 MNCCS Overweight Donuts                                         CC      142                           142
+  14   4002 Team Name                                                       SB      140                           140
+  15   3970 MNCCS Factorials                                                CC      126                           126
+  16   3820 President 47                                                    WP      124                           124
+  16   3690 BCAGL Mount Rushmore Masters                                    BV      124                           124
+  18   3955 The Albert Finesteins                                           AA      118                           118
+  19   3783 Dining Room Cabinet                                             WP      114                           114
+  20   4031 A Minor Vibe                                                    PH      110                           110
+  21   3686 BCAGL The Oval Office Squad                                     BV      102                           102
+  22   3822 AG Are Already Great!                                           WP      100                           100
+  22   3819 What number is Ben Franklin?                                    WP      100                           100
+  22   3781 Future Vice Presidents                                          WP      100                           100
+  25   3704 BCAGL Swing State Strategists                                   BV       98                            98
+  25   4022 FLICS Sour Patch Kids                                           DT       98                            98
+  25   3782 We Answer for 6!                                                WP       98                            98
+  28   3698 BCAGL The Electoral College                                     BV       94                            94
+  29   3687 BCAGL The Executive Branch                                      BV       92                            92
+  29   3872 Reagan's Jellybeans                                             IU       92                            92
+  31   3957 Get Your Pi On                                                  AA       88                            88
+  32   3821 Secretary of Education?                                         WP       76                            76
+  32   3695 BCAGL The Founding Fathers                                      BV       76                            76
+  34   4083 In the Oval Office                                              PB       74                            74
+  35   4032 No Cap, All Rizz                                                PH       64                            64
+  36   3702 BCAGL Hail to the Chiefs                                        BV       62                            62
+  37   3999 U Snooze U Lose                                                 UE       56                            56
+  38   4082 The Free People                                                 PB       52                            52
+  39   3694 BCAGL The Commander-in-Chiefs                                   BV       46                            46
+  39   3823 We are not impeached!                                           WP       46                            46
+  41   4033 Lowkey Legends                                                  PH       40                            40
+  42   3824 3 PA Pres Combo                                                 WP       38                            38
+
+
+
+
+                                                                                                Page 1 of 8
+                              2025 AGLOA National Tournament
+                           Elementary Division Presidents Standings as of 4/26/2025 5:17:07PM
+Rank   ID LAST              FIRST              GEO     1     2     3      4 Total Team
+   1 9723 Rivenburgh        Marie             NO     72                       72   NOAGL Appeal to Victory
+   2 9285 Jones             Langston          NO     70                       70   NOAGL Appeal to Victory
+   3 9956 Subbu Arumugam    Jyothsana         AA     68                       68   Butter Chicken Curie
+   4 9266 Raval             Hetvi             CM     62                       62   Scholars GOAT
+   5 9783 Copper            Gianna            WM     54                       54   Kennedy's Revenge
+   5 9290 Davis             Henry             NO     54                       54   IΓÇÖll Think About It
+   5 9287 Kirchem           Charles           NO     54                       54   NOAGL Appeal to Victory
+   5 9761 Menold            Giovanni          GV     54                       54   Watergate Winners
+   5 9958 Ross              Thomas            AA     54                       54   Chicken Sigma Masala
+  10 9725 Neill             Claire            NO     52                       52   IΓÇÖll Think About It
+  11 10102 Foldes           Alexander (AJ)    PB     50                       50   Chief Executives
+  11 10112 Ramallo          Renzo             PB     50                       50   Chief Executives
+  13 9181 Evan              Garren            ML     48                       48   Dining Room Cabinet
+  13 9474 Sauveur           Matthew           PB     48                       48   Chief Executives
+  13 8678 Brocklehurst      Penn              LV     48                       48   Kennedy's Revenge
+  13 9727 Bergman           Raymond           NO     48                       48   Atomic Bombs
+  13 9738 Ding              Alexander         ML     48                       48   Buchanan's Bunch
+  13 9726 Steger            Samantha          NO     48                       48   Atomic Bombs
+  13 10115 Unnam            Shaurya           PB     48                       48   Chief Executives
+  13 9948 Tan               Andy              AA     48                       48   Chicken Sigma Masala
+  21 9475 Shandalingam      Diya              PB     46                       46   In the Oval Office
+  21 9805 Moore             Simon             GC     46                       46   Reagan's Jellybeans
+  21 9959 Lou               Adam              AA     46                       46   Steam Supreme
+  21 9291 Collord           Aidan             NO     46                       46   IΓÇÖll Think About It
+  21 9853 Saykin            Micah             CV     46                       46   BCAGL Mount Rushmore Masters
+  21 10105 Kerper           Justin            PB     46                       46   Chief Executives
+  27 9294 Saquet            Veronica          NO     44                       44   IΓÇÖll Think About It
+  27 9952 Lu                Alexander         AA     44                       44   Butter Chicken Curie
+  27 9995 Raval             Anshvi            CM     44                       44   Scholars GOAT
+  30 9753 Zhou              Jeffrey           ML     42                       42   Buchanan's Bunch
+  30 10025 Rao              Achyutha          AA     42                       42   Steam Supreme
+  30 9289 Stein             Elliot            NO     42                       42   NOAGL Appeal to Victory
+  33 9288 Morice            Nicolo            NO     40                       40   NOAGL Appeal to Victory
+  34 9902 Donaldson         Landon            SV     38                       38   President 47
+  34 9898 Kazmarek          Ashlynn           SV     38                       38   What number is Ben Franklin?
+  34 10107 Maram            Hasya Reddy       PB     38                       38   President #48
+  34 9781 Johns             Ethan             WM     38                       38   Watergate Winners
+  34 9896 Pallikkattil      Akshaye           SV     38                       38   President 47
+  34 9500 Chen              Chloe             PH     38                       38   A Minor Vibe
+  34 8890 Chan              Katherine         PB     38                       38   President #48
+  34 9876 Logue             Caleb             HI     38                       38   Watergate Winners
+  34 9230 Sims              Charron           BF     38                       38   BCAGL The Electoral College
+  34 9860 Singh             Jace              AM     38                       38   BCAGL The Oval Office Squad
+  44 9957 Zuo               Jamie             AA     36                       36   The Albert Finesteins
+  44 9912 Li                Aiden             CC     36                       36   MNCCS Overweight Donuts
+  44 9724 Fort              Sophia            NO     36                       36   IΓÇÖll Think About It
+  44 9913 Lou               Chelsea           CC     36                       36   MNCCS Overweight Donuts
+  44 9955 Zhu               Shaun             AA     36                       36   Butter Chicken Curie
+  44 9871 Pflugh            Farah             CV     36                       36   BCAGL The Oval Office Squad
+  50 9046 Slinin            Ellie             PH     34                       34   A Minor Vibe
+  50 9737 Airuvelil         Roshan            ML     34                       34   Buchanan's Bunch
+  50 8826 Wible             Ryan              HI     34                       34   Kennedy's Revenge
+  50 8825 Wible             Matthew           HI     34                       34   Kennedy's Revenge
+  50 9859 Paganie           Mia               AM     34                       34   BCAGL Swing State Strategists
+  50 9552 Do                Andy              SB     34                       34   Team Name
+  50 9915 Xie               Joshua            CC     34                       34   MNCCS Factorials
+  50 9260 Goyal             Kabir             CM     34                       34   Scholars GOAT
+  50 9790 Burks             Caden             AV     34                       34   What number is Ben Franklin?
+  59 9144 McElravy          Deklan            KC     32                       32   Reagan's Jellybeans
+  59 9960 Wu                Brayden           AA     32                       32   Steam Supreme
+  59 10034 Leggett          Michael           SB     32                       32   Team Name
+  59 9897 Pattnaik          Adweta            SV     32                       32   AG Are Already Great!
+  59 9715 Johnson           Greta             MN     32                       32   President 47
+  59 9361 Schomburg         Lucas             FR     32                       32   BCAGL The Founding Fathers
+  59 9996 Penmetsa          Myla              CM     32                       32   Scholars GOAT
+  59 9818 Schriver          Dyllan            BF     32                       32   BCAGL The Executive Branch
+  59 9908 Chen              Bizhen            CC     32                       32   MNCCS Factorials
+  59 9941 Berhanu           Joseph            AA     32                       32   Steam Supreme
+  69 9180 Eshenbaugh        Dylan             ML     30                       30   Buchanan's Bunch
+  69 9946 Dong              Shuyu             AA     30                       30   Get Your Pi On
+  69 9886 Kandipuppa        Anaya             SV     30                       30   AG Are Already Great!
+  69 9980 Shi               Janie             AA     30                       30   The Albert Finesteins
+  69 9829 Bartkowiak        Hudson            NO     30                       30   Atomic Bombs
+  74 9300 Gibb              Henry             HI     28                       28   Kennedy's Revenge
+                                                                                                    Page 2 of 8
+                          2025 AGLOA National Tournament
+                       Elementary Division Presidents Standings as of 4/26/2025 5:17:07PM
+ 74 10009 Wu            Elaine            AA     28                       28   The Albert Finesteins
+ 74 9443 Kwidis         Eleni             NB     28                       28   BCAGL The Electoral College
+ 74 9943 Pierne         Leo               AA     28                       28   Get Your Pi On
+ 74 10051 Cooper        Shyne             DT     28                       28   FLICS Sour Patch Kids
+ 74 9438 Cao            Claire            CC     28                       28   MNCCS Overweight Donuts
+ 74 9852 Langelli       Lilyanne          CV     28                       28   BCAGL Mount Rushmore Masters
+ 74 9746 Stoner         Jack              ML     28                       28   We Answer for 6!
+ 74 10098 Barreca       Wyatt             PB     28                       28   The Free People
+ 74 9752 Workman        Henry             ML     28                       28   Future Vice Presidents
+ 74 9742 Lortz          Brody             ML     28                       28   Future Vice Presidents
+ 74 10035 Shreve        Dominick          SB     28                       28   Team Name
+ 74 10099 Bartolini     Micah             PB     28                       28   President #48
+ 87 10050 Muhammad      Samiyah           DT     26                       26   FLICS Sour Patch Kids
+ 87 9732 Bayer, Ella    NULL              KC     26                       26   Watergate Winners
+ 87 9910 Ji             Jason             CC     26                       26   MNCCS Overweight Donuts
+ 87 9950 Chen           Austin            AA     26                       26   Chicken Sigma Masala
+ 87 9914 Tang           Allen             CC     26                       26   MNCCS Factorials
+ 87 9762 Sepos          Jacqueline        GV     26                       26   Watergate Winners
+ 87 9828 Mahl           Andrew            NO     26                       26   Atomic Bombs
+ 87 10110 Pandit        Kavya             PB     26                       26   President #48
+ 87 10033 Schilling     Theodore          SB     26                       26   Team Name
+ 87 9750 Webler         Charles           ML     26                       26   Future Vice Presidents
+ 87 9457 Fodor          Britney           AM     26                       26   BCAGL Mount Rushmore Masters
+ 98 9396 Egley          Jordan            RO     24                       24   BCAGL The Commander-in-Chiefs
+ 98 9409 Courteau       Brooklynn         BE     24                       24   BCAGL Swing State Strategists
+ 98 9148 Ewing          Teagan            HK     24                       24   Secretary of Education?
+ 98 9769 Violet         Rudy              HK     24                       24   3 PA Pres Combo
+102 9842 Geiser         John              BL     22                       22   BCAGL The Executive Branch
+102 9743 Milburn        Kyle              ML     22                       22   Dining Room Cabinet
+102 10106 Lubeski       Soleil            PB     22                       22   President #48
+102 10052 Parker        Jaiden            UE     22                       22   U Snooze U Lose
+102 9890 Duggal         Japas             SV     22                       22   We are not impeached!
+102 9944 Muthyala       Eli               AA     22                       22   Get Your Pi On
+102 9928 Gedman         Teddy             BE     22                       22   BCAGL The Executive Branch
+102 9755 Dunbar         William           ML     22                       22   We Answer for 6!
+102 9740 Dutta          Aadit             ML     22                       22   Buchanan's Bunch
+111 9899 Grider         Nora              SV     20                       20   Secretary of Education?
+111 10054 Asberry       Sylvester         UE     20                       20   U Snooze U Lose
+111 9442 Berger         Brooke            NB     20                       20   BCAGL Hail to the Chiefs
+111 10032 Capstick      Jonah             SB     20                       20   Team Name
+111 9751 Woodruff       James             ML     20                       20   Dining Room Cabinet
+111 9713 Zeiler         Vincent           MN     20                       20   Secretary of Education?
+111 10048 Pitt          Zendayah          DT     20                       20   FLICS Sour Patch Kids
+111 9362 McGowan        Jameson           FR     20                       20   BCAGL The Founding Fathers
+111 9949 Chen           Easton            AA     20                       20   Chicken Sigma Masala
+120 9043 Brantley       Morgan            PH     18                       18   No Cap, All Rizz
+120 9925 Kudritz        Jonah             BE     18                       18   BCAGL Hail to the Chiefs
+120 9911 King           Kate              CC     18                       18   Lowkey Legends
+120 9042 Tonda          Sara              PH     18                       18   No Cap, All Rizz
+120 9924 Meyer          Jacoby            BE     18                       18   BCAGL Swing State Strategists
+120 9893 Guzzo          Nico              SV     18                       18   What number is Ben Franklin?
+120 9888 Schwartz       Reed              SV     18                       18   AG Are Already Great!
+120 9909 Hu             Yunke (Lily)      CC     18                       18   MNCCS Factorials
+120 9747 Strauss        Fritz             ML     18                       18   We Answer for 6!
+120 9823 Baumgartel     Maddox            BF     18                       18   BCAGL The Electoral College
+120 9503 Skott          Nathan            PH     18                       18   A Minor Vibe
+131 9916 Zhou           Michelle          CC     16                       16   MNCCS Factorials
+131 9739 Dobbins        Arthur            ML     16                       16   We Answer for 6!
+131 9917 Xia            Avery             CC     16                       16   MNCCS Overweight Donuts
+131 9953 Chen           Alex              AA     16                       16   Butter Chicken Curie
+131 9954 Yim            Olivia            AA     16                       16   Butter Chicken Curie
+136 10101 Deshpande     Abha              PB     14                       14   In the Oval Office
+136 10049 Hobson        Amaya             DT     14                       14   FLICS Sour Patch Kids
+136 9862 Hustead        Johannah          AM     14                       14   BCAGL The Oval Office Squad
+136 9741 Kadap          Jaden             ML     14                       14   We Answer for 6!
+136 9770 Perri          Rosalie           HK     14                       14   AG Are Already Great!
+136 9397 Richard        Keziah            RO     14                       14   BCAGL Mount Rushmore Masters
+136 9744 Parekh         Rohan             ML     14                       14   Dining Room Cabinet
+136 9501 Glover         Kennedy           PH     14                       14   A Minor Vibe
+136 9951 Fu             Curtis            AA     14                       14   Chicken Sigma Masala
+145 9718 Dombrowksi     Connor            MN     12                       12   Secretary of Education?
+145 9749 Tokarczyk      Stas              ML     12                       12   Future Vice Presidents
+145 9831 Howat          Nathan            NO     12                       12   Atomic Bombs
+145 9926 O'Leary        Liam              BE     12                       12   BCAGL Swing State Strategists
+145 10113 Shah          Aria              PB     12                       12   The Free People
+                                                                                                Page 3 of 8
+                              2025 AGLOA National Tournament
+                           Elementary Division Presidents Standings as of 4/26/2025 5:17:07PM
+145 9963 Murali             Ardra             AA     12                       12   The Albert Finesteins
+145 9962 Park               Ryan              AA     12                       12   The Albert Finesteins
+145 9413 Cothen             Margie            BE     12                       12   BCAGL Hail to the Chiefs
+153 9918 Baker              Addison           BX     10                       10   BCAGL Hail to the Chiefs
+153 9851 Roperti            Nina              CV     10                       10   BCAGL The Executive Branch
+153 9504 Reuter             Trey              PH     10                       10   No Cap, All Rizz
+153 9115 Prather            Sarah             PH     10                       10   No Cap, All Rizz
+153 9716 Elgohari           Adam              MN     10                       10   We are not impeached!
+153 9745 Prosser            Liam              ML     10                       10   Dining Room Cabinet
+153 9892 Kirchhof           Lillian           SV     10                       10   President 47
+153 9978 Mohieldin          Sayid             IL     10                       10   Lowkey Legends
+153 9889 Roth               Jace              SV     10                       10   What number is Ben Franklin?
+153 10053 Bell              Aubrie            DT     10                       10   FLICS Sour Patch Kids
+153 9834 Mattern            Isaac             FR     10                       10   BCAGL The Commander-in-Chiefs
+153 9424 Rowse              Linden            BE     10                       10   BCAGL Swing State Strategists
+153 9410 Rietscha           Charisma          BE     10                       10   BCAGL The Founding Fathers
+153 9265 Sharma             Ayanna            CM     10                       10   Scholars GOAT
+153 9422 Bovalino           Evan              BE     10                       10   BCAGL Mount Rushmore Masters
+153 9423 Jeffers            Grant             BE     10                       10   BCAGL The Electoral College
+169 9039 Prather            Jonethan          PH      8                        8   No Cap, All Rizz
+169 9416 Bauman             Emmett            BE      8                        8   BCAGL The Oval Office Squad
+169 9921 Grimm              Dyer              BE      8                        8   BCAGL The Founding Fathers
+169 9961 Zheng              Sabrina           AA      8                        8   Get Your Pi On
+169 9932 Sanders            Markus            RV      8                        8   3 PA Pres Combo
+169 9788 Gassner            Wyatt             SH      8                        8   Reagan's Jellybeans
+175 9931 Valentino          Angelo            RV      6                        6   BCAGL The Founding Fathers
+175 9891 Jacobs             Josh              SV      6                        6   We are not impeached!
+175 9506 Hackney            Tristan           PH      6                        6   Lowkey Legends
+175 9907 Morrison           Kooper            NB      6                        6   BCAGL The Oval Office Squad
+175 9748 Tedesco            Dominic           ML      6                        6   Future Vice Presidents
+175 9900 Vogan              Quinn             SV      6                        6   AG Are Already Great!
+175 9923 Ziegler            Haylee            BE      6                        6   BCAGL The Commander-in-Chiefs
+175 9906 Godfrey            Connor            NB      6                        6   3 PA Pres Combo
+175 9767 Pipher             Landyn            SR      6                        6   Reagan's Jellybeans
+175 9040 Barber             Clark             PH      6                        6   Lowkey Legends
+175 9154 Neilson            Kate              MN      6                        6   We are not impeached!
+175 8645 Williams           Airam             HO      6                        6   BCAGL The Commander-in-Chiefs
+175 9795 Joseph             Indigo            MS      6                        6   President 47
+175 9857 Jabaut-McDowell    Nora              AM      6                        6   BCAGL The Executive Branch
+175 9041 Tonda              Mara              PH      6                        6   A Minor Vibe
+175 10114 Siddiqui          Arham             PB      6                        6   In the Oval Office
+175 10056 Horne             Lyric             UE      6                        6   U Snooze U Lose
+175 10111 Pasad             Vivaan            PB      6                        6   In the Oval Office
+175 10109 Orejarena         Christopher       PB      6                        6   The Free People
+175 10057 Knight            Jacob             UE      6                        6   U Snooze U Lose
+195 9942 Sayles             Anna              AA      4                        4   Steam Supreme
+195 10104 Kamal             Fayyad            PB      4                        4   The Free People
+197 9796 Johnson            Xaria             MS      2                        2   We are not impeached!
+197 9927 Goerdt             Lilliana          BE      2                        2   BCAGL Hail to the Chiefs
+197 10108 Nemzer            Joseph            PB      2                        2   In the Oval Office
+197 10055 Able              Zoe               UE      2                        2   U Snooze U Lose
+197 10103 Ginn              Connor            PB      2                        2   The Free People
+202 9858 Smith              Trinity           AM      0                        0   BCAGL The Commander-in-Chiefs
+202 9895 Hauck              Ella              SV      0                        0   What number is Ben Franklin?
+202 9945 Jeong              Ian               AA      0                        0   Get Your Pi On
+202 9920 Milko              Brody             BE      0                        0   BCAGL The Electoral College
+202 9774 Phillips           Austin            HK      0                        0   Secretary of Education?
+202 9846 Conti              Lydia             MO      0                        0   Reagan's Jellybeans
+
+
+
+
+                                                                                                    Page 4 of 8
+                          2025 AGLOA National Tournament
+                       Elementary Division Presidents Standings as of 4/26/2025 5:17:07PM
+Section: A
+Rank     ID Team Name                                                       GEO       1     2     3           4 Total
+   1   3614 NOAGL Appeal to Victory                                         NO      278                           278
+   2   4080 Chief Executives                                                PB      242                           242
+   3   3661 IΓÇÖll Think About It                                           NO      232                           232
+   4   3870 Kennedy's Revenge                                               IU      198                           198
+   5   4001 Scholars GOAT                                                   CM      182                           182
+   5   3871 Watergate Winners                                               IU      182                           182
+   7   3954 Butter Chicken Curie                                            AA      180                           180
+   8   3780 Buchanan's Bunch                                                WP      176                           176
+   9   3616 Atomic Bombs                                                    NO      164                           164
+  10   3960 Chicken Sigma Masala                                            AA      162                           162
+  11   3958 Steam Supreme                                                   AA      156                           156
+  12   4081 President #48                                                   PB      152                           152
+  13   3969 MNCCS Overweight Donuts                                         CC      142                           142
+  14   4002 Team Name                                                       SB      140                           140
+  15   3970 MNCCS Factorials                                                CC      126                           126
+  16   3820 President 47                                                    WP      124                           124
+  16   3690 BCAGL Mount Rushmore Masters                                    BV      124                           124
+  18   3955 The Albert Finesteins                                           AA      118                           118
+  19   3783 Dining Room Cabinet                                             WP      114                           114
+  20   4031 A Minor Vibe                                                    PH      110                           110
+  21   3686 BCAGL The Oval Office Squad                                     BV      102                           102
+  22   3822 AG Are Already Great!                                           WP      100                           100
+  22   3819 What number is Ben Franklin?                                    WP      100                           100
+  22   3781 Future Vice Presidents                                          WP      100                           100
+  25   3704 BCAGL Swing State Strategists                                   BV       98                            98
+  25   4022 FLICS Sour Patch Kids                                           DT       98                            98
+  25   3782 We Answer for 6!                                                WP       98                            98
+  28   3698 BCAGL The Electoral College                                     BV       94                            94
+  29   3687 BCAGL The Executive Branch                                      BV       92                            92
+  29   3872 Reagan's Jellybeans                                             IU       92                            92
+  31   3957 Get Your Pi On                                                  AA       88                            88
+  32   3821 Secretary of Education?                                         WP       76                            76
+  32   3695 BCAGL The Founding Fathers                                      BV       76                            76
+  34   4083 In the Oval Office                                              PB       74                            74
+  35   4032 No Cap, All Rizz                                                PH       64                            64
+  36   3702 BCAGL Hail to the Chiefs                                        BV       62                            62
+  37   3999 U Snooze U Lose                                                 UE       56                            56
+  38   4082 The Free People                                                 PB       52                            52
+  39   3694 BCAGL The Commander-in-Chiefs                                   BV       46                            46
+  39   3823 We are not impeached!                                           WP       46                            46
+  41   4033 Lowkey Legends                                                  PH       40                            40
+  42   3824 3 PA Pres Combo                                                 WP       38                            38
+
+
+
+
+                                                                                                Page 5 of 8
+                              2025 AGLOA National Tournament
+                           Elementary Division Presidents Standings as of 4/26/2025 5:17:07PM
+Rank   ID LAST              FIRST              GEO     1     2     3      4 Total Team
+   1 9723 Rivenburgh        Marie             NO     72                       72   NOAGL Appeal to Victory
+   2 9285 Jones             Langston          NO     70                       70   NOAGL Appeal to Victory
+   3 9956 Subbu Arumugam    Jyothsana         AA     68                       68   Butter Chicken Curie
+   4 9266 Raval             Hetvi             CM     62                       62   Scholars GOAT
+   5 9783 Copper            Gianna            WM     54                       54   Kennedy's Revenge
+   5 9290 Davis             Henry             NO     54                       54   IΓÇÖll Think About It
+   5 9287 Kirchem           Charles           NO     54                       54   NOAGL Appeal to Victory
+   5 9761 Menold            Giovanni          GV     54                       54   Watergate Winners
+   5 9958 Ross              Thomas            AA     54                       54   Chicken Sigma Masala
+  10 9725 Neill             Claire            NO     52                       52   IΓÇÖll Think About It
+  11 10102 Foldes           Alexander (AJ)    PB     50                       50   Chief Executives
+  11 10112 Ramallo          Renzo             PB     50                       50   Chief Executives
+  13 9181 Evan              Garren            ML     48                       48   Dining Room Cabinet
+  13 9474 Sauveur           Matthew           PB     48                       48   Chief Executives
+  13 8678 Brocklehurst      Penn              LV     48                       48   Kennedy's Revenge
+  13 9727 Bergman           Raymond           NO     48                       48   Atomic Bombs
+  13 9738 Ding              Alexander         ML     48                       48   Buchanan's Bunch
+  13 9726 Steger            Samantha          NO     48                       48   Atomic Bombs
+  13 10115 Unnam            Shaurya           PB     48                       48   Chief Executives
+  13 9948 Tan               Andy              AA     48                       48   Chicken Sigma Masala
+  21 9475 Shandalingam      Diya              PB     46                       46   In the Oval Office
+  21 9805 Moore             Simon             GC     46                       46   Reagan's Jellybeans
+  21 9959 Lou               Adam              AA     46                       46   Steam Supreme
+  21 9291 Collord           Aidan             NO     46                       46   IΓÇÖll Think About It
+  21 9853 Saykin            Micah             CV     46                       46   BCAGL Mount Rushmore Masters
+  21 10105 Kerper           Justin            PB     46                       46   Chief Executives
+  27 9294 Saquet            Veronica          NO     44                       44   IΓÇÖll Think About It
+  27 9952 Lu                Alexander         AA     44                       44   Butter Chicken Curie
+  27 9995 Raval             Anshvi            CM     44                       44   Scholars GOAT
+  30 9753 Zhou              Jeffrey           ML     42                       42   Buchanan's Bunch
+  30 10025 Rao              Achyutha          AA     42                       42   Steam Supreme
+  30 9289 Stein             Elliot            NO     42                       42   NOAGL Appeal to Victory
+  33 9288 Morice            Nicolo            NO     40                       40   NOAGL Appeal to Victory
+  34 9902 Donaldson         Landon            SV     38                       38   President 47
+  34 9898 Kazmarek          Ashlynn           SV     38                       38   What number is Ben Franklin?
+  34 10107 Maram            Hasya Reddy       PB     38                       38   President #48
+  34 9781 Johns             Ethan             WM     38                       38   Watergate Winners
+  34 9896 Pallikkattil      Akshaye           SV     38                       38   President 47
+  34 9500 Chen              Chloe             PH     38                       38   A Minor Vibe
+  34 8890 Chan              Katherine         PB     38                       38   President #48
+  34 9876 Logue             Caleb             HI     38                       38   Watergate Winners
+  34 9230 Sims              Charron           BF     38                       38   BCAGL The Electoral College
+  34 9860 Singh             Jace              AM     38                       38   BCAGL The Oval Office Squad
+  44 9957 Zuo               Jamie             AA     36                       36   The Albert Finesteins
+  44 9912 Li                Aiden             CC     36                       36   MNCCS Overweight Donuts
+  44 9724 Fort              Sophia            NO     36                       36   IΓÇÖll Think About It
+  44 9913 Lou               Chelsea           CC     36                       36   MNCCS Overweight Donuts
+  44 9955 Zhu               Shaun             AA     36                       36   Butter Chicken Curie
+  44 9871 Pflugh            Farah             CV     36                       36   BCAGL The Oval Office Squad
+  50 9046 Slinin            Ellie             PH     34                       34   A Minor Vibe
+  50 9737 Airuvelil         Roshan            ML     34                       34   Buchanan's Bunch
+  50 8826 Wible             Ryan              HI     34                       34   Kennedy's Revenge
+  50 8825 Wible             Matthew           HI     34                       34   Kennedy's Revenge
+  50 9859 Paganie           Mia               AM     34                       34   BCAGL Swing State Strategists
+  50 9552 Do                Andy              SB     34                       34   Team Name
+  50 9915 Xie               Joshua            CC     34                       34   MNCCS Factorials
+  50 9260 Goyal             Kabir             CM     34                       34   Scholars GOAT
+  50 9790 Burks             Caden             AV     34                       34   What number is Ben Franklin?
+  59 9144 McElravy          Deklan            KC     32                       32   Reagan's Jellybeans
+  59 9960 Wu                Brayden           AA     32                       32   Steam Supreme
+  59 10034 Leggett          Michael           SB     32                       32   Team Name
+  59 9897 Pattnaik          Adweta            SV     32                       32   AG Are Already Great!
+  59 9715 Johnson           Greta             MN     32                       32   President 47
+  59 9361 Schomburg         Lucas             FR     32                       32   BCAGL The Founding Fathers
+  59 9996 Penmetsa          Myla              CM     32                       32   Scholars GOAT
+  59 9818 Schriver          Dyllan            BF     32                       32   BCAGL The Executive Branch
+  59 9908 Chen              Bizhen            CC     32                       32   MNCCS Factorials
+  59 9941 Berhanu           Joseph            AA     32                       32   Steam Supreme
+  69 9180 Eshenbaugh        Dylan             ML     30                       30   Buchanan's Bunch
+  69 9946 Dong              Shuyu             AA     30                       30   Get Your Pi On
+  69 9886 Kandipuppa        Anaya             SV     30                       30   AG Are Already Great!
+  69 9980 Shi               Janie             AA     30                       30   The Albert Finesteins
+  69 9829 Bartkowiak        Hudson            NO     30                       30   Atomic Bombs
+  74 9300 Gibb              Henry             HI     28                       28   Kennedy's Revenge
+                                                                                                    Page 6 of 8
+                          2025 AGLOA National Tournament
+                       Elementary Division Presidents Standings as of 4/26/2025 5:17:07PM
+ 74 10009 Wu            Elaine            AA     28                       28   The Albert Finesteins
+ 74 9443 Kwidis         Eleni             NB     28                       28   BCAGL The Electoral College
+ 74 9943 Pierne         Leo               AA     28                       28   Get Your Pi On
+ 74 10051 Cooper        Shyne             DT     28                       28   FLICS Sour Patch Kids
+ 74 9438 Cao            Claire            CC     28                       28   MNCCS Overweight Donuts
+ 74 9852 Langelli       Lilyanne          CV     28                       28   BCAGL Mount Rushmore Masters
+ 74 9746 Stoner         Jack              ML     28                       28   We Answer for 6!
+ 74 10098 Barreca       Wyatt             PB     28                       28   The Free People
+ 74 9752 Workman        Henry             ML     28                       28   Future Vice Presidents
+ 74 9742 Lortz          Brody             ML     28                       28   Future Vice Presidents
+ 74 10035 Shreve        Dominick          SB     28                       28   Team Name
+ 74 10099 Bartolini     Micah             PB     28                       28   President #48
+ 87 10050 Muhammad      Samiyah           DT     26                       26   FLICS Sour Patch Kids
+ 87 9732 Bayer, Ella    NULL              KC     26                       26   Watergate Winners
+ 87 9910 Ji             Jason             CC     26                       26   MNCCS Overweight Donuts
+ 87 9950 Chen           Austin            AA     26                       26   Chicken Sigma Masala
+ 87 9914 Tang           Allen             CC     26                       26   MNCCS Factorials
+ 87 9762 Sepos          Jacqueline        GV     26                       26   Watergate Winners
+ 87 9828 Mahl           Andrew            NO     26                       26   Atomic Bombs
+ 87 10110 Pandit        Kavya             PB     26                       26   President #48
+ 87 10033 Schilling     Theodore          SB     26                       26   Team Name
+ 87 9750 Webler         Charles           ML     26                       26   Future Vice Presidents
+ 87 9457 Fodor          Britney           AM     26                       26   BCAGL Mount Rushmore Masters
+ 98 9396 Egley          Jordan            RO     24                       24   BCAGL The Commander-in-Chiefs
+ 98 9409 Courteau       Brooklynn         BE     24                       24   BCAGL Swing State Strategists
+ 98 9148 Ewing          Teagan            HK     24                       24   Secretary of Education?
+ 98 9769 Violet         Rudy              HK     24                       24   3 PA Pres Combo
+102 9842 Geiser         John              BL     22                       22   BCAGL The Executive Branch
+102 9743 Milburn        Kyle              ML     22                       22   Dining Room Cabinet
+102 10106 Lubeski       Soleil            PB     22                       22   President #48
+102 10052 Parker        Jaiden            UE     22                       22   U Snooze U Lose
+102 9890 Duggal         Japas             SV     22                       22   We are not impeached!
+102 9944 Muthyala       Eli               AA     22                       22   Get Your Pi On
+102 9928 Gedman         Teddy             BE     22                       22   BCAGL The Executive Branch
+102 9755 Dunbar         William           ML     22                       22   We Answer for 6!
+102 9740 Dutta          Aadit             ML     22                       22   Buchanan's Bunch
+111 9899 Grider         Nora              SV     20                       20   Secretary of Education?
+111 10054 Asberry       Sylvester         UE     20                       20   U Snooze U Lose
+111 9442 Berger         Brooke            NB     20                       20   BCAGL Hail to the Chiefs
+111 10032 Capstick      Jonah             SB     20                       20   Team Name
+111 9751 Woodruff       James             ML     20                       20   Dining Room Cabinet
+111 9713 Zeiler         Vincent           MN     20                       20   Secretary of Education?
+111 10048 Pitt          Zendayah          DT     20                       20   FLICS Sour Patch Kids
+111 9362 McGowan        Jameson           FR     20                       20   BCAGL The Founding Fathers
+111 9949 Chen           Easton            AA     20                       20   Chicken Sigma Masala
+120 9043 Brantley       Morgan            PH     18                       18   No Cap, All Rizz
+120 9925 Kudritz        Jonah             BE     18                       18   BCAGL Hail to the Chiefs
+120 9911 King           Kate              CC     18                       18   Lowkey Legends
+120 9042 Tonda          Sara              PH     18                       18   No Cap, All Rizz
+120 9924 Meyer          Jacoby            BE     18                       18   BCAGL Swing State Strategists
+120 9893 Guzzo          Nico              SV     18                       18   What number is Ben Franklin?
+120 9888 Schwartz       Reed              SV     18                       18   AG Are Already Great!
+120 9909 Hu             Yunke (Lily)      CC     18                       18   MNCCS Factorials
+120 9747 Strauss        Fritz             ML     18                       18   We Answer for 6!
+120 9823 Baumgartel     Maddox            BF     18                       18   BCAGL The Electoral College
+120 9503 Skott          Nathan            PH     18                       18   A Minor Vibe
+131 9916 Zhou           Michelle          CC     16                       16   MNCCS Factorials
+131 9739 Dobbins        Arthur            ML     16                       16   We Answer for 6!
+131 9917 Xia            Avery             CC     16                       16   MNCCS Overweight Donuts
+131 9953 Chen           Alex              AA     16                       16   Butter Chicken Curie
+131 9954 Yim            Olivia            AA     16                       16   Butter Chicken Curie
+136 10101 Deshpande     Abha              PB     14                       14   In the Oval Office
+136 10049 Hobson        Amaya             DT     14                       14   FLICS Sour Patch Kids
+136 9862 Hustead        Johannah          AM     14                       14   BCAGL The Oval Office Squad
+136 9741 Kadap          Jaden             ML     14                       14   We Answer for 6!
+136 9770 Perri          Rosalie           HK     14                       14   AG Are Already Great!
+136 9397 Richard        Keziah            RO     14                       14   BCAGL Mount Rushmore Masters
+136 9744 Parekh         Rohan             ML     14                       14   Dining Room Cabinet
+136 9501 Glover         Kennedy           PH     14                       14   A Minor Vibe
+136 9951 Fu             Curtis            AA     14                       14   Chicken Sigma Masala
+145 9718 Dombrowksi     Connor            MN     12                       12   Secretary of Education?
+145 9749 Tokarczyk      Stas              ML     12                       12   Future Vice Presidents
+145 9831 Howat          Nathan            NO     12                       12   Atomic Bombs
+145 9926 O'Leary        Liam              BE     12                       12   BCAGL Swing State Strategists
+145 10113 Shah          Aria              PB     12                       12   The Free People
+                                                                                                Page 7 of 8
+                              2025 AGLOA National Tournament
+                           Elementary Division Presidents Standings as of 4/26/2025 5:17:07PM
+145 9963 Murali             Ardra             AA     12                       12   The Albert Finesteins
+145 9962 Park               Ryan              AA     12                       12   The Albert Finesteins
+145 9413 Cothen             Margie            BE     12                       12   BCAGL Hail to the Chiefs
+153 9918 Baker              Addison           BX     10                       10   BCAGL Hail to the Chiefs
+153 9851 Roperti            Nina              CV     10                       10   BCAGL The Executive Branch
+153 9504 Reuter             Trey              PH     10                       10   No Cap, All Rizz
+153 9115 Prather            Sarah             PH     10                       10   No Cap, All Rizz
+153 9716 Elgohari           Adam              MN     10                       10   We are not impeached!
+153 9745 Prosser            Liam              ML     10                       10   Dining Room Cabinet
+153 9892 Kirchhof           Lillian           SV     10                       10   President 47
+153 9978 Mohieldin          Sayid             IL     10                       10   Lowkey Legends
+153 9889 Roth               Jace              SV     10                       10   What number is Ben Franklin?
+153 10053 Bell              Aubrie            DT     10                       10   FLICS Sour Patch Kids
+153 9834 Mattern            Isaac             FR     10                       10   BCAGL The Commander-in-Chiefs
+153 9424 Rowse              Linden            BE     10                       10   BCAGL Swing State Strategists
+153 9410 Rietscha           Charisma          BE     10                       10   BCAGL The Founding Fathers
+153 9265 Sharma             Ayanna            CM     10                       10   Scholars GOAT
+153 9422 Bovalino           Evan              BE     10                       10   BCAGL Mount Rushmore Masters
+153 9423 Jeffers            Grant             BE     10                       10   BCAGL The Electoral College
+169 9039 Prather            Jonethan          PH      8                        8   No Cap, All Rizz
+169 9416 Bauman             Emmett            BE      8                        8   BCAGL The Oval Office Squad
+169 9921 Grimm              Dyer              BE      8                        8   BCAGL The Founding Fathers
+169 9961 Zheng              Sabrina           AA      8                        8   Get Your Pi On
+169 9932 Sanders            Markus            RV      8                        8   3 PA Pres Combo
+169 9788 Gassner            Wyatt             SH      8                        8   Reagan's Jellybeans
+175 9931 Valentino          Angelo            RV      6                        6   BCAGL The Founding Fathers
+175 9891 Jacobs             Josh              SV      6                        6   We are not impeached!
+175 9506 Hackney            Tristan           PH      6                        6   Lowkey Legends
+175 9907 Morrison           Kooper            NB      6                        6   BCAGL The Oval Office Squad
+175 9748 Tedesco            Dominic           ML      6                        6   Future Vice Presidents
+175 9900 Vogan              Quinn             SV      6                        6   AG Are Already Great!
+175 9923 Ziegler            Haylee            BE      6                        6   BCAGL The Commander-in-Chiefs
+175 9906 Godfrey            Connor            NB      6                        6   3 PA Pres Combo
+175 9767 Pipher             Landyn            SR      6                        6   Reagan's Jellybeans
+175 9040 Barber             Clark             PH      6                        6   Lowkey Legends
+175 9154 Neilson            Kate              MN      6                        6   We are not impeached!
+175 8645 Williams           Airam             HO      6                        6   BCAGL The Commander-in-Chiefs
+175 9795 Joseph             Indigo            MS      6                        6   President 47
+175 9857 Jabaut-McDowell    Nora              AM      6                        6   BCAGL The Executive Branch
+175 9041 Tonda              Mara              PH      6                        6   A Minor Vibe
+175 10114 Siddiqui          Arham             PB      6                        6   In the Oval Office
+175 10056 Horne             Lyric             UE      6                        6   U Snooze U Lose
+175 10111 Pasad             Vivaan            PB      6                        6   In the Oval Office
+175 10109 Orejarena         Christopher       PB      6                        6   The Free People
+175 10057 Knight            Jacob             UE      6                        6   U Snooze U Lose
+195 9942 Sayles             Anna              AA      4                        4   Steam Supreme
+195 10104 Kamal             Fayyad            PB      4                        4   The Free People
+197 9796 Johnson            Xaria             MS      2                        2   We are not impeached!
+197 9927 Goerdt             Lilliana          BE      2                        2   BCAGL Hail to the Chiefs
+197 10108 Nemzer            Joseph            PB      2                        2   In the Oval Office
+197 10055 Able              Zoe               UE      2                        2   U Snooze U Lose
+197 10103 Ginn              Connor            PB      2                        2   The Free People
+202 9858 Smith              Trinity           AM      0                        0   BCAGL The Commander-in-Chiefs
+202 9895 Hauck              Ella              SV      0                        0   What number is Ben Franklin?
+202 9945 Jeong              Ian               AA      0                        0   Get Your Pi On
+202 9920 Milko              Brody             BE      0                        0   BCAGL The Electoral College
+202 9774 Phillips           Austin            HK      0                        0   Secretary of Education?
+202 9846 Conti              Lydia             MO      0                        0   Reagan's Jellybeans
+
+
+
+
+                                                                                                    Page 8 of 8
+

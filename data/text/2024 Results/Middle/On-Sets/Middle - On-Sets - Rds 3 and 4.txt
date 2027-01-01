@@ -1,0 +1,479 @@
+                         2024 AGLOA National Tournament
+                         Middle Division On-Sets Standings as of 4/20/2024 3:48:59PM
+Section: A
+Rank     ID Team Name                                                      GEO          1    2     3       4 Total
+   1   3513 Northville Orange Crushers                                     NR          30   25    30      27   112
+   2   3446 Victory by Penguins!                                           SB          30   26    20      21    97
+   3   3491 Shell Shocked                                                  AA          20   26    24      22    92
+   4   3321 Master Minds                                                   NO          15   19    23      24    81
+   5   3485 UPSM Marines                                                   UM          18   20    18      24    80
+   5   3167 Codachrome                                                     WP          22   18    22      18    80
+   7   3518 DPSCD Bates T Rex                                              DT          19   16    17      16    68
+   8   3521 DPSCD Bates Brontosaurus                                       DT          17   14    17      16    64
+   9   3539 DPSCD Mackenzie Marvel Madness                                 DT          12   12    12      11    47
+
+Section: B
+Rank     ID Team Name                                                      GEO          1    2     3       4 Total
+   1   3479 MNCCS The Who                                                  CC          25   30    30      28   113
+   2   3241 Brother Martin                                                 NO          24   24    22      24    94
+   3   3166 Cardsharks                                                     WP          26   19    21      22    88
+   4   3484 UPSM Phantom Troupe                                            UM          22   14    23      25    84
+   5   3430 We're Here                                                     IU          18   24    18      22    82
+   6   3514 Northville Radioactive                                         NR          20   21    21      17    79
+   7   3452 Cardinales                                                     JF          19   21    19      16    75
+   8   3520 Bates Triceratop                                               DT          15   14    16      13    58
+   9   3541 DPSCD Munger That Better Team                                  DT           9   11     8      11    39
+
+Section: C
+Rank     ID Team Name                                                      GEO          1    2     3       4 Total
+   1   3490 Humpty Dumpties                                                AA          26   25    29      30   110
+   2   3240 The V is Ours!                                                 NO          27   28    23      26   104
+   3   3451 Abigail Massets Corrupt Cabinet                                JF          19   26    24      24    93
+   4   3481 MNCCS The What                                                 CC          23   18    24      26    91
+   5   3515 Northville Warheads                                            NR          26   24    21      18    89
+   6   3169 WPAGL Mid Onsets Individuals                                   WP          14   20    17      19    70
+   7   3537 DPSCD Mackenzie Lords of the Galaxy                            DT          15   16    12      12    55
+   8   3560 3 MI + 1 PA Middle OS Individuals                              ZZ          13   13    13      12    51
+
+Section: D
+Rank     ID Team Name                                                      GEO          1    2     3       4 Total
+   1   3480 MNCCS The Why                                                  CC          26   28    27      30   111
+   2   3489 The Gubble Buppies                                             AA          26   26    28      27   107
+   3   3450 For Layman                                                     JF          24   26    25      26   101
+   4   3431 Just Dino-Nuggies                                              IU          22   21    20      22    85
+   5   3319 Thinkin' Lincolns                                              NO          22   19    22      19    82
+   6   3532 DPSCD Clippert Southwest Gurus                                 DT          17   19    14      16    66
+   7   3168 Colors of the Wind                                             WP          19   13    12      14    58
+   8   3535 DPSCD Mackenzie The Justice League                             DT          11   16    16      14    57
+   9   3528 Bates Velociraptor                                             DT          13   12    16      12    53
+
+
+
+
+                                                                                                 Page 1 of 8
+                              2024 AGLOA National Tournament
+                             Middle Division On-Sets Standings as of 4/20/2024 3:48:59PM
+Rank    ID LAST             FIRST             GEO     1     2    3      4 Total Team
+   1   8143 Yan             Summer           NR      6     6    6     6     24    Northville Orange Crushers
+   1   8425 Iyer            Arjun            AA      6     6    6     6     24    The Gubble Buppies
+   1   8786 Liu             Andrew           CC      6     6    6     6     24    MNCCS The Why
+   1   8147 Pochhareddy     Anvesh           NR      6     6    6     6     24    Northville Orange Crushers
+   1   8391 Kim             Chloe            AA      6     6    6     6     24    Humpty Dumpties
+   6   8058 Wu              Amira            CC      6     6    5     6     23    MNCCS The Why
+   6   8787 Luo             Katie            CC      6     5    6     6     23    MNCCS The What
+   6   8476 Choi            Isabella         AA      6     6    5     6     23    Humpty Dumpties
+   6   8061 Wen             Nathan           CC      6     6    6     5     23    MNCCS The Who
+   6   8933 Lu              Natalie          AA      6     5    6     6     23    Humpty Dumpties
+   6   8062 Hong            Andrew           CC      5     6    6     6     23    MNCCS The Who
+   6   8078 Xie             Ryan             CC      6     6    6     5     23    MNCCS The Who
+   6   8341 Emerson         Anabell          NO      6     6    5     6     23    The V is Ours!
+   6   9545 Higginbotham    Kenneth          SB      6     6    6     5     23    Victory by Penguins!
+   6   8421 Chen            Varick           AA      6     5    6     6     23    The Gubble Buppies
+   6   8146 Jiang           Sophia           NR      6     6    6     5     23    Northville Orange Crushers
+  17   9067 Radish          Felix            NO      4     6    6     6     22    Master Minds
+  17   8226 Hymel           Therese          NO      6     5    5     6     22    The V is Ours!
+  17   8225 Hymel           Camille          NO      6     6    6     4     22    The V is Ours!
+  17   8090 Wang            Alice            CC      4     6    6     6     22    MNCCS The Who
+  17   8065 Lee             Alaina           CC      4     6    6     6     22    MNCCS The Why
+  17   9573 Mudiyanselage   Senith           AA      6     6    6     4     22    Shell Shocked
+  17   8066 Mou             Aiden            CC      4     6    6     6     22    MNCCS The Who
+  17   8059 Mui             Alisa            CC      4     6    6     6     22    MNCCS The Why
+  17   8547 Nguyen          Leo              JA      6     5    5     6     22    3 MI + 1 PA Middle OS Individuals
+  17   8963 Muhammad        Khan             JF      6     6    5     5     22    For Layman
+  27   8149 Pavuluri        Tanmay           NR      6     5    6     4     21    Northville Orange Crushers
+  27   8938 Hwang           Gyurin           AA      3     6    6     6     21    Humpty Dumpties
+  27   8934 Sathe           Joell            AA      5     4    6     6     21    Shell Shocked
+  27   8670 Sibal           Ian              SB      6     6    5     4     21    Victory by Penguins!
+  27   8922 Jones           Kaleb            UM      4     6    6     5     21    UPSM Marines
+  27   8931 He              Andy             AA      4     6    6     5     21    The Gubble Buppies
+  27   8420 Wang            Benjamin         AA      6     3    6     6     21    The Gubble Buppies
+  27   8397 Xie             Alyvia           JF      3     6    6     6     21    Abigail Massets Corrupt Cabinet
+  27   9275 Matthews        Christian        NO      4     6    6     5     21    Brother Martin
+  36   8398 Henry           Jasmine          JF      6     6    4     4     20    For Layman
+  36   8148 Akinyemi        Ayo              NR      6     4    4     6     20    Northville Radioactive
+  36   8390 Tandon          Dev              JF      4     4    6     6     20    For Layman
+  36   9271 Rivenburgh      Augustin         NO      6     4    4     6     20    Brother Martin
+  36   8145 Yan             Mia              NR      6     2    6     6     20    Northville Orange Crushers
+  36   8929 Dennis          Azuri            UM      6     2    6     6     20    UPSM Phantom Troupe
+  36   9536 Duvoisin        Abigail          JF      5     6    5     4     20    Abigail Massets Corrupt Cabinet
+  36   8386 Hossain         Sameen           JF      4     6    4     6     20    For Layman
+  36   9332 Shannon         Jacob            MO      6     6    2     6     20    Just Dino-Nuggies
+  36   8920 Jemison         Nicole           UM      6     4    5     5     20    UPSM Phantom Troupe
+  36   8761 meeder          alexander        SV      6     6    6     2     20    Codachrome
+  36   8253 Wever           James            NO      5     6    3     6     20    The V is Ours!
+  36   8055 Kalani          Tejas            CC      6     4    4     6     20    MNCCS The Why
+  49   9274 Nguyen          David            NO      2     6    6     5     19    Brother Martin
+  49   8747 Paladino        Brayden          MO      5     6    2     6     19    We're Here
+  49   8943 Ramesh          Vedant           JF      4     4    6     5     19    For Layman
+  49   9594 Rawlings        Miles            UM      4     5    4     6     19    UPSM Marines
+  49   9000 Babichev        Artem            NR      6     5    2     6     19    Northville Warheads
+  49   8691 Fancella        Caleb            AV      5     2    6     6     19    Cardsharks
+  49   8015 Chen            Ethan            AA      5     2    6     6     19    Humpty Dumpties
+  49   8395 Alsaba          Asfia            JF      5     4    4     6     19    Abigail Massets Corrupt Cabinet
+  49   9306 Ly              Suri             CC      5     4    4     6     19    MNCCS The What
+  49   8112 Watson          Bryce            SB      6     6    3     4     19    Victory by Penguins!
+  49   8732 Lodha           Anay             MA      6     3    4     6     19    Cardsharks
+  49   8423 Jovanovic       Leo              AA      3     6    4     6     19    Shell Shocked
+  49   8069 Tennant         Patrick          WM      6     5    2     6     19    Just Dino-Nuggies
+  62   8370 Smith           Graham           ML      4     4    4     6     18    Codachrome
+  62   8422 Long            Andrew           AA      4     6    4     4     18    The Gubble Buppies
+  62   8396 Manoj Kumar     Anjana           JF      4     5    5     4     18    Abigail Massets Corrupt Cabinet
+  62   8821 Leckwart        Jacob            MO      4     4    6     4     18    Just Dino-Nuggies
+  62   8693 Yungwirth       Jonathan         AV      3     6    4     5     18    Cardsharks
+  62   8840 Caton           Samuel           SR      2     4    6     6     18    WPAGL Mid Onsets Individuals
+  62   8228 Johnston        Avery            NO      6     4    4     4     18    Thinkin' Lincolns
+  62   8152 Jin             Eric             NR      2     6    6     4     18    Northville Radioactive
+  62   9580 Saichandran     Vansh            NR      5     5    4     4     18    Northville Warheads
+  62   8779 Chen            Daniel           CC      6     2    6     4     18    MNCCS The What
+  62   9579 Yendrapalli     Dhruv            NR      4     4    6     4     18    Northville Warheads
+  62   9566 Hurst           Saxon            UM      4     4    6     4     18    UPSM Phantom Troupe
+  62   9538 Dong            Roy              JF      6     4    4     4     18    Cardinales
+                                                                                                   Page 2 of 8
+                             2024 AGLOA National Tournament
+                            Middle Division On-Sets Standings as of 4/20/2024 3:48:59PM
+ 62   9543 Chavez          Elbin           SB       6    4     2     6     18   Victory by Penguins!
+ 62   8157 Ishar           Harman          NR       4    6     6     2     18   Northville Radioactive
+ 62   8150 Sevugan         Rishi           NR       5    6     5     2     18   Northville Warheads
+ 78   8984 Parks           Raymond         DT       5    6     2     4     17   DPSCD Bates T Rex
+ 78   9272 Sithisomwong    Panu            NO       5    6     2     4     17   Thinkin' Lincolns
+ 78   8258 Dhar            Praytush        MA       6    6     3     2     17   Cardsharks
+ 78   8246 Sparacello      Lucy            NO       4    5     4     4     17   The V is Ours!
+ 78   8229 Kennedy         Robert          NO       6    3     2     6     17   Brother Martin
+ 78   9334 Daubenspeck     Graham          MO       2    6     5     4     17   We're Here
+ 78   8746 Stratton        Luke            MO       5    6     4     2     17   We're Here
+ 78   8224 Hodgdon         Hannah          NO       4    3     4     6     17   Thinkin' Lincolns
+ 78   9061 Dobson          Lucas           NO       6    5     4     2     17   Brother Martin
+ 87   9022 Martin          Sierra          DT       6    4     2     4     16   DPSCD Clippert Southwest Gurus
+ 87   8785 Li              Dandy           CC       4    2     6     4     16   MNCCS The What
+ 87   9280 Gorrondona      Kayla           NO       3    4     5     4     16   Master Minds
+ 87   8221 Goertz          Reid            NO       4    4     6     2     16   Thinkin' Lincolns
+ 87   9279 Elmer           Kathleen        NO       2    4     4     6     16   Master Minds
+ 87   8975 Cao             Ella            JF       4    4     5     3     16   Cardinales
+ 87   9336 Domitrovich     Landon          MO       4    2     4     6     16   We're Here
+ 87   9655 Raygoza         Uzziel          DT       4    4     6     2     16   3 MI + 1 PA Middle OS Individuals
+ 87   8153 Pullalarevu     Hrudya          NR       6    4     4     2     16   Northville Warheads
+ 87   9608 Johnson         Peyton          DT       2    6     4     4     16   DPSCD Bates Brontosaurus
+ 87   9597 Murali          Kavin           AA       3    6     4     3     16   Shell Shocked
+ 87   9546 Jamhour         Jade            SB       6    4     4     2     16   Victory by Penguins!
+ 99   8729 Vaseeharan      Viveshan        MA       6    2     4     3     15   Cardsharks
+ 99   9555 Gambhira        Srikar          NO       4    2     4     5     15   Master Minds
+ 99   8393 Davis           Bryce           JF       2    5     4     4     15   Abigail Massets Corrupt Cabinet
+ 99   8640 Cooke           Ethan           GC       6    2     3     4     15   Codachrome
+ 99    568 Parteen         Leeland         JF       2    5     5     3     15   Cardinales
+ 99   9567 Weje            Selena          UM       4    3     2     6     15   UPSM Marines
+ 99   9162 Newbrough       Emily           HK       5    4     2     4     15   Colors of the Wind
+ 99   9307 Tran            Nathaniel       CC       2    5     2     6     15   MNCCS The What
+ 99   8980 Brown           Jaiden          DT       4    2     5     4     15   DPSCD Bates T Rex
+ 99   8138 Breit           Lincoln         HI       4    3     6     2     15   Just Dino-Nuggies
+ 99   9547 Meyers          Remy            SB       2    4     5     4     15   WPAGL Mid Onsets Individuals
+110   8923 Johnson         Ja'Laya         UM       4    2     2     6     14   UPSM Phantom Troupe
+110   8990 McCoy           Michael         DT       2    6     2     4     14   DPSCD Clippert Southwest Gurus
+110   9031 Horne           Michelle        DT       4    2     6     2     14   DPSCD Bates T Rex
+110   9634 Urbina          Matthew         DT       4    4     4     2     14   DPSCD Clippert Southwest Gurus
+110   9276 Moore           Brock           NO       3    2     6     3     14   Thinkin' Lincolns
+110   9575 Lai             Sophie          AA       3    4     4     3     14   Shell Shocked
+110   9609 Leggs           Carly           DT       4    4     4     2     14   Bates Triceratop
+110   9537 Pattam          Maya            JF       3    4     3     4     14   Cardinales
+110   8180 Girish          Nithin          ML       2    4     4     4     14   Codachrome
+110   9570 Canty           Ryleigh         UM       4    4     2     4     14   UPSM Marines
+120   9614 Murphy          Kamryn          DT       2    3     6     2     13   Bates Velociraptor
+120   9649 Parker          Aaliyah         DT       2    2     4     5     13   DPSCD Mackenzie The Justice League
+120   9147 Drosdow         Alexandra       HK       5    2     2     4     13   Colors of the Wind
+120   9658 Morris          Laveal          DT       3    4     2     4     13   3 MI + 1 PA Middle OS Individuals
+120   9373 Geisner         Zach            SR       2    3     4     4     13   Just Dino-Nuggies
+120   8738 Mick            Ellis           LP       4    4     2     3     13   WPAGL Mid Onsets Individuals
+120   9029 Campbell        Ja'Mya          DT       4    4     3     2     13   DPSCD Mackenzie Lords of the Galaxy
+120   9034 Levi            Christian       DT       3    3     4     3     13   DPSCD Mackenzie The Justice League
+120   8751 Smith           Kase            MO       2    4     3     4     13   We're Here
+120   8743 Cromwell        Preston         HK       4    2     5     2     13   Codachrome
+120   9616 Taylor          Keyirrah        DT       3    4     4     2     13   Bates Triceratop
+131   9603 Clement         Heru            DT       2    2     4     4     12   DPSCD Bates Brontosaurus
+131   8945 Triplett        Max             JF       4    4     2     2     12   Cardinales
+131   9281 Niemann         Zoe             NO       2    3     4     3     12   Master Minds
+131   9643 Smith           Khamari         DT       3    2     3     4     12   DPSCD Mackenzie Lords of the Galaxy
+131   8167 Kodare          Landon          MR       4    2     2     4     12   WPAGL Mid Onsets Individuals
+131   8155 Wu              Tony            NR       4    2     3     3     12   Northville Radioactive
+131   8124 Jack            William         MN       2    6     2     2     12   WPAGL Mid Onsets Individuals
+131   9564 Ward            Trenton         UM       2    2     4     4     12   UPSM Phantom Troupe
+131   9611 Lewis           KaCi'           DT       2    2     4     4     12   Bates Triceratop
+131   8979 Alva-Wies       Emmanuel        DT       2    4     2     4     12   DPSCD Bates T Rex
+131   8981 Glenn           Wesley          DT       4    2     2     4     12   DPSCD Bates Brontosaurus
+131   8992 Montaivo        Angel           DT       3    3     2     4     12   DPSCD Clippert Southwest Gurus
+131   9030 Davis           Justice         DT       2    4     4     2     12   DPSCD Mackenzie The Justice League
+131   9178 Novosat-Clark   Liam            ML       4    2     4     2     12   Colors of the Wind
+131   9612 Miller          Marsaun         DT       5    2     3     2     12   DPSCD Bates Brontosaurus
+131   9617 Tobe            Syncere         DT       4    2     4     2     12   DPSCD Bates Brontosaurus
+147   8521 Alonzo-Chilel   Dulce           DT       2    4     2     3     11   DPSCD Munger That Better Team
+147   8921 Guyton          A'rya           UM       2    2     4     3     11   UPSM Marines
+147   9604 Daniels         Shannon         DT       2    3     4     2     11   Bates Velociraptor
+                                                                                                 Page 3 of 8
+                           2024 AGLOA National Tournament
+                          Middle Division On-Sets Standings as of 4/20/2024 3:48:59PM
+147   8156 Mahngar       Navraj          NR       4    3     2     2     11   Northville Radioactive
+147   9648 Brothern      Blake           DT       3    4     2     2     11   DPSCD Mackenzie Marvel Madness
+147   9607 Johnson       Anisa           DT       5    2     2     2     11   Bates Velociraptor
+153   9645 Sanders       Jamon           DT       2    2     4     2     10   DPSCD Mackenzie Marvel Madness
+153   9615 Singleton     Sha'Niyah       DT       4    2     2     2     10   Bates Triceratop
+153   9618 Toussaint     Vivica          DT       4    2     2     2     10   DPSCD Bates T Rex
+153   9619 Williams      Kelsi           DT       2    2     2     4     10   Bates Velociraptor
+153   9640 Williams      Lanay           DT       4    2     2     2     10   DPSCD Mackenzie Lords of the Galaxy
+153   8278 Biertempfel   Kyla            SV       3    3     2     2     10   Colors of the Wind
+153   9641 Tuggle        Jasmine         DT       2    2     4     2     10   DPSCD Clippert Southwest Gurus
+153   9037 Vines         Sameer          DT       2    4     2     2     10   DPSCD Mackenzie Lords of the Galaxy
+153   9650 Alonzo        Alexis          DT       2    2     2     4     10   DPSCD Munger That Better Team
+153   9657 Castro        Anthony         DT       3    3     2     2     10   DPSCD Munger That Better Team
+153   9644 Neely         Anthony         DT       3    2     2     3     10   DPSCD Mackenzie Marvel Madness
+153   9028 Brothern      Emonn           DT       2    4     2     2     10   DPSCD Mackenzie Lords of the Galaxy
+153   9035 Perry         Alyssa          DT       2    4     2     2     10   DPSCD Mackenzie The Justice League
+166   9647 Rucker        Jasmine         DT       2    3     2     2      9   DPSCD Mackenzie The Justice League
+166   9613 Mills         Logan           DT       2    2     2     3      9   Bates Triceratop
+168   9652 Rodriguez     Sarai           DT       2    2     2     2      8   DPSCD Munger That Better Team
+168   9179 Carney        James           ML       2    2     2     2      8   Colors of the Wind
+168   9646 Jackson       Cameron         DT       2    2     2     2      8   DPSCD Mackenzie Marvel Madness
+168   9605 Franklin      Niah            DT       2    2     2     2      8   Bates Velociraptor
+168   9642 Porter        Keyshira        DT       2    2     2     2      8   DPSCD Mackenzie Marvel Madness
+
+
+
+
+                                                                                               Page 4 of 8
+                         2024 AGLOA National Tournament
+                         Middle Division On-Sets Standings as of 4/20/2024 3:48:59PM
+Section: A
+Rank     ID Team Name                                                      GEO          1    2     3       4 Total
+   1   3513 Northville Orange Crushers                                     NR          30   25    30      27   112
+   2   3446 Victory by Penguins!                                           SB          30   26    20      21    97
+   3   3491 Shell Shocked                                                  AA          20   26    24      22    92
+   4   3321 Master Minds                                                   NO          15   19    23      24    81
+   5   3485 UPSM Marines                                                   UM          18   20    18      24    80
+   5   3167 Codachrome                                                     WP          22   18    22      18    80
+   7   3518 DPSCD Bates T Rex                                              DT          19   16    17      16    68
+   8   3521 DPSCD Bates Brontosaurus                                       DT          17   14    17      16    64
+   9   3539 DPSCD Mackenzie Marvel Madness                                 DT          12   12    12      11    47
+
+Section: B
+Rank     ID Team Name                                                      GEO          1    2     3       4 Total
+   1   3479 MNCCS The Who                                                  CC          25   30    30      28   113
+   2   3241 Brother Martin                                                 NO          24   24    22      24    94
+   3   3166 Cardsharks                                                     WP          26   19    21      22    88
+   4   3484 UPSM Phantom Troupe                                            UM          22   14    23      25    84
+   5   3430 We're Here                                                     IU          18   24    18      22    82
+   6   3514 Northville Radioactive                                         NR          20   21    21      17    79
+   7   3452 Cardinales                                                     JF          19   21    19      16    75
+   8   3520 Bates Triceratop                                               DT          15   14    16      13    58
+   9   3541 DPSCD Munger That Better Team                                  DT           9   11     8      11    39
+
+Section: C
+Rank     ID Team Name                                                      GEO          1    2     3       4 Total
+   1   3490 Humpty Dumpties                                                AA          26   25    29      30   110
+   2   3240 The V is Ours!                                                 NO          27   28    23      26   104
+   3   3451 Abigail Massets Corrupt Cabinet                                JF          19   26    24      24    93
+   4   3481 MNCCS The What                                                 CC          23   18    24      26    91
+   5   3515 Northville Warheads                                            NR          26   24    21      18    89
+   6   3169 WPAGL Mid Onsets Individuals                                   WP          14   20    17      19    70
+   7   3537 DPSCD Mackenzie Lords of the Galaxy                            DT          15   16    12      12    55
+   8   3560 3 MI + 1 PA Middle OS Individuals                              ZZ          13   13    13      12    51
+
+Section: D
+Rank     ID Team Name                                                      GEO          1    2     3       4 Total
+   1   3480 MNCCS The Why                                                  CC          26   28    27      30   111
+   2   3489 The Gubble Buppies                                             AA          26   26    28      27   107
+   3   3450 For Layman                                                     JF          24   26    25      26   101
+   4   3431 Just Dino-Nuggies                                              IU          22   21    20      22    85
+   5   3319 Thinkin' Lincolns                                              NO          22   19    22      19    82
+   6   3532 DPSCD Clippert Southwest Gurus                                 DT          17   19    14      16    66
+   7   3168 Colors of the Wind                                             WP          19   13    12      14    58
+   8   3535 DPSCD Mackenzie The Justice League                             DT          11   16    16      14    57
+   9   3528 Bates Velociraptor                                             DT          13   12    16      12    53
+
+
+
+
+                                                                                                 Page 5 of 8
+                              2024 AGLOA National Tournament
+                             Middle Division On-Sets Standings as of 4/20/2024 3:48:59PM
+Rank    ID LAST             FIRST             GEO     1     2    3      4 Total Team
+   1   8143 Yan             Summer           NR      6     6    6     6     24    Northville Orange Crushers
+   1   8425 Iyer            Arjun            AA      6     6    6     6     24    The Gubble Buppies
+   1   8786 Liu             Andrew           CC      6     6    6     6     24    MNCCS The Why
+   1   8147 Pochhareddy     Anvesh           NR      6     6    6     6     24    Northville Orange Crushers
+   1   8391 Kim             Chloe            AA      6     6    6     6     24    Humpty Dumpties
+   6   8058 Wu              Amira            CC      6     6    5     6     23    MNCCS The Why
+   6   8787 Luo             Katie            CC      6     5    6     6     23    MNCCS The What
+   6   8476 Choi            Isabella         AA      6     6    5     6     23    Humpty Dumpties
+   6   8061 Wen             Nathan           CC      6     6    6     5     23    MNCCS The Who
+   6   8933 Lu              Natalie          AA      6     5    6     6     23    Humpty Dumpties
+   6   8062 Hong            Andrew           CC      5     6    6     6     23    MNCCS The Who
+   6   8078 Xie             Ryan             CC      6     6    6     5     23    MNCCS The Who
+   6   8341 Emerson         Anabell          NO      6     6    5     6     23    The V is Ours!
+   6   9545 Higginbotham    Kenneth          SB      6     6    6     5     23    Victory by Penguins!
+   6   8421 Chen            Varick           AA      6     5    6     6     23    The Gubble Buppies
+   6   8146 Jiang           Sophia           NR      6     6    6     5     23    Northville Orange Crushers
+  17   9067 Radish          Felix            NO      4     6    6     6     22    Master Minds
+  17   8226 Hymel           Therese          NO      6     5    5     6     22    The V is Ours!
+  17   8225 Hymel           Camille          NO      6     6    6     4     22    The V is Ours!
+  17   8090 Wang            Alice            CC      4     6    6     6     22    MNCCS The Who
+  17   8065 Lee             Alaina           CC      4     6    6     6     22    MNCCS The Why
+  17   9573 Mudiyanselage   Senith           AA      6     6    6     4     22    Shell Shocked
+  17   8066 Mou             Aiden            CC      4     6    6     6     22    MNCCS The Who
+  17   8059 Mui             Alisa            CC      4     6    6     6     22    MNCCS The Why
+  17   8547 Nguyen          Leo              JA      6     5    5     6     22    3 MI + 1 PA Middle OS Individuals
+  17   8963 Muhammad        Khan             JF      6     6    5     5     22    For Layman
+  27   8149 Pavuluri        Tanmay           NR      6     5    6     4     21    Northville Orange Crushers
+  27   8938 Hwang           Gyurin           AA      3     6    6     6     21    Humpty Dumpties
+  27   8934 Sathe           Joell            AA      5     4    6     6     21    Shell Shocked
+  27   8670 Sibal           Ian              SB      6     6    5     4     21    Victory by Penguins!
+  27   8922 Jones           Kaleb            UM      4     6    6     5     21    UPSM Marines
+  27   8931 He              Andy             AA      4     6    6     5     21    The Gubble Buppies
+  27   8420 Wang            Benjamin         AA      6     3    6     6     21    The Gubble Buppies
+  27   8397 Xie             Alyvia           JF      3     6    6     6     21    Abigail Massets Corrupt Cabinet
+  27   9275 Matthews        Christian        NO      4     6    6     5     21    Brother Martin
+  36   8398 Henry           Jasmine          JF      6     6    4     4     20    For Layman
+  36   8148 Akinyemi        Ayo              NR      6     4    4     6     20    Northville Radioactive
+  36   8390 Tandon          Dev              JF      4     4    6     6     20    For Layman
+  36   9271 Rivenburgh      Augustin         NO      6     4    4     6     20    Brother Martin
+  36   8145 Yan             Mia              NR      6     2    6     6     20    Northville Orange Crushers
+  36   8929 Dennis          Azuri            UM      6     2    6     6     20    UPSM Phantom Troupe
+  36   9536 Duvoisin        Abigail          JF      5     6    5     4     20    Abigail Massets Corrupt Cabinet
+  36   8386 Hossain         Sameen           JF      4     6    4     6     20    For Layman
+  36   9332 Shannon         Jacob            MO      6     6    2     6     20    Just Dino-Nuggies
+  36   8920 Jemison         Nicole           UM      6     4    5     5     20    UPSM Phantom Troupe
+  36   8761 meeder          alexander        SV      6     6    6     2     20    Codachrome
+  36   8253 Wever           James            NO      5     6    3     6     20    The V is Ours!
+  36   8055 Kalani          Tejas            CC      6     4    4     6     20    MNCCS The Why
+  49   9274 Nguyen          David            NO      2     6    6     5     19    Brother Martin
+  49   8747 Paladino        Brayden          MO      5     6    2     6     19    We're Here
+  49   8943 Ramesh          Vedant           JF      4     4    6     5     19    For Layman
+  49   9594 Rawlings        Miles            UM      4     5    4     6     19    UPSM Marines
+  49   9000 Babichev        Artem            NR      6     5    2     6     19    Northville Warheads
+  49   8691 Fancella        Caleb            AV      5     2    6     6     19    Cardsharks
+  49   8015 Chen            Ethan            AA      5     2    6     6     19    Humpty Dumpties
+  49   8395 Alsaba          Asfia            JF      5     4    4     6     19    Abigail Massets Corrupt Cabinet
+  49   9306 Ly              Suri             CC      5     4    4     6     19    MNCCS The What
+  49   8112 Watson          Bryce            SB      6     6    3     4     19    Victory by Penguins!
+  49   8732 Lodha           Anay             MA      6     3    4     6     19    Cardsharks
+  49   8423 Jovanovic       Leo              AA      3     6    4     6     19    Shell Shocked
+  49   8069 Tennant         Patrick          WM      6     5    2     6     19    Just Dino-Nuggies
+  62   8370 Smith           Graham           ML      4     4    4     6     18    Codachrome
+  62   8422 Long            Andrew           AA      4     6    4     4     18    The Gubble Buppies
+  62   8396 Manoj Kumar     Anjana           JF      4     5    5     4     18    Abigail Massets Corrupt Cabinet
+  62   8821 Leckwart        Jacob            MO      4     4    6     4     18    Just Dino-Nuggies
+  62   8693 Yungwirth       Jonathan         AV      3     6    4     5     18    Cardsharks
+  62   8840 Caton           Samuel           SR      2     4    6     6     18    WPAGL Mid Onsets Individuals
+  62   8228 Johnston        Avery            NO      6     4    4     4     18    Thinkin' Lincolns
+  62   8152 Jin             Eric             NR      2     6    6     4     18    Northville Radioactive
+  62   9580 Saichandran     Vansh            NR      5     5    4     4     18    Northville Warheads
+  62   8779 Chen            Daniel           CC      6     2    6     4     18    MNCCS The What
+  62   9579 Yendrapalli     Dhruv            NR      4     4    6     4     18    Northville Warheads
+  62   9566 Hurst           Saxon            UM      4     4    6     4     18    UPSM Phantom Troupe
+  62   9538 Dong            Roy              JF      6     4    4     4     18    Cardinales
+                                                                                                   Page 6 of 8
+                             2024 AGLOA National Tournament
+                            Middle Division On-Sets Standings as of 4/20/2024 3:48:59PM
+ 62   9543 Chavez          Elbin           SB       6    4     2     6     18   Victory by Penguins!
+ 62   8157 Ishar           Harman          NR       4    6     6     2     18   Northville Radioactive
+ 62   8150 Sevugan         Rishi           NR       5    6     5     2     18   Northville Warheads
+ 78   8984 Parks           Raymond         DT       5    6     2     4     17   DPSCD Bates T Rex
+ 78   9272 Sithisomwong    Panu            NO       5    6     2     4     17   Thinkin' Lincolns
+ 78   8258 Dhar            Praytush        MA       6    6     3     2     17   Cardsharks
+ 78   8246 Sparacello      Lucy            NO       4    5     4     4     17   The V is Ours!
+ 78   8229 Kennedy         Robert          NO       6    3     2     6     17   Brother Martin
+ 78   9334 Daubenspeck     Graham          MO       2    6     5     4     17   We're Here
+ 78   8746 Stratton        Luke            MO       5    6     4     2     17   We're Here
+ 78   8224 Hodgdon         Hannah          NO       4    3     4     6     17   Thinkin' Lincolns
+ 78   9061 Dobson          Lucas           NO       6    5     4     2     17   Brother Martin
+ 87   9022 Martin          Sierra          DT       6    4     2     4     16   DPSCD Clippert Southwest Gurus
+ 87   8785 Li              Dandy           CC       4    2     6     4     16   MNCCS The What
+ 87   9280 Gorrondona      Kayla           NO       3    4     5     4     16   Master Minds
+ 87   8221 Goertz          Reid            NO       4    4     6     2     16   Thinkin' Lincolns
+ 87   9279 Elmer           Kathleen        NO       2    4     4     6     16   Master Minds
+ 87   8975 Cao             Ella            JF       4    4     5     3     16   Cardinales
+ 87   9336 Domitrovich     Landon          MO       4    2     4     6     16   We're Here
+ 87   9655 Raygoza         Uzziel          DT       4    4     6     2     16   3 MI + 1 PA Middle OS Individuals
+ 87   8153 Pullalarevu     Hrudya          NR       6    4     4     2     16   Northville Warheads
+ 87   9608 Johnson         Peyton          DT       2    6     4     4     16   DPSCD Bates Brontosaurus
+ 87   9597 Murali          Kavin           AA       3    6     4     3     16   Shell Shocked
+ 87   9546 Jamhour         Jade            SB       6    4     4     2     16   Victory by Penguins!
+ 99   8729 Vaseeharan      Viveshan        MA       6    2     4     3     15   Cardsharks
+ 99   9555 Gambhira        Srikar          NO       4    2     4     5     15   Master Minds
+ 99   8393 Davis           Bryce           JF       2    5     4     4     15   Abigail Massets Corrupt Cabinet
+ 99   8640 Cooke           Ethan           GC       6    2     3     4     15   Codachrome
+ 99    568 Parteen         Leeland         JF       2    5     5     3     15   Cardinales
+ 99   9567 Weje            Selena          UM       4    3     2     6     15   UPSM Marines
+ 99   9162 Newbrough       Emily           HK       5    4     2     4     15   Colors of the Wind
+ 99   9307 Tran            Nathaniel       CC       2    5     2     6     15   MNCCS The What
+ 99   8980 Brown           Jaiden          DT       4    2     5     4     15   DPSCD Bates T Rex
+ 99   8138 Breit           Lincoln         HI       4    3     6     2     15   Just Dino-Nuggies
+ 99   9547 Meyers          Remy            SB       2    4     5     4     15   WPAGL Mid Onsets Individuals
+110   8923 Johnson         Ja'Laya         UM       4    2     2     6     14   UPSM Phantom Troupe
+110   8990 McCoy           Michael         DT       2    6     2     4     14   DPSCD Clippert Southwest Gurus
+110   9031 Horne           Michelle        DT       4    2     6     2     14   DPSCD Bates T Rex
+110   9634 Urbina          Matthew         DT       4    4     4     2     14   DPSCD Clippert Southwest Gurus
+110   9276 Moore           Brock           NO       3    2     6     3     14   Thinkin' Lincolns
+110   9575 Lai             Sophie          AA       3    4     4     3     14   Shell Shocked
+110   9609 Leggs           Carly           DT       4    4     4     2     14   Bates Triceratop
+110   9537 Pattam          Maya            JF       3    4     3     4     14   Cardinales
+110   8180 Girish          Nithin          ML       2    4     4     4     14   Codachrome
+110   9570 Canty           Ryleigh         UM       4    4     2     4     14   UPSM Marines
+120   9614 Murphy          Kamryn          DT       2    3     6     2     13   Bates Velociraptor
+120   9649 Parker          Aaliyah         DT       2    2     4     5     13   DPSCD Mackenzie The Justice League
+120   9147 Drosdow         Alexandra       HK       5    2     2     4     13   Colors of the Wind
+120   9658 Morris          Laveal          DT       3    4     2     4     13   3 MI + 1 PA Middle OS Individuals
+120   9373 Geisner         Zach            SR       2    3     4     4     13   Just Dino-Nuggies
+120   8738 Mick            Ellis           LP       4    4     2     3     13   WPAGL Mid Onsets Individuals
+120   9029 Campbell        Ja'Mya          DT       4    4     3     2     13   DPSCD Mackenzie Lords of the Galaxy
+120   9034 Levi            Christian       DT       3    3     4     3     13   DPSCD Mackenzie The Justice League
+120   8751 Smith           Kase            MO       2    4     3     4     13   We're Here
+120   8743 Cromwell        Preston         HK       4    2     5     2     13   Codachrome
+120   9616 Taylor          Keyirrah        DT       3    4     4     2     13   Bates Triceratop
+131   9603 Clement         Heru            DT       2    2     4     4     12   DPSCD Bates Brontosaurus
+131   8945 Triplett        Max             JF       4    4     2     2     12   Cardinales
+131   9281 Niemann         Zoe             NO       2    3     4     3     12   Master Minds
+131   9643 Smith           Khamari         DT       3    2     3     4     12   DPSCD Mackenzie Lords of the Galaxy
+131   8167 Kodare          Landon          MR       4    2     2     4     12   WPAGL Mid Onsets Individuals
+131   8155 Wu              Tony            NR       4    2     3     3     12   Northville Radioactive
+131   8124 Jack            William         MN       2    6     2     2     12   WPAGL Mid Onsets Individuals
+131   9564 Ward            Trenton         UM       2    2     4     4     12   UPSM Phantom Troupe
+131   9611 Lewis           KaCi'           DT       2    2     4     4     12   Bates Triceratop
+131   8979 Alva-Wies       Emmanuel        DT       2    4     2     4     12   DPSCD Bates T Rex
+131   8981 Glenn           Wesley          DT       4    2     2     4     12   DPSCD Bates Brontosaurus
+131   8992 Montaivo        Angel           DT       3    3     2     4     12   DPSCD Clippert Southwest Gurus
+131   9030 Davis           Justice         DT       2    4     4     2     12   DPSCD Mackenzie The Justice League
+131   9178 Novosat-Clark   Liam            ML       4    2     4     2     12   Colors of the Wind
+131   9612 Miller          Marsaun         DT       5    2     3     2     12   DPSCD Bates Brontosaurus
+131   9617 Tobe            Syncere         DT       4    2     4     2     12   DPSCD Bates Brontosaurus
+147   8521 Alonzo-Chilel   Dulce           DT       2    4     2     3     11   DPSCD Munger That Better Team
+147   8921 Guyton          A'rya           UM       2    2     4     3     11   UPSM Marines
+147   9604 Daniels         Shannon         DT       2    3     4     2     11   Bates Velociraptor
+                                                                                                 Page 7 of 8
+                           2024 AGLOA National Tournament
+                          Middle Division On-Sets Standings as of 4/20/2024 3:48:59PM
+147   8156 Mahngar       Navraj          NR       4    3     2     2     11   Northville Radioactive
+147   9648 Brothern      Blake           DT       3    4     2     2     11   DPSCD Mackenzie Marvel Madness
+147   9607 Johnson       Anisa           DT       5    2     2     2     11   Bates Velociraptor
+153   9645 Sanders       Jamon           DT       2    2     4     2     10   DPSCD Mackenzie Marvel Madness
+153   9615 Singleton     Sha'Niyah       DT       4    2     2     2     10   Bates Triceratop
+153   9618 Toussaint     Vivica          DT       4    2     2     2     10   DPSCD Bates T Rex
+153   9619 Williams      Kelsi           DT       2    2     2     4     10   Bates Velociraptor
+153   9640 Williams      Lanay           DT       4    2     2     2     10   DPSCD Mackenzie Lords of the Galaxy
+153   8278 Biertempfel   Kyla            SV       3    3     2     2     10   Colors of the Wind
+153   9641 Tuggle        Jasmine         DT       2    2     4     2     10   DPSCD Clippert Southwest Gurus
+153   9037 Vines         Sameer          DT       2    4     2     2     10   DPSCD Mackenzie Lords of the Galaxy
+153   9650 Alonzo        Alexis          DT       2    2     2     4     10   DPSCD Munger That Better Team
+153   9657 Castro        Anthony         DT       3    3     2     2     10   DPSCD Munger That Better Team
+153   9644 Neely         Anthony         DT       3    2     2     3     10   DPSCD Mackenzie Marvel Madness
+153   9028 Brothern      Emonn           DT       2    4     2     2     10   DPSCD Mackenzie Lords of the Galaxy
+153   9035 Perry         Alyssa          DT       2    4     2     2     10   DPSCD Mackenzie The Justice League
+166   9647 Rucker        Jasmine         DT       2    3     2     2      9   DPSCD Mackenzie The Justice League
+166   9613 Mills         Logan           DT       2    2     2     3      9   Bates Triceratop
+168   9652 Rodriguez     Sarai           DT       2    2     2     2      8   DPSCD Munger That Better Team
+168   9179 Carney        James           ML       2    2     2     2      8   Colors of the Wind
+168   9646 Jackson       Cameron         DT       2    2     2     2      8   DPSCD Mackenzie Marvel Madness
+168   9605 Franklin      Niah            DT       2    2     2     2      8   Bates Velociraptor
+168   9642 Porter        Keyshira        DT       2    2     2     2      8   DPSCD Mackenzie Marvel Madness
+
+
+
+
+                                                                                               Page 8 of 8
+

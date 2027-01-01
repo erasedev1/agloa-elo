@@ -1,0 +1,266 @@
+                              2024 AGLOA National Tournament
+                             Senior Division Equations Standings as of 4/21/2024 3:28:14PM
+Section:
+Rank   ID Team Name                                                             GEO          1    2     3           4 Total
+   1 3112 WPAGL SR EQ Individuals                                               WP           6    4                      10
+
+Section: A
+Rank         ID Team Name                                                       GEO       1       2     3           4 Total
+   1       3495 We Don't Talk About Bruno                                       AA       28      30                      58
+   2       3444 Haynes SeniorA                                                  JF       21      27                      48
+   3       3235 The Silly Geese (TM)                                            NO       25      21                      46
+   4       3111 Minus the Bear                                                  WP       22      20                      42
+   4       3545 DPSCD Renaissance Lucky Charms                                  DT       24      18                      42
+   6       3361 I_AM_IKEA                                                       PB       19      16                      35
+   7       3552 NOAGL+WPAGL SR EQ Combo                                         ZZ       14      20                      34
+   8       3476 RR Boys to Men                                                  RR       15      18                      33
+   9       3548 Detroit UPAD Standing on Business                               UH       12      14                      26
+
+Section: B
+Rank         ID Team Name                                                       GEO       1       2     3           4 Total
+   1       3439 Don't Ask Don't Tell Our Scores                                 SB       30      28                      58
+   2       3516 Northville Last Clause                                          NR       27      26                      53
+   3       3360 Wreaking JAVOK                                                  PB       26      23                      49
+   4       3234 What's 4+4?                                                     NO       22      25                      47
+   5       3401 Insert Team Name Here                                           IU       20      22                      42
+   6       3547 Detroit UPAD Krew X                                             UH       15      17                      32
+   7       3477 RR Commodores                                                   RR       15      14                      29
+   8       3478 RR Impressions                                                  RR       13      13                      26
+   9       3536 DPSCD Cass Code Red                                             DT       13      12                      25
+
+
+
+
+                                                                                                      Page 1 of 5
+                                 2024 AGLOA National Tournament
+                                Senior Division Equations Standings as of 4/21/2024 3:28:14PM
+Rank    ID LAST                FIRST              GEO     1     2     3     4 Total Team
+   1   2490 Song               Isaac            NR       6    6                 12    Northville Last Clause
+   1   7228 Xu                 Andy             AA       6    6                 12    We Don't Talk About Bruno
+   1   7580 Quintanilla        Kimberly         SB       6    6                 12    Don't Ask Don't Tell Our Scores
+   1   1813 Truxillo           CC               NO       6    6                 12    What's 4+4?
+   1   6880 Sridhar            Akshita          NO       6    6                 12    What's 4+4?
+   1   7562 Kim                Timothy          JF       6    6                 12    Haynes SeniorA
+   1   7225 Chen               David            AA       6    6                 12    We Don't Talk About Bruno
+   1   2491 Verma              Mahek            NR       6    6                 12    Northville Last Clause
+   1   8673 Quach              Kenny            SB       6    6                 12    Don't Ask Don't Tell Our Scores
+   1   7516 Alarcon            Ethan            MN       6    6                 12    Minus the Bear
+   1   2245 Li                 Selina           SB       6    6                 12    Don't Ask Don't Tell Our Scores
+   1   8434 Chen               Ryan             AA       6    6                 12    We Don't Talk About Bruno
+   1   8435 Garcia             Bruno            AA       6    6                 12    We Don't Talk About Bruno
+   1   2244 White              Tania            SB       6    6                 12    Don't Ask Don't Tell Our Scores
+   1   8468 Browning           Jaden            PB       6    6                 12    Wreaking JAVOK
+   1   7048 Chakravarty        Unmesh           JF       6    6                 12    Haynes SeniorA
+  17   7120 SMALL              AMARA            DT       6    5                 11    DPSCD Renaissance Lucky Charms
+  18   7078 Ramage             Daniel           MO       4    6                 10    Insert Team Name Here
+  18   7381 Oodal              Veenya           PB       6    4                 10    Wreaking JAVOK
+  18   7382 Robbert            Daniel           PB       6    4                 10    I_AM_IKEA
+  18   7087 Tascioglu          Emir             NR       6    4                 10    Northville Last Clause
+  18   7129 Holman             Byron            DT       6    4                 10    DPSCD Renaissance Lucky Charms
+  18   7558 Cheema             Musa             JF       4    6                 10    Haynes SeniorA
+  18   2102 Grim               Joshua           LV       4    6                 10    Insert Team Name Here
+  18   7474 Seaman             Eli              ML       6    4                 10    WPAGL SR EQ Individuals
+  18   8245 Siegel             Samuel           NO       6    4                 10    The Silly Geese (TM)
+  18   9490 Lee                Alain            PB       6    4                 10    Wreaking JAVOK
+  18   7579 Meyers             Trey             SB       6    4                 10    Don't Ask Don't Tell Our Scores
+  18   7685 Rayathatha         Ayush            NR       6    4                 10    Northville Last Clause
+  18   8436 Holst              Mason            AA       4    6                 10    We Don't Talk About Bruno
+  18   2467 Lacey-Lindsey      Antonio          DT       6    4                 10    DPSCD Renaissance Lucky Charms
+  18   8908 Spence             Ameera           PB       4    6                 10    I_AM_IKEA
+  18   6876 Bartlett           Max              NO       6    4                 10    The Silly Geese (TM)
+  18   2673 Grave de Peralta   Ava              PB       4    6                 10    Wreaking JAVOK
+  35   2380 Brie               Anda             NR       3    6                  9    Northville Last Clause
+  35   9050 Dermody            Alexander        NO       3    6                  9    The Silly Geese (TM)
+  35   8248 Taulli             Andrew           NO       4    5                  9    The Silly Geese (TM)
+  35   7425 jayaraman          Rohin            SV       3    6                  9    Minus the Bear
+  35   7518 Arora-Jain         Divye            MN       6    3                  9    Minus the Bear
+  35   7421 Chen               Eric             SV       4    5                  9    NOAGL+WPAGL SR EQ Combo
+  41   2594 Smith              Christian        NO       6    2                  8    The Silly Geese (TM)
+  41   8493 Caldwell           Jyon             RR       2    6                  8    RR Boys to Men
+  41   2617 Anderson           Isabelle         NO       4    4                  8    What's 4+4?
+  41   8239 Patel              Dylan            NO       3    5                  8    NOAGL+WPAGL SR EQ Combo
+  41   9085 Gardner            Aryona           UH       3    5                  8    Detroit UPAD Standing on Business
+  41   9096 Jones              Akil             UH       2    6                  8    Detroit UPAD Krew X
+  41   8207 Becker             Mason            NO       2    6                  8    What's 4+4?
+  41   9104 Enoex              Joshua           UH       4    4                  8    Detroit UPAD Krew X
+  41   8129 Kauffman           Jared            MO       4    4                  8    Insert Team Name Here
+  41   7925 Freet              Taylor           MO       4    4                  8    Insert Team Name Here
+  51   9561 Johnson            Keviana          RR       4    3                  7    RR Impressions
+  51   2675 Gao                Kai              PB       4    3                  7    Wreaking JAVOK
+  51   8971 Bhakta             Anurup           JF       3    4                  7    Haynes SeniorA
+  51   7508 Altenhof           Ryan             MN       4    3                  7    Minus the Bear
+  51   9112 Moore              Lamar            RR       4    3                  7    RR Boys to Men
+  51   8414 Tandon             Neal             JF       2    5                  7    Haynes SeniorA
+  51   9662 Meadows            Toluwaleyi       DT       4    3                  7    DPSCD Renaissance Lucky Charms
+  51   8537 McKinney           Donovan          RR       3    4                  7    RR Commodores
+  51   8204 Alig               Parker           NO       4    3                  7    What's 4+4?
+  51   9011 Gomez              Keiry            DT       3    4                  7    DPSCD Cass Code Red
+  51   9110 Dickerson          Carnell          RR       4    3                  7    RR Boys to Men
+  62   8494 Williams-Watson    Trevarus         RR       3    3                  6    RR Boys to Men
+  62   9109 Reese              Parris           RR       2    4                  6    RR Commodores
+  62    351 Williams           Brandon          RR       4    2                  6    RR Commodores
+  62   9492 Rajanala           Atharva          PB       4    2                  6    I_AM_IKEA
+  62   9010 Dallas             Brandee          DT       4    2                  6    DPSCD Cass Code Red
+  62   9089 Farrell            Kourtney         UH       4    2                  6    Detroit UPAD Krew X
+  62   9114 Smith              Dhondre          RR       4    2                  6    RR Commodores
+  62   9340 Shay               Reagan           MO       4    2                  6    Insert Team Name Here
+  62   8233 McGuire            Maddie           NO       2    4                  6    NOAGL+WPAGL SR EQ Combo
+  62   8249 Taulli             Peter            NO       3    3                  6    NOAGL+WPAGL SR EQ Combo
+  62   9111 Williams-Watson    Tabyius          RR       2    4                  6    RR Impressions
+  73   9101 Slaughter          Kelvin           UH       2    3                  5    Detroit UPAD Krew X
+  73   9113 Baker              Tess             NO       2    3                  5    NOAGL+WPAGL SR EQ Combo
+                                                                                                       Page 2 of 5
+                              2024 AGLOA National Tournament
+                             Senior Division Equations Standings as of 4/21/2024 3:28:14PM
+  73   9598 Jones           Olivia           UH      3     2                  5    Detroit UPAD Krew X
+  73   7482 Girish          Keerthi          ML      3     2                  5    I_AM_IKEA
+  73   2055 Ash             Adam             ML      3     2                  5    Minus the Bear
+  73   9086 McClendon II    `Cedric          UH      3     2                  5    Detroit UPAD Standing on Business
+  73   9517 DeLoach         Christopher      RR      2     3                  5    RR Boys to Men
+  73   9523 Radford         Kyndal           RR      3     2                  5    RR Impressions
+  73   9102 Edwards         Marcus           UH      2     3                  5    Detroit UPAD Standing on Business
+  82   8380 Akinyemi        Iyi              NR      2     2                  4    DPSCD Cass Code Red
+  82   9665 Whitney         Nadia            DT      2     2                  4    DPSCD Renaissance Lucky Charms
+  82   9630 Richardson      Audrey           DT      2     2                  4    DPSCD Cass Code Red
+  82   9097 Earl-Golden     Jayton           UH      2     2                  4    Detroit UPAD Standing on Business
+  82   9626 Asomugha        Charlene         DT      2     2                  4    DPSCD Cass Code Red
+  82   9088 Gordon-Brooks   Alayjah          UH      2     2                  4    Detroit UPAD Standing on Business
+  82   9491 McLean          Evan             PB      2     2                  4    I_AM_IKEA
+  82   9560 Trotter         Thomas           RR      2     2                  4    RR Commodores
+  82   9105 Pitts           Jaylen           RR      2     2                  4    RR Impressions
+  82   9562 Jackson         NaTasha          RR      2     2                  4    RR Impressions
+Section:
+Rank   ID Team Name                                                               GEO        1    2     3           4 Total
+   1 3112 WPAGL SR EQ Individuals                                                 WP         6    4                      10
+
+Section: A
+Rank         ID Team Name                                                         GEO     1       2     3           4 Total
+   1       3495 We Don't Talk About Bruno                                         AA     28      30                      58
+   2       3444 Haynes SeniorA                                                    JF     21      27                      48
+   3       3235 The Silly Geese (TM)                                              NO     25      21                      46
+   4       3111 Minus the Bear                                                    WP     22      20                      42
+   4       3545 DPSCD Renaissance Lucky Charms                                    DT     24      18                      42
+   6       3361 I_AM_IKEA                                                         PB     19      16                      35
+   7       3552 NOAGL+WPAGL SR EQ Combo                                           ZZ     14      20                      34
+   8       3476 RR Boys to Men                                                    RR     15      18                      33
+   9       3548 Detroit UPAD Standing on Business                                 UH     12      14                      26
+
+Section: B
+Rank         ID Team Name                                                         GEO     1       2     3           4 Total
+   1       3439 Don't Ask Don't Tell Our Scores                                   SB     30      28                      58
+   2       3516 Northville Last Clause                                            NR     27      26                      53
+   3       3360 Wreaking JAVOK                                                    PB     26      23                      49
+   4       3234 What's 4+4?                                                       NO     22      25                      47
+   5       3401 Insert Team Name Here                                             IU     20      22                      42
+   6       3547 Detroit UPAD Krew X                                               UH     15      17                      32
+   7       3477 RR Commodores                                                     RR     15      14                      29
+   8       3478 RR Impressions                                                    RR     13      13                      26
+   9       3536 DPSCD Cass Code Red                                               DT     13      12                      25
+
+
+
+
+                                                                                                      Page 3 of 5
+                                 2024 AGLOA National Tournament
+                                Senior Division Equations Standings as of 4/21/2024 3:28:14PM
+Rank    ID LAST                FIRST              GEO     1     2     3     4 Total Team
+   1   2490 Song               Isaac            NR       6    6                 12    Northville Last Clause
+   1   7228 Xu                 Andy             AA       6    6                 12    We Don't Talk About Bruno
+   1   7580 Quintanilla        Kimberly         SB       6    6                 12    Don't Ask Don't Tell Our Scores
+   1   1813 Truxillo           CC               NO       6    6                 12    What's 4+4?
+   1   6880 Sridhar            Akshita          NO       6    6                 12    What's 4+4?
+   1   7562 Kim                Timothy          JF       6    6                 12    Haynes SeniorA
+   1   7225 Chen               David            AA       6    6                 12    We Don't Talk About Bruno
+   1   2491 Verma              Mahek            NR       6    6                 12    Northville Last Clause
+   1   8673 Quach              Kenny            SB       6    6                 12    Don't Ask Don't Tell Our Scores
+   1   7516 Alarcon            Ethan            MN       6    6                 12    Minus the Bear
+   1   2245 Li                 Selina           SB       6    6                 12    Don't Ask Don't Tell Our Scores
+   1   8434 Chen               Ryan             AA       6    6                 12    We Don't Talk About Bruno
+   1   8435 Garcia             Bruno            AA       6    6                 12    We Don't Talk About Bruno
+   1   2244 White              Tania            SB       6    6                 12    Don't Ask Don't Tell Our Scores
+   1   8468 Browning           Jaden            PB       6    6                 12    Wreaking JAVOK
+   1   7048 Chakravarty        Unmesh           JF       6    6                 12    Haynes SeniorA
+  17   7120 SMALL              AMARA            DT       6    5                 11    DPSCD Renaissance Lucky Charms
+  18   7078 Ramage             Daniel           MO       4    6                 10    Insert Team Name Here
+  18   7381 Oodal              Veenya           PB       6    4                 10    Wreaking JAVOK
+  18   7382 Robbert            Daniel           PB       6    4                 10    I_AM_IKEA
+  18   7087 Tascioglu          Emir             NR       6    4                 10    Northville Last Clause
+  18   7129 Holman             Byron            DT       6    4                 10    DPSCD Renaissance Lucky Charms
+  18   7558 Cheema             Musa             JF       4    6                 10    Haynes SeniorA
+  18   2102 Grim               Joshua           LV       4    6                 10    Insert Team Name Here
+  18   7474 Seaman             Eli              ML       6    4                 10    WPAGL SR EQ Individuals
+  18   8245 Siegel             Samuel           NO       6    4                 10    The Silly Geese (TM)
+  18   9490 Lee                Alain            PB       6    4                 10    Wreaking JAVOK
+  18   7579 Meyers             Trey             SB       6    4                 10    Don't Ask Don't Tell Our Scores
+  18   7685 Rayathatha         Ayush            NR       6    4                 10    Northville Last Clause
+  18   8436 Holst              Mason            AA       4    6                 10    We Don't Talk About Bruno
+  18   2467 Lacey-Lindsey      Antonio          DT       6    4                 10    DPSCD Renaissance Lucky Charms
+  18   8908 Spence             Ameera           PB       4    6                 10    I_AM_IKEA
+  18   6876 Bartlett           Max              NO       6    4                 10    The Silly Geese (TM)
+  18   2673 Grave de Peralta   Ava              PB       4    6                 10    Wreaking JAVOK
+  35   2380 Brie               Anda             NR       3    6                  9    Northville Last Clause
+  35   9050 Dermody            Alexander        NO       3    6                  9    The Silly Geese (TM)
+  35   8248 Taulli             Andrew           NO       4    5                  9    The Silly Geese (TM)
+  35   7425 jayaraman          Rohin            SV       3    6                  9    Minus the Bear
+  35   7518 Arora-Jain         Divye            MN       6    3                  9    Minus the Bear
+  35   7421 Chen               Eric             SV       4    5                  9    NOAGL+WPAGL SR EQ Combo
+  41   2594 Smith              Christian        NO       6    2                  8    The Silly Geese (TM)
+  41   8493 Caldwell           Jyon             RR       2    6                  8    RR Boys to Men
+  41   2617 Anderson           Isabelle         NO       4    4                  8    What's 4+4?
+  41   8239 Patel              Dylan            NO       3    5                  8    NOAGL+WPAGL SR EQ Combo
+  41   9085 Gardner            Aryona           UH       3    5                  8    Detroit UPAD Standing on Business
+  41   9096 Jones              Akil             UH       2    6                  8    Detroit UPAD Krew X
+  41   8207 Becker             Mason            NO       2    6                  8    What's 4+4?
+  41   9104 Enoex              Joshua           UH       4    4                  8    Detroit UPAD Krew X
+  41   8129 Kauffman           Jared            MO       4    4                  8    Insert Team Name Here
+  41   7925 Freet              Taylor           MO       4    4                  8    Insert Team Name Here
+  51   9561 Johnson            Keviana          RR       4    3                  7    RR Impressions
+  51   2675 Gao                Kai              PB       4    3                  7    Wreaking JAVOK
+  51   8971 Bhakta             Anurup           JF       3    4                  7    Haynes SeniorA
+  51   7508 Altenhof           Ryan             MN       4    3                  7    Minus the Bear
+  51   9112 Moore              Lamar            RR       4    3                  7    RR Boys to Men
+  51   8414 Tandon             Neal             JF       2    5                  7    Haynes SeniorA
+  51   9662 Meadows            Toluwaleyi       DT       4    3                  7    DPSCD Renaissance Lucky Charms
+  51   8537 McKinney           Donovan          RR       3    4                  7    RR Commodores
+  51   8204 Alig               Parker           NO       4    3                  7    What's 4+4?
+  51   9011 Gomez              Keiry            DT       3    4                  7    DPSCD Cass Code Red
+  51   9110 Dickerson          Carnell          RR       4    3                  7    RR Boys to Men
+  62   8494 Williams-Watson    Trevarus         RR       3    3                  6    RR Boys to Men
+  62   9109 Reese              Parris           RR       2    4                  6    RR Commodores
+  62    351 Williams           Brandon          RR       4    2                  6    RR Commodores
+  62   9492 Rajanala           Atharva          PB       4    2                  6    I_AM_IKEA
+  62   9010 Dallas             Brandee          DT       4    2                  6    DPSCD Cass Code Red
+  62   9089 Farrell            Kourtney         UH       4    2                  6    Detroit UPAD Krew X
+  62   9114 Smith              Dhondre          RR       4    2                  6    RR Commodores
+  62   9340 Shay               Reagan           MO       4    2                  6    Insert Team Name Here
+  62   8233 McGuire            Maddie           NO       2    4                  6    NOAGL+WPAGL SR EQ Combo
+  62   8249 Taulli             Peter            NO       3    3                  6    NOAGL+WPAGL SR EQ Combo
+  62   9111 Williams-Watson    Tabyius          RR       2    4                  6    RR Impressions
+  73   9101 Slaughter          Kelvin           UH       2    3                  5    Detroit UPAD Krew X
+  73   9113 Baker              Tess             NO       2    3                  5    NOAGL+WPAGL SR EQ Combo
+                                                                                                       Page 4 of 5
+                            2024 AGLOA National Tournament
+                           Senior Division Equations Standings as of 4/21/2024 3:28:14PM
+73   9598 Jones           Olivia           UH      3     2                  5    Detroit UPAD Krew X
+73   7482 Girish          Keerthi          ML      3     2                  5    I_AM_IKEA
+73   2055 Ash             Adam             ML      3     2                  5    Minus the Bear
+73   9086 McClendon II    `Cedric          UH      3     2                  5    Detroit UPAD Standing on Business
+73   9517 DeLoach         Christopher      RR      2     3                  5    RR Boys to Men
+73   9523 Radford         Kyndal           RR      3     2                  5    RR Impressions
+73   9102 Edwards         Marcus           UH      2     3                  5    Detroit UPAD Standing on Business
+82   8380 Akinyemi        Iyi              NR      2     2                  4    DPSCD Cass Code Red
+82   9665 Whitney         Nadia            DT      2     2                  4    DPSCD Renaissance Lucky Charms
+82   9630 Richardson      Audrey           DT      2     2                  4    DPSCD Cass Code Red
+82   9097 Earl-Golden     Jayton           UH      2     2                  4    Detroit UPAD Standing on Business
+82   9626 Asomugha        Charlene         DT      2     2                  4    DPSCD Cass Code Red
+82   9088 Gordon-Brooks   Alayjah          UH      2     2                  4    Detroit UPAD Standing on Business
+82   9491 McLean          Evan             PB      2     2                  4    I_AM_IKEA
+82   9560 Trotter         Thomas           RR      2     2                  4    RR Commodores
+82   9105 Pitts           Jaylen           RR      2     2                  4    RR Impressions
+82   9562 Jackson         NaTasha          RR      2     2                  4    RR Impressions
+
+
+
+
+                                                                                                  Page 5 of 5
+

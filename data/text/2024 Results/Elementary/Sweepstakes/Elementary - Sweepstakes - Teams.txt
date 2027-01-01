@@ -1,0 +1,39 @@
+                                                 Academic Games National Championships
+             Elementary DIVISION SWEEPTAKES RESULTS
+#Teams Playing Each game: E(43) O(31) L(26) P(47) M(37) A(19) W(0) C(30)
+
+Place ID       GEO   Team Name(s)                            Math (Score)    LA (Score)   SS (Score)   4th (Score)   Total
+    1 3465    (AA) EggLOA                                    E(1)            L(1)         M(1)         O(1)            4.0
+                    Jaeyoung Lee
+                    Vihaan Sharma
+                    Siddharth Sivaramakrishnan
+                    Priyam Chowdhury
+                    Boqian Li
+    2 3498    (NR) Northville Soap Dispensers                E(3)            P(1)         M(4)         L(3)           11.0
+                    Heidi He
+                    Andrew Liang
+                    Vaishnavi Gandhe
+                    Joshua Wu
+                    William Huang
+    3 3458    (CC) MNCCS GoTouchGrass                        O(2)            L(4)         A(1)         E(5)           12.0
+                    Chloe Bai
+                    George Ma
+                    Sophie Tang
+                    Brian Wu
+                    Ella Xie
+    4 3460    (CC) MNCCS OWO                                 E(2)            L(6)         A(2)         O(4)           14.0
+    5 3459    (CC) MNCCS Get Grammarly                       E(5)            L(2)         A(3)         O(5)           15.0
+    6 3448    (SB) Yuuup                                     E(7)            P(5)         M(5)         O(13)          30.0
+    7 3461    (CC) MNCCS WiFi Routers                        E(8.5)          L(10)        A(4)         O(10)          32.5
+    8 3499    (NR) Northville Southville                     E(5)            L(9)         M(9)         O(11)          34.0
+    9 3325    (NO) Frank-WIN Roosevelt                       O(14)           P(6.5)       M(7)         E(18)          45.5
+   10 3488    (AA) Cracked Eggs                              O(6)            L(15)        M(17)        E(16)          54.0
+   11 3447    (JF) WHAXS                                     O(16)           L(13)        M(10)        P(19)          58.0
+   12 3500    (NR) Northville Eastville                      E(10)           L(17.5)      M(22)        O(16)          65.5
+   13 3327    (NO) n we'll beat U 2                          E(21)           P(17)        M(8)         O(21)          67.0
+   14 3329    (NO) the NO Nothing Party                      O(23)           P(22)        M(13)        E(29.5)        87.5
+   15 3457    (NO) NOAGL EL 4                                O(24.5)         P(34)        M(16)        E(28)         102.5
+   16 3378    (PH) The Croissants                            O(30)           P(46)        M(25)        C(12)         113.0
+   17 3376    (PH) The Rizzlers                              O(27)           P(42)        M(28)        C(25)         122.0
+   18 3377    (PH) Fluffy Clouds                             O(28)           P(47)        M(33)        C(30)         138.0
+

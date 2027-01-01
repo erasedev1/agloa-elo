@@ -1,0 +1,313 @@
+                    2025 AGLOA National Tournament
+                   Junior Division Equations Standings as of 4/28/2025 3:57:28PM
+Section: A
+Rank  ID Team Name                                                  GEO      1      2    3       4 Total
+  1 3963 MNCCS We Played These Games Before                         CC      20     28   25      29   102
+  2 3974 Northville Never Dies                                      NR      25     26   27      21    99
+  3 3993 Mandy's Candy                                              AA      19     27   26      24    96
+  4 3606 Brother Martin #makenomistakes                             NO      25     21   23      22    91
+  5 4104 Theta Males                                                PB      22     21   22      22    87
+  6 4017 Cass Tech Rush Hour                                        DT      20     21   24      21    86
+  7 3986 "You lose"                                                 JF      18     21   19      24    82
+  8 3607 Who Is George Washington?                                  NO      27     14   14      21    76
+  9 4004 (Like Us)'                                                 SB      22     18   19      14    73
+ 10 3897 Very-ations                                                WP      18     17   13      19    67
+ 11 3760 PA JR Equations Combo                                      BV      14     16   14      13    57
+
+Section: B
+Rank  ID Team Name                                                  GEO      1      2    3       4 Total
+  1 3992 Did He Call Now?                                           AA      26     26   30      26   108
+  2 3973 Northville Lightning and the Queens                        NR      27     28   24      27   106
+  3 3985 LeBron James, Desmond Bane, Jared McCain                   JF      26     22   26      20    94
+  4 3605 PROP Paper Scissors                                        NO      26     24   19      19    88
+  5 3885 Stop the Cycling                                           IU      19     17   25      21    82
+  6 4105 7 ate 9                                                    PB      20     18   18      23    79
+  7 4026 Renaissance Now or Never                                   DT      21     20   19      18    78
+  8 4007 LeBon - Bon's obedient servant                             JF      18     20   20      19    77
+  8 4037 Fortune Dont Lie - EQ                                      JA      20     19   14      24    77
+ 10 3899 4 WPAGL + 1 PB EQ Junior Combo                             WP      12     20   17      16    65
+ 11 3898 Upsidedown World                                           WP      13     14   14      15    56
+
+
+
+
+                                                                                        Page 1 of 6
+                             2025 AGLOA National Tournament
+                            Junior Division Equations Standings as of 4/28/2025 3:57:28PM
+Rank     ID LAST                 FIRST             GEO    1    2    3     4 Total Team
+  1     8052   Li                Yitong          CC     6    6    6    6     24   MNCCS We Played These Games Before
+  2     2528   Lee               Caleb           AA     6    6    6    6     24   Did He Call Now?
+  3     8147   Pochhareddy       Anvesh          NR     6    6    6    6     24   Northville Never Dies
+  4     9597   Murali            Kavin           AA     6    6    6    6     24   Mandy's Candy
+  4     8430   Iyer              Tarun           AA     6    6    6    6     24   Did He Call Now?
+  4     8431   Jovanovic         Luka            AA     6    6    6    6     24   Did He Call Now?
+  7     8294   Prescott          Annelise        NR     5    6    6    6     23   Northville Lightning and the Queens
+  7     8057   Bai               Yushi           CC     6    6    5    6     23   MNCCS We Played These Games Before
+  9     8386   Hossain           Sameen          JF     6    4    6    6     22   LeBron James, Desmond Bane, Jared McC
+  9     8186   Calderon          Gabriela        NR     6    6    6    4     22   Northville Lightning and the Queens
+  9     8476   Choi              Isabella        AA     4    6    6    6     22   Did He Call Now?
+  9     9271   Rivenburgh        Augustin        NO     6    6    4    6     22   Brother Martin #makenomistakes
+  9     9580   Saichandran       Vansh           NR     6    4    6    6     22   Northville Never Dies
+ 14     8143   Yan               Summer          NR     4    6    5    6     21   Northville Lightning and the Queens
+ 14     9054   Matthews          Benjamin        NO     6    6    4    5     21   Brother Martin #makenomistakes
+ 14    10132   Martin Verdecie   Dante           PB     6    4    6    5     21   7 ate 9
+ 14     8149   Pavuluri          Tanmay          NR     6    5    4    6     21   Northville Lightning and the Queens
+ 14     8988   Vaughn            Londyn          DT     6    4    6    5     21   Cass Tech Rush Hour
+ 14     8392   Bai               Allen           AA     5    5    6    5     21   Mandy's Candy
+ 20     7699   White             Caleb           JF     5    4    5    6     20   LeBron James, Desmond Bane, Jared McC
+ 20     8395   Alsaba            Asfia           JF     4    6    4    6     20   "You lose"
+ 20     8904   Liang Chen        WenNing         PB     5    6    4    5     20   4 WPAGL + 1 PB EQ Junior Combo
+ 20     8458   Iyer              Rishi           PB     4    6    5    5     20   Theta Males
+ 20     8410   Chakravarty       Ujesh           JF     6    6    6    2     20   LeBron James, Desmond Bane, Jared McC
+ 20     8253   Wever             James           NO     6    5    5    4     20   PROP Paper Scissors
+ 20     9664   Roberts           Elise           DT     6    6    3    5     20   Renaissance Now or Never
+ 27     8547   Nguyen            Leo             JA     3    6    4    6     19   Fortune Dont Lie - EQ
+ 27     8409   Cardinale         Luca            JF     6    4    5    4     19   LeBron James, Desmond Bane, Jared McC
+ 27     8808   Zhao              Diane           CC     2    6    6    5     19   MNCCS We Played These Games Before
+ 27     9339   Conti             Angelo          MO     5    2    6    6     19   Stop the Cycling
+ 27     9578   Roy               Jayden          JA     6    5    2    6     19   Fortune Dont Lie - EQ
+ 27     8148   Akinyemi          Ayo             NR     5    6    6    2     19   Northville Never Dies
+ 27     8145   Yan               Mia             NR     6    5    3    5     19   Northville Lightning and the Queens
+ 27     9602   Aricioglu         Burak           AA     2    6    5    6     19   Mandy's Candy
+ 27     7448   Ledet             Cruz            NO     6    5    4    4     19   PROP Paper Scissors
+ 36     9225   Zier              Christian       BU     6    5    4    3     18   Stop the Cycling
+ 36     9757   Singh             Jai             MA     2    6    4    6     18   4 WPAGL + 1 PB EQ Junior Combo
+ 36     8082   Yu                Andy            CC     4    6    2    6     18   MNCCS We Played These Games Before
+ 36     8078   Xie               Ryan            CC     2    4    6    6     18   MNCCS We Played These Games Before
+ 36    10045   Hendrix           Hannah          DT     3    6    5    4     18   Cass Tech Rush Hour
+ 36     8390   Tandon            Dev             JF     6    4    4    4     18   LeBon - Bon's obedient servant
+ 36     7890   Dewey             Connor          SB     4    6    4    4     18   (Like Us)'
+ 36     8341   Emerson           Anabell         NO     6    5    4    3     18   PROP Paper Scissors
+ 36     9481   Hoffman           Cole            PB     4    3    5    6     18   Theta Males
+ 36     8221   Goertz            Reid            NO     6    4    4    4     18   Who Is George Washington?
+ 36     8228   Johnston          Avery           NO     6    4    4    4     18   PROP Paper Scissors
+ 47    10131   Roland            Jarrett         PB     6    5    2    4     17   Theta Males
+ 47     8318   Saulsberry        Niara           DT     3    6    4    4     17   Renaissance Now or Never
+ 47     9274   Nguyen            David           NO     4    2    6    5     17   Brother Martin #makenomistakes
+ 47     9611   Lewis             KaCi'           DT     4    4    6    3     17   Renaissance Now or Never
+ 47     8905   Rawlik            Tessa           PB     3    6    2    6     17   7 ate 9
+ 47     8398   Henry             Jasmine         JF     4    3    4    6     17   "You lose"
+ 47     9275   Matthews          Christian       NO     6    2    4    5     17   Who Is George Washington?
+ 47     8391   Kim               Chloe           AA     4    6    4    3     17   Mandy's Candy
+ 47     8114   Jamhour           Jenna           SB     6    6    3    2     17   (Like Us)'
+ 47     9003   Jamadagni         Pradyumna       NR     6    4    4    3     17   Northville Never Dies
+ 47     8151   Rayathatha        Ashni           NR     2    6    5    4     17   Northville Never Dies
+ 47     9633   Sarkar            Mrittika        DT     3    3    6    5     17   Cass Tech Rush Hour
+ 47     9735   Lincoln           Breit           SH     4    2    5    6     17   Stop the Cycling
+ 60    10011   Krosuru           Ishaan          JA     4    4    4    4     16   Fortune Dont Lie - EQ
+ 60     9536   Duvoisin          Abigail         JF     4    4    6    2     16   "You lose"
+ 60     9056   Taravella         Justin          NO     6    4    2    4     16   Who Is George Washington?
+ 60     7402   DellaVecchia      Andrew          PB     4    4    4    4     16   Theta Males
+ 60     8440   Delos Reyes       Conchessa       PB     3    4    6    3     16   7 ate 9
+ 60     8902   Goldberg          Daniel          PB     4    3    6    3     16   Theta Males
+ 60    10026   Chan              Matthew         JF     4    4    6    2     16   LeBon - Bon's obedient servant
+ 60     9712   Bingham           Jack            MN     2    6    5    3     16   4 WPAGL + 1 PB EQ Junior Combo
+ 60     9786   Stewart           Hannah          SR     2    4    6    4     16   Stop the Cycling
+ 60     9272   Sithisomwong      Panu            NO     6    3    3    4     16   Brother Martin #makenomistakes
+ 70     8393   Davis             Bryce           JF     4    6    2    3     15   LeBon - Bon's obedient servant
+ 70     9631   Sanchez           Arath           DT     2    6    2    5     15   Cass Tech Rush Hour
+ 70     9627   Glasker           Jaren           DT     6    2    5    2     15   Cass Tech Rush Hour
+ 70     8366   Watterson         Ben             ML     6    3    2    4     15   Very-ations
+ 70     1298   Chen              Eileen          HO     3    6    2    4     15   PA JR Equations Combo
+                                                                                               Page 2 of 6
+                            2025 AGLOA National Tournament
+                           Junior Division Equations Standings as of 4/28/2025 3:57:28PM
+ 70   10023   Yim               Erin            AA     2    4    5    4     15   Mandy's Candy
+ 70    8397   Xie               Alyvia          JF     4    4    2    5     15   "You lose"
+ 70    9809   Felder            Jonah           LP     2    4    3    6     15   Very-ations
+ 70    8229   Kennedy           Robert          NO     3    4    6    2     15   Brother Martin #makenomistakes
+ 70    8691   Fancella          Caleb           AV     4    2    4    5     15   Very-ations
+ 80     568   Parteen           Leeland         JF     2    4    3    5     14   "You lose"
+ 80    8464   Raj               Abhiram         PB     4    2    2    6     14   7 ate 9
+ 80   10031   Tran              Carter          SB     6    2    4    2     14   (Like Us)'
+ 80   10027   Nguyen            Payton          JF     2    2    4    6     14   LeBon - Bon's obedient servant
+ 80    7707   Bennett           Zee             JF     2    4    4    4     14   LeBon - Bon's obedient servant
+ 80    8937   Zheng             Sophia          AA     4    2    6    2     14   Did He Call Now?
+ 86    8227   Jayawickramarajah Ayan            NO     2    5    2    4     13   PROP Paper Scissors
+ 86    8967   Lieu              Thomas          JF     3    4    4    2     13   LeBron James, Desmond Bane, Jared McC
+ 86    9808   Slaughter         Thatcher        NO     3    2    2    6     13   Who Is George Washington?
+ 86    9564   Ward              Trenton         DT     4    2    3    4     13   Renaissance Now or Never
+ 86    9813   Sklencar          Cassandra       BU     3    2    5    3     13   PA JR Equations Combo
+ 86   10029   Ramsey            Hannah          SB     2    2    5    4     13   (Like Us)'
+ 92    9192   Portoulas         Felicity        LP     4    4    2    2     12   Very-ations
+ 92   10012   Huynh             Truong          JA     4    2    2    4     12   Fortune Dont Lie - EQ
+ 92    9372   McKinney          Aiden           SR     2    4    4    2     12   Stop the Cycling
+ 92    8394   Fallaha           Yousef          NO     6    2    2    2     12   Who Is George Washington?
+ 92    8094   Barnes            Chloe           LP     4    2    4    2     12   Upsidedown World
+ 97    9776   Manzer            Carter          KN     3    2    4    2     11   4 WPAGL + 1 PB EQ Junior Combo
+ 97    8713   Kiser             Cody            KC     2    4    3    2     11   PA JR Equations Combo
+ 97    9179   Carney            Teddy           ML     2    2    3    4     11   Upsidedown World
+ 97   10030   Sharaf            Ibrahem         SB     4    2    3    2     11   (Like Us)'
+ 97    9196   Schweikert        Noah            LP     3    4    2    2     11   Upsidedown World
+ 97    8738   Mick              Ellis           LP     2    4    2    3     11   Upsidedown World
+ 97    9607   Johnson           Anisa           DT     4    2    3    2     11   Renaissance Now or Never
+ 97    8739   Mick              Emmett          LP     2    2    3    4     11   Upsidedown World
+ 97    9797   Myers             Samantha        GC     3    2    2    4     11   Fortune Dont Lie - EQ
+ 97    8903   Karlapudi         Advaita         PB     4    2    2    3     11   7 ate 9
+107    9231   Austin            Titus           BF     4    2    2    2     10   PA JR Equations Combo
+107    8180   Girish            Nithin          ML     2    4    2    2     10   Very-ations
+109    8657   DeJeu             Will            BF     2    2    2    2      8   PA JR Equations Combo
+110    8259   Armstrong         Jacob           MA                           0
+110    8918   Tsambis           Anthony         RW                           0   4 WPAGL + 1 PB EQ Junior Combo
+
+
+
+
+                                                                                              Page 3 of 6
+                    2025 AGLOA National Tournament
+                   Junior Division Equations Standings as of 4/28/2025 3:57:28PM
+Section: A
+Rank  ID Team Name                                                  GEO      1      2    3       4 Total
+  1 3963 MNCCS We Played These Games Before                         CC      20     28   25      29   102
+  2 3974 Northville Never Dies                                      NR      25     26   27      21    99
+  3 3993 Mandy's Candy                                              AA      19     27   26      24    96
+  4 3606 Brother Martin #makenomistakes                             NO      25     21   23      22    91
+  5 4104 Theta Males                                                PB      22     21   22      22    87
+  6 4017 Cass Tech Rush Hour                                        DT      20     21   24      21    86
+  7 3986 "You lose"                                                 JF      18     21   19      24    82
+  8 3607 Who Is George Washington?                                  NO      27     14   14      21    76
+  9 4004 (Like Us)'                                                 SB      22     18   19      14    73
+ 10 3897 Very-ations                                                WP      18     17   13      19    67
+ 11 3760 PA JR Equations Combo                                      BV      14     16   14      13    57
+
+Section: B
+Rank  ID Team Name                                                  GEO      1      2    3       4 Total
+  1 3992 Did He Call Now?                                           AA      26     26   30      26   108
+  2 3973 Northville Lightning and the Queens                        NR      27     28   24      27   106
+  3 3985 LeBron James, Desmond Bane, Jared McCain                   JF      26     22   26      20    94
+  4 3605 PROP Paper Scissors                                        NO      26     24   19      19    88
+  5 3885 Stop the Cycling                                           IU      19     17   25      21    82
+  6 4105 7 ate 9                                                    PB      20     18   18      23    79
+  7 4026 Renaissance Now or Never                                   DT      21     20   19      18    78
+  8 4007 LeBon - Bon's obedient servant                             JF      18     20   20      19    77
+  8 4037 Fortune Dont Lie - EQ                                      JA      20     19   14      24    77
+ 10 3899 4 WPAGL + 1 PB EQ Junior Combo                             WP      12     20   17      16    65
+ 11 3898 Upsidedown World                                           WP      13     14   14      15    56
+
+
+
+
+                                                                                        Page 4 of 6
+                             2025 AGLOA National Tournament
+                            Junior Division Equations Standings as of 4/28/2025 3:57:28PM
+Rank     ID LAST                 FIRST             GEO    1    2    3     4 Total Team
+  1     8052   Li                Yitong          CC     6    6    6    6     24   MNCCS We Played These Games Before
+  2     2528   Lee               Caleb           AA     6    6    6    6     24   Did He Call Now?
+  3     8147   Pochhareddy       Anvesh          NR     6    6    6    6     24   Northville Never Dies
+  4     9597   Murali            Kavin           AA     6    6    6    6     24   Mandy's Candy
+  4     8430   Iyer              Tarun           AA     6    6    6    6     24   Did He Call Now?
+  4     8431   Jovanovic         Luka            AA     6    6    6    6     24   Did He Call Now?
+  7     8294   Prescott          Annelise        NR     5    6    6    6     23   Northville Lightning and the Queens
+  7     8057   Bai               Yushi           CC     6    6    5    6     23   MNCCS We Played These Games Before
+  9     8386   Hossain           Sameen          JF     6    4    6    6     22   LeBron James, Desmond Bane, Jared McC
+  9     8186   Calderon          Gabriela        NR     6    6    6    4     22   Northville Lightning and the Queens
+  9     8476   Choi              Isabella        AA     4    6    6    6     22   Did He Call Now?
+  9     9271   Rivenburgh        Augustin        NO     6    6    4    6     22   Brother Martin #makenomistakes
+  9     9580   Saichandran       Vansh           NR     6    4    6    6     22   Northville Never Dies
+ 14     8143   Yan               Summer          NR     4    6    5    6     21   Northville Lightning and the Queens
+ 14     9054   Matthews          Benjamin        NO     6    6    4    5     21   Brother Martin #makenomistakes
+ 14    10132   Martin Verdecie   Dante           PB     6    4    6    5     21   7 ate 9
+ 14     8149   Pavuluri          Tanmay          NR     6    5    4    6     21   Northville Lightning and the Queens
+ 14     8988   Vaughn            Londyn          DT     6    4    6    5     21   Cass Tech Rush Hour
+ 14     8392   Bai               Allen           AA     5    5    6    5     21   Mandy's Candy
+ 20     7699   White             Caleb           JF     5    4    5    6     20   LeBron James, Desmond Bane, Jared McC
+ 20     8395   Alsaba            Asfia           JF     4    6    4    6     20   "You lose"
+ 20     8904   Liang Chen        WenNing         PB     5    6    4    5     20   4 WPAGL + 1 PB EQ Junior Combo
+ 20     8458   Iyer              Rishi           PB     4    6    5    5     20   Theta Males
+ 20     8410   Chakravarty       Ujesh           JF     6    6    6    2     20   LeBron James, Desmond Bane, Jared McC
+ 20     8253   Wever             James           NO     6    5    5    4     20   PROP Paper Scissors
+ 20     9664   Roberts           Elise           DT     6    6    3    5     20   Renaissance Now or Never
+ 27     8547   Nguyen            Leo             JA     3    6    4    6     19   Fortune Dont Lie - EQ
+ 27     8409   Cardinale         Luca            JF     6    4    5    4     19   LeBron James, Desmond Bane, Jared McC
+ 27     8808   Zhao              Diane           CC     2    6    6    5     19   MNCCS We Played These Games Before
+ 27     9339   Conti             Angelo          MO     5    2    6    6     19   Stop the Cycling
+ 27     9578   Roy               Jayden          JA     6    5    2    6     19   Fortune Dont Lie - EQ
+ 27     8148   Akinyemi          Ayo             NR     5    6    6    2     19   Northville Never Dies
+ 27     8145   Yan               Mia             NR     6    5    3    5     19   Northville Lightning and the Queens
+ 27     9602   Aricioglu         Burak           AA     2    6    5    6     19   Mandy's Candy
+ 27     7448   Ledet             Cruz            NO     6    5    4    4     19   PROP Paper Scissors
+ 36     9225   Zier              Christian       BU     6    5    4    3     18   Stop the Cycling
+ 36     9757   Singh             Jai             MA     2    6    4    6     18   4 WPAGL + 1 PB EQ Junior Combo
+ 36     8082   Yu                Andy            CC     4    6    2    6     18   MNCCS We Played These Games Before
+ 36     8078   Xie               Ryan            CC     2    4    6    6     18   MNCCS We Played These Games Before
+ 36    10045   Hendrix           Hannah          DT     3    6    5    4     18   Cass Tech Rush Hour
+ 36     8390   Tandon            Dev             JF     6    4    4    4     18   LeBon - Bon's obedient servant
+ 36     7890   Dewey             Connor          SB     4    6    4    4     18   (Like Us)'
+ 36     8341   Emerson           Anabell         NO     6    5    4    3     18   PROP Paper Scissors
+ 36     9481   Hoffman           Cole            PB     4    3    5    6     18   Theta Males
+ 36     8221   Goertz            Reid            NO     6    4    4    4     18   Who Is George Washington?
+ 36     8228   Johnston          Avery           NO     6    4    4    4     18   PROP Paper Scissors
+ 47    10131   Roland            Jarrett         PB     6    5    2    4     17   Theta Males
+ 47     8318   Saulsberry        Niara           DT     3    6    4    4     17   Renaissance Now or Never
+ 47     9274   Nguyen            David           NO     4    2    6    5     17   Brother Martin #makenomistakes
+ 47     9611   Lewis             KaCi'           DT     4    4    6    3     17   Renaissance Now or Never
+ 47     8905   Rawlik            Tessa           PB     3    6    2    6     17   7 ate 9
+ 47     8398   Henry             Jasmine         JF     4    3    4    6     17   "You lose"
+ 47     9275   Matthews          Christian       NO     6    2    4    5     17   Who Is George Washington?
+ 47     8391   Kim               Chloe           AA     4    6    4    3     17   Mandy's Candy
+ 47     8114   Jamhour           Jenna           SB     6    6    3    2     17   (Like Us)'
+ 47     9003   Jamadagni         Pradyumna       NR     6    4    4    3     17   Northville Never Dies
+ 47     8151   Rayathatha        Ashni           NR     2    6    5    4     17   Northville Never Dies
+ 47     9633   Sarkar            Mrittika        DT     3    3    6    5     17   Cass Tech Rush Hour
+ 47     9735   Lincoln           Breit           SH     4    2    5    6     17   Stop the Cycling
+ 60    10011   Krosuru           Ishaan          JA     4    4    4    4     16   Fortune Dont Lie - EQ
+ 60     9536   Duvoisin          Abigail         JF     4    4    6    2     16   "You lose"
+ 60     9056   Taravella         Justin          NO     6    4    2    4     16   Who Is George Washington?
+ 60     7402   DellaVecchia      Andrew          PB     4    4    4    4     16   Theta Males
+ 60     8440   Delos Reyes       Conchessa       PB     3    4    6    3     16   7 ate 9
+ 60     8902   Goldberg          Daniel          PB     4    3    6    3     16   Theta Males
+ 60    10026   Chan              Matthew         JF     4    4    6    2     16   LeBon - Bon's obedient servant
+ 60     9712   Bingham           Jack            MN     2    6    5    3     16   4 WPAGL + 1 PB EQ Junior Combo
+ 60     9786   Stewart           Hannah          SR     2    4    6    4     16   Stop the Cycling
+ 60     9272   Sithisomwong      Panu            NO     6    3    3    4     16   Brother Martin #makenomistakes
+ 70     8393   Davis             Bryce           JF     4    6    2    3     15   LeBon - Bon's obedient servant
+ 70     9631   Sanchez           Arath           DT     2    6    2    5     15   Cass Tech Rush Hour
+ 70     9627   Glasker           Jaren           DT     6    2    5    2     15   Cass Tech Rush Hour
+ 70     8366   Watterson         Ben             ML     6    3    2    4     15   Very-ations
+ 70     1298   Chen              Eileen          HO     3    6    2    4     15   PA JR Equations Combo
+                                                                                               Page 5 of 6
+                            2025 AGLOA National Tournament
+                           Junior Division Equations Standings as of 4/28/2025 3:57:28PM
+ 70   10023   Yim               Erin            AA     2    4    5    4     15   Mandy's Candy
+ 70    8397   Xie               Alyvia          JF     4    4    2    5     15   "You lose"
+ 70    9809   Felder            Jonah           LP     2    4    3    6     15   Very-ations
+ 70    8229   Kennedy           Robert          NO     3    4    6    2     15   Brother Martin #makenomistakes
+ 70    8691   Fancella          Caleb           AV     4    2    4    5     15   Very-ations
+ 80     568   Parteen           Leeland         JF     2    4    3    5     14   "You lose"
+ 80    8464   Raj               Abhiram         PB     4    2    2    6     14   7 ate 9
+ 80   10031   Tran              Carter          SB     6    2    4    2     14   (Like Us)'
+ 80   10027   Nguyen            Payton          JF     2    2    4    6     14   LeBon - Bon's obedient servant
+ 80    7707   Bennett           Zee             JF     2    4    4    4     14   LeBon - Bon's obedient servant
+ 80    8937   Zheng             Sophia          AA     4    2    6    2     14   Did He Call Now?
+ 86    8227   Jayawickramarajah Ayan            NO     2    5    2    4     13   PROP Paper Scissors
+ 86    8967   Lieu              Thomas          JF     3    4    4    2     13   LeBron James, Desmond Bane, Jared McC
+ 86    9808   Slaughter         Thatcher        NO     3    2    2    6     13   Who Is George Washington?
+ 86    9564   Ward              Trenton         DT     4    2    3    4     13   Renaissance Now or Never
+ 86    9813   Sklencar          Cassandra       BU     3    2    5    3     13   PA JR Equations Combo
+ 86   10029   Ramsey            Hannah          SB     2    2    5    4     13   (Like Us)'
+ 92    9192   Portoulas         Felicity        LP     4    4    2    2     12   Very-ations
+ 92   10012   Huynh             Truong          JA     4    2    2    4     12   Fortune Dont Lie - EQ
+ 92    9372   McKinney          Aiden           SR     2    4    4    2     12   Stop the Cycling
+ 92    8394   Fallaha           Yousef          NO     6    2    2    2     12   Who Is George Washington?
+ 92    8094   Barnes            Chloe           LP     4    2    4    2     12   Upsidedown World
+ 97    9776   Manzer            Carter          KN     3    2    4    2     11   4 WPAGL + 1 PB EQ Junior Combo
+ 97    8713   Kiser             Cody            KC     2    4    3    2     11   PA JR Equations Combo
+ 97    9179   Carney            Teddy           ML     2    2    3    4     11   Upsidedown World
+ 97   10030   Sharaf            Ibrahem         SB     4    2    3    2     11   (Like Us)'
+ 97    9196   Schweikert        Noah            LP     3    4    2    2     11   Upsidedown World
+ 97    8738   Mick              Ellis           LP     2    4    2    3     11   Upsidedown World
+ 97    9607   Johnson           Anisa           DT     4    2    3    2     11   Renaissance Now or Never
+ 97    8739   Mick              Emmett          LP     2    2    3    4     11   Upsidedown World
+ 97    9797   Myers             Samantha        GC     3    2    2    4     11   Fortune Dont Lie - EQ
+ 97    8903   Karlapudi         Advaita         PB     4    2    2    3     11   7 ate 9
+107    9231   Austin            Titus           BF     4    2    2    2     10   PA JR Equations Combo
+107    8180   Girish            Nithin          ML     2    4    2    2     10   Very-ations
+109    8657   DeJeu             Will            BF     2    2    2    2      8   PA JR Equations Combo
+110    8259   Armstrong         Jacob           MA                           0
+110    8918   Tsambis           Anthony         RW                           0   4 WPAGL + 1 PB EQ Junior Combo
+
+
+
+
+                                                                                              Page 6 of 6
+

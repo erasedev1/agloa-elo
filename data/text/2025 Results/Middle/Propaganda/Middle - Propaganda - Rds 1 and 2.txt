@@ -1,0 +1,561 @@
+                          2025 AGLOA National Tournament
+                        Middle Division Propaganda Standings as of 4/26/2025 1:20:19PM
+Section: A
+Rank     ID Team Name                                                      GEO      1      2     3           4 Total
+   1   3921 Falling for Newton                                             AA     162    168                     330
+   1   3964 MNCCS Sushi Samurais                                           CC     174    156                     330
+   3   3944 If We Lose, It's Graham's Fault                                IU     168    144                     312
+   3   4087 The Teletubbies                                                PB     174    138                     312
+   5   4088 Non-Sequitor                                                   PB     172    138                     310
+   6   3613 Harry TruWIN                                                   NO     170    138                     308
+   7   3612 You Said That at Practice?                                     NO     152    154                     306
+   8   3936 If We Lose, It's Mav's Fault                                   IU     144    150                     294
+   8   3922 The 5 Bohr-ed Piggies                                          AA     154    140                     294
+  10   3619 Propped Up                                                     WP     174    118                     292
+  10   4089 Appeal to Prejudice                                            PB     178    114                     292
+  12   3946 Rad icalism                                                    IU     156    134                     290
+  12   3966 MNCCS Noodle Ninjas                                            CC     162    128                     290
+  14   4003 Jiffy Carter                                                   SB     162    126                     288
+  15   4067 Northville We Like Cubes                                       NR     168    118                     286
+  15   3945 Propagators                                                    IU     144    142                     286
+  17   3923 The Darwinners                                                 AA     152    124                     276
+  18   3981 Current(ly) losing                                             JF     150    120                     270
+  19   3623 One-Stop Propping                                              WP     148    116                     264
+  20   4090 Florida Propmakers                                             PB     144    112                     256
+  21   3754 BCAGL Wishful Thinkers 25                                      BV     150    102                     252
+  22   3965 MNCCS Ramen Raiders                                            CC     138    112                     250
+  23   4113 Northville Ctrl-Shift-Q Cubes                                  NR     126    122                     248
+  24   3747 BCAGL The Panel is Wrong 25                                    BV     154     90                     244
+  25   3975 UPSM Jack Jack's                                               UM     120    114                     234
+  25   3620 Prop Drop and Roll                                             WP     118    116                     234
+  27   3622 Don't Stop Proppin"                                            WP     126    104                     230
+  28   3947 We Attack the Straw Man                                        IU     138     82                     220
+  29   3761 2 BCAGL + 2 Moon + 1 MNCCS Prop Combo                          BV     132     86                     218
+  29   3759 BCAGL Out of Contexters                                        BV     118    100                     218
+  31   3989 Bates American Dreamers                                        DT     114     86                     200
+  31   3988 Cookie Byte                                                    JF     130     70                     200
+  33   3941 The Techniques                                                 IU     108     84                     192
+  34   4023 Mackenzie President is a Black Job                             DT      94     90                     184
+  35   3621 Props to Us                                                    WP      96     84                     180
+  36   3757 BCAGL Emphasiser                                               BV     102     66                     168
+  37   4008 Bates The Democats                                             DT      84     58                     142
+  38   4035 UPAD Mustangs                                                  UP      70     48                     118
+  39   4036 Mustang Soldiers                                               UP      78     26                     104
+  40   4021 Clippert Southwest Geniuses                                    DT      60     36                      96
+  41   4132 Mackenzie Combo - PROP                                                 50     36                      86
+  42   4006 Bates The Senators                                             DT      52     22                      74
+  43   4020 Clippert Southwest Einsteins                                   DT      20     28                      48
+
+
+
+
+                                                                                               Page 1 of 8
+                               2025 AGLOA National Tournament
+                             Middle Division Propaganda Standings as of 4/26/2025 1:20:19PM
+Rank   ID LAST               FIRST              GEO    1    2      3     4 Total Team
+   1 9721 Hackett            Spencer          NO     36    36                72    You Said That at Practice?
+   1 8061 Wen                Nathan           CC     36    36                72    MNCCS Sushi Samurais
+   1 9404 Roperti            Daniel           CV     36    36                72    BCAGL The Panel is Wrong 25
+   1 8136 Lowry              Kaleb            HI     36    36                72    Rad icalism
+   1 9069 Morice             Monticello       NO     36    36                72    Harry TruWIN
+   1 8925 Lee                Jaeyoung         AA     36    36                72    Falling for Newton
+   1 8927 Sivaramakrishnan   Siddharth        AA     36    36                72    Falling for Newton
+   1 8446 Rajesh             Ashwath          PB     36    36                72    The Teletubbies
+   1 8893 Karthik            Riya             PB     36    36                72    Appeal to Prejudice
+   1 8024 Neal               Zachary          KC     36    36                72    If We Lose, It's Mav's Fault
+   1 8786 Liu                Andrew           CC     36    36                72    MNCCS Sushi Samurais
+  12 8423 Jovanovic          Leo              AA     34    36                70    The 5 Bohr-ed Piggies
+  12 9360 Blyzwick           Abby             MA     34    36                70    Prop Drop and Roll
+  12 8784 Ma                 George           CC     36    34                70    MNCCS Ramen Raiders
+  15 8768 zimmerman          breanna          SV     36    32                68    Propped Up
+  15 9172 Swope              Cameron          SV     36    32                68    One-Stop Propping
+  17 8045 Donnelly           Abby             GC     36    30                66    If We Lose, It's Graham's Fault
+  17 8794 Xie                Ella             CC     36    30                66    MNCCS Noodle Ninjas
+  17 9169 Kodic              Jovan            SV     36    30                66    Prop Drop and Roll
+  17 8670 Sibal              Ian              NO     30    36                66    You Said That at Practice?
+  17 8809 Hauser             Trisha           LA     36    30                66    Propagators
+  17 8789 Tang               Sophie           CC     36    30                66    MNCCS Noodle Ninjas
+  17 10119 Wijegunawardana   Lithika          PB     36    30                66    Non-Sequitor
+  17 8111 McMullin           Jack             SB     36    30                66    Jiffy Carter
+  17 8046 Hatfield           Graham           GC     36    30                66    If We Lose, It's Graham's Fault
+  17 9462 Li                 Boqian           AA     30    36                66    Falling for Newton
+  17 8710 Smith              Sophia           KC     30    36                66    If We Lose, It's Mav's Fault
+  17 8870 Taylor             Luke             NB     30    36                66    BCAGL Wishful Thinkers 25
+  17 8422 Long               Andrew           AA     36    30                66    The 5 Bohr-ed Piggies
+  17 8437 Akbulut            Zeynep           PB     36    30                66    The Teletubbies
+  17 8421 Chen               Varick           AA     36    30                66    The Darwinners
+  17 10127 Manoharan         Sithara          PB     36    30                66    Non-Sequitor
+  17 8772 browne             emily            SV     36    30                66    Propped Up
+  17 9546 Jamhour            Jade             SB     36    30                66    Jiffy Carter
+  17 8733 Mandani            Samruddhi        MA     36    30                66    2 BCAGL + 2 Moon + 1 MNCCS Prop Combo
+  17 8066 Mou                Aiden            CC     36    30                66    MNCCS Sushi Samurais
+  17 9567 Weje               Selena           UM     30    36                66    UPSM Jack Jack's
+  17 9583 Nagoji             Eshaan           NR     36    30                66    Northville Ctrl-Shift-Q Cubes
+  39 8943 Ramesh             Vedant           JF     34    30                64    Current(ly) losing
+  39 10123 Scheffing         Isabella         PB     34    30                64    Non-Sequitor
+  39 8450 Varak              Aarush           PB     36    28                64    Florida Propmakers
+  39 8069 Tennant            Patrick          WM     34    30                64    Propagators
+  39 8058 Wu                 Amira            CC     30    34                64    MNCCS Sushi Samurais
+  39 8246 Sparacello         Lucy             NO     30    34                64    You Said That at Practice?
+  39 8782 Kou                Jessica          CC     36    28                64    MNCCS Noodle Ninjas
+  46 8661 Murphy             Lincoln          FR     32    30                62    BCAGL The Panel is Wrong 25
+  46 10125 Nambiar           Jithin           PB     36    26                62    One-Stop Propping
+  46 9307 Tran               Nathaniel        CC     28    34                62    2 BCAGL + 2 Moon + 1 MNCCS Prop Combo
+  46 8214 Delbert            Holden           NO     36    26                62    Harry TruWIN
+  46 9371 Phillips           Max              SR     34    28                62    If We Lose, It's Graham's Fault
+  46 9540 Ashad              Saffat           JF     32    30                62    Current(ly) losing
+  46 9452 Palmer             Jayda            AM     32    30                62    BCAGL Out of Contexters
+  46 8155 Wu                 Tony             NR     36    26                62    Northville We Like Cubes
+  54 8928 Chowdhury          Priyam           AA     30    30                60    Falling for Newton
+  54 10122 Uddin             Raeesa           PB     36    24                60    The Teletubbies
+  54 8975 Cao                Ella             JF     30    30                60    Current(ly) losing
+  54 8639 Douds              Aaron            GC     32    28                60    If We Lose, It's Graham's Fault
+  54 9484 Yang               Alice            PB     36    24                60    The Teletubbies
+  54 8926 Sharma             Vihaan           AA     30    30                60    The 5 Bohr-ed Piggies
+  54 10128 Kapadia           Aahan            PB     36    24                60    Appeal to Prejudice
+  54 8995 He                 Heidi            NR     36    24                60    Northville We Like Cubes
+  54 10117 Zulmar            Wiseline         PB     36    24                60    Non-Sequitor
+  54 9543 Chavez             Elbin            SB     30    30                60    Jiffy Carter
+  54 8873 Prosser            Logan            ML     30    30                60    Don't Stop Proppin"
+  54 8135 Malhi              Kabir            HI     30    30                60    Rad icalism
+  54 9965 Park               Sean             AA     30    30                60    The Darwinners
+  54 8206 Bartlett           Lucie            NO     36    24                60    Harry TruWIN
+  54 8311 Fontaine           Michael          BE     36    24                60    BCAGL The Panel is Wrong 25
+  54 8931 He                 Andy             AA     30    30                60    Falling for Newton
+  54 8694 PaterGriggle       Tony             AV     36    24                60    Prop Drop and Roll
+  54 8714 Serafine           Andrew           KC     36    24                60    If We Lose, It's Mav's Fault
+  54 8718 Haug               Maverick         KC     30    30                60    If We Lose, It's Mav's Fault
+  54 9070 Spreen             Aubrey           NO     32    28                60    Harry TruWIN
+  54 9067 Radish             Felix            NO     36    24                60    You Said That at Practice?
+                                                                                                    Page 2 of 8
+                               2025 AGLOA National Tournament
+                             Middle Division Propaganda Standings as of 4/26/2025 1:20:19PM
+ 75 9814 Connors             Aubrey           BU     30    28                58    Rad icalism
+ 75 9800 Verbois             Katie            GC     36    22                58    Propagators
+ 75 9311 Wu                  Joy              NR     32    26                58    Northville We Like Cubes
+ 75 10124 Raj                Janaki           PB     36    22                58    Appeal to Prejudice
+ 75 8666 Tustin              Alexander        SR     30    28                58    If We Lose, It's Graham's Fault
+ 80 10126 Nuzzolo            Massimo          PB     30    26                56    Florida Propmakers
+ 80 8065 Lee                 Alaina           CC     36    20                56    MNCCS Sushi Samurais
+ 80 9575 Lai                 Sophie           AA     30    26                56    The 5 Bohr-ed Piggies
+ 80 8750 Bshero              Molly            MO     36    20                56    Rad icalism
+ 84 8693 Yungwirth           Jonathan         AV     30    24                54    Propped Up
+ 84 8999 Geng                Landen           NR     30    24                54    Northville Ctrl-Shift-Q Cubes
+ 84 9000 Babichev            Artem            NR     32    22                54    Northville Ctrl-Shift-Q Cubes
+ 84 8285 Kopchinsky          Eli              SV     36    18                54    Propped Up
+ 84 8920 Jemison             Nicole           UM     30    24                54    UPSM Jack Jack's
+ 84 8779 Chen                Daniel           CC     30    24                54    MNCCS Ramen Raiders
+ 84 10018 Chin               Tiffany          JF     30    24                54    Cookie Byte
+ 84 9966 Lu                  Jason            AA     30    24                54    The Darwinners
+ 84 8998 Patel               Vindhya          NR     36    18                54    Northville We Like Cubes
+ 84 9777 Sasse               Chase            KN     34    20                54    We Attack the Straw Man
+ 84 9478 Arra                Anvith           PB     24    30                54    Florida Propmakers
+ 84 9483 Sudhagar            Jay              PB     30    24                54    The Teletubbies
+ 84 9062 Bertucci            Andrew           NO     30    24                54    Harry TruWIN
+ 84 9802 Tkacik              Crosby           GC     24    30                54    The Techniques
+ 84 10129 Eason              Leah             PB     30    24                54    Non-Sequitor
+ 84 9861 Singh               Simon            AM     28    26                54    BCAGL Out of Contexters
+100 9988 Fang                Lucy             NR     26    26                52    Northville Ctrl-Shift-Q Cubes
+100 9541 Xu                  Jennifer         JF     30    22                52    Current(ly) losing
+100 9594 Rawlings            Miles            UM     24    28                52    UPSM Jack Jack's
+100 10118 Wijegunawardana    Nethuki          PB     34    18                52    Appeal to Prejudice
+100 8152 Jin                 Eric             NR     28    24                52    Northville We Like Cubes
+100 8133 Neilson             Joe              MN     24    28                52    Props to Us
+100 8817 Weir                Lincoln          BL     34    18                52    BCAGL Wishful Thinkers 25
+107 8703 Harcar              Lina             CV     30    20                50    BCAGL Wishful Thinkers 25
+107 8451 Varak               Tanush           PB     36    14                50    Appeal to Prejudice
+107 9461 Fu                  Emma             AA     24    26                50    The Darwinners
+107 9849 Habel               Eva              MO     30    20                50    The Techniques
+107 8071 Krantz              Cooper           WM     22    28                50    Propagators
+107 9693 Best                Rayzerra         MS     24    26                50    One-Stop Propping
+107 8770 Jacisin             Ella             SV     28    22                50    Don't Stop Proppin"
+107 8765 kaye                brennan          SV     36    14                50    Propped Up
+107 8761 meeder              alexander        SV     30    20                50    Props to Us
+116 8777 Cao                 Callie           CC     30    18                48    MNCCS Noodle Ninjas
+116 9799 Gildersleeve        Drew             GC     16    32                48    Propagators
+116 9618 Toussaint           Vivica           DT     34    14                48    Bates American Dreamers
+116 9545 Higginbotham        Kenneth          SB     36    12                48    Jiffy Carter
+116 9406 Haugh               Liam             CV     28    20                48    BCAGL Wishful Thinkers 25
+116 10028 Do                 Evelynn          SB     24    24                48    Jiffy Carter
+122 8775 Bai                 Chloe            CC     24    22                46    MNCCS Noodle Ninjas
+122 8980 Brown               Jaiden           DT     20    26                46    Bates American Dreamers
+122 9210 Todd                Aniysia          MS     28    18                46    Don't Stop Proppin"
+122 8778 Cao                 Rosie            CC     26    20                46    MNCCS Ramen Raiders
+122 9844 Brenner             Drew             MO     28    18                46    We Attack the Straw Man
+122 8323 Sutter              Cooper           BE     30    16                46    2 BCAGL + 2 Moon + 1 MNCCS Prop Combo
+122 9964 Wasnik              Ishaan           AA     32    14                46    The Darwinners
+122 10121 Vengurlekar        Aditri           PB     30    16                46    Florida Propmakers
+130 8173 Harpine             Tyler            AV     22    22                44    Props to Us
+130 8979 Alva-Wies           Emmanuel         DT     28    16                44    Bates American Dreamers
+130 9649 Parker              Aaliyah          DT     22    22                44    Mackenzie President is a Black Job
+130 9720 Canizaro            Clark            NO     20    24                44    You Said That at Practice?
+130 10019 Muralidhar         Dhyuti           JF     24    20                44    Cookie Byte
+130 8681 Becki               Quinten          LV     24    20                44    Rad icalism
+130 8791 Wu                  Brian            CC     26    18                44    MNCCS Ramen Raiders
+137 9794 Bartlett            Samantha         OC     32    10                42    We Attack the Straw Man
+137 9603 Clement             Heru             DT     18    24                42    Bates American Dreamers
+137 9766 Kobelak             Ayden            SV     16    26                42    One-Stop Propping
+137 9157 Wilson              Ethan            MN     36     6                42    One-Stop Propping
+137 10097 Cartwright         Connor           UP     28    14                42    Mustang Soldiers
+137 10020 Rajesh             Ananya           JF     28    14                42    Cookie Byte
+137 8425 Iyer                Arjun            AA     24    18                42    The 5 Bohr-ed Piggies
+137 9847 Bogdan              Charlotte        SV     22    20                42    Don't Stop Proppin"
+145 9566 Hurst               Saxon            UM     24    16                40    UPSM Jack Jack's
+145 10135 Bourgeois-Martin   Camden           DT     28    12                40    Bates The Democats
+145 9332 Shannon             Jacob            MO     24    16                40    We Attack the Straw Man
+148 9030 Davis               Justice          DT     20    18                38    Mackenzie President is a Black Job
+148 9930 Hall                Jacob            RV     18    20                38    BCAGL Emphasiser
+                                                                                                    Page 3 of 8
+                           2025 AGLOA National Tournament
+                         Middle Division Propaganda Standings as of 4/26/2025 1:20:19PM
+148 10088 Donner         Adele            UP     20    18                38    UPAD Mustangs
+148 9029 Campbell        Ja'Mya           DT     20    18                38    Mackenzie President is a Black Job
+148 8309 Eastman         Molly            BE     20    18                38    BCAGL Out of Contexters
+148 8747 Paladino        Brayden          MO     20    18                38    We Attack the Straw Man
+154 8844 O'Neill         Emmett           BE     28     8                36    BCAGL Emphasiser
+154 8025 Patsy           Peyton           KC     12    24                36    If We Lose, It's Mav's Fault
+154 9612 Miller          Marsaun          DT     18    18                36    Bates The Democats
+154 9306 Ly              Suri             CC     20    16                36    MNCCS Ramen Raiders
+154 8726 Akin            Adelee           BX     18    18                36    BCAGL Emphasiser
+154 10120 Vishakh        Rishik           PB     24    12                36    Florida Propmakers
+154 9415 Milko           Timothy          BE     28     8                36    BCAGL Wishful Thinkers 25
+154 9035 Perry           Alyssa           DT     12    24                36    Mackenzie President is a Black Job
+154 8848 McGraw          Jamie            BE     36     0                36    BCAGL The Panel is Wrong 25
+163 9622 Howard          Mekhi            DT     26     8                34    Clippert Southwest Geniuses
+163 9865 Birchler        Evie             BX     18    16                34    BCAGL Emphasiser
+163 8621 Strickland      Jonah            MN     20    14                34    Props to Us
+163 10093 Willis         Terrell          UP     24    10                34    UPAD Mustangs
+163 9863 Michalik        Adelyn           BX     18    16                34    BCAGL Out of Contexters
+168 8946 Troung          Lucas            JF     24     8                32    Current(ly) losing
+168 9542 White           Cody             JF     26     6                32    Cookie Byte
+168 9617 Tobe            Syncere          DT     18    14                32    Bates The Democats
+168 9228 Schandelmeier   Paige            BU     16    16                32    The Techniques
+168 8370 Smith           Graham           ML     18    14                32    Don't Stop Proppin"
+168 10094 Phenezy        Kennedy          UP     22    10                32    Mustang Soldiers
+174 9734 Fox, Aubrey     NULL             KC     20    10                30    The Techniques
+174 8315 Keber           Mikenna          BE     20    10                30    BCAGL Out of Contexters
+176 9358 Schneider       Maeve            MA     26     2                28    2 BCAGL + 2 Moon + 1 MNCCS Prop Combo
+176 10021 Yu             Zhiming          JF     22     6                28    Cookie Byte
+176 9336 Domitrovich     Landon           MO     16    12                28    Mackenzie Combo - PROP
+176 9647 Rucker          Jasmine          DT     20     8                28    Mackenzie President is a Black Job
+180 9634 Urbina          Matthew          DT     12    14                26    Clippert Southwest Geniuses
+180 9334 Daubenspeck     Graham           MO     18     8                26    The Techniques
+182 9645 Sanders         Jamon            DT     14    10                24    Mackenzie Combo - PROP
+182 8764 sbrolla         alexander        SV      6    18                24    Prop Drop and Roll
+182 9836 McGowan         Shane            FR     20     4                24    BCAGL Emphasiser
+182 9934 Curry           Lexi             DT     12    12                24    Bates The Senators
+182 10090 Webb           Dalante          UP     26    -2                24    Mustang Soldiers
+187 10008 Thomas         Chase            UM     12    10                22    UPSM Jack Jack's
+187 8981 Glenn           Wesley           DT     12    10                22    Bates The Democats
+187 9989 Liu             Irene            NR      2    20                22    Northville Ctrl-Shift-Q Cubes
+190 8984 Parks           Raymond          DT     14     6                20    Bates American Dreamers
+190 10134 Kharon         Thompson         DT     16     4                20    Bates The Senators
+192 8838 Ahmad           Idris            DT     18     0                18    Bates The Senators
+192 10046 Nahhas         Issa             DT     10     8                18    Clippert Southwest Geniuses
+192 10087 Farris         Davion           UP     10     8                18    UPAD Mustangs
+192 10089 Graydon        Kylie            UP      8    10                18    UPAD Mustangs
+192 8640 Cooke           Ethan            GC      8    10                18    Mackenzie Combo - PROP
+197 9021 Garnica         Jonathan         DT      6    10                16    Clippert Southwest Einsteins
+197 8846 Daskalakis      Gia              BE     12     4                16    2 BCAGL + 2 Moon + 1 MNCCS Prop Combo
+199 9640 Williams        Lanay            DT      8     6                14    Mackenzie Combo - PROP
+199 8847 Rodgers         Henry            BE     14     0                14    BCAGL The Panel is Wrong 25
+199 9810 LaFaye          Alea             LP      6     8                14    Prop Drop and Roll
+199 8992 Montaivo        Angel            DT      6     8                14    Clippert Southwest Einsteins
+203 9031 Horne           Michelle         DT      8     4                12    Bates The Democats
+203 10047 Verde          David            DT      6     6                12    Clippert Southwest Geniuses
+205 10095 Adkins         Noah             UP      8     2                10    UPAD Mustangs
+205 10092 Whitfield      Keaton           UP     14    -4                10    Mustang Soldiers
+207 9937 Singletary      Nataliah         DT      6     2                 8    Bates The Senators
+207 8194 Hernandez       Saul             DT      0     8                 8    Clippert Southwest Einsteins
+209 8195 Guzman          Jonathan         DT      6     0                 6    Clippert Southwest Geniuses
+209 8990 McCoy           Michael          DT      6     0                 6    Clippert Southwest Einsteins
+211 9935 Glasker         Jzar             DT      0     4                 4    Bates The Senators
+211 8196 Rivas           Daniel           DT      2     2                 4    Clippert Southwest Einsteins
+213 10059 Porter         Keshira          DT      4    -2                 2    Mackenzie Combo - PROP
+214 10091 Webb-Winters   Amari            UP    -12     8                -4    Mustang Soldiers
+
+
+
+
+                                                                                                Page 4 of 8
+                          2025 AGLOA National Tournament
+                        Middle Division Propaganda Standings as of 4/26/2025 1:20:19PM
+Section: A
+Rank     ID Team Name                                                      GEO      1      2     3           4 Total
+   1   3921 Falling for Newton                                             AA     162    168                     330
+   1   3964 MNCCS Sushi Samurais                                           CC     174    156                     330
+   3   3944 If We Lose, It's Graham's Fault                                IU     168    144                     312
+   3   4087 The Teletubbies                                                PB     174    138                     312
+   5   4088 Non-Sequitor                                                   PB     172    138                     310
+   6   3613 Harry TruWIN                                                   NO     170    138                     308
+   7   3612 You Said That at Practice?                                     NO     152    154                     306
+   8   3936 If We Lose, It's Mav's Fault                                   IU     144    150                     294
+   8   3922 The 5 Bohr-ed Piggies                                          AA     154    140                     294
+  10   3619 Propped Up                                                     WP     174    118                     292
+  10   4089 Appeal to Prejudice                                            PB     178    114                     292
+  12   3946 Rad icalism                                                    IU     156    134                     290
+  12   3966 MNCCS Noodle Ninjas                                            CC     162    128                     290
+  14   4003 Jiffy Carter                                                   SB     162    126                     288
+  15   4067 Northville We Like Cubes                                       NR     168    118                     286
+  15   3945 Propagators                                                    IU     144    142                     286
+  17   3923 The Darwinners                                                 AA     152    124                     276
+  18   3981 Current(ly) losing                                             JF     150    120                     270
+  19   3623 One-Stop Propping                                              WP     148    116                     264
+  20   4090 Florida Propmakers                                             PB     144    112                     256
+  21   3754 BCAGL Wishful Thinkers 25                                      BV     150    102                     252
+  22   3965 MNCCS Ramen Raiders                                            CC     138    112                     250
+  23   4113 Northville Ctrl-Shift-Q Cubes                                  NR     126    122                     248
+  24   3747 BCAGL The Panel is Wrong 25                                    BV     154     90                     244
+  25   3975 UPSM Jack Jack's                                               UM     120    114                     234
+  25   3620 Prop Drop and Roll                                             WP     118    116                     234
+  27   3622 Don't Stop Proppin"                                            WP     126    104                     230
+  28   3947 We Attack the Straw Man                                        IU     138     82                     220
+  29   3761 2 BCAGL + 2 Moon + 1 MNCCS Prop Combo                          BV     132     86                     218
+  29   3759 BCAGL Out of Contexters                                        BV     118    100                     218
+  31   3989 Bates American Dreamers                                        DT     114     86                     200
+  31   3988 Cookie Byte                                                    JF     130     70                     200
+  33   3941 The Techniques                                                 IU     108     84                     192
+  34   4023 Mackenzie President is a Black Job                             DT      94     90                     184
+  35   3621 Props to Us                                                    WP      96     84                     180
+  36   3757 BCAGL Emphasiser                                               BV     102     66                     168
+  37   4008 Bates The Democats                                             DT      84     58                     142
+  38   4035 UPAD Mustangs                                                  UP      70     48                     118
+  39   4036 Mustang Soldiers                                               UP      78     26                     104
+  40   4021 Clippert Southwest Geniuses                                    DT      60     36                      96
+  41   4132 Mackenzie Combo - PROP                                                 50     36                      86
+  42   4006 Bates The Senators                                             DT      52     22                      74
+  43   4020 Clippert Southwest Einsteins                                   DT      20     28                      48
+
+
+
+
+                                                                                               Page 5 of 8
+                               2025 AGLOA National Tournament
+                             Middle Division Propaganda Standings as of 4/26/2025 1:20:19PM
+Rank   ID LAST               FIRST              GEO    1    2      3     4 Total Team
+   1 9721 Hackett            Spencer          NO     36    36                72    You Said That at Practice?
+   1 8061 Wen                Nathan           CC     36    36                72    MNCCS Sushi Samurais
+   1 9404 Roperti            Daniel           CV     36    36                72    BCAGL The Panel is Wrong 25
+   1 8136 Lowry              Kaleb            HI     36    36                72    Rad icalism
+   1 9069 Morice             Monticello       NO     36    36                72    Harry TruWIN
+   1 8925 Lee                Jaeyoung         AA     36    36                72    Falling for Newton
+   1 8927 Sivaramakrishnan   Siddharth        AA     36    36                72    Falling for Newton
+   1 8446 Rajesh             Ashwath          PB     36    36                72    The Teletubbies
+   1 8893 Karthik            Riya             PB     36    36                72    Appeal to Prejudice
+   1 8024 Neal               Zachary          KC     36    36                72    If We Lose, It's Mav's Fault
+   1 8786 Liu                Andrew           CC     36    36                72    MNCCS Sushi Samurais
+  12 8423 Jovanovic          Leo              AA     34    36                70    The 5 Bohr-ed Piggies
+  12 9360 Blyzwick           Abby             MA     34    36                70    Prop Drop and Roll
+  12 8784 Ma                 George           CC     36    34                70    MNCCS Ramen Raiders
+  15 8768 zimmerman          breanna          SV     36    32                68    Propped Up
+  15 9172 Swope              Cameron          SV     36    32                68    One-Stop Propping
+  17 8045 Donnelly           Abby             GC     36    30                66    If We Lose, It's Graham's Fault
+  17 8794 Xie                Ella             CC     36    30                66    MNCCS Noodle Ninjas
+  17 9169 Kodic              Jovan            SV     36    30                66    Prop Drop and Roll
+  17 8670 Sibal              Ian              NO     30    36                66    You Said That at Practice?
+  17 8809 Hauser             Trisha           LA     36    30                66    Propagators
+  17 8789 Tang               Sophie           CC     36    30                66    MNCCS Noodle Ninjas
+  17 10119 Wijegunawardana   Lithika          PB     36    30                66    Non-Sequitor
+  17 8111 McMullin           Jack             SB     36    30                66    Jiffy Carter
+  17 8046 Hatfield           Graham           GC     36    30                66    If We Lose, It's Graham's Fault
+  17 9462 Li                 Boqian           AA     30    36                66    Falling for Newton
+  17 8710 Smith              Sophia           KC     30    36                66    If We Lose, It's Mav's Fault
+  17 8870 Taylor             Luke             NB     30    36                66    BCAGL Wishful Thinkers 25
+  17 8422 Long               Andrew           AA     36    30                66    The 5 Bohr-ed Piggies
+  17 8437 Akbulut            Zeynep           PB     36    30                66    The Teletubbies
+  17 8421 Chen               Varick           AA     36    30                66    The Darwinners
+  17 10127 Manoharan         Sithara          PB     36    30                66    Non-Sequitor
+  17 8772 browne             emily            SV     36    30                66    Propped Up
+  17 9546 Jamhour            Jade             SB     36    30                66    Jiffy Carter
+  17 8733 Mandani            Samruddhi        MA     36    30                66    2 BCAGL + 2 Moon + 1 MNCCS Prop Combo
+  17 8066 Mou                Aiden            CC     36    30                66    MNCCS Sushi Samurais
+  17 9567 Weje               Selena           UM     30    36                66    UPSM Jack Jack's
+  17 9583 Nagoji             Eshaan           NR     36    30                66    Northville Ctrl-Shift-Q Cubes
+  39 8943 Ramesh             Vedant           JF     34    30                64    Current(ly) losing
+  39 10123 Scheffing         Isabella         PB     34    30                64    Non-Sequitor
+  39 8450 Varak              Aarush           PB     36    28                64    Florida Propmakers
+  39 8069 Tennant            Patrick          WM     34    30                64    Propagators
+  39 8058 Wu                 Amira            CC     30    34                64    MNCCS Sushi Samurais
+  39 8246 Sparacello         Lucy             NO     30    34                64    You Said That at Practice?
+  39 8782 Kou                Jessica          CC     36    28                64    MNCCS Noodle Ninjas
+  46 8661 Murphy             Lincoln          FR     32    30                62    BCAGL The Panel is Wrong 25
+  46 10125 Nambiar           Jithin           PB     36    26                62    One-Stop Propping
+  46 9307 Tran               Nathaniel        CC     28    34                62    2 BCAGL + 2 Moon + 1 MNCCS Prop Combo
+  46 8214 Delbert            Holden           NO     36    26                62    Harry TruWIN
+  46 9371 Phillips           Max              SR     34    28                62    If We Lose, It's Graham's Fault
+  46 9540 Ashad              Saffat           JF     32    30                62    Current(ly) losing
+  46 9452 Palmer             Jayda            AM     32    30                62    BCAGL Out of Contexters
+  46 8155 Wu                 Tony             NR     36    26                62    Northville We Like Cubes
+  54 8928 Chowdhury          Priyam           AA     30    30                60    Falling for Newton
+  54 10122 Uddin             Raeesa           PB     36    24                60    The Teletubbies
+  54 8975 Cao                Ella             JF     30    30                60    Current(ly) losing
+  54 8639 Douds              Aaron            GC     32    28                60    If We Lose, It's Graham's Fault
+  54 9484 Yang               Alice            PB     36    24                60    The Teletubbies
+  54 8926 Sharma             Vihaan           AA     30    30                60    The 5 Bohr-ed Piggies
+  54 10128 Kapadia           Aahan            PB     36    24                60    Appeal to Prejudice
+  54 8995 He                 Heidi            NR     36    24                60    Northville We Like Cubes
+  54 10117 Zulmar            Wiseline         PB     36    24                60    Non-Sequitor
+  54 9543 Chavez             Elbin            SB     30    30                60    Jiffy Carter
+  54 8873 Prosser            Logan            ML     30    30                60    Don't Stop Proppin"
+  54 8135 Malhi              Kabir            HI     30    30                60    Rad icalism
+  54 9965 Park               Sean             AA     30    30                60    The Darwinners
+  54 8206 Bartlett           Lucie            NO     36    24                60    Harry TruWIN
+  54 8311 Fontaine           Michael          BE     36    24                60    BCAGL The Panel is Wrong 25
+  54 8931 He                 Andy             AA     30    30                60    Falling for Newton
+  54 8694 PaterGriggle       Tony             AV     36    24                60    Prop Drop and Roll
+  54 8714 Serafine           Andrew           KC     36    24                60    If We Lose, It's Mav's Fault
+  54 8718 Haug               Maverick         KC     30    30                60    If We Lose, It's Mav's Fault
+  54 9070 Spreen             Aubrey           NO     32    28                60    Harry TruWIN
+  54 9067 Radish             Felix            NO     36    24                60    You Said That at Practice?
+                                                                                                    Page 6 of 8
+                               2025 AGLOA National Tournament
+                             Middle Division Propaganda Standings as of 4/26/2025 1:20:19PM
+ 75 9814 Connors             Aubrey           BU     30    28                58    Rad icalism
+ 75 9800 Verbois             Katie            GC     36    22                58    Propagators
+ 75 9311 Wu                  Joy              NR     32    26                58    Northville We Like Cubes
+ 75 10124 Raj                Janaki           PB     36    22                58    Appeal to Prejudice
+ 75 8666 Tustin              Alexander        SR     30    28                58    If We Lose, It's Graham's Fault
+ 80 10126 Nuzzolo            Massimo          PB     30    26                56    Florida Propmakers
+ 80 8065 Lee                 Alaina           CC     36    20                56    MNCCS Sushi Samurais
+ 80 9575 Lai                 Sophie           AA     30    26                56    The 5 Bohr-ed Piggies
+ 80 8750 Bshero              Molly            MO     36    20                56    Rad icalism
+ 84 8693 Yungwirth           Jonathan         AV     30    24                54    Propped Up
+ 84 8999 Geng                Landen           NR     30    24                54    Northville Ctrl-Shift-Q Cubes
+ 84 9000 Babichev            Artem            NR     32    22                54    Northville Ctrl-Shift-Q Cubes
+ 84 8285 Kopchinsky          Eli              SV     36    18                54    Propped Up
+ 84 8920 Jemison             Nicole           UM     30    24                54    UPSM Jack Jack's
+ 84 8779 Chen                Daniel           CC     30    24                54    MNCCS Ramen Raiders
+ 84 10018 Chin               Tiffany          JF     30    24                54    Cookie Byte
+ 84 9966 Lu                  Jason            AA     30    24                54    The Darwinners
+ 84 8998 Patel               Vindhya          NR     36    18                54    Northville We Like Cubes
+ 84 9777 Sasse               Chase            KN     34    20                54    We Attack the Straw Man
+ 84 9478 Arra                Anvith           PB     24    30                54    Florida Propmakers
+ 84 9483 Sudhagar            Jay              PB     30    24                54    The Teletubbies
+ 84 9062 Bertucci            Andrew           NO     30    24                54    Harry TruWIN
+ 84 9802 Tkacik              Crosby           GC     24    30                54    The Techniques
+ 84 10129 Eason              Leah             PB     30    24                54    Non-Sequitor
+ 84 9861 Singh               Simon            AM     28    26                54    BCAGL Out of Contexters
+100 9988 Fang                Lucy             NR     26    26                52    Northville Ctrl-Shift-Q Cubes
+100 9541 Xu                  Jennifer         JF     30    22                52    Current(ly) losing
+100 9594 Rawlings            Miles            UM     24    28                52    UPSM Jack Jack's
+100 10118 Wijegunawardana    Nethuki          PB     34    18                52    Appeal to Prejudice
+100 8152 Jin                 Eric             NR     28    24                52    Northville We Like Cubes
+100 8133 Neilson             Joe              MN     24    28                52    Props to Us
+100 8817 Weir                Lincoln          BL     34    18                52    BCAGL Wishful Thinkers 25
+107 8703 Harcar              Lina             CV     30    20                50    BCAGL Wishful Thinkers 25
+107 8451 Varak               Tanush           PB     36    14                50    Appeal to Prejudice
+107 9461 Fu                  Emma             AA     24    26                50    The Darwinners
+107 9849 Habel               Eva              MO     30    20                50    The Techniques
+107 8071 Krantz              Cooper           WM     22    28                50    Propagators
+107 9693 Best                Rayzerra         MS     24    26                50    One-Stop Propping
+107 8770 Jacisin             Ella             SV     28    22                50    Don't Stop Proppin"
+107 8765 kaye                brennan          SV     36    14                50    Propped Up
+107 8761 meeder              alexander        SV     30    20                50    Props to Us
+116 8777 Cao                 Callie           CC     30    18                48    MNCCS Noodle Ninjas
+116 9799 Gildersleeve        Drew             GC     16    32                48    Propagators
+116 9618 Toussaint           Vivica           DT     34    14                48    Bates American Dreamers
+116 9545 Higginbotham        Kenneth          SB     36    12                48    Jiffy Carter
+116 9406 Haugh               Liam             CV     28    20                48    BCAGL Wishful Thinkers 25
+116 10028 Do                 Evelynn          SB     24    24                48    Jiffy Carter
+122 8775 Bai                 Chloe            CC     24    22                46    MNCCS Noodle Ninjas
+122 8980 Brown               Jaiden           DT     20    26                46    Bates American Dreamers
+122 9210 Todd                Aniysia          MS     28    18                46    Don't Stop Proppin"
+122 8778 Cao                 Rosie            CC     26    20                46    MNCCS Ramen Raiders
+122 9844 Brenner             Drew             MO     28    18                46    We Attack the Straw Man
+122 8323 Sutter              Cooper           BE     30    16                46    2 BCAGL + 2 Moon + 1 MNCCS Prop Combo
+122 9964 Wasnik              Ishaan           AA     32    14                46    The Darwinners
+122 10121 Vengurlekar        Aditri           PB     30    16                46    Florida Propmakers
+130 8173 Harpine             Tyler            AV     22    22                44    Props to Us
+130 8979 Alva-Wies           Emmanuel         DT     28    16                44    Bates American Dreamers
+130 9649 Parker              Aaliyah          DT     22    22                44    Mackenzie President is a Black Job
+130 9720 Canizaro            Clark            NO     20    24                44    You Said That at Practice?
+130 10019 Muralidhar         Dhyuti           JF     24    20                44    Cookie Byte
+130 8681 Becki               Quinten          LV     24    20                44    Rad icalism
+130 8791 Wu                  Brian            CC     26    18                44    MNCCS Ramen Raiders
+137 9794 Bartlett            Samantha         OC     32    10                42    We Attack the Straw Man
+137 9603 Clement             Heru             DT     18    24                42    Bates American Dreamers
+137 9766 Kobelak             Ayden            SV     16    26                42    One-Stop Propping
+137 9157 Wilson              Ethan            MN     36     6                42    One-Stop Propping
+137 10097 Cartwright         Connor           UP     28    14                42    Mustang Soldiers
+137 10020 Rajesh             Ananya           JF     28    14                42    Cookie Byte
+137 8425 Iyer                Arjun            AA     24    18                42    The 5 Bohr-ed Piggies
+137 9847 Bogdan              Charlotte        SV     22    20                42    Don't Stop Proppin"
+145 9566 Hurst               Saxon            UM     24    16                40    UPSM Jack Jack's
+145 10135 Bourgeois-Martin   Camden           DT     28    12                40    Bates The Democats
+145 9332 Shannon             Jacob            MO     24    16                40    We Attack the Straw Man
+148 9030 Davis               Justice          DT     20    18                38    Mackenzie President is a Black Job
+148 9930 Hall                Jacob            RV     18    20                38    BCAGL Emphasiser
+                                                                                                    Page 7 of 8
+                           2025 AGLOA National Tournament
+                         Middle Division Propaganda Standings as of 4/26/2025 1:20:19PM
+148 10088 Donner         Adele            UP     20    18                38    UPAD Mustangs
+148 9029 Campbell        Ja'Mya           DT     20    18                38    Mackenzie President is a Black Job
+148 8309 Eastman         Molly            BE     20    18                38    BCAGL Out of Contexters
+148 8747 Paladino        Brayden          MO     20    18                38    We Attack the Straw Man
+154 8844 O'Neill         Emmett           BE     28     8                36    BCAGL Emphasiser
+154 8025 Patsy           Peyton           KC     12    24                36    If We Lose, It's Mav's Fault
+154 9612 Miller          Marsaun          DT     18    18                36    Bates The Democats
+154 9306 Ly              Suri             CC     20    16                36    MNCCS Ramen Raiders
+154 8726 Akin            Adelee           BX     18    18                36    BCAGL Emphasiser
+154 10120 Vishakh        Rishik           PB     24    12                36    Florida Propmakers
+154 9415 Milko           Timothy          BE     28     8                36    BCAGL Wishful Thinkers 25
+154 9035 Perry           Alyssa           DT     12    24                36    Mackenzie President is a Black Job
+154 8848 McGraw          Jamie            BE     36     0                36    BCAGL The Panel is Wrong 25
+163 9622 Howard          Mekhi            DT     26     8                34    Clippert Southwest Geniuses
+163 9865 Birchler        Evie             BX     18    16                34    BCAGL Emphasiser
+163 8621 Strickland      Jonah            MN     20    14                34    Props to Us
+163 10093 Willis         Terrell          UP     24    10                34    UPAD Mustangs
+163 9863 Michalik        Adelyn           BX     18    16                34    BCAGL Out of Contexters
+168 8946 Troung          Lucas            JF     24     8                32    Current(ly) losing
+168 9542 White           Cody             JF     26     6                32    Cookie Byte
+168 9617 Tobe            Syncere          DT     18    14                32    Bates The Democats
+168 9228 Schandelmeier   Paige            BU     16    16                32    The Techniques
+168 8370 Smith           Graham           ML     18    14                32    Don't Stop Proppin"
+168 10094 Phenezy        Kennedy          UP     22    10                32    Mustang Soldiers
+174 9734 Fox, Aubrey     NULL             KC     20    10                30    The Techniques
+174 8315 Keber           Mikenna          BE     20    10                30    BCAGL Out of Contexters
+176 9358 Schneider       Maeve            MA     26     2                28    2 BCAGL + 2 Moon + 1 MNCCS Prop Combo
+176 10021 Yu             Zhiming          JF     22     6                28    Cookie Byte
+176 9336 Domitrovich     Landon           MO     16    12                28    Mackenzie Combo - PROP
+176 9647 Rucker          Jasmine          DT     20     8                28    Mackenzie President is a Black Job
+180 9634 Urbina          Matthew          DT     12    14                26    Clippert Southwest Geniuses
+180 9334 Daubenspeck     Graham           MO     18     8                26    The Techniques
+182 9645 Sanders         Jamon            DT     14    10                24    Mackenzie Combo - PROP
+182 8764 sbrolla         alexander        SV      6    18                24    Prop Drop and Roll
+182 9836 McGowan         Shane            FR     20     4                24    BCAGL Emphasiser
+182 9934 Curry           Lexi             DT     12    12                24    Bates The Senators
+182 10090 Webb           Dalante          UP     26    -2                24    Mustang Soldiers
+187 10008 Thomas         Chase            UM     12    10                22    UPSM Jack Jack's
+187 8981 Glenn           Wesley           DT     12    10                22    Bates The Democats
+187 9989 Liu             Irene            NR      2    20                22    Northville Ctrl-Shift-Q Cubes
+190 8984 Parks           Raymond          DT     14     6                20    Bates American Dreamers
+190 10134 Kharon         Thompson         DT     16     4                20    Bates The Senators
+192 8838 Ahmad           Idris            DT     18     0                18    Bates The Senators
+192 10046 Nahhas         Issa             DT     10     8                18    Clippert Southwest Geniuses
+192 10087 Farris         Davion           UP     10     8                18    UPAD Mustangs
+192 10089 Graydon        Kylie            UP      8    10                18    UPAD Mustangs
+192 8640 Cooke           Ethan            GC      8    10                18    Mackenzie Combo - PROP
+197 9021 Garnica         Jonathan         DT      6    10                16    Clippert Southwest Einsteins
+197 8846 Daskalakis      Gia              BE     12     4                16    2 BCAGL + 2 Moon + 1 MNCCS Prop Combo
+199 9640 Williams        Lanay            DT      8     6                14    Mackenzie Combo - PROP
+199 8847 Rodgers         Henry            BE     14     0                14    BCAGL The Panel is Wrong 25
+199 9810 LaFaye          Alea             LP      6     8                14    Prop Drop and Roll
+199 8992 Montaivo        Angel            DT      6     8                14    Clippert Southwest Einsteins
+203 9031 Horne           Michelle         DT      8     4                12    Bates The Democats
+203 10047 Verde          David            DT      6     6                12    Clippert Southwest Geniuses
+205 10095 Adkins         Noah             UP      8     2                10    UPAD Mustangs
+205 10092 Whitfield      Keaton           UP     14    -4                10    Mustang Soldiers
+207 9937 Singletary      Nataliah         DT      6     2                 8    Bates The Senators
+207 8194 Hernandez       Saul             DT      0     8                 8    Clippert Southwest Einsteins
+209 8195 Guzman          Jonathan         DT      6     0                 6    Clippert Southwest Geniuses
+209 8990 McCoy           Michael          DT      6     0                 6    Clippert Southwest Einsteins
+211 9935 Glasker         Jzar             DT      0     4                 4    Bates The Senators
+211 8196 Rivas           Daniel           DT      2     2                 4    Clippert Southwest Einsteins
+213 10059 Porter         Keshira          DT      4    -2                 2    Mackenzie Combo - PROP
+214 10091 Webb-Winters   Amari            UP    -12     8                -4    Mustang Soldiers
+
+
+
+
+                                                                                                Page 8 of 8
+

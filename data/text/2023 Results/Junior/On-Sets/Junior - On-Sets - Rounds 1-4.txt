@@ -1,0 +1,137 @@
+                         2023 AGLOA National Tournament
+                         Junior Division On-Sets Standings as of 4/22/2023 3:15:48PM
+Section: A
+Rank     ID Team Name                                                      GEO          1    2     3       4 Total
+   1   2656 Kim's Cabinet                                                  SB          28   28    25      28   109
+   2   2663 MNCCS Elliptical Clause                                        CC          24   30    29      24   107
+   3   2972 Prop is an Opp                                                 JF          21   20    27      22    90
+   4   2834 We Forgot Calculators                                          IU          25   16    22      22    85
+   5   3012 Negative Octuple Set                                           NO          21   21    21      18    81
+   6   2990 Detroit Cass No Way Home                                       DT          14   21    18      22    75
+   7   2845 Know Restrictions                                              WP          21   17    14      19    71
+   8   3035 River Rouge Ramblers                                           RR          16   17    14      14    61
+
+Section: B
+Rank     ID Team Name                                                      GEO          1    2     3       4 Total
+   1   3000 DR. WAC                                                        JF          27   28    30      24   109
+   1   2831 One Jennifer Short                                             AA          25   26    29      29   109
+   3   3001 Think It Off                                                   JF          25   23    23      23    94
+   4   3011 Sacred Heart                                                   NO          22   22    21      26    91
+   5   2824 Maybe Next Year                                                IU          19   21    21      24    85
+   6   2984 Northville Bongos                                              NR          19   21    20      19    79
+   6   3050 3 NO + 1 AA + 1 NV Jr Os                                                   24   18    18      19    79
+   8   3006 Detroit Renaissance The Next Chapter                           DT          17   19    20      20    76
+   9   2991 Detroit Cass Far From Home                                     DT          19   16    20      16    71
+  10   2847 Card Sharks (4 only)                                           WP          16   20     9      12    57
+  10   3034 River Rouge Royals                                             RR          15   14    17      11    57
+
+
+
+
+                                                                                                 Page 1 of 3
+                                 2023 AGLOA National Tournament
+                                 Junior Division On-Sets Standings as of 4/22/2023 3:15:48PM
+Rank    ID LAST                FIRST              GEO     1     2     3     4 Total Team
+   1   7718 Ye                 Huawei           CC       6    6     6     6     24    MNCCS Elliptical Clause
+   1   7887 Miller             Christian        SB       6    6     6     6     24    Kim's Cabinet
+   1   7670 Wu                 Jessica          AA       6    6     6     6     24    One Jennifer Short
+   1   7720 Tian               Haochen          CC       6    6     6     6     24    MNCCS Elliptical Clause
+   1   8982 Triplett           Will             JF       6    6     6     6     24    DR. WAC
+   1   7580 Quintanilla        Kimberly         SB       6    6     6     6     24    Kim's Cabinet
+   7   7228 Xu                 Andy             AA       5    6     6     6     23    One Jennifer Short
+   7   8426 Lee                Jayeun           AA       5    6     6     6     23    One Jennifer Short
+   7   7579 Meyers             Trey             SB       6    6     5     6     23    Kim's Cabinet
+  10   7703 Reddy              Riya             JF       6    4     6     6     22    DR. WAC
+  10   8414 Tandon             Neal             JF       6    6     6     4     22    Think It Off
+  10   7619 McKinney           Mark             MO       6    4     6     6     22    Maybe Next Year
+  10   7562 Kim                Timothy          JF       6    5     5     6     22    Think It Off
+  10   6880 Sridhar            Akshita          NO       6    6     5     5     22    Negative Octuple Set
+  10   7349 Mohieldin          Amr              JF       4    6     6     6     22    DR. WAC
+  16   8401 Tseng              Christine        JF       5    6     6     4     21    DR. WAC
+  16   8232 McCammon           Cate             NO       4    5     6     6     21    Sacred Heart
+  16   7716 Gong               Ada              CC       6    6     6     3     21    MNCCS Elliptical Clause
+  16   7698 Baig               Sumaiyya         JF       6    4     5     6     21    Prop is an Opp
+  20   8978 Wen                Hannah           JF       4    6     6     4     20    Prop is an Opp
+  20   7673 Long               Lucas            AA       4    5     5     6     20    One Jennifer Short
+  20   7717 Zhang              Ella             CC       3    6     6     5     20    MNCCS Elliptical Clause
+  20   7596 Childers           Luke             ME       6    6     2     6     20    Card Sharks (4 only)
+  20   7581 Thomas             Kristion         SB       4    6     4     6     20    Kim's Cabinet
+  20   7161 Russo              David            JF       6    6     6     2     20    DR. WAC
+  20   8300 Karanth            Puneet           NR       5    6     5     4     20    Northville Bongos
+  20   7927 Contreras          Connor           MO       6    4     4     6     20    We Forgot Calculators
+  28   8930 Wang               Jeffrey          AA       6    6     4     3     19    3 NO + 1 AA + 1 NV Jr Os
+  28   8230 Langhetee          Callie           NO       6    2     6     5     19    Sacred Heart
+  28   8209 Charles            Renee            NO       4    6     4     5     19    Sacred Heart
+  28   8241 Pruitt             Grayson          NO       6    4     4     5     19    3 NO + 1 AA + 1 NV Jr Os
+  28   7669 Geyer              Rogan            AA       5    3     6     5     19    One Jennifer Short
+  33   7449 Terk               Ezra             NO       2    6     6     4     18    Negative Octuple Set
+  33   7923 Whippo             Joey             MO       5    4     3     6     18    Maybe Next Year
+  33   8132 Yorns              Peyton           MO       3    3     6     6     18    We Forgot Calculators
+  33   7889 Roussell           Kevin            SB       6    4     4     4     18    Kim's Cabinet
+  33   8406 Chen               Veronica         JF       3    3     6     6     18    Prop is an Opp
+  33   7626 Wood               Maxwell          HK       6    4     2     6     18    Know Restrictions
+  33   7719 Deng               Shenhao          CC       3    6     5     4     18    MNCCS Elliptical Clause
+  33   7701 Gandhi             Arav             JF       6    2     6     4     18    Think It Off
+  33   8970 Cheema             Musa             JF       5    6     2     5     18    Think It Off
+  42   8218 Farnsworth         Jane             NO       6    5     2     4     17    Sacred Heart
+  42   9016 Jacy               Onanna           DT       3    5     3     6     17    Detroit Cass No Way Home
+  42   8994 Ali                Fahima           DT       4    4     6     3     17    Detroit Cass Far From Home
+  42   7641 Budaraju           Ramya            NR       6    2     5     4     17    Northville Bongos
+  42   7925 Freet              Taylor           MO       6    2     4     5     17    We Forgot Calculators
+  42   9048 Thomas             Chasiti          DT       4    5     6     2     17    Detroit Renaissance The Next Chapter
+  48   7159 Lin                Jeremy           JF       6    2     6     2     16    Prop is an Opp
+  48   8528 McConico           Ava              DT       2    4     6     4     16    Detroit Renaissance The Next Chapter
+  48   8306 Chattopadhyay      Rehaan           NR       4    5     2     5     16    Northville Bongos
+  48   8299 Iyengar            Sanyog           NR       6    2     4     4     16    3 NO + 1 AA + 1 NV Jr Os
+  48   8503 Horne              Shaun            DT       5    4     3     4     16    Detroit Renaissance The Next Chapter
+  48   9051 Benoit             Charles          NO       3    4     6     3     16    Negative Octuple Set
+  48   8827 Urda               Matthew          HI       2    6     4     4     16    Maybe Next Year
+  48   9018 Saeed              Zahid            DT       2    2     6     6     16    Detroit Cass No Way Home
+  48   8504 Kimbrough          Nadia            DT       3    6     4     3     16    Detroit Cass No Way Home
+  48   8380 Akinyemi           Iyi              NR       2    6     4     4     16    Northville Bongos
+  48   8129 Kauffman           Jared            MO       4    4     6     2     16    Maybe Next Year
+  59   8736 Bischof            Jarod            HK       4    3     4     4     15    Know Restrictions
+  59   7929 Gangone            Trey             MO       6    3     4     2     15    We Forgot Calculators
+  59   8507 Piper              Darius           DT       3    4     2     6     15    Detroit Renaissance The Next Chapter
+  59   7250 Ramage             Victoria         MO       4    4     4     3     15    We Forgot Calculators
+  59   8247 Stein              Amelia           NO       2    4     3     6     15    Sacred Heart
+  59   8882 Bond               Mason            JF       2    5     4     4     15    Prop is an Opp
+  65   9012 Gonzales-Riviera   Brizait          DT       5    4     3     2     14    Detroit Cass Far From Home
+  65   9105 Pitts              Jaylen           RR       2    6     4     2     14    River Rouge Ramblers
+  65   8971 Bhakta             Anurup           JF       2    4     4     4     14    Think It Off
+  65   9010 Dallas             Brandee          DT       4    4     2     4     14    Detroit Cass No Way Home
+  65   8264 Kapoor             Shaurya          MA       3    4     2     5     14    Know Restrictions
+  65   9019 Young              Morgan           DT       3    3     4     4     14    Detroit Cass Far From Home
+  71   9052 Nguyen             Truc             NO       4    4     2     3     13    3 NO + 1 AA + 1 NV Jr Os
+  71   9107 Smith              Lamoni           RR       2    6     3     2     13    River Rouge Royals
+  71   9106 Pitts              Rayzaun          RR       5    2     4     2     13    River Rouge Royals
+  71   7448 Ledet              Cruz             NO       6    3     2     2     13    Negative Octuple Set
+                                                                                                       Page 2 of 3
+                              2023 AGLOA National Tournament
+                             Junior Division On-Sets Standings as of 4/22/2023 3:15:48PM
+71   9109 Reese             Parris          RR      4     2     3     4     13    River Rouge Ramblers
+71   7821 Rowles            Dominic         ML      3     6     2     2     13    Card Sharks (4 only)
+71   9011 Gomez             Keiry           DT      4     3     3     3     13    Detroit Cass Far From Home
+71   8634 Krenzer           Brayden         GC      2     3     2     6     13    Maybe Next Year
+71   9015 Hunter            Celes           DT      3     2     4     4     13    Detroit Cass Far From Home
+80   8267 Mandani           Samarth         MA      4     2     4     2     12    Know Restrictions
+80   7919 Grupp             Maddox          SV      4     4     2     2     12    Know Restrictions
+80   7914 Lyon              Heath           SV      4     4     2     2     12    Card Sharks (4 only)
+80   8511 Ukomadu           Jeniffer        DT      3     2     3     4     12    Detroit Renaissance The Next Chapter
+80   9014 Harris            Patricia        DT      2     4     3     3     12    Detroit Cass No Way Home
+80   9114 Smith             Dhondre         RR      4     3     3     2     12    River Rouge Ramblers
+80   8217 Estapa-Lorenz     Maximilian      NO      4     2     2     4     12    Negative Octuple Set
+80   9053 Rudloff           Jacob           NO      2     2     4     4     12    3 NO + 1 AA + 1 NV Jr Os
+80   8493 Caldwell          Jyon            RR      2     4     2     4     12    River Rouge Ramblers
+80   7621 Bissett           Leanna          HK      3     4     3     2     12    Card Sharks (4 only)
+90   9112 Moore             Lamar           RR      3     2     4     2     11    River Rouge Royals
+91   8307 Reddy             Rohit           NR      2     2     4     2     10    Northville Bongos
+91   8494 Williams-Watson   Trevarus        RR      4     2     2     2     10    River Rouge Ramblers
+91   9111 Williams-Watson   Tabyius         RR      2     2     3     3     10    River Rouge Royals
+91   9108 Harris            Alivia          RR      3     2     3     2     10    River Rouge Royals
+
+
+
+
+                                                                                                   Page 3 of 3
+

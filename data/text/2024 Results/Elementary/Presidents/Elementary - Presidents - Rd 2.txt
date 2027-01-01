@@ -1,0 +1,483 @@
+                          2024 AGLOA National Tournament
+                       Elementary Division Presidents Standings as of 4/21/2024 5:47:51PM
+Section: A
+Rank     ID Team Name                                                       GEO       1       2     3           4 Total
+   1   3465 EggLOA                                                          AA      244     320                     564
+   2   3382 Grant Us Another Win                                            IU      188     294                     482
+   3   3336 Prestigious Presidents                                          PB      202     254                     456
+   4   3498 Northville Soap Dispensers                                      NR      178     274                     452
+   5   3448 Yuuup                                                           SB      202     226                     428
+   6   3143 SA Big Brainers                                                 CM      202     212                     414
+   7   3325 Frank-WIN Roosevelt                                             NO      162     208                     370
+   8   3327 n we'll beat U 2                                                NO      166     194                     360
+   9   3499 Northville Southville                                           NR      178     170                     348
+  10   3447 WHAXS                                                           JF      151     182                     333
+  11   3383 The Rough Riders                                                IU      126     198                     324
+  12   3337 The Monkeys Who Hit Grant                                       PB      144     166                     310
+  13   3329 the NO Nothing Party                                            NO      154     154                     308
+  14   3144 SA Cyclones                                                     CM      118     188                     306
+  15   3254 BCAGL Flying Shoes                                              BV      116     168                     284
+  16   3457 NOAGL EL 4                                                      NO      110     168                     278
+  17   3488 Cracked Eggs                                                    AA      142     132                     274
+  18   3211 Coolidge's Cousins                                              WP      132     130                     262
+  19   3145 SA G.O.A.T.s                                                    CM      112     140                     252
+  19   3217 4 WPAGL + 1 Karns ELEM PRES Combo                               WP      130     122                     252
+  19   3212 Grant's Grandfathers                                            WP      120     132                     252
+  22   3500 Northville Eastville                                            NR       86     140                     226
+  23   3215 Cleveland's Cabinet                                             WP       90     132                     222
+  24   3213 Arthur's Aunts                                                  WP       80     134                     214
+  25   3378 The Croissants                                                  PH       84     120                     204
+  26   3274 BCAGL Rough Riders                                              BV       82     114                     196
+  27   3146 SA Jaguars                                                      CM       88     100                     188
+  28   3376 The Rizzlers                                                    PH       92      94                     186
+  29   3214 Garfield's Grandmothers                                         WP       84      98                     182
+  29   3573 2 MI + 1 St. Bernard El Prez Individuals                        ZZ       84      98                     182
+  31   3272 BCAGL Bull Moose                                                BV       58     101                     159
+  32   3258 BCAGL We Like Ike                                               BV       84      74                     158
+  33   3377 Fluffy Clouds                                                   PH       68      86                     154
+  34   3264 BCAGL Peanut Farmers                                            BV       62      90                     152
+  35   3572 3 PA + 1 NO El Prez Individuals                                 ZZ       52      94                     146
+  36   3216 Harrison's House                                                WP       76      66                     142
+  37   3277 BCAGL The Old Guys                                              BV       40      64                     104
+
+
+
+
+                                                                                                  Page 1 of 8
+                                  2024 AGLOA National Tournament
+                               Elementary Division Presidents Standings as of 4/21/2024 5:47:51PM
+Rank    ID LAST                 FIRST              GEO     1     2     3      4 Total Team
+   1   8927 Sivaramakrishnan    Siddharth         AA     62    68                130   EggLOA
+   2   9285 Jones               Langston          NO     60    68                128   the NO Nothing Party
+   3   8666 Tustin              Alexander         SR     54    72                126   Grant Us Another Win
+   4   8111 McMullin            Jack              SB     62    62                124   Yuuup
+   5   8926 Sharma              Vihaan            AA     50    68                118   EggLOA
+   5   9583 Nagoji              Eshaan            NR     56    62                118   Northville Southville
+   7   9477 Sundaram            Talinn            PB     54    62                116   Prestigious Presidents
+   8   9589 Wu                  Joshua            NR     44    64                108   Northville Soap Dispensers
+   8   8890 Chan                Katherine         PB     52    56                108   Prestigious Presidents
+   8   8928 Chowdhury           Priyam            AA     40    68                108   EggLOA
+  11   9462 Li                  Boqian            AA     48    58                106   EggLOA
+  11   8678 Brocklehurst        Penn              LV     40    66                106   Grant Us Another Win
+  13   9287 Kirchem             Charles           NO     52    52                104   n we'll beat U 2
+  14   8718 Haug                Maverick          KC     40    62                102   Grant Us Another Win
+  14   9466 Chowdhury           Mahd              PB     52    50                102   The Monkeys Who Hit Grant
+  14   8925 Lee                 Jaeyoung          AA     44    58                102   EggLOA
+  17   8997 Liang               Andrew            NR     42    56                 98   Northville Soap Dispensers
+  17   8802 Vimal               Ashwath           CM     50    48                 98   SA Big Brainers
+  17   9270 Sinha               Ananya            CM     40    58                 98   SA Big Brainers
+  20   9404 Roperti             Daniel            CV     40    52                 92   BCAGL Flying Shoes
+  21   9238 Culley              Brooks            SV     42    48                 90   Cleveland's Cabinet
+  21   8805 Kumaresan           Yakshitha         CM     32    58                 90   SA Cyclones
+  21   9591 Huang               William           NR     32    58                 90   Northville Soap Dispensers
+  24   9474 Sauveur             Matthew           PB     32    56                 88   Prestigious Presidents
+  24   8716 Saylor              Xander            KC     38    50                 88   Grant Us Another Win
+  24   9144 McElravy            Deklan            KC     32    56                 88   4 WPAGL + 1 Karns ELEM PRES Combo
+  27   9266 Raval               Hetvi             CM     38    48                 86   SA Big Brainers
+  27   9539 Henry               Samuel            JF     36    50                 86   WHAXS
+  27   9291 Collord             Aidan             NO     40    46                 86   n we'll beat U 2
+  27   9467 Elshenawy           Noreena           PB     46    40                 86   The Monkeys Who Hit Grant
+  31   9541 Xu                  Jennifer          JF     36    48                 84   WHAXS
+  31   9288 Morice              Nicolo            NO     40    44                 84   n we'll beat U 2
+  33   9549 Bauer               Tyler             SB     32    50                 82   Yuuup
+  33   9587 Gandhe              Vaishnavi         NR     30    52                 82   Northville Soap Dispensers
+  35   8999 Geng                Landen            NR     42    38                 80   Northville Southville
+  35   9473 Rajan               Jayani            PB     32    48                 80   Prestigious Presidents
+  37   9261 Rasi                Neal              CM     32    46                 78   SA G.O.A.T.s
+  37   9550 Dewey               Grace             SB     36    42                 78   Yuuup
+  39   8136 Lowry               Kaleb             HI     36    40                 76   The Rough Riders
+  39   9295 Grieshaber          Domenick          NO     24    52                 76   NOAGL EL 4
+  39   9289 Stein               Elliot            NO     34    42                 76   Frank-WIN Roosevelt
+  39   9071 Wiggins             Trip              NO     30    46                 76   Frank-WIN Roosevelt
+  39   9069 Morice              Monticello        NO     32    44                 76   Frank-WIN Roosevelt
+  44   8206 Bartlett            Lucie             NO     34    40                 74   Frank-WIN Roosevelt
+  44   8873 Prosser             Logan             ML     26    48                 74   Arthur's Aunts
+  44   8995 He                  Heidi             NR     30    44                 74   Northville Soap Dispensers
+  44   9300 Gibb                Henry             HI     30    44                 74   The Rough Riders
+  44   9552 Do                  Andy              SB     40    34                 74   2 MI + 1 St. Bernard El Prez Individuals
+  49   9599 Jayakumar           Akshanth          AA     32    40                 72   Cracked Eggs
+  49   9548 Bastoe              Micah             SB     34    38                 72   Yuuup
+  49   9551 Lindheim            Devin             SB     38    34                 72   Yuuup
+  52   8801 Jaganathan          Aayush            CM     32    38                 70   SA Cyclones
+  53   9540 Ashad               Saffat            JF     32    36                 68   WHAXS
+  53   9260 Goyal               Kabir             CM     40    28                 68   SA Big Brainers
+  53   8826 Wible               Ryan              HI     24    44                 68   The Rough Riders
+  53   8214 Delbert             Holden            NO     32    36                 68   Frank-WIN Roosevelt
+  57   8889 Chacon              Zoe               PB     18    48                 66   The Monkeys Who Hit Grant
+  57   9350 Fry-Stutzman        Cylas             LV     28    38                 66   3 PA + 1 NO El Prez Individuals
+  57   9461 Fu                  Emma              AA     34    32                 66   Cracked Eggs
+  57   9438 Cao                 Claire            CC     32    34                 66   2 MI + 1 St. Bernard El Prez Individuals
+  61   8803 Vignesh             Kavin             CM     34    30                 64   SA Big Brainers
+  61   9159 Naughton            Keegan            HK      6    58                 64   Cleveland's Cabinet
+  61   9045 Craig               Jules             PH     22    42                 64   The Croissants
+  61   9471 Iyer                Jay               PB     32    32                 64   Prestigious Presidents
+  65   8240 Petrov              Evangelina        NO     28    34                 62   the NO Nothing Party
+  65   9653 Lee                 Lenaya            AA     36    26                 62   Cracked Eggs
+  65   9592 Ling                Beiyi             NR     24    38                 62   Northville Eastville
+  65   8825 Wible               Matthew           HI     26    36                 62   The Rough Riders
+  65   9356 Luster              Landin            MA     32    30                 62   Coolidge's Cousins
+  70   8749 Sambol              Rohn              MO     16    44                 60   Grant Us Another Win
+  70   9434 LeBouef             Connor            NO     22    38                 60   NOAGL EL 4
+  70   9273 Duba                Vishal            CM     26    34                 60   SA G.O.A.T.s
+  73   9554 Christensen         Ayden             NO     20    38                 58   NOAGL EL 4
+  73   9429 Witterman           Phillip           BX     26    32                 58   BCAGL The Old Guys
+                                                                                                        Page 2 of 8
+                               2024 AGLOA National Tournament
+                            Elementary Division Presidents Standings as of 4/21/2024 5:47:51PM
+ 75   9246 Polas             Briele            SV     20    36                 56   Grant's Grandfathers
+ 75   8796 Dasu              Gita              CM     18    38                 56   SA Cyclones
+ 75   8765 kaye              brennan           SV     20    36                 56   Grant's Grandfathers
+ 78   9544 Shin              Lea               JF     23    32                 55   WHAXS
+ 79   9259 Gokulakrishnan    Adithan           CM     22    32                 54   SA Cyclones
+ 79   9209 Bowie             Rome're           MS     28    26                 54   Coolidge's Cousins
+ 79   9182 Guadagnino        Frank             ML     20    34                 54   Arthur's Aunts
+ 79   9250 Shiflett          Jack              SV     22    32                 54   Grant's Grandfathers
+ 79   9180 Eshenbaugh        Dylan             ML     20    34                 54   Coolidge's Cousins
+ 79   8998 Patel             Vindhya           NR     28    26                 54   Northville Southville
+ 79   8849 Farmer            Julian            BE     28    26                 54   BCAGL Rough Riders
+ 79   9265 Sharma            Ayanna            CM     16    38                 54   SA Jaguars
+ 87   9503 Skott             Nathan            PH     14    38                 52   The Croissants
+ 87   2094 Williams          Michael           RO     12    40                 52   BCAGL Flying Shoes
+ 87   8772 browne            emily             SV     28    24                 52   Coolidge's Cousins
+ 87   8895 Mishra            Aadiv             PB     40    12                 52   4 WPAGL + 1 Karns ELEM PRES Combo
+ 87   9460 Giddu             Rohit             AA     32    20                 52   Cracked Eggs
+ 92   9504 Reuter            Trey              PH     30    20                 50   The Croissants
+ 92   9588 Jakka             Risha             NR     26    24                 50   Northville Southville
+ 94   9258 Srivastava        Aayansh           CM     22    26                 48   SA G.O.A.T.s
+ 94   9457 Fodor             Britney           AM     10    38                 48   BCAGL Flying Shoes
+ 94   9430 Crefeld           Phillip           BX     24    24                 48   BCAGL Flying Shoes
+ 94   9465 Abrams            Micah             PB     30    18                 48   4 WPAGL + 1 Karns ELEM PRES Combo
+ 94   9042 Tonda             Sara              PH     24    24                 48   Fluffy Clouds
+ 94   9205 Durdyyeva         Soyli             AV     30    18                 48   Harrison's House
+100   9584 Nyilas            Laura             NR      6    40                 46   Northville Eastville
+100   9414 Hale              Xavier            BE     18    28                 46   BCAGL Rough Riders
+100   9526 Goertz            Ross              NO     24    22                 46   NOAGL EL 4
+100   9590 Yang              Grace             NR     26    20                 46   Northville Southville
+100   9184 Junker            Thomas            ML     18    28                 46   Garfield's Grandmothers
+100   9070 Spreen            Aubrey            NO     14    32                 46   n we'll beat U 2
+106   8135 Malhi             Kabir             HI     10    34                 44   The Rough Riders
+106   9475 Shandalingam      Diya              PB     24    20                 44   The Monkeys Who Hit Grant
+106   9181 Evan              Garren            ML     28    16                 44   Grant's Grandfathers
+106   8864 Brooks            Dominick          SM     30    14                 44   BCAGL Flying Shoes
+106   9160 Perri             Luciano           HK     16    28                 44   Arthur's Aunts
+106   9292 Hafford           Hunter            NO     24    20                 44   the NO Nothing Party
+106   9455 Musser            Landon            AM     12    32                 44   BCAGL Bull Moose
+106   9046 Slinin            Ellie             PH     14    30                 44   The Rizzlers
+114   8846 Daskalakis        Gia               BE     18    24                 42   BCAGL Rough Riders
+114   9422 Bovalino          Evan              BE     12    30                 42   BCAGL Peanut Farmers
+114   9582 Nanthabalan       Nivashni          NR     12    30                 42   2 MI + 1 St. Bernard El Prez Individuals
+114   9501 Glover            Kennedy           PH     18    24                 42   The Rizzlers
+114   8695 Innocent          Rania             AV     30    12                 42   Grant's Grandfathers
+114   9361 Schomburg         Lucas             FR     24    18                 42   BCAGL We Like Ike
+114   8334 Chowdhary         Rishi             CM     18    24                 42   SA G.O.A.T.s
+114   9278 Vimalnath         Ritvik            CM     18    24                 42   SA Jaguars
+122   9581 Saichandran       Sia               NR     20    20                 40   Northville Eastville
+122   8694 PaterGriggle      Tony              AV     24    16                 40   Coolidge's Cousins
+122   9586 Undyala           Medha             NR     12    28                 40   Northville Eastville
+122   9290 Davis             Henry             NO     20    20                 40   n we'll beat U 2
+122   9148 Ewing             Teagan            HK     22    18                 40   Garfield's Grandmothers
+122   9542 White             Cody              JF     24    16                 40   WHAXS
+122   9039 Prather           Jonethan          PH     18    22                 40   The Rizzlers
+129   9294 Saquet            Veronica          NO     22    16                 38   the NO Nothing Party
+129   9585 Nyilas            Emma              NR     24    14                 38   Northville Eastville
+129   9435 Lowry             Cohen             NO     20    18                 38   NOAGL EL 4
+132   9041 Tonda             Mara              PH     36                       36   The Rizzlers
+132   9263 Samatam           Abhaysai          CM     26    10                 36   SA Jaguars
+132   9066 Piazza            Nicholas          NO     20    16                 36   the NO Nothing Party
+132   8806 Radeev            Mahathi           CM     14    22                 36   SA Cyclones
+132   9146 Cook              Logan             HK     16    20                 36   Garfield's Grandmothers
+132   9452 Palmer            Jayda             AM     18    18                 36   BCAGL Peanut Farmers
+132   9044 White             Allie             PH     12    24                 36   Fluffy Clouds
+139   9364 Glass             Viktoria          FR      8    26                 34   BCAGL Bull Moose
+139   9424 Rowse             Linden            BE     16    18                 34   BCAGL Bull Moose
+139   9413 Cothen            Margie            BE     10    24                 34   BCAGL We Like Ike
+139   9416 Bauman            Emmett            BE     18    16                 34   BCAGL Rough Riders
+139   8615 Jack              Denton            MN     22    12                 34   4 WPAGL + 1 Karns ELEM PRES Combo
+144   9693 Best              Rayzerra          MS     10    22                 32   3 PA + 1 NO El Prez Individuals
+144   9330 McDowell          James             MO     14    18                 32   SA Jaguars
+146   9390 Jones             Camden            BL     22     8                 30   BCAGL We Like Ike
+146   8617 DeCola            Charlotte         MN     16    14                 30   Garfield's Grandmothers
+146   9242 Zezza             Zach              SV     18    12                 30   Arthur's Aunts
+146   9357 DiDesiderio       Grady             MA      6    24                 30   4 WPAGL + 1 Karns ELEM PRES Combo
+                                                                                                     Page 3 of 8
+                           2024 AGLOA National Tournament
+                        Elementary Division Presidents Standings as of 4/21/2024 5:47:51PM
+146   9155 Arora-Jain    Drishti           MN     12    18                 30   Garfield's Grandmothers
+146   9396 Egley         Jordan            RO     18    12                 30   BCAGL We Like Ike
+146   9203 Mansour       Landon            AV     22     8                 30   Harrison's House
+146   9153 Annready      Manasvik          MN     20    10                 30   Cleveland's Cabinet
+154   9409 Courteau      Brooklynn         BE     14    14                 28   BCAGL The Old Guys
+155   9458 Loftus        Briella           AM     14    13                 27   BCAGL Bull Moose
+156   9156 Kim           Vincent           MN     10    16                 26   Harrison's House
+156   9230 Sims          Charron           BF      8    18                 26   BCAGL Peanut Farmers
+156   9423 Jeffers       Grant             BE      8    18                 26   3 PA + 1 NO El Prez Individuals
+156   8847 Rodgers       Henry             BE     14    12                 26   BCAGL Peanut Farmers
+160   9204 Galasso       Matteo            AV     10    14                 24   Harrison's House
+160   9500 Chen          Chloe             PH      6    18                 24   The Rizzlers
+160   9115 Prather       Sarah             PH     12    12                 24   Fluffy Clouds
+160   9262 Nishar        Nivaan            CM     14    10                 24   SA Jaguars
+160   9040 Barber        Clark             PH     12    12                 24   Fluffy Clouds
+160   9264 Saxena        Adhrit            CM     14    10                 24   SA G.O.A.T.s
+166   9506 Hackney       Tristan           PH     10    12                 22   The Croissants
+166   9574 Bian          Roy               AA      8    14                 22   Cracked Eggs
+166   9412 Kachur        Eliana            BE     10    12                 22   BCAGL We Like Ike
+166   9043 Brantley      Morgan            PH      8    14                 22   Fluffy Clouds
+166   9411 Hanton        Chase             BE     10    12                 22   BCAGL Peanut Farmers
+166   9202 Paglia        Sylvan            ME      6    16                 22   3 PA + 1 NO El Prez Individuals
+172   9421 Davis         Kenzington        BE      0    20                 20   BCAGL Rough Riders
+172   9154 Neilson       Katie             MN     18     2                 20   Cleveland's Cabinet
+172   9417 Bechtel       Alexander         BE      8    12                 20   BCAGL Bull Moose
+175   9183 Bloomburg     Preston           ML      4    14                 18   Cleveland's Cabinet
+176   9505 Brown         Donavon           PH      8     8                 16   The Croissants
+177   9208 Gibbs         Skye              MS      4    10                 14   Harrison's House
+178   9476 Spinosi       Paolo             PB      4     8                 12   The Monkeys Who Hit Grant
+178   9237 Dostilio      Joseph            SV      0    12                 12   Arthur's Aunts
+178   9445 Carson        Kit               NB      0    12                 12   BCAGL The Old Guys
+181   9410 Rietscha      Charisma          BE      0     6                  6   BCAGL The Old Guys
+
+
+
+
+                                                                                                 Page 4 of 8
+                          2024 AGLOA National Tournament
+                       Elementary Division Presidents Standings as of 4/21/2024 5:47:51PM
+Section: A
+Rank     ID Team Name                                                       GEO       1       2     3           4 Total
+   1   3465 EggLOA                                                          AA      244     320                     564
+   2   3382 Grant Us Another Win                                            IU      188     294                     482
+   3   3336 Prestigious Presidents                                          PB      202     254                     456
+   4   3498 Northville Soap Dispensers                                      NR      178     274                     452
+   5   3448 Yuuup                                                           SB      202     226                     428
+   6   3143 SA Big Brainers                                                 CM      202     212                     414
+   7   3325 Frank-WIN Roosevelt                                             NO      162     208                     370
+   8   3327 n we'll beat U 2                                                NO      166     194                     360
+   9   3499 Northville Southville                                           NR      178     170                     348
+  10   3447 WHAXS                                                           JF      151     182                     333
+  11   3383 The Rough Riders                                                IU      126     198                     324
+  12   3337 The Monkeys Who Hit Grant                                       PB      144     166                     310
+  13   3329 the NO Nothing Party                                            NO      154     154                     308
+  14   3144 SA Cyclones                                                     CM      118     188                     306
+  15   3254 BCAGL Flying Shoes                                              BV      116     168                     284
+  16   3457 NOAGL EL 4                                                      NO      110     168                     278
+  17   3488 Cracked Eggs                                                    AA      142     132                     274
+  18   3211 Coolidge's Cousins                                              WP      132     130                     262
+  19   3145 SA G.O.A.T.s                                                    CM      112     140                     252
+  19   3217 4 WPAGL + 1 Karns ELEM PRES Combo                               WP      130     122                     252
+  19   3212 Grant's Grandfathers                                            WP      120     132                     252
+  22   3500 Northville Eastville                                            NR       86     140                     226
+  23   3215 Cleveland's Cabinet                                             WP       90     132                     222
+  24   3213 Arthur's Aunts                                                  WP       80     134                     214
+  25   3378 The Croissants                                                  PH       84     120                     204
+  26   3274 BCAGL Rough Riders                                              BV       82     114                     196
+  27   3146 SA Jaguars                                                      CM       88     100                     188
+  28   3376 The Rizzlers                                                    PH       92      94                     186
+  29   3214 Garfield's Grandmothers                                         WP       84      98                     182
+  29   3573 2 MI + 1 St. Bernard El Prez Individuals                        ZZ       84      98                     182
+  31   3272 BCAGL Bull Moose                                                BV       58     101                     159
+  32   3258 BCAGL We Like Ike                                               BV       84      74                     158
+  33   3377 Fluffy Clouds                                                   PH       68      86                     154
+  34   3264 BCAGL Peanut Farmers                                            BV       62      90                     152
+  35   3572 3 PA + 1 NO El Prez Individuals                                 ZZ       52      94                     146
+  36   3216 Harrison's House                                                WP       76      66                     142
+  37   3277 BCAGL The Old Guys                                              BV       40      64                     104
+
+
+
+
+                                                                                                  Page 5 of 8
+                                  2024 AGLOA National Tournament
+                               Elementary Division Presidents Standings as of 4/21/2024 5:47:51PM
+Rank    ID LAST                 FIRST              GEO     1     2     3      4 Total Team
+   1   8927 Sivaramakrishnan    Siddharth         AA     62    68                130   EggLOA
+   2   9285 Jones               Langston          NO     60    68                128   the NO Nothing Party
+   3   8666 Tustin              Alexander         SR     54    72                126   Grant Us Another Win
+   4   8111 McMullin            Jack              SB     62    62                124   Yuuup
+   5   8926 Sharma              Vihaan            AA     50    68                118   EggLOA
+   5   9583 Nagoji              Eshaan            NR     56    62                118   Northville Southville
+   7   9477 Sundaram            Talinn            PB     54    62                116   Prestigious Presidents
+   8   9589 Wu                  Joshua            NR     44    64                108   Northville Soap Dispensers
+   8   8890 Chan                Katherine         PB     52    56                108   Prestigious Presidents
+   8   8928 Chowdhury           Priyam            AA     40    68                108   EggLOA
+  11   9462 Li                  Boqian            AA     48    58                106   EggLOA
+  11   8678 Brocklehurst        Penn              LV     40    66                106   Grant Us Another Win
+  13   9287 Kirchem             Charles           NO     52    52                104   n we'll beat U 2
+  14   8718 Haug                Maverick          KC     40    62                102   Grant Us Another Win
+  14   9466 Chowdhury           Mahd              PB     52    50                102   The Monkeys Who Hit Grant
+  14   8925 Lee                 Jaeyoung          AA     44    58                102   EggLOA
+  17   8997 Liang               Andrew            NR     42    56                 98   Northville Soap Dispensers
+  17   8802 Vimal               Ashwath           CM     50    48                 98   SA Big Brainers
+  17   9270 Sinha               Ananya            CM     40    58                 98   SA Big Brainers
+  20   9404 Roperti             Daniel            CV     40    52                 92   BCAGL Flying Shoes
+  21   9238 Culley              Brooks            SV     42    48                 90   Cleveland's Cabinet
+  21   8805 Kumaresan           Yakshitha         CM     32    58                 90   SA Cyclones
+  21   9591 Huang               William           NR     32    58                 90   Northville Soap Dispensers
+  24   9474 Sauveur             Matthew           PB     32    56                 88   Prestigious Presidents
+  24   8716 Saylor              Xander            KC     38    50                 88   Grant Us Another Win
+  24   9144 McElravy            Deklan            KC     32    56                 88   4 WPAGL + 1 Karns ELEM PRES Combo
+  27   9266 Raval               Hetvi             CM     38    48                 86   SA Big Brainers
+  27   9539 Henry               Samuel            JF     36    50                 86   WHAXS
+  27   9291 Collord             Aidan             NO     40    46                 86   n we'll beat U 2
+  27   9467 Elshenawy           Noreena           PB     46    40                 86   The Monkeys Who Hit Grant
+  31   9541 Xu                  Jennifer          JF     36    48                 84   WHAXS
+  31   9288 Morice              Nicolo            NO     40    44                 84   n we'll beat U 2
+  33   9549 Bauer               Tyler             SB     32    50                 82   Yuuup
+  33   9587 Gandhe              Vaishnavi         NR     30    52                 82   Northville Soap Dispensers
+  35   8999 Geng                Landen            NR     42    38                 80   Northville Southville
+  35   9473 Rajan               Jayani            PB     32    48                 80   Prestigious Presidents
+  37   9261 Rasi                Neal              CM     32    46                 78   SA G.O.A.T.s
+  37   9550 Dewey               Grace             SB     36    42                 78   Yuuup
+  39   8136 Lowry               Kaleb             HI     36    40                 76   The Rough Riders
+  39   9295 Grieshaber          Domenick          NO     24    52                 76   NOAGL EL 4
+  39   9289 Stein               Elliot            NO     34    42                 76   Frank-WIN Roosevelt
+  39   9071 Wiggins             Trip              NO     30    46                 76   Frank-WIN Roosevelt
+  39   9069 Morice              Monticello        NO     32    44                 76   Frank-WIN Roosevelt
+  44   8206 Bartlett            Lucie             NO     34    40                 74   Frank-WIN Roosevelt
+  44   8873 Prosser             Logan             ML     26    48                 74   Arthur's Aunts
+  44   8995 He                  Heidi             NR     30    44                 74   Northville Soap Dispensers
+  44   9300 Gibb                Henry             HI     30    44                 74   The Rough Riders
+  44   9552 Do                  Andy              SB     40    34                 74   2 MI + 1 St. Bernard El Prez Individuals
+  49   9599 Jayakumar           Akshanth          AA     32    40                 72   Cracked Eggs
+  49   9548 Bastoe              Micah             SB     34    38                 72   Yuuup
+  49   9551 Lindheim            Devin             SB     38    34                 72   Yuuup
+  52   8801 Jaganathan          Aayush            CM     32    38                 70   SA Cyclones
+  53   9540 Ashad               Saffat            JF     32    36                 68   WHAXS
+  53   9260 Goyal               Kabir             CM     40    28                 68   SA Big Brainers
+  53   8826 Wible               Ryan              HI     24    44                 68   The Rough Riders
+  53   8214 Delbert             Holden            NO     32    36                 68   Frank-WIN Roosevelt
+  57   8889 Chacon              Zoe               PB     18    48                 66   The Monkeys Who Hit Grant
+  57   9350 Fry-Stutzman        Cylas             LV     28    38                 66   3 PA + 1 NO El Prez Individuals
+  57   9461 Fu                  Emma              AA     34    32                 66   Cracked Eggs
+  57   9438 Cao                 Claire            CC     32    34                 66   2 MI + 1 St. Bernard El Prez Individuals
+  61   8803 Vignesh             Kavin             CM     34    30                 64   SA Big Brainers
+  61   9159 Naughton            Keegan            HK      6    58                 64   Cleveland's Cabinet
+  61   9045 Craig               Jules             PH     22    42                 64   The Croissants
+  61   9471 Iyer                Jay               PB     32    32                 64   Prestigious Presidents
+  65   8240 Petrov              Evangelina        NO     28    34                 62   the NO Nothing Party
+  65   9653 Lee                 Lenaya            AA     36    26                 62   Cracked Eggs
+  65   9592 Ling                Beiyi             NR     24    38                 62   Northville Eastville
+  65   8825 Wible               Matthew           HI     26    36                 62   The Rough Riders
+  65   9356 Luster              Landin            MA     32    30                 62   Coolidge's Cousins
+  70   8749 Sambol              Rohn              MO     16    44                 60   Grant Us Another Win
+  70   9434 LeBouef             Connor            NO     22    38                 60   NOAGL EL 4
+  70   9273 Duba                Vishal            CM     26    34                 60   SA G.O.A.T.s
+  73   9554 Christensen         Ayden             NO     20    38                 58   NOAGL EL 4
+  73   9429 Witterman           Phillip           BX     26    32                 58   BCAGL The Old Guys
+                                                                                                        Page 6 of 8
+                               2024 AGLOA National Tournament
+                            Elementary Division Presidents Standings as of 4/21/2024 5:47:51PM
+ 75   9246 Polas             Briele            SV     20    36                 56   Grant's Grandfathers
+ 75   8796 Dasu              Gita              CM     18    38                 56   SA Cyclones
+ 75   8765 kaye              brennan           SV     20    36                 56   Grant's Grandfathers
+ 78   9544 Shin              Lea               JF     23    32                 55   WHAXS
+ 79   9259 Gokulakrishnan    Adithan           CM     22    32                 54   SA Cyclones
+ 79   9209 Bowie             Rome're           MS     28    26                 54   Coolidge's Cousins
+ 79   9182 Guadagnino        Frank             ML     20    34                 54   Arthur's Aunts
+ 79   9250 Shiflett          Jack              SV     22    32                 54   Grant's Grandfathers
+ 79   9180 Eshenbaugh        Dylan             ML     20    34                 54   Coolidge's Cousins
+ 79   8998 Patel             Vindhya           NR     28    26                 54   Northville Southville
+ 79   8849 Farmer            Julian            BE     28    26                 54   BCAGL Rough Riders
+ 79   9265 Sharma            Ayanna            CM     16    38                 54   SA Jaguars
+ 87   9503 Skott             Nathan            PH     14    38                 52   The Croissants
+ 87   2094 Williams          Michael           RO     12    40                 52   BCAGL Flying Shoes
+ 87   8772 browne            emily             SV     28    24                 52   Coolidge's Cousins
+ 87   8895 Mishra            Aadiv             PB     40    12                 52   4 WPAGL + 1 Karns ELEM PRES Combo
+ 87   9460 Giddu             Rohit             AA     32    20                 52   Cracked Eggs
+ 92   9504 Reuter            Trey              PH     30    20                 50   The Croissants
+ 92   9588 Jakka             Risha             NR     26    24                 50   Northville Southville
+ 94   9258 Srivastava        Aayansh           CM     22    26                 48   SA G.O.A.T.s
+ 94   9457 Fodor             Britney           AM     10    38                 48   BCAGL Flying Shoes
+ 94   9430 Crefeld           Phillip           BX     24    24                 48   BCAGL Flying Shoes
+ 94   9465 Abrams            Micah             PB     30    18                 48   4 WPAGL + 1 Karns ELEM PRES Combo
+ 94   9042 Tonda             Sara              PH     24    24                 48   Fluffy Clouds
+ 94   9205 Durdyyeva         Soyli             AV     30    18                 48   Harrison's House
+100   9584 Nyilas            Laura             NR      6    40                 46   Northville Eastville
+100   9414 Hale              Xavier            BE     18    28                 46   BCAGL Rough Riders
+100   9526 Goertz            Ross              NO     24    22                 46   NOAGL EL 4
+100   9590 Yang              Grace             NR     26    20                 46   Northville Southville
+100   9184 Junker            Thomas            ML     18    28                 46   Garfield's Grandmothers
+100   9070 Spreen            Aubrey            NO     14    32                 46   n we'll beat U 2
+106   8135 Malhi             Kabir             HI     10    34                 44   The Rough Riders
+106   9475 Shandalingam      Diya              PB     24    20                 44   The Monkeys Who Hit Grant
+106   9181 Evan              Garren            ML     28    16                 44   Grant's Grandfathers
+106   8864 Brooks            Dominick          SM     30    14                 44   BCAGL Flying Shoes
+106   9160 Perri             Luciano           HK     16    28                 44   Arthur's Aunts
+106   9292 Hafford           Hunter            NO     24    20                 44   the NO Nothing Party
+106   9455 Musser            Landon            AM     12    32                 44   BCAGL Bull Moose
+106   9046 Slinin            Ellie             PH     14    30                 44   The Rizzlers
+114   8846 Daskalakis        Gia               BE     18    24                 42   BCAGL Rough Riders
+114   9422 Bovalino          Evan              BE     12    30                 42   BCAGL Peanut Farmers
+114   9582 Nanthabalan       Nivashni          NR     12    30                 42   2 MI + 1 St. Bernard El Prez Individuals
+114   9501 Glover            Kennedy           PH     18    24                 42   The Rizzlers
+114   8695 Innocent          Rania             AV     30    12                 42   Grant's Grandfathers
+114   9361 Schomburg         Lucas             FR     24    18                 42   BCAGL We Like Ike
+114   8334 Chowdhary         Rishi             CM     18    24                 42   SA G.O.A.T.s
+114   9278 Vimalnath         Ritvik            CM     18    24                 42   SA Jaguars
+122   9581 Saichandran       Sia               NR     20    20                 40   Northville Eastville
+122   8694 PaterGriggle      Tony              AV     24    16                 40   Coolidge's Cousins
+122   9586 Undyala           Medha             NR     12    28                 40   Northville Eastville
+122   9290 Davis             Henry             NO     20    20                 40   n we'll beat U 2
+122   9148 Ewing             Teagan            HK     22    18                 40   Garfield's Grandmothers
+122   9542 White             Cody              JF     24    16                 40   WHAXS
+122   9039 Prather           Jonethan          PH     18    22                 40   The Rizzlers
+129   9294 Saquet            Veronica          NO     22    16                 38   the NO Nothing Party
+129   9585 Nyilas            Emma              NR     24    14                 38   Northville Eastville
+129   9435 Lowry             Cohen             NO     20    18                 38   NOAGL EL 4
+132   9041 Tonda             Mara              PH     36                       36   The Rizzlers
+132   9263 Samatam           Abhaysai          CM     26    10                 36   SA Jaguars
+132   9066 Piazza            Nicholas          NO     20    16                 36   the NO Nothing Party
+132   8806 Radeev            Mahathi           CM     14    22                 36   SA Cyclones
+132   9146 Cook              Logan             HK     16    20                 36   Garfield's Grandmothers
+132   9452 Palmer            Jayda             AM     18    18                 36   BCAGL Peanut Farmers
+132   9044 White             Allie             PH     12    24                 36   Fluffy Clouds
+139   9364 Glass             Viktoria          FR      8    26                 34   BCAGL Bull Moose
+139   9424 Rowse             Linden            BE     16    18                 34   BCAGL Bull Moose
+139   9413 Cothen            Margie            BE     10    24                 34   BCAGL We Like Ike
+139   9416 Bauman            Emmett            BE     18    16                 34   BCAGL Rough Riders
+139   8615 Jack              Denton            MN     22    12                 34   4 WPAGL + 1 Karns ELEM PRES Combo
+144   9693 Best              Rayzerra          MS     10    22                 32   3 PA + 1 NO El Prez Individuals
+144   9330 McDowell          James             MO     14    18                 32   SA Jaguars
+146   9390 Jones             Camden            BL     22     8                 30   BCAGL We Like Ike
+146   8617 DeCola            Charlotte         MN     16    14                 30   Garfield's Grandmothers
+146   9242 Zezza             Zach              SV     18    12                 30   Arthur's Aunts
+146   9357 DiDesiderio       Grady             MA      6    24                 30   4 WPAGL + 1 Karns ELEM PRES Combo
+                                                                                                     Page 7 of 8
+                           2024 AGLOA National Tournament
+                        Elementary Division Presidents Standings as of 4/21/2024 5:47:51PM
+146   9155 Arora-Jain    Drishti           MN     12    18                 30   Garfield's Grandmothers
+146   9396 Egley         Jordan            RO     18    12                 30   BCAGL We Like Ike
+146   9203 Mansour       Landon            AV     22     8                 30   Harrison's House
+146   9153 Annready      Manasvik          MN     20    10                 30   Cleveland's Cabinet
+154   9409 Courteau      Brooklynn         BE     14    14                 28   BCAGL The Old Guys
+155   9458 Loftus        Briella           AM     14    13                 27   BCAGL Bull Moose
+156   9156 Kim           Vincent           MN     10    16                 26   Harrison's House
+156   9230 Sims          Charron           BF      8    18                 26   BCAGL Peanut Farmers
+156   9423 Jeffers       Grant             BE      8    18                 26   3 PA + 1 NO El Prez Individuals
+156   8847 Rodgers       Henry             BE     14    12                 26   BCAGL Peanut Farmers
+160   9204 Galasso       Matteo            AV     10    14                 24   Harrison's House
+160   9500 Chen          Chloe             PH      6    18                 24   The Rizzlers
+160   9115 Prather       Sarah             PH     12    12                 24   Fluffy Clouds
+160   9262 Nishar        Nivaan            CM     14    10                 24   SA Jaguars
+160   9040 Barber        Clark             PH     12    12                 24   Fluffy Clouds
+160   9264 Saxena        Adhrit            CM     14    10                 24   SA G.O.A.T.s
+166   9506 Hackney       Tristan           PH     10    12                 22   The Croissants
+166   9574 Bian          Roy               AA      8    14                 22   Cracked Eggs
+166   9412 Kachur        Eliana            BE     10    12                 22   BCAGL We Like Ike
+166   9043 Brantley      Morgan            PH      8    14                 22   Fluffy Clouds
+166   9411 Hanton        Chase             BE     10    12                 22   BCAGL Peanut Farmers
+166   9202 Paglia        Sylvan            ME      6    16                 22   3 PA + 1 NO El Prez Individuals
+172   9421 Davis         Kenzington        BE      0    20                 20   BCAGL Rough Riders
+172   9154 Neilson       Katie             MN     18     2                 20   Cleveland's Cabinet
+172   9417 Bechtel       Alexander         BE      8    12                 20   BCAGL Bull Moose
+175   9183 Bloomburg     Preston           ML      4    14                 18   Cleveland's Cabinet
+176   9505 Brown         Donavon           PH      8     8                 16   The Croissants
+177   9208 Gibbs         Skye              MS      4    10                 14   Harrison's House
+178   9476 Spinosi       Paolo             PB      4     8                 12   The Monkeys Who Hit Grant
+178   9237 Dostilio      Joseph            SV      0    12                 12   Arthur's Aunts
+178   9445 Carson        Kit               NB      0    12                 12   BCAGL The Old Guys
+181   9410 Rietscha      Charisma          BE      0     6                  6   BCAGL The Old Guys
+
+
+
+
+                                                                                                 Page 8 of 8
+

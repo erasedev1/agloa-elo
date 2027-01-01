@@ -1,0 +1,39 @@
+                                              Academic Games National Championships
+              Junior DIVISION SWEEPTAKES RESULTS
+#Teams Playing Each game: E(29) O(26) L(18) P(34) M(23) A(25) W(0) C(28)
+
+Place ID     GEO   Team Name(s)                           Math (Score)    LA (Score)   SS (Score)   4th (Score)   Total
+    1 3449   (JF) The Cracked Eggs                        O(1)            L(1)         M(1)         P(2)           5.0
+                   David Russo
+                   Amr Mohieldin
+                   Riya Reddy
+                   Christine Tseng
+                   Will Triplett
+    2 3456   (CC) MNCCS Almost Six Feet                   E(1)            L(2)         A(2)         O(2)           7.0
+                   Ada Gong
+                   Ella Zhang
+                   Huawei Ye
+                   Shenhao Deng
+                   Haochen Tian
+    3 3492   (AA) Wu-Tang Clan                            E(4)            P(1)         M(2)         L(3)          10.0
+                   Rogan Geyer
+                   Jessica Wu
+                   Jayeun Lee
+                   Angela Chen
+                   Jennifer Tang
+    4 3493   (AA) Born Tarun                              O(9)            L(4)         A(5)         C(5)          23.0
+    5 3441   (SB) Holy Schilling                          O(3)            L(10)        M(5)         E(6)          24.0
+    6 3453   (JF) Team B(orn to Win)                      O(6)            L(5)         M(8)         E(10)         29.0
+    7 3237   (NO) NOAGL JR 1                              E(7)            P(10)        M(6)         O(8)          31.0
+    8 3543   (DT) DPSCD Renaissance Fruity PebblesE(9)                    L(6.5)       A(18.5)      C(11)         45.0
+    9 3496   (JA) Jackson 5                               O(10.5)         L(8)         M(18)        E(13.5)       50.0
+   10 3494   (AA) Burak and Roll                          E(17)           L(9)         M(11)        A(14.5)       51.5
+   11 3454   (JF) Keep it FRESH-Men                       O(10.5)         L(13.5)      M(19.5)      E(13.5)       57.0
+   12 3405   (IU) We Heart JEM                            O(12.5)         P(17)        A(10)        E(21)         60.5
+   13 3238   (NO) NOAGL JR 2                              O(17)           P(20)        M(13)        E(19.5)       69.5
+   14 3455   (JF) b.o.b                                   O(20)           L(12)        M(17)        E(24)         73.0
+   15 3538   (DT) DPSCD Cass The Last of Us               E(11)           P(28)        A(23)        O(12.5)       74.5
+   16 3544   (DT) DPSCD Renaissance Cheerios              E(17)           P(29)        A(18.5)      O(23)         87.5
+   17 3540   (DT) DPSCD Cass Fantastic 4                  E(17)           P(30)        A(24)        C(20)         91.0
+   18 3529   (DT) DPSCD Cass      The Walking Dead        O(19)           P(34)        A(21)        C(19)         93.0
+

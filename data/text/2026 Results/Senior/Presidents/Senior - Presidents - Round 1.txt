@@ -1,0 +1,344 @@
+                      2026 AGLOA National Tournament
+                     Senior Division Presidents Standings as of 4/26/2026 10:35:31AM
+Section: A
+Rank     ID Team Name                                                  GEO  1          2     3       4 Total
+  1     362 Ginnickgagap                                               AA 256                            256
+  2     169 The Loco Focos                                             IU 242                            242
+  3     552 The AvenGers                                               JF 212                            212
+  4     438 Not Curious Anymore                                        SB 196                            196
+  5     363 Tarun Tarun Tarun Sahur                                    AA 192                            192
+  6     110 Designated Survivors                                       WP 188                            188
+  7       6 Krewe de Cubes                                             NO 182                            182
+  8     111 Presidential Dolly Pardons                                 WP 154                            154
+  9     553 EQ Tastes Better than Prop                                 JF 152                            152
+ 10     304 BC FDR Let Him Cook                                        BE 120                            120
+ 11     572 Tippecanoe and Muffin Too                                  PB 112                            112
+ 12     618 High Cortisol                                              JA  90                             90
+ 13     176 East Wingers                                               WP  88                             88
+ 14     112 Election Knights                                           WP  86                             86
+ 15     184 IU4 Presidents Extra                                       ZZ  82                             82
+ 16     655 Young Hickories                                            ZZ  64                             64
+ 17     306 BC Taft's Trust-Busters                                    BE  42                             42
+
+
+
+
+                                                                                           Page 1 of 7
+                             2026 AGLOA National Tournament
+                           Senior Division Presidents Standings as of 4/26/2026 10:35:31AM
+Rank     ID LAST                FIRST             GEO    1     2    3     4 Total Team
+  1     7469   Bell              Mason          KC     66                     66   The Loco Focos
+  1     7669   Geyer             Rogan          AA     66                     66   Ginnickgagap
+  3     8982   Triplett          Will           JF     62                     62   The AvenGers
+  4     7619   McKinney          Mark           MO     58                     58   The Loco Focos
+  5     8527   Tang              Jennifer       AA     52                     52   Ginnickgagap
+  5     8426   Lee               Jayeun         AA     52                     52   Ginnickgagap
+  7     8690   Mator             Talon          AV     50                     50   Designated Survivors
+  7     7670   Wu                Jessica        AA     50                     50   Ginnickgagap
+  7     8430   Iyer              Tarun          AA     50                     50   Tarun Tarun Tarun Sahur
+ 10    10414   Vu                Alvin          SB     48                     48   Not Curious Anymore
+ 10     7796   Hogan             Haylee         KC     48                     48   The Loco Focos
+ 10     2528   Lee               Caleb          AA     48                     48   Tarun Tarun Tarun Sahur
+ 13    10482   Tseng             Christine      JF     46                     46   The AvenGers
+ 13     7887   Miller            Christian      SB     46                     46   Not Curious Anymore
+ 15     8431   Jovanovic         Luka           AA     44                     44   Tarun Tarun Tarun Sahur
+ 15     9486   Ho                Olivia         PB     44                     44   Tippecanoe and Muffin Too
+ 15    10475   Mohieldin         Amr            JF     44                     44   The AvenGers
+ 15    10466   Gandhi            Arav           JF     44                     44   EQ Tastes Better than Prop
+ 15     9054   Matthews          Benjamin       NO     44                     44   Krewe de Cubes
+ 20     8114   Jamhour           Jenna          SB     42                     42   Not Curious Anymore
+ 20     7919   Grupp             Maddox         SV     42                     42   Designated Survivors
+ 20     7484   Haas              Sam            BF     42                     42   BC FDR Let Him Cook
+ 23     7817   Lampus            Jack           KC     40                     40   The Loco Focos
+ 23     8218   Farnsworth        Jane           NO     40                     40   Krewe de Cubes
+ 23     7821   Rowles            Dominic        ML     40                     40   Presidential Dolly Pardons
+ 23     8052   Li                Yitong         CC     40                     40   Young Hickories
+ 27    10171   Antol             Hunter         HK     38                     38   Presidential Dolly Pardons
+ 27     8247   Stein             Amelia         NO     38                     38   Krewe de Cubes
+ 27     8937   Zheng             Sophia         AA     38                     38   Tarun Tarun Tarun Sahur
+ 27     7487   Shaw              Christopher    GC     38                     38   IU4 Presidents Extra
+ 27     7890   Dewey             Connor         SB     38                     38   Not Curious Anymore
+ 27    10467   He                Keren          JF     38                     38   EQ Tastes Better than Prop
+ 33     9791   Greene            Tony           AV     36                     36   Presidential Dolly Pardons
+ 33     8930   Wang              Jeffrey        AA     36                     36   Ginnickgagap
+ 33     9177   Byrne             Owen           ML     36                     36   Designated Survivors
+ 36     8663   Reynolds          Calla          FR     34                     34   BC FDR Let Him Cook
+ 36    10175   Cooper            Josh           HK     34                     34   Election Knights
+ 38     7909   Esni              Arvand         SV     32                     32   Designated Survivors
+ 38     7448   Ledet             Cruz           NO     32                     32   Krewe de Cubes
+ 38    10479   Reddy             Riya           JF     32                     32   The AvenGers
+ 41     7795   McFarland         Trinity        KC     30                     30   The Loco Focos
+ 42     8176   Maxim             Sam            ML     28                     28   Designated Survivors
+ 42     8232   McCammon          Cate           NO     28                     28   Krewe de Cubes
+ 42     7699   White             Caleb          JF     28                     28   EQ Tastes Better than Prop
+ 42    10461   Chakravarty       Ujesh          JF     28                     28   The AvenGers
+ 46     9765   Watt              Kian           SV     26                     26   East Wingers
+ 46    10322   Minacapelli-Smith Saphira        PB     26                     26   Tippecanoe and Muffin Too
+ 48     8547   Nguyen            Leo            JA     24                     24   High Cortisol
+ 48     7810   Chacon            Ethan          MN     24                     24   East Wingers
+ 48     9578   Roy               Jayden         JA     24                     24   High Cortisol
+ 48    10251   Chen              Eileen         HO     24                     24   BC FDR Let Him Cook
+ 48    10172   Manteau           Clayton        HK     24                     24   Election Knights
+ 53    10471   Lieu              Hanson         JF     22                     22   EQ Tastes Better than Prop
+ 53     7889   Roussell          Kevin          SB     22                     22   Not Curious Anymore
+ 53     9366   Blank             Colton         FR     22                     22   BC Taft's Trust-Busters
+ 53     8542   Lian              Winnie         JA     22                     22   High Cortisol
+ 57    10321   Barnwal           Arihan         PB     20                     20   Tippecanoe and Muffin Too
+ 57    10169   Burket            Jenna          HK     20                     20   Presidential Dolly Pardons
+ 57     8905   Rawlik            Tessa          PB     20                     20   Tippecanoe and Muffin Too
+ 57    10173   Wagner            Zane           HK     20                     20   East Wingers
+ 57     7912   Lippert           Eli            SV     20                     20   Presidential Dolly Pardons
+ 57     7159   Lin               Jeremy         JF     20                     20   EQ Tastes Better than Prop
+ 63    10452   Lillard           Malik          DT     18                     18   IU4 Presidents Extra
+ 63     7385   Tadiaman          Jana           PB     18                     18   Young Hickories
+ 63    10170   Bischof           Jarod          HK     18                     18   Election Knights
+ 66     6823   Murtaugh          Roxanne        CV     16                     16   BC FDR Let Him Cook
+ 67     7793   Rodgers           Jessica        KC     14                     14   IU4 Presidents Extra
+ 68     8366   Watterson         Ben            ML     12                     12   East Wingers
+ 68     9602   Aricioglu         Burak          AA     12                     12   Tarun Tarun Tarun Sahur
+ 68     7853   Cunningham        Abby           GC     12                     12   IU4 Presidents Extra
+ 71    10011   Krosuru           Ishaan         JA     10                     10   High Cortisol
+ 71     9577   Wu                Vincent        JA     10                     10   High Cortisol
+ 71    10174   Sikora            Andrew         HK     10                     10   Election Knights
+ 74     9402   Reinstadtler      Chloe          CV      8                      8   BC Taft's Trust-Busters
+                                                                                                Page 2 of 7
+                             2026 AGLOA National Tournament
+                            Senior Division Presidents Standings as of 4/26/2026 10:35:31AM
+  75    9418   Schreibeis        Cara            BE      6                      6   BC Taft's Trust-Busters
+  75    9192   Portoulas         Felicity        LP      6                      6   East Wingers
+  75   10244   Ladakos           Brooke          CV      6                      6   BC Taft's Trust-Busters
+  75   10252   Zito              Kylie           HO      6                      6   Young Hickories
+  79    2099   Gibson            Sam             BF      4                      4   BC FDR Let Him Cook
+  80   10323   Storey            Geneveve        PB      2                      2   Tippecanoe and Muffin Too
+  81    8904   Liang Chen        Wenning         PB      0                      0   Young Hickories
+  81    8132   Yorns             Peyton          MO      0                      0   IU4 Presidents Extra
+Section: A
+Rank     ID Team Name                                                         GEO  1          2     3       4 Total
+  1     362 Ginnickgagap                                                      AA 256                            256
+  2     169 The Loco Focos                                                    IU 242                            242
+  3     552 The AvenGers                                                      JF 212                            212
+  4     438 Not Curious Anymore                                               SB 196                            196
+  5     363 Tarun Tarun Tarun Sahur                                           AA 192                            192
+  6     110 Designated Survivors                                              WP 188                            188
+  7       6 Krewe de Cubes                                                    NO 182                            182
+  8     111 Presidential Dolly Pardons                                        WP 154                            154
+  9     553 EQ Tastes Better than Prop                                        JF 152                            152
+ 10     304 BC FDR Let Him Cook                                               BE 120                            120
+ 11     572 Tippecanoe and Muffin Too                                         PB 112                            112
+ 12     618 High Cortisol                                                     JA  90                             90
+ 13     176 East Wingers                                                      WP  88                             88
+ 14     112 Election Knights                                                  WP  86                             86
+ 15     184 IU4 Presidents Extra                                              ZZ  82                             82
+ 16     655 Young Hickories                                                   ZZ  64                             64
+ 17     306 BC Taft's Trust-Busters                                           BE  42                             42
+
+
+
+
+                                                                                                  Page 3 of 7
+                             2026 AGLOA National Tournament
+                           Senior Division Presidents Standings as of 4/26/2026 10:35:31AM
+Rank     ID LAST                FIRST             GEO    1     2    3     4 Total Team
+  1     7469   Bell              Mason          KC     66                     66   The Loco Focos
+  1     7669   Geyer             Rogan          AA     66                     66   Ginnickgagap
+  3     8982   Triplett          Will           JF     62                     62   The AvenGers
+  4     7619   McKinney          Mark           MO     58                     58   The Loco Focos
+  5     8527   Tang              Jennifer       AA     52                     52   Ginnickgagap
+  5     8426   Lee               Jayeun         AA     52                     52   Ginnickgagap
+  7     8690   Mator             Talon          AV     50                     50   Designated Survivors
+  7     7670   Wu                Jessica        AA     50                     50   Ginnickgagap
+  7     8430   Iyer              Tarun          AA     50                     50   Tarun Tarun Tarun Sahur
+ 10    10414   Vu                Alvin          SB     48                     48   Not Curious Anymore
+ 10     7796   Hogan             Haylee         KC     48                     48   The Loco Focos
+ 10     2528   Lee               Caleb          AA     48                     48   Tarun Tarun Tarun Sahur
+ 13    10482   Tseng             Christine      JF     46                     46   The AvenGers
+ 13     7887   Miller            Christian      SB     46                     46   Not Curious Anymore
+ 15     8431   Jovanovic         Luka           AA     44                     44   Tarun Tarun Tarun Sahur
+ 15     9486   Ho                Olivia         PB     44                     44   Tippecanoe and Muffin Too
+ 15    10475   Mohieldin         Amr            JF     44                     44   The AvenGers
+ 15    10466   Gandhi            Arav           JF     44                     44   EQ Tastes Better than Prop
+ 15     9054   Matthews          Benjamin       NO     44                     44   Krewe de Cubes
+ 20     8114   Jamhour           Jenna          SB     42                     42   Not Curious Anymore
+ 20     7919   Grupp             Maddox         SV     42                     42   Designated Survivors
+ 20     7484   Haas              Sam            BF     42                     42   BC FDR Let Him Cook
+ 23     7817   Lampus            Jack           KC     40                     40   The Loco Focos
+ 23     8218   Farnsworth        Jane           NO     40                     40   Krewe de Cubes
+ 23     7821   Rowles            Dominic        ML     40                     40   Presidential Dolly Pardons
+ 23     8052   Li                Yitong         CC     40                     40   Young Hickories
+ 27    10171   Antol             Hunter         HK     38                     38   Presidential Dolly Pardons
+ 27     8247   Stein             Amelia         NO     38                     38   Krewe de Cubes
+ 27     8937   Zheng             Sophia         AA     38                     38   Tarun Tarun Tarun Sahur
+ 27     7487   Shaw              Christopher    GC     38                     38   IU4 Presidents Extra
+ 27     7890   Dewey             Connor         SB     38                     38   Not Curious Anymore
+ 27    10467   He                Keren          JF     38                     38   EQ Tastes Better than Prop
+ 33     9791   Greene            Tony           AV     36                     36   Presidential Dolly Pardons
+ 33     8930   Wang              Jeffrey        AA     36                     36   Ginnickgagap
+ 33     9177   Byrne             Owen           ML     36                     36   Designated Survivors
+ 36     8663   Reynolds          Calla          FR     34                     34   BC FDR Let Him Cook
+ 36    10175   Cooper            Josh           HK     34                     34   Election Knights
+ 38     7909   Esni              Arvand         SV     32                     32   Designated Survivors
+ 38     7448   Ledet             Cruz           NO     32                     32   Krewe de Cubes
+ 38    10479   Reddy             Riya           JF     32                     32   The AvenGers
+ 41     7795   McFarland         Trinity        KC     30                     30   The Loco Focos
+ 42     8176   Maxim             Sam            ML     28                     28   Designated Survivors
+ 42     8232   McCammon          Cate           NO     28                     28   Krewe de Cubes
+ 42     7699   White             Caleb          JF     28                     28   EQ Tastes Better than Prop
+ 42    10461   Chakravarty       Ujesh          JF     28                     28   The AvenGers
+ 46     9765   Watt              Kian           SV     26                     26   East Wingers
+ 46    10322   Minacapelli-Smith Saphira        PB     26                     26   Tippecanoe and Muffin Too
+ 48     8547   Nguyen            Leo            JA     24                     24   High Cortisol
+ 48     7810   Chacon            Ethan          MN     24                     24   East Wingers
+ 48     9578   Roy               Jayden         JA     24                     24   High Cortisol
+ 48    10251   Chen              Eileen         HO     24                     24   BC FDR Let Him Cook
+ 48    10172   Manteau           Clayton        HK     24                     24   Election Knights
+ 53    10471   Lieu              Hanson         JF     22                     22   EQ Tastes Better than Prop
+ 53     7889   Roussell          Kevin          SB     22                     22   Not Curious Anymore
+ 53     9366   Blank             Colton         FR     22                     22   BC Taft's Trust-Busters
+ 53     8542   Lian              Winnie         JA     22                     22   High Cortisol
+ 57    10321   Barnwal           Arihan         PB     20                     20   Tippecanoe and Muffin Too
+ 57    10169   Burket            Jenna          HK     20                     20   Presidential Dolly Pardons
+ 57     8905   Rawlik            Tessa          PB     20                     20   Tippecanoe and Muffin Too
+ 57    10173   Wagner            Zane           HK     20                     20   East Wingers
+ 57     7912   Lippert           Eli            SV     20                     20   Presidential Dolly Pardons
+ 57     7159   Lin               Jeremy         JF     20                     20   EQ Tastes Better than Prop
+ 63    10452   Lillard           Malik          DT     18                     18   IU4 Presidents Extra
+ 63     7385   Tadiaman          Jana           PB     18                     18   Young Hickories
+ 63    10170   Bischof           Jarod          HK     18                     18   Election Knights
+ 66     6823   Murtaugh          Roxanne        CV     16                     16   BC FDR Let Him Cook
+ 67     7793   Rodgers           Jessica        KC     14                     14   IU4 Presidents Extra
+ 68     8366   Watterson         Ben            ML     12                     12   East Wingers
+ 68     9602   Aricioglu         Burak          AA     12                     12   Tarun Tarun Tarun Sahur
+ 68     7853   Cunningham        Abby           GC     12                     12   IU4 Presidents Extra
+ 71    10011   Krosuru           Ishaan         JA     10                     10   High Cortisol
+ 71     9577   Wu                Vincent        JA     10                     10   High Cortisol
+ 71    10174   Sikora            Andrew         HK     10                     10   Election Knights
+ 74     9402   Reinstadtler      Chloe          CV      8                      8   BC Taft's Trust-Busters
+                                                                                                Page 4 of 7
+                             2026 AGLOA National Tournament
+                            Senior Division Presidents Standings as of 4/26/2026 10:35:31AM
+  75    9418   Schreibeis        Cara            BE      6                      6   BC Taft's Trust-Busters
+  75    9192   Portoulas         Felicity        LP      6                      6   East Wingers
+  75   10244   Ladakos           Brooke          CV      6                      6   BC Taft's Trust-Busters
+  75   10252   Zito              Kylie           HO      6                      6   Young Hickories
+  79    2099   Gibson            Sam             BF      4                      4   BC FDR Let Him Cook
+  80   10323   Storey            Geneveve        PB      2                      2   Tippecanoe and Muffin Too
+  81    8904   Liang Chen        Wenning         PB      0                      0   Young Hickories
+  81    8132   Yorns             Peyton          MO      0                      0   IU4 Presidents Extra
+Section: A
+Rank     ID Team Name                                                         GEO  1          2     3       4 Total
+  1     362 Ginnickgagap                                                      AA 256                            256
+  2     169 The Loco Focos                                                    IU 242                            242
+  3     552 The AvenGers                                                      JF 212                            212
+  4     438 Not Curious Anymore                                               SB 196                            196
+  5     363 Tarun Tarun Tarun Sahur                                           AA 192                            192
+  6     110 Designated Survivors                                              WP 188                            188
+  7       6 Krewe de Cubes                                                    NO 182                            182
+  8     111 Presidential Dolly Pardons                                        WP 154                            154
+  9     553 EQ Tastes Better than Prop                                        JF 152                            152
+ 10     304 BC FDR Let Him Cook                                               BE 120                            120
+ 11     572 Tippecanoe and Muffin Too                                         PB 112                            112
+ 12     618 High Cortisol                                                     JA  90                             90
+ 13     176 East Wingers                                                      WP  88                             88
+ 14     112 Election Knights                                                  WP  86                             86
+ 15     184 IU4 Presidents Extra                                              ZZ  82                             82
+ 16     655 Young Hickories                                                   ZZ  64                             64
+ 17     306 BC Taft's Trust-Busters                                           BE  42                             42
+
+
+
+
+                                                                                                  Page 5 of 7
+                             2026 AGLOA National Tournament
+                           Senior Division Presidents Standings as of 4/26/2026 10:35:31AM
+Rank     ID LAST                FIRST             GEO    1     2    3     4 Total Team
+  1     7469   Bell              Mason          KC     66                     66   The Loco Focos
+  1     7669   Geyer             Rogan          AA     66                     66   Ginnickgagap
+  3     8982   Triplett          Will           JF     62                     62   The AvenGers
+  4     7619   McKinney          Mark           MO     58                     58   The Loco Focos
+  5     8527   Tang              Jennifer       AA     52                     52   Ginnickgagap
+  5     8426   Lee               Jayeun         AA     52                     52   Ginnickgagap
+  7     8690   Mator             Talon          AV     50                     50   Designated Survivors
+  7     7670   Wu                Jessica        AA     50                     50   Ginnickgagap
+  7     8430   Iyer              Tarun          AA     50                     50   Tarun Tarun Tarun Sahur
+ 10    10414   Vu                Alvin          SB     48                     48   Not Curious Anymore
+ 10     7796   Hogan             Haylee         KC     48                     48   The Loco Focos
+ 10     2528   Lee               Caleb          AA     48                     48   Tarun Tarun Tarun Sahur
+ 13    10482   Tseng             Christine      JF     46                     46   The AvenGers
+ 13     7887   Miller            Christian      SB     46                     46   Not Curious Anymore
+ 15     8431   Jovanovic         Luka           AA     44                     44   Tarun Tarun Tarun Sahur
+ 15     9486   Ho                Olivia         PB     44                     44   Tippecanoe and Muffin Too
+ 15    10475   Mohieldin         Amr            JF     44                     44   The AvenGers
+ 15    10466   Gandhi            Arav           JF     44                     44   EQ Tastes Better than Prop
+ 15     9054   Matthews          Benjamin       NO     44                     44   Krewe de Cubes
+ 20     8114   Jamhour           Jenna          SB     42                     42   Not Curious Anymore
+ 20     7919   Grupp             Maddox         SV     42                     42   Designated Survivors
+ 20     7484   Haas              Sam            BF     42                     42   BC FDR Let Him Cook
+ 23     7817   Lampus            Jack           KC     40                     40   The Loco Focos
+ 23     8218   Farnsworth        Jane           NO     40                     40   Krewe de Cubes
+ 23     7821   Rowles            Dominic        ML     40                     40   Presidential Dolly Pardons
+ 23     8052   Li                Yitong         CC     40                     40   Young Hickories
+ 27    10171   Antol             Hunter         HK     38                     38   Presidential Dolly Pardons
+ 27     8247   Stein             Amelia         NO     38                     38   Krewe de Cubes
+ 27     8937   Zheng             Sophia         AA     38                     38   Tarun Tarun Tarun Sahur
+ 27     7487   Shaw              Christopher    GC     38                     38   IU4 Presidents Extra
+ 27     7890   Dewey             Connor         SB     38                     38   Not Curious Anymore
+ 27    10467   He                Keren          JF     38                     38   EQ Tastes Better than Prop
+ 33     9791   Greene            Tony           AV     36                     36   Presidential Dolly Pardons
+ 33     8930   Wang              Jeffrey        AA     36                     36   Ginnickgagap
+ 33     9177   Byrne             Owen           ML     36                     36   Designated Survivors
+ 36     8663   Reynolds          Calla          FR     34                     34   BC FDR Let Him Cook
+ 36    10175   Cooper            Josh           HK     34                     34   Election Knights
+ 38     7909   Esni              Arvand         SV     32                     32   Designated Survivors
+ 38     7448   Ledet             Cruz           NO     32                     32   Krewe de Cubes
+ 38    10479   Reddy             Riya           JF     32                     32   The AvenGers
+ 41     7795   McFarland         Trinity        KC     30                     30   The Loco Focos
+ 42     8176   Maxim             Sam            ML     28                     28   Designated Survivors
+ 42     8232   McCammon          Cate           NO     28                     28   Krewe de Cubes
+ 42     7699   White             Caleb          JF     28                     28   EQ Tastes Better than Prop
+ 42    10461   Chakravarty       Ujesh          JF     28                     28   The AvenGers
+ 46     9765   Watt              Kian           SV     26                     26   East Wingers
+ 46    10322   Minacapelli-Smith Saphira        PB     26                     26   Tippecanoe and Muffin Too
+ 48     8547   Nguyen            Leo            JA     24                     24   High Cortisol
+ 48     7810   Chacon            Ethan          MN     24                     24   East Wingers
+ 48     9578   Roy               Jayden         JA     24                     24   High Cortisol
+ 48    10251   Chen              Eileen         HO     24                     24   BC FDR Let Him Cook
+ 48    10172   Manteau           Clayton        HK     24                     24   Election Knights
+ 53    10471   Lieu              Hanson         JF     22                     22   EQ Tastes Better than Prop
+ 53     7889   Roussell          Kevin          SB     22                     22   Not Curious Anymore
+ 53     9366   Blank             Colton         FR     22                     22   BC Taft's Trust-Busters
+ 53     8542   Lian              Winnie         JA     22                     22   High Cortisol
+ 57    10321   Barnwal           Arihan         PB     20                     20   Tippecanoe and Muffin Too
+ 57    10169   Burket            Jenna          HK     20                     20   Presidential Dolly Pardons
+ 57     8905   Rawlik            Tessa          PB     20                     20   Tippecanoe and Muffin Too
+ 57    10173   Wagner            Zane           HK     20                     20   East Wingers
+ 57     7912   Lippert           Eli            SV     20                     20   Presidential Dolly Pardons
+ 57     7159   Lin               Jeremy         JF     20                     20   EQ Tastes Better than Prop
+ 63    10452   Lillard           Malik          DT     18                     18   IU4 Presidents Extra
+ 63     7385   Tadiaman          Jana           PB     18                     18   Young Hickories
+ 63    10170   Bischof           Jarod          HK     18                     18   Election Knights
+ 66     6823   Murtaugh          Roxanne        CV     16                     16   BC FDR Let Him Cook
+ 67     7793   Rodgers           Jessica        KC     14                     14   IU4 Presidents Extra
+ 68     8366   Watterson         Ben            ML     12                     12   East Wingers
+ 68     9602   Aricioglu         Burak          AA     12                     12   Tarun Tarun Tarun Sahur
+ 68     7853   Cunningham        Abby           GC     12                     12   IU4 Presidents Extra
+ 71    10011   Krosuru           Ishaan         JA     10                     10   High Cortisol
+ 71     9577   Wu                Vincent        JA     10                     10   High Cortisol
+ 71    10174   Sikora            Andrew         HK     10                     10   Election Knights
+ 74     9402   Reinstadtler      Chloe          CV      8                      8   BC Taft's Trust-Busters
+                                                                                                Page 6 of 7
+                           2026 AGLOA National Tournament
+                          Senior Division Presidents Standings as of 4/26/2026 10:35:31AM
+75    9418   Schreibeis        Cara            BE      6                      6   BC Taft's Trust-Busters
+75    9192   Portoulas         Felicity        LP      6                      6   East Wingers
+75   10244   Ladakos           Brooke          CV      6                      6   BC Taft's Trust-Busters
+75   10252   Zito              Kylie           HO      6                      6   Young Hickories
+79    2099   Gibson            Sam             BF      4                      4   BC FDR Let Him Cook
+80   10323   Storey            Geneveve        PB      2                      2   Tippecanoe and Muffin Too
+81    8904   Liang Chen        Wenning         PB      0                      0   Young Hickories
+81    8132   Yorns             Peyton          MO      0                      0   IU4 Presidents Extra
+
+
+
+
+                                                                                               Page 7 of 7
+

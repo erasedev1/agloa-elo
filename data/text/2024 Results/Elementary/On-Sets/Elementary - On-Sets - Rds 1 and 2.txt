@@ -1,0 +1,422 @@
+                          2024 AGLOA National Tournament
+                        Elementary Division On-Sets Standings as of 4/19/2024 9:59:57PM
+Section: A
+Rank     ID Team Name                                                       GEO       1    2     3           4 Total
+   1   3458 MNCCS GoTouchGrass                                              CC       27   27                      54
+   2   3488 Cracked Eggs                                                    AA       24   26                      50
+   3   3190 Universe Required                                               WP       23   26                      49
+   4   3381 Set 2 Win                                                       IU       24   16                      40
+   5   3327 n we'll beat U 2                                                NO       18   19                      37
+   6   3195 Crazy Cubes                                                     WP       17   18                      35
+   7   3329 the NO Nothing Party                                            NO       16   17                      33
+   8   3376 The Rizzlers                                                    PH       16   13                      29
+   9   3561 3 LA + 1 Slippery Rock EL OS Individuals                                 11   14                      25
+
+Section: B
+Rank     ID Team Name                                                       GEO       1    2     3           4 Total
+   1   3465 EggLOA                                                          AA       26   30                      56
+   2   3461 MNCCS WiFi Routers                                              CC       29   22                      51
+   3   3448 Yuuup                                                           SB       24   24                      48
+   4   3380 The IU4 Rizzlers                                                IU       23   24                      47
+   5   3191 Shift to Required                                               WP       22   23                      45
+   6   3500 Northville Eastville                                            NR       21   22                      43
+   6   3462 MNCCS/Northville Bingchilling                                   CC       22   21                      43
+   8   3325 Frank-WIN Roosevelt                                             NO       22   17                      39
+   9   3377 Fluffy Clouds                                                   PH       15   18                      33
+  10   3194 Off-Sets                                                        WP       12   18                      30
+  11   3533 DPSCD The Edison/Chrysler Galactic Five                         DT       14   11                      25
+
+Section: C
+Rank     ID Team Name                                                       GEO       1    2     3           4 Total
+   1   3498 Northville Soap Dispensers                                      NR       27   28                      55
+   2   3459 MNCCS Get Grammarly                                             CC       26   28                      54
+   3   3460 MNCCS OWO                                                       CC       26   24                      50
+   4   3499 Northville Southville                                           NR       26   18                      44
+   5   3379 Coffee Intersect Overrated                                      IU       23   20                      43
+   5   3193 Wild Compliments                                                WP       21   22                      43
+   7   3447 WHAXS                                                           JF       21   20                      41
+   8   3192 Null/Union Interchangeable                                      WP       16   22                      38
+   9   3457 NOAGL EL 4                                                      NO       15   17                      32
+  10   3378 The Croissants                                                  PH       15   16                      31
+  10   3526 DPSCD Chrysler, Bunche, Edison              Blended             DT       14   17                      31
+
+
+
+
+                                                                                               Page 1 of 7
+                                 2024 AGLOA National Tournament
+                               Elementary Division On-Sets Standings as of 4/19/2024 9:59:57PM
+Rank    ID LAST                FIRST              GEO    1     2     3      4 Total Team
+   1   8928 Chowdhury          Priyam            AA      6    6                 12   EggLOA
+   1   8780 Gu                 Jasper            CC      6    6                 12   MNCCS WiFi Routers
+   1   8777 Cao                Callie            CC      6    6                 12   MNCCS Get Grammarly
+   1   8794 Xie                Ella              CC      6    6                 12   MNCCS GoTouchGrass
+   1   8769 takac              kathryn           SV      6    6                 12   Shift to Required
+   1   8793 Wu                 Jayden            CC      6    6                 12   MNCCS Get Grammarly
+   1   9348 Johnson            Luke              LV      6    6                 12   Set 2 Win
+   1   9461 Fu                 Emma              AA      6    6                 12   Cracked Eggs
+   1   9316 Xia                Leo               CC      6    6                 12   MNCCS OWO
+   1   8775 Bai                Chloe             CC      6    6                 12   MNCCS GoTouchGrass
+   1   8927 Sivaramakrishnan   Siddharth         AA      6    6                 12   EggLOA
+   1   8916 Maharajan          Moorthy           SV      6    6                 12   Universe Required
+   1   8926 Sharma             Vihaan            AA      6    6                 12   EggLOA
+   1   8925 Lee                Jaeyoung          AA      6    6                 12   EggLOA
+   1   8788 Su                 Justin            CC      6    6                 12   MNCCS Get Grammarly
+   1   8790 Wang               Brian             CC      6    6                 12   MNCCS Get Grammarly
+   1   9249 Schuster           Cameron           SV      6    6                 12   Shift to Required
+   1   9587 Gandhe             Vaishnavi         NR      6    6                 12   Northville Soap Dispensers
+   1   8763 sloan              luke              SV      6    6                 12   Wild Compliments
+   1   9371 Phillips           Max               SR      6    6                 12   The IU4 Rizzlers
+   1   8214 Delbert            Holden            NO      6    6                 12   Frank-WIN Roosevelt
+   1   9548 Bastoe             Micah             SB      6    6                 12   Yuuup
+   1   8995 He                 Heidi             NR      6    6                 12   Northville Soap Dispensers
+  24   9586 Undyala            Medha             NR      5    6                 11   Northville Eastville
+  24   9591 Huang              William           NR      5    6                 11   Northville Soap Dispensers
+  24   9288 Morice             Nicolo            NO      5    6                 11   n we'll beat U 2
+  24   8784 Ma                 George            CC      6    5                 11   MNCCS GoTouchGrass
+  24   8997 Liang              Andrew            NR      6    5                 11   Northville Soap Dispensers
+  24   8111 McMullin           Jack              SB      5    6                 11   Yuuup
+  24   9321 Shi                Gavin             CC      5    6                 11   MNCCS OWO
+  24   9434 LeBouef            Connor            NO      5    6                 11   NOAGL EL 4
+  24   9393 Gabriel            Roman             MO      5    6                 11   The IU4 Rizzlers
+  24   9505 Brown              Donavon           PH      5    6                 11   The Croissants
+  24   8778 Cao                Rosie             CC      6    5                 11   MNCCS WiFi Routers
+  35   9438 Cao                Claire            CC      6    4                 10   MNCCS/Northville Bingchilling
+  35   9583 Nagoji             Eshaan            NR      6    4                 10   Northville Southville
+  35   9314 Liu                Lucas             CC      6    4                 10   MNCCS WiFi Routers
+  35   9584 Nyilas             Laura             NR      4    6                 10   Northville Eastville
+  35   9245 Houk               Katelyn           SV      6    4                 10   Wild Compliments
+  35   8764 sbrolla            alexander         SV      4    6                 10   Universe Required
+  35   9240 Roy                John              SV      4    6                 10   Null/Union Interchangeable
+  35   9238 Culley             Brooks            SV      4    6                 10   Null/Union Interchangeable
+  35   9172 Swope              Cameron           SV      4    6                 10   Shift to Required
+  35   9599 Jayakumar          Akshanth          AA      6    4                 10   Cracked Eggs
+  35   9460 Giddu              Rohit             AA      4    6                 10   Cracked Eggs
+  35   8136 Lowry              Kaleb             HI      6    4                 10   Coffee Intersect Overrated
+  35   9318 Wang               Michael           CC      4    6                 10   MNCCS OWO
+  35   9326 Yu                 Bo                CC      4    6                 10   MNCCS/Northville Bingchilling
+  35   8750 Bshero             Molly             MO      4    6                 10   The IU4 Rizzlers
+  35   8765 kaye               brennan           SV      6    4                 10   Universe Required
+  35   9500 Chen               Chloe             PH      5    5                 10   The Rizzlers
+  35   9350 Fry-Stutzman       Cylas             LV      6    4                 10   Set 2 Win
+  35   8789 Tang               Sophie            CC      6    4                 10   MNCCS GoTouchGrass
+  35   9181 Evan               Garren            ML      4    6                 10   Off-Sets
+  55   9040 Barber             Clark             PH      5    4                  9   Fluffy Clouds
+  55   9300 Gibb               Henry             HI      4    5                  9   Coffee Intersect Overrated
+  55   9592 Ling               Beiyi             NR      6    3                  9   Northville Eastville
+  55   9589 Wu                 Joshua            NR      4    5                  9   Northville Soap Dispensers
+  55   8772 browne             emily             SV      3    6                  9   Universe Required
+  55   8999 Geng               Landen            NR      4    5                  9   Northville Southville
+  55   9157 Wilson             Ethan             MN      4    5                  9   Crazy Cubes
+  55   9159 Naughton           Keegan            HK      6    3                  9   Crazy Cubes
+  55   8781 Jin                Yiheng            CC      5    4                  9   MNCCS WiFi Routers
+  55   9299 Raatz              Connor            HI      5    4                  9   Coffee Intersect Overrated
+  55   8998 Patel              Vindhya           NR      4    5                  9   Northville Southville
+  55   9551 Lindheim           Devin             SB      5    4                  9   Yuuup
+  55   9574 Bian               Roy               AA      3    6                  9   Cracked Eggs
+  55   9539 Henry              Samuel            JF      5    4                  9   WHAXS
+  55   8791 Wu                 Brian             CC      3    6                  9   MNCCS GoTouchGrass
+  55   9544 Shin               Lea               JF      4    5                  9   WHAXS
+  55   9552 Do                 Andy              SB      3    6                  9   3 LA + 1 Slippery Rock EL OS Individuals
+  55   9313 Liu                Emma              CC      5    4                  9   MNCCS OWO
+  55   9317 Wu                 Max               CC      6    3                  9   MNCCS/Northville Bingchilling
+  55   9320 Sun                Antonio           CC      6    3                  9   MNCCS WiFi Routers
+                                                                                                      Page 2 of 7
+                             2024 AGLOA National Tournament
+                           Elementary Division On-Sets Standings as of 4/19/2024 9:59:57PM
+ 55   9653 Lee             Lenaya            AA      5    4                  9   Cracked Eggs
+ 76   9462 Li              Boqian            AA      2    6                  8   EggLOA
+ 76   9542 White           Cody              JF      4    4                  8   WHAXS
+ 76   9541 Xu              Jennifer          JF      4    4                  8   WHAXS
+ 76   9298 Raatz           Owen              HI      5    3                  8   Coffee Intersect Overrated
+ 76   9294 Saquet          Veronica          NO      4    4                  8   the NO Nothing Party
+ 76   8873 Prosser         Logan             ML      3    5                  8   Wild Compliments
+ 76   9550 Dewey           Grace             SB      4    4                  8   Yuuup
+ 76   9549 Bauer           Tyler             SB      4    4                  8   Yuuup
+ 76   9468 Mohammed        Danish            IL      6    2                  8   3 LA + 1 Slippery Rock EL OS Individuals
+ 76   9285 Jones           Langston          NO      4    4                  8   the NO Nothing Party
+ 76   9590 Yang            Grace             NR      6    2                  8   Northville Southville
+ 76   9319 Tu              Leo               CC      6    2                  8   MNCCS OWO
+ 76   8666 Tustin          Alexander         SR      2    6                  8   3 LA + 1 Slippery Rock EL OS Individuals
+ 76   9069 Morice          Monticello        NO      4    4                  8   Frank-WIN Roosevelt
+ 76   9588 Jakka           Risha             NR      6    2                  8   Northville Southville
+ 76   9328 Piccirillo      JR                MO      6    2                  8   The IU4 Rizzlers
+ 76   9622 Howard          Mekhi             DT      2    6                  8   DPSCD Chrysler, Bunche, Edison Blended
+ 76   9625 Whitfield       Kayode            DT      6    2                  8   DPSCD Chrysler, Bunche, Edison Blended
+ 76   9246 Polas           Briele            SV      4    4                  8   Universe Required
+ 76   9582 Nanthabalan     Nivashni          NR      4    4                  8   MNCCS/Northville Bingchilling
+ 96   9581 Saichandran     Sia               NR      2    5                  7   Northville Eastville
+ 96   9374 Caton           Ivy               SR      5    2                  7   Set 2 Win
+ 96   9237 Dostilio        Joseph            SV      4    3                  7   Null/Union Interchangeable
+ 96   8206 Bartlett        Lucie             NO      4    3                  7   Frank-WIN Roosevelt
+ 96   9180 Eshenbaugh      Dylan             ML      4    3                  7   Wild Compliments
+ 96   8135 Malhi           Kabir             HI      3    4                  7   Coffee Intersect Overrated
+ 96   9540 Ashad           Saffat            JF      4    3                  7   WHAXS
+ 96   9041 Tonda           Mara              PH      5    2                  7   The Rizzlers
+ 96   9183 Bloomburg       Preston           ML      3    4                  7   Crazy Cubes
+ 96   9042 Tonda           Sara              PH      4    3                  7   Fluffy Clouds
+ 96   9291 Collord         Aidan             NO      5    2                  7   n we'll beat U 2
+ 96   9243 Bryer           Georgia           SV      4    3                  7   Shift to Required
+ 96   9070 Spreen          Aubrey            NO      2    5                  7   n we'll beat U 2
+ 96   9252 Weinreich       Courtney          SV      2    5                  7   Null/Union Interchangeable
+110   9322 Yang            Dana              CC      2    4                  6   MNCCS/Northville Bingchilling
+110   9435 Lowry           Cohen             NO      4    2                  6   NOAGL EL 4
+110   9071 Wiggins         Trip              NO      4    2                  6   Frank-WIN Roosevelt
+110   9623 West            Mariah            DT      2    4                  6   DPSCD Chrysler, Bunche, Edison Blended
+110   9290 Davis           Henry             NO      4    2                  6   n we'll beat U 2
+110   9250 Shiflett        Jack              SV      2    4                  6   Off-Sets
+110   9624 McCall          Brendan           DT      4    2                  6   DPSCD The Edison/Chrysler Galactic Five
+110   9636 Rosa            Ariel             DT      4    2                  6   DPSCD The Edison/Chrysler Galactic Five
+110   8782 Kou             Jessica           CC      2    4                  6   MNCCS Get Grammarly
+110   9146 Cook            Logan             HK      2    4                  6   Crazy Cubes
+110   9295 Grieshaber      Domenick          NO      2    4                  6   NOAGL EL 4
+110   9504 Reuter          Trey              PH      4    2                  6   The Croissants
+110   9287 Kirchem         Charles           NO      2    4                  6   n we'll beat U 2
+110   9066 Piazza          Nicholas          NO      2    4                  6   the NO Nothing Party
+110   9228 Schandelmeier   Paige             BU      4    2                  6   Set 2 Win
+110   9227 Szul            Lucas             BU      2    4                  6   The IU4 Rizzlers
+110   9289 Stein           Elliot            NO      4    2                  6   Frank-WIN Roosevelt
+110   9355 Ettiene         Athaliah          MA      2    4                  6   Wild Compliments
+110   9045 Craig           Jules             PH      2    4                  6   The Croissants
+110   9585 Nyilas          Emma              NR      4    2                  6   Northville Eastville
+110   9044 White           Allie             PH      2    4                  6   Fluffy Clouds
+110   9148 Ewing           Teagan            HK      2    4                  6   Off-Sets
+110   9115 Prather         Sarah             PH      2    4                  6   Fluffy Clouds
+110   9292 Hafford         Hunter            NO      4    2                  6   the NO Nothing Party
+134   9043 Brantley        Morgan            PH      2    3                  5   Fluffy Clouds
+134   9526 Goertz          Ross              NO      2    3                  5   NOAGL EL 4
+134   9224 Kovach          Lian              BU      3    2                  5   Set 2 Win
+134   8240 Petrov          Evangelina        NO      2    3                  5   the NO Nothing Party
+134   9639 Gholson         Isaac             DT      2    3                  5   DPSCD The Edison/Chrysler Galactic Five
+134   9638 Granger         Aubrey            DT      2    3                  5   DPSCD Chrysler, Bunche, Edison Blended
+140   9554 Christensen     Ayden             NO      2    2                  4   NOAGL EL 4
+140   9637 Gholson         Donovan           DT      2    2                  4   DPSCD The Edison/Chrysler Galactic Five
+140   9621 Dinkins         Courtney          DT      2    2                  4   DPSCD Chrysler, Bunche, Edison Blended
+140   9635 Scott           Maranda           DT      2    2                  4   DPSCD The Edison/Chrysler Galactic Five
+140   9501 Glover          Kennedy           PH      2    2                  4   The Rizzlers
+140   9506 Hackney         Tristan           PH      2    2                  4   The Croissants
+140   9182 Guadagnino      Frank             ML      2    2                  4   Crazy Cubes
+140   9242 Zezza           Zach              SV      2    2                  4   Off-Sets
+140   9171 Rumbaugh        Elliot            SV      2    2                  4   Null/Union Interchangeable
+140   9160 Perri           Luciano           HK      2    2                  4   Off-Sets
+                                                                                                  Page 3 of 7
+                          2024 AGLOA National Tournament
+                        Elementary Division On-Sets Standings as of 4/19/2024 9:59:57PM
+ 140   9503 Skott       Nathan            PH      2    2                  4    The Croissants
+ 140   9046 Slinin      Ellie             PH      2    2                  4    The Rizzlers
+ 140   9039 Prather     Jonethan          PH      2    2                  4    The Rizzlers
+ 140   9184 Junker      Thomas            ML      2    2                  4    Shift to Required
+ 154   9412 Kachur      Eliana            BE      0                       0
+Section: A
+Rank     ID Team Name                                                         GEO     1    2         3           4 Total
+   1   3458 MNCCS GoTouchGrass                                                CC     27   27                          54
+   2   3488 Cracked Eggs                                                      AA     24   26                          50
+   3   3190 Universe Required                                                 WP     23   26                          49
+   4   3381 Set 2 Win                                                         IU     24   16                          40
+   5   3327 n we'll beat U 2                                                  NO     18   19                          37
+   6   3195 Crazy Cubes                                                       WP     17   18                          35
+   7   3329 the NO Nothing Party                                              NO     16   17                          33
+   8   3376 The Rizzlers                                                      PH     16   13                          29
+   9   3561 3 LA + 1 Slippery Rock EL OS Individuals                                 11   14                          25
+
+Section: B
+Rank     ID Team Name                                                         GEO     1    2         3           4 Total
+   1   3465 EggLOA                                                            AA     26   30                          56
+   2   3461 MNCCS WiFi Routers                                                CC     29   22                          51
+   3   3448 Yuuup                                                             SB     24   24                          48
+   4   3380 The IU4 Rizzlers                                                  IU     23   24                          47
+   5   3191 Shift to Required                                                 WP     22   23                          45
+   6   3500 Northville Eastville                                              NR     21   22                          43
+   6   3462 MNCCS/Northville Bingchilling                                     CC     22   21                          43
+   8   3325 Frank-WIN Roosevelt                                               NO     22   17                          39
+   9   3377 Fluffy Clouds                                                     PH     15   18                          33
+  10   3194 Off-Sets                                                          WP     12   18                          30
+  11   3533 DPSCD The Edison/Chrysler Galactic Five                           DT     14   11                          25
+
+Section: C
+Rank     ID Team Name                                                         GEO     1    2         3           4 Total
+   1   3498 Northville Soap Dispensers                                        NR     27   28                          55
+   2   3459 MNCCS Get Grammarly                                               CC     26   28                          54
+   3   3460 MNCCS OWO                                                         CC     26   24                          50
+   4   3499 Northville Southville                                             NR     26   18                          44
+   5   3379 Coffee Intersect Overrated                                        IU     23   20                          43
+   5   3193 Wild Compliments                                                  WP     21   22                          43
+   7   3447 WHAXS                                                             JF     21   20                          41
+   8   3192 Null/Union Interchangeable                                        WP     16   22                          38
+   9   3457 NOAGL EL 4                                                        NO     15   17                          32
+  10   3378 The Croissants                                                    PH     15   16                          31
+  10   3526 DPSCD Chrysler, Bunche, Edison              Blended               DT     14   17                          31
+
+
+
+
+                                                                                                   Page 4 of 7
+                                 2024 AGLOA National Tournament
+                               Elementary Division On-Sets Standings as of 4/19/2024 9:59:57PM
+Rank    ID LAST                FIRST              GEO    1     2     3      4 Total Team
+   1   8928 Chowdhury          Priyam            AA      6    6                 12   EggLOA
+   1   8780 Gu                 Jasper            CC      6    6                 12   MNCCS WiFi Routers
+   1   8777 Cao                Callie            CC      6    6                 12   MNCCS Get Grammarly
+   1   8794 Xie                Ella              CC      6    6                 12   MNCCS GoTouchGrass
+   1   8769 takac              kathryn           SV      6    6                 12   Shift to Required
+   1   8793 Wu                 Jayden            CC      6    6                 12   MNCCS Get Grammarly
+   1   9348 Johnson            Luke              LV      6    6                 12   Set 2 Win
+   1   9461 Fu                 Emma              AA      6    6                 12   Cracked Eggs
+   1   9316 Xia                Leo               CC      6    6                 12   MNCCS OWO
+   1   8775 Bai                Chloe             CC      6    6                 12   MNCCS GoTouchGrass
+   1   8927 Sivaramakrishnan   Siddharth         AA      6    6                 12   EggLOA
+   1   8916 Maharajan          Moorthy           SV      6    6                 12   Universe Required
+   1   8926 Sharma             Vihaan            AA      6    6                 12   EggLOA
+   1   8925 Lee                Jaeyoung          AA      6    6                 12   EggLOA
+   1   8788 Su                 Justin            CC      6    6                 12   MNCCS Get Grammarly
+   1   8790 Wang               Brian             CC      6    6                 12   MNCCS Get Grammarly
+   1   9249 Schuster           Cameron           SV      6    6                 12   Shift to Required
+   1   9587 Gandhe             Vaishnavi         NR      6    6                 12   Northville Soap Dispensers
+   1   8763 sloan              luke              SV      6    6                 12   Wild Compliments
+   1   9371 Phillips           Max               SR      6    6                 12   The IU4 Rizzlers
+   1   8214 Delbert            Holden            NO      6    6                 12   Frank-WIN Roosevelt
+   1   9548 Bastoe             Micah             SB      6    6                 12   Yuuup
+   1   8995 He                 Heidi             NR      6    6                 12   Northville Soap Dispensers
+  24   9586 Undyala            Medha             NR      5    6                 11   Northville Eastville
+  24   9591 Huang              William           NR      5    6                 11   Northville Soap Dispensers
+  24   9288 Morice             Nicolo            NO      5    6                 11   n we'll beat U 2
+  24   8784 Ma                 George            CC      6    5                 11   MNCCS GoTouchGrass
+  24   8997 Liang              Andrew            NR      6    5                 11   Northville Soap Dispensers
+  24   8111 McMullin           Jack              SB      5    6                 11   Yuuup
+  24   9321 Shi                Gavin             CC      5    6                 11   MNCCS OWO
+  24   9434 LeBouef            Connor            NO      5    6                 11   NOAGL EL 4
+  24   9393 Gabriel            Roman             MO      5    6                 11   The IU4 Rizzlers
+  24   9505 Brown              Donavon           PH      5    6                 11   The Croissants
+  24   8778 Cao                Rosie             CC      6    5                 11   MNCCS WiFi Routers
+  35   9438 Cao                Claire            CC      6    4                 10   MNCCS/Northville Bingchilling
+  35   9583 Nagoji             Eshaan            NR      6    4                 10   Northville Southville
+  35   9314 Liu                Lucas             CC      6    4                 10   MNCCS WiFi Routers
+  35   9584 Nyilas             Laura             NR      4    6                 10   Northville Eastville
+  35   9245 Houk               Katelyn           SV      6    4                 10   Wild Compliments
+  35   8764 sbrolla            alexander         SV      4    6                 10   Universe Required
+  35   9240 Roy                John              SV      4    6                 10   Null/Union Interchangeable
+  35   9238 Culley             Brooks            SV      4    6                 10   Null/Union Interchangeable
+  35   9172 Swope              Cameron           SV      4    6                 10   Shift to Required
+  35   9599 Jayakumar          Akshanth          AA      6    4                 10   Cracked Eggs
+  35   9460 Giddu              Rohit             AA      4    6                 10   Cracked Eggs
+  35   8136 Lowry              Kaleb             HI      6    4                 10   Coffee Intersect Overrated
+  35   9318 Wang               Michael           CC      4    6                 10   MNCCS OWO
+  35   9326 Yu                 Bo                CC      4    6                 10   MNCCS/Northville Bingchilling
+  35   8750 Bshero             Molly             MO      4    6                 10   The IU4 Rizzlers
+  35   8765 kaye               brennan           SV      6    4                 10   Universe Required
+  35   9500 Chen               Chloe             PH      5    5                 10   The Rizzlers
+  35   9350 Fry-Stutzman       Cylas             LV      6    4                 10   Set 2 Win
+  35   8789 Tang               Sophie            CC      6    4                 10   MNCCS GoTouchGrass
+  35   9181 Evan               Garren            ML      4    6                 10   Off-Sets
+  55   9040 Barber             Clark             PH      5    4                  9   Fluffy Clouds
+  55   9300 Gibb               Henry             HI      4    5                  9   Coffee Intersect Overrated
+  55   9592 Ling               Beiyi             NR      6    3                  9   Northville Eastville
+  55   9589 Wu                 Joshua            NR      4    5                  9   Northville Soap Dispensers
+  55   8772 browne             emily             SV      3    6                  9   Universe Required
+  55   8999 Geng               Landen            NR      4    5                  9   Northville Southville
+  55   9157 Wilson             Ethan             MN      4    5                  9   Crazy Cubes
+  55   9159 Naughton           Keegan            HK      6    3                  9   Crazy Cubes
+  55   8781 Jin                Yiheng            CC      5    4                  9   MNCCS WiFi Routers
+  55   9299 Raatz              Connor            HI      5    4                  9   Coffee Intersect Overrated
+  55   8998 Patel              Vindhya           NR      4    5                  9   Northville Southville
+  55   9551 Lindheim           Devin             SB      5    4                  9   Yuuup
+  55   9574 Bian               Roy               AA      3    6                  9   Cracked Eggs
+  55   9539 Henry              Samuel            JF      5    4                  9   WHAXS
+  55   8791 Wu                 Brian             CC      3    6                  9   MNCCS GoTouchGrass
+  55   9544 Shin               Lea               JF      4    5                  9   WHAXS
+  55   9552 Do                 Andy              SB      3    6                  9   3 LA + 1 Slippery Rock EL OS Individuals
+  55   9313 Liu                Emma              CC      5    4                  9   MNCCS OWO
+  55   9317 Wu                 Max               CC      6    3                  9   MNCCS/Northville Bingchilling
+  55   9320 Sun                Antonio           CC      6    3                  9   MNCCS WiFi Routers
+                                                                                                      Page 5 of 7
+                             2024 AGLOA National Tournament
+                           Elementary Division On-Sets Standings as of 4/19/2024 9:59:57PM
+ 55   9653 Lee             Lenaya            AA      5    4                  9   Cracked Eggs
+ 76   9462 Li              Boqian            AA      2    6                  8   EggLOA
+ 76   9542 White           Cody              JF      4    4                  8   WHAXS
+ 76   9541 Xu              Jennifer          JF      4    4                  8   WHAXS
+ 76   9298 Raatz           Owen              HI      5    3                  8   Coffee Intersect Overrated
+ 76   9294 Saquet          Veronica          NO      4    4                  8   the NO Nothing Party
+ 76   8873 Prosser         Logan             ML      3    5                  8   Wild Compliments
+ 76   9550 Dewey           Grace             SB      4    4                  8   Yuuup
+ 76   9549 Bauer           Tyler             SB      4    4                  8   Yuuup
+ 76   9468 Mohammed        Danish            IL      6    2                  8   3 LA + 1 Slippery Rock EL OS Individuals
+ 76   9285 Jones           Langston          NO      4    4                  8   the NO Nothing Party
+ 76   9590 Yang            Grace             NR      6    2                  8   Northville Southville
+ 76   9319 Tu              Leo               CC      6    2                  8   MNCCS OWO
+ 76   8666 Tustin          Alexander         SR      2    6                  8   3 LA + 1 Slippery Rock EL OS Individuals
+ 76   9069 Morice          Monticello        NO      4    4                  8   Frank-WIN Roosevelt
+ 76   9588 Jakka           Risha             NR      6    2                  8   Northville Southville
+ 76   9328 Piccirillo      JR                MO      6    2                  8   The IU4 Rizzlers
+ 76   9622 Howard          Mekhi             DT      2    6                  8   DPSCD Chrysler, Bunche, Edison Blended
+ 76   9625 Whitfield       Kayode            DT      6    2                  8   DPSCD Chrysler, Bunche, Edison Blended
+ 76   9246 Polas           Briele            SV      4    4                  8   Universe Required
+ 76   9582 Nanthabalan     Nivashni          NR      4    4                  8   MNCCS/Northville Bingchilling
+ 96   9581 Saichandran     Sia               NR      2    5                  7   Northville Eastville
+ 96   9374 Caton           Ivy               SR      5    2                  7   Set 2 Win
+ 96   9237 Dostilio        Joseph            SV      4    3                  7   Null/Union Interchangeable
+ 96   8206 Bartlett        Lucie             NO      4    3                  7   Frank-WIN Roosevelt
+ 96   9180 Eshenbaugh      Dylan             ML      4    3                  7   Wild Compliments
+ 96   8135 Malhi           Kabir             HI      3    4                  7   Coffee Intersect Overrated
+ 96   9540 Ashad           Saffat            JF      4    3                  7   WHAXS
+ 96   9041 Tonda           Mara              PH      5    2                  7   The Rizzlers
+ 96   9183 Bloomburg       Preston           ML      3    4                  7   Crazy Cubes
+ 96   9042 Tonda           Sara              PH      4    3                  7   Fluffy Clouds
+ 96   9291 Collord         Aidan             NO      5    2                  7   n we'll beat U 2
+ 96   9243 Bryer           Georgia           SV      4    3                  7   Shift to Required
+ 96   9070 Spreen          Aubrey            NO      2    5                  7   n we'll beat U 2
+ 96   9252 Weinreich       Courtney          SV      2    5                  7   Null/Union Interchangeable
+110   9322 Yang            Dana              CC      2    4                  6   MNCCS/Northville Bingchilling
+110   9435 Lowry           Cohen             NO      4    2                  6   NOAGL EL 4
+110   9071 Wiggins         Trip              NO      4    2                  6   Frank-WIN Roosevelt
+110   9623 West            Mariah            DT      2    4                  6   DPSCD Chrysler, Bunche, Edison Blended
+110   9290 Davis           Henry             NO      4    2                  6   n we'll beat U 2
+110   9250 Shiflett        Jack              SV      2    4                  6   Off-Sets
+110   9624 McCall          Brendan           DT      4    2                  6   DPSCD The Edison/Chrysler Galactic Five
+110   9636 Rosa            Ariel             DT      4    2                  6   DPSCD The Edison/Chrysler Galactic Five
+110   8782 Kou             Jessica           CC      2    4                  6   MNCCS Get Grammarly
+110   9146 Cook            Logan             HK      2    4                  6   Crazy Cubes
+110   9295 Grieshaber      Domenick          NO      2    4                  6   NOAGL EL 4
+110   9504 Reuter          Trey              PH      4    2                  6   The Croissants
+110   9287 Kirchem         Charles           NO      2    4                  6   n we'll beat U 2
+110   9066 Piazza          Nicholas          NO      2    4                  6   the NO Nothing Party
+110   9228 Schandelmeier   Paige             BU      4    2                  6   Set 2 Win
+110   9227 Szul            Lucas             BU      2    4                  6   The IU4 Rizzlers
+110   9289 Stein           Elliot            NO      4    2                  6   Frank-WIN Roosevelt
+110   9355 Ettiene         Athaliah          MA      2    4                  6   Wild Compliments
+110   9045 Craig           Jules             PH      2    4                  6   The Croissants
+110   9585 Nyilas          Emma              NR      4    2                  6   Northville Eastville
+110   9044 White           Allie             PH      2    4                  6   Fluffy Clouds
+110   9148 Ewing           Teagan            HK      2    4                  6   Off-Sets
+110   9115 Prather         Sarah             PH      2    4                  6   Fluffy Clouds
+110   9292 Hafford         Hunter            NO      4    2                  6   the NO Nothing Party
+134   9043 Brantley        Morgan            PH      2    3                  5   Fluffy Clouds
+134   9526 Goertz          Ross              NO      2    3                  5   NOAGL EL 4
+134   9224 Kovach          Lian              BU      3    2                  5   Set 2 Win
+134   8240 Petrov          Evangelina        NO      2    3                  5   the NO Nothing Party
+134   9639 Gholson         Isaac             DT      2    3                  5   DPSCD The Edison/Chrysler Galactic Five
+134   9638 Granger         Aubrey            DT      2    3                  5   DPSCD Chrysler, Bunche, Edison Blended
+140   9554 Christensen     Ayden             NO      2    2                  4   NOAGL EL 4
+140   9637 Gholson         Donovan           DT      2    2                  4   DPSCD The Edison/Chrysler Galactic Five
+140   9621 Dinkins         Courtney          DT      2    2                  4   DPSCD Chrysler, Bunche, Edison Blended
+140   9635 Scott           Maranda           DT      2    2                  4   DPSCD The Edison/Chrysler Galactic Five
+140   9501 Glover          Kennedy           PH      2    2                  4   The Rizzlers
+140   9506 Hackney         Tristan           PH      2    2                  4   The Croissants
+140   9182 Guadagnino      Frank             ML      2    2                  4   Crazy Cubes
+140   9242 Zezza           Zach              SV      2    2                  4   Off-Sets
+140   9171 Rumbaugh        Elliot            SV      2    2                  4   Null/Union Interchangeable
+140   9160 Perri           Luciano           HK      2    2                  4   Off-Sets
+                                                                                                  Page 6 of 7
+                       2024 AGLOA National Tournament
+                     Elementary Division On-Sets Standings as of 4/19/2024 9:59:57PM
+140   9503 Skott     Nathan            PH      2    2                  4   The Croissants
+140   9046 Slinin    Ellie             PH      2    2                  4   The Rizzlers
+140   9039 Prather   Jonethan          PH      2    2                  4   The Rizzlers
+140   9184 Junker    Thomas            ML      2    2                  4   Shift to Required
+154   9412 Kachur    Eliana            BE      0                       0
+
+
+
+
+                                                                                               Page 7 of 7
+

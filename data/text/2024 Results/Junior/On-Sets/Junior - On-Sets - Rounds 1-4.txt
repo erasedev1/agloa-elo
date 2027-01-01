@@ -1,0 +1,183 @@
+                    2024 AGLOA National Tournament
+                   Junior Division On-Sets Standings as of 4/21/2024 10:04:23AM
+Section:
+Rank  ID Team Name                                                 GEO       1     2     3       4 Total
+  1 3562 Jr. On-Sets Individual                                    ZZ        4     2     2       2    10
+
+Section: A
+Rank  ID Team Name                                                 GEO      1      2    3       4 Total
+  1 3441 Holy Schilling                                            SB      24     28   23      25   100
+  2 3453 Team B(orn to Win)                                        JF      23     24   28      24    99
+  3 3503 Northville Loaf of Bread - OS                             NR      26     26   25      18    95
+  4 3496 Jackson 5                                                 JA      22     23   24      18    87
+  5 3405 We Heart JEM                                              IU      22     17   20      23    82
+  5 3538 DPSCD Cass The Last of Us                                 DT      18     20   20      24    82
+  7 3494 Burak and Roll                                            AA      17     21   16      21    75
+  8 3123 Footlong Subset                                           WP      16     11   14      17    58
+
+Section: B
+Rank  ID Team Name                                                 GEO      1      2    3       4 Total
+  1 3456 MNCCS Almost Six Feet                                     CC      27     24   28      29   108
+  2 3492 Wu-Tang Clan                                              AA      26     28   27      21   102
+  3 3237 NOAGL JR 1                                                NO      20     25   25      22    92
+  4 3454 Keep it FRESH-Men                                         JF      20     26   18      23    87
+  5 3408 IU Onsets Team 2                                          IU      18     21   21      17    77
+  6 3455 b.o.b                                                     JF      18     13   18      22    71
+  7 3124 Cubes on the Ceiling                                      WP      15     16   16      17    64
+  8 3544 DPSCD Renaissance Cheerios                                DT      18     14   15      15    62
+  9 3540 DPSCD Cass Fantastic 4                                    DT      18     15   10      16    59
+
+Section: C
+Rank   ID Team Name                                                GEO      1      2    3       4 Total
+  1  3449 The Cracked Eggs                                         JF      29     29   27      23   108
+  2 3466 MNCCS Skeletons                                           CC      24     26   29      25   104
+  3 3493 Born Tarun                                                AA      22     25   17      26    90
+  4 3551 JR OS MI-NO Combo                                         ZZ      18     21   20      22    81
+  5 3238 NOAGL JR 2                                                NO      23     15   21      16    75
+  5 3543 DPSCD Renaissance Fruity Pebbles                          DT      20     17   20      18    75
+  7 3529 DPSCD Cass The Walking Dead                               DT      17     21   17      19    74
+  8 3125 Tarjeta en blanco                                         WP      17     14   19      19    69
+
+
+
+
+                                                                                       Page 1 of 6
+                            2024 AGLOA National Tournament
+                            Junior Division On-Sets Standings as of 4/21/2024 10:04:23AM
+Rank    ID LAST              FIRST            GEO     1    2    3     4 Total Team
+  1    7716 Gong             Ada             CC     6     6    6    6     24   MNCCS Almost Six Feet
+  2    7890 Dewey            Connor          SB     6     6    6    6     24   Holy Schilling
+  3    8410 Chakravarty      Ujesh           JF     6     6    6    6     24   Keep it FRESH-Men
+  4    7718 Ye               Huawei          CC     5     6    6    6     23   MNCCS Almost Six Feet
+  4    7717 Zhang            Ella            CC     6     6    6    5     23   MNCCS Almost Six Feet
+  4    8053 Cao              Iris            CC     6     6    6    5     23   MNCCS Skeletons
+  4    7349 Mohieldin        Amr             JF     6     5    6    6     23   The Cracked Eggs
+  4    7159 Lin              Jeremy          JF     5     6    6    6     23   Team B(orn to Win)
+  4    7887 Miller           Christian       SB     5     6    6    6     23   Holy Schilling
+  4    8982 Triplett         Will            JF     6     6    6    5     23   The Cracked Eggs
+ 11    7720 Tian             Haochen         CC     6     4    6    6     22   MNCCS Almost Six Feet
+ 11    8057 Bai              Yushi           CC     4     6    6    6     22   MNCCS Skeletons
+ 11    8401 Tseng            Christine       JF     6     6    6    4     22   The Cracked Eggs
+ 11    7698 Baig             Sumaiyya        JF     5     6    5    6     22   Team B(orn to Win)
+ 11    8052 Li               Yitong          CC     6     5    6    5     22   MNCCS Skeletons
+ 11    7670 Wu               Jessica         AA     6     6    6    4     22   Wu-Tang Clan
+ 11    8426 Lee              Jayeun          AA     4     6    6    6     22   Wu-Tang Clan
+ 18    7161 Russo            David           JF     5     6    4    6     21   The Cracked Eggs
+ 18    8409 Cardinale        Luca            JF     5     6    4    6     21   Keep it FRESH-Men
+ 18    8232 McCammon         Cate            NO     4     6    5    6     21   NOAGL JR 1
+ 18    8218 Farnsworth       Jane            NO     6     4    6    5     21   NOAGL JR 1
+ 18    7889 Roussell         Kevin           SB     5     6    5    5     21   Holy Schilling
+ 18    7448 Ledet            Cruz            NO     4     6    5    6     21   NOAGL JR 1
+ 18    9577 Wu               Vincent         JA     6     6    6    3     21   Jackson 5
+ 18    7927 Contreras        Connor          MO     6     5    4    6     21   We Heart JEM
+ 26    8527 Tang             Jennifer        AA     6     6    5    3     20   Wu-Tang Clan
+ 26    8429 Chen             Angela          AA     6     6    4    4     20   Wu-Tang Clan
+ 26    7671 Gopal            Aakash          AA     6     6    3    5     20   Born Tarun
+ 26    8306 Chattopadhyay    Rehaan          NR     6     6    5    3     20   Northville Loaf of Bread - OS
+ 26    8299 Iyengar          Sanyog          NR     5     4    6    5     20   Northville Loaf of Bread - OS
+ 26    8544 Gray             Tyshon          JA     4     6    6    4     20   JR OS MI-NO Combo
+ 26    8978 Wen              Hannah          JF     5     6    5    4     20   Team B(orn to Win)
+ 26    8543 Walker           Aiyana          JA     4     5    6    5     20   Jackson 5
+ 26    8294 Prescott         Annelise        NR     6     6    4    4     20   Northville Loaf of Bread - OS
+ 26    8507 Piper            Darius          DT     6     4    5    5     20   DPSCD Renaissance Fruity Pebbles
+ 36    9018 Saeed            Zahid           DT     4     4    6    5     19   DPSCD Cass The Last of Us
+ 36    7923 Whippo           Joey            MO     3     4    6    6     19   IU Onsets Team 2
+ 36    8431 Jovanovic        Luka            AA     2     6    5    6     19   Burak and Roll
+ 36    7165 Lieu             Hanson          JF     6     4    6    3     19   Team B(orn to Win)
+ 36    8063 Meng             Xuncheng        CC     6     3    5    5     19   MNCCS Skeletons
+ 36    7641 Budaraju         Ramya           NR     5     6    6    2     19   Northville Loaf of Bread - OS
+ 36    8937 Zheng            Sophia          AA     4     6    3    6     19   Born Tarun
+ 36    7703 Reddy            Riya            JF     6     6    5    2     19   The Cracked Eggs
+ 44    8132 Yorns            Peyton          MO     6     4    2    6     18   We Heart JEM
+ 44    7669 Geyer            Rogan           AA     4     4    6    4     18   Wu-Tang Clan
+ 44    7619 McKinney         Mark            MO     4     2    6    6     18   Tarjeta en blanco
+ 44    8114 Jamhour          Jenna           SB     6     4    2    6     18   Holy Schilling
+ 44    7728 Lee              Victoria        CC     2     6    6    4     18   MNCCS Skeletons
+ 44    8394 Fallaha          Yousef          NO     3     6    4    5     18   JR OS MI-NO Combo
+ 44    8430 Iyer             Tarun           AA     4     6    2    6     18   Born Tarun
+ 51    7699 White            Caleb           JF     3     6    3    5     17   Keep it FRESH-Men
+ 51    8542 Lian             Winnie          JA     3     6    4    4     17   Jackson 5
+ 51    9627 Glasker          Jaren           DT     4     6    3    4     17   DPSCD Cass The Walking Dead
+ 51    8176 Maxim            Sam             ML     6     3    6    2     17   Cubes on the Ceiling
+ 51    8504 Kimbrough        Nadia           DT     3     6    2    6     17   DPSCD Cass The Last of Us
+ 51    9016 Jacy             Onanna          DT     5     4    4    4     17   DPSCD Cass The Last of Us
+ 51    9054 Matthews         Benjamin        NO     6     3    6    2     17   NOAGL JR 2
+ 51    9602 Aricioglu        Burak           AA     6     4    2    5     17   Burak and Roll
+ 51    2528 Lee              Caleb           AA     4     4    4    5     17   Born Tarun
+ 51    8406 Chen             Veronica        JF     3     3    5    6     17   b.o.b
+ 51    9015 Hunter           Celes           DT     5     3    4    5     17   DPSCD Cass The Walking Dead
+ 51    8267 Mandani          Samarth         MA     5     4    4    4     17   Tarjeta en blanco
+ 63    8247 Stein            Amelia          NO     4     6    3    3     16   NOAGL JR 1
+ 63    8186 Calderon         Gabriela        NR     4     4    4    4     16   Northville Loaf of Bread - OS
+ 63    7673 Long             Lucas           AA     4     3    5    4     16   Born Tarun
+ 63    9339 Conti            Angelo          MO     4     4    4    4     16   IU Onsets Team 2
+ 63    8528 McConico         Ava             DT     4     4    2    6     16   DPSCD Renaissance Fruity Pebbles
+ 63    9052 Nguyen           Truc            NO     5     2    4    5     16   NOAGL JR 2
+ 63    7719 Deng             Shenhao         CC     4     2    4    6     16   MNCCS Almost Six Feet
+ 63    7250 Ramage           Victoria        MO     2     2    6    6     16   We Heart JEM
+ 63    8082 Yu               Andy            CC     3     4    3    6     16   JR OS MI-NO Combo
+ 72    8634 Krenzer          Brayden         GC     2     4    6    3     15   IU Onsets Team 2
+
+                                                                                               Page 2 of 6
+                           2024 AGLOA National Tournament
+                           Junior Division On-Sets Standings as of 4/21/2024 10:04:23AM
+ 72   9014 Harris            Patricia       DT     4     4    4    3     15   DPSCD Cass The Last of Us
+ 72   9631 Sanchez           Arath          DT     6     2    2    5     15   DPSCD Cass Fantastic 4
+ 72   8523 Gonzales-Riviera Brizait         DT     2     4    5    4     15   DPSCD Cass The Walking Dead
+ 72   8511 Ukomadu           Jeniffer       DT     4     4    5    2     15   DPSCD Renaissance Fruity Pebbles
+ 72   9578 Roy               Jayden         JA     4     2    6    3     15   Jackson 5
+ 72   9535 Guo               Kevin          JF     4     4    4    3     15   b.o.b
+ 72   8243 Romero            Alyssa         NO     6     3    4    2     15   NOAGL JR 2
+ 72   8264 Kapoor            Shaurya        MA     3     3    3    6     15   Footlong Subset
+ 72   7701 Gandhi            Arav           JF     2     2    6    5     15   Team B(orn to Win)
+ 72   9601 Pimental Walker John Paulo       AA     5     4    2    4     15   Burak and Roll
+ 72   8307 Reddy             Rohit          NR     6     2    2    5     15   JR OS MI-NO Combo
+ 72   9534 Li                Audriana       JF     3     2    4    6     15   b.o.b
+ 72   7928 Kauffman          Seth           MO     4     4    5    2     15   We Heart JEM
+ 86   9576 Massey            Sarah          JA     5     4    2    3     14   Jackson 5
+ 86   8649 Creason           Abigayle       SB     2     6    4    2     14   Holy Schilling
+ 86   8227 Jayawickramarajah Ayan           NO     2     5    2    5     14   NOAGL JR 2
+ 86   8318 Saulsberry        Niara          DT     2     3    6    3     14   DPSCD Renaissance Fruity Pebbles
+ 86   9327 Heath             Thomas         MO     3     6    3    2     14   IU Onsets Team 2
+ 86   9019 Young             Morgan         DT     2     2    4    6     14   DPSCD Cass The Last of Us
+ 86   9663 Parker            Kennady        DT     6     3    2    3     14   DPSCD Renaissance Cheerios
+ 93   7449 Terk              Ezra           NO     2     3    6    2     13   NOAGL JR 1
+ 93   7914 Lyon              Heath          SV     2     3    4    4     13   Tarjeta en blanco
+ 93   8498 Akins             Karlton        DT     3     3    3    4     13   DPSCD Cass The Walking Dead
+ 93   9661 Hudson            Sydney         DT     4     2    4    3     13   DPSCD Renaissance Cheerios
+ 93   9145 Antol             Hunter         HK     4     3    3    3     13   Tarjeta en blanco
+ 93   9302 Grant             Moschillo      HI     6     3    2    2     13   IU Onsets Team 2
+ 93   8404 He                Keren          JF     4     2    3    4     13   Keep it FRESH-Men
+ 93   9056 Taravella         Justin         NO     4     2    5    2     13   NOAGL JR 2
+ 93   7810 Chacon            Ethan          MN     3     4    2    4     13   Cubes on the Ceiling
+102   9610 Mathew            Hannah         AA     2     4    3    3     12   Burak and Roll
+102   9532 Williams          Brian          JF     2     2    3    5     12   b.o.b
+102   9267 Mercadel          Crissi         NO     2     3    5    2     12   JR OS MI-NO Combo
+102   8839 Akins             Chimere        DT     3     5    2    2     12   DPSCD Cass The Walking Dead
+102   8958 Jin               Philit         JF     2     6    2    2     12   Keep it FRESH-Men
+102   8272 Suereth           Cora           SV     2     4    2    4     12   Cubes on the Ceiling
+102   8508 Powell            Christian      DT     4     3    3    2     12   DPSCD Renaissance Cheerios
+102   7929 Gangone           Trey           MO     4     2    3    3     12   We Heart JEM
+102   8988 Vaughn            Londyn         DT     6     4    0    2     12   DPSCD Cass Fantastic 4
+102   9633 Sarkar            Mrittika       DT     2     3    4    3     12   DPSCD Cass Fantastic 4
+102   9656 Garcia            Stella         AA     2     3    4    3     12   Burak and Roll
+102   9660 Clement           Olaoluwa       DT     2     3    4    3     12   DPSCD Renaissance Cheerios
+102   9533 Pham              Ryan           JF     6     2    2    2     12   b.o.b
+115   7821 Rowles            Dominic        ML     4     2    2    3     11   Footlong Subset
+115   9664 Roberts           Elise          DT     2     3    2    4     11   DPSCD Renaissance Cheerios
+115   9150 Meola             Noah           HK     2     2    2    5     11   Cubes on the Ceiling
+115   9167 Runkel            Caden          HK     3     2    4    2     11   Footlong Subset
+115   9177 Byrne             Owen           ML     2     2    3    4     11   Footlong Subset
+115   8736 Bischof           Jarod          HK     2     3    4    2     11   Cubes on the Ceiling
+115   9632 Roy               Nibdita        DT     2     3    2    4     11   DPSCD Cass Fantastic 4
+122   8503 Horne             Shaun          DT     4     2    2    2     10   DPSCD Renaissance Fruity Pebbles
+122   7883 Burket            Jenna          HK     4     2    2    2     10   Footlong Subset
+122   9225 Zier              Christian      BU     4     2    2    2     10   Jr. On-Sets Individual
+125   9629 Rafa              Jannathul      DT     2     3    2    2      9   DPSCD Cass Fantastic 4
+126   8293 Manteau           Clayton        HK     2     2    2    2      8   Tarjeta en blanco
+
+
+
+
+                                                                                              Page 3 of 6
+

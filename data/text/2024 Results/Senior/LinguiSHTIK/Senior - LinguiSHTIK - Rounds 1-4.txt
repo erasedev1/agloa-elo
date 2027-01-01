@@ -1,0 +1,143 @@
+                                 2024 AGLOA National Tournament
+                               Senior Division LinguiSHTIK Standings as of 4/21/2024 11:49:52AM
+Section: A
+Rank     ID Team Name                                                                 GEO      1    2     3       4 Total
+   1   3495 We Don't Talk About Bruno                                                 AA      27   29    30      23   109
+   2   3444 Haynes SeniorA                                                            JF      27   25    26      24   102
+   3   3365 The Macaroni Penguins                                                     PB      24   22    25      25    96
+   4   3516 Northville Last Clause                                                    NR      23   24    23      24    94
+   5   3439 Don't Ask Don't Tell Our Scores                                           SB      25   21    18      25    89
+   6   3107 Origami Suitcase                                                          WP      23   19    21      22    85
+   7   3108 Clause-trophobic                                                          WP      19   20    21      12    72
+   8   3545 DPSCD Renaissance Lucky Charms                                            DT      16   15    21      16    68
+   8   3109 WPAGL SR LING Individual                                                  WP      14   17    17      20    68
+  10   3366 Ride the Elliptical                                                       PB      14   20    14      15    63
+
+
+Rank    ID LAST                FIRST             GEO     1     2    3     4 Total      Team
+   1   6880 Sridhar            Akshita           NO      6     6    6     6      24    Ride the Elliptical
+   1   7048 Chakravarty        Unmesh            JF      6     6    6     6      24    Haynes SeniorA
+   1   7882 Manteau            Andrew            HK      6     6    6     6      24    Origami Suitcase
+   1   8435 Garcia             Bruno             AA      6     6    6     6      24    We Don't Talk About Bruno
+   5   2675 Gao                Kai               PB      6     4    6     6      22    The Macaroni Penguins
+   5   2490 Song               Isaac             NR      6     5    5     6      22    Northville Last Clause
+   5   8436 Holst              Mason             AA      6     6    6     4      22    We Don't Talk About Bruno
+   5   7228 Xu                 Andy              AA      4     6    6     6      22    We Don't Talk About Bruno
+   9   8971 Bhakta             Anurup            JF      6     4    5     6      21    Haynes SeniorA
+   9   7558 Cheema             Musa              JF      5     4    6     6      21    Haynes SeniorA
+   9   7225 Chen               David             AA      6     5    6     4      21    We Don't Talk About Bruno
+   9   2673 Grave de Peralta   Ava               PB      3     6    6     6      21    The Macaroni Penguins
+   9   8468 Browning           Jaden             PB      6     5    6     4      21    The Macaroni Penguins
+  14   7087 Tascioglu          Emir              NR      4     6    4     6      20    Northville Last Clause
+  14   8434 Chen               Ryan              AA      5     6    6     3      20    We Don't Talk About Bruno
+  14   7562 Kim                Timothy           JF      6     6    6     2      20    Haynes SeniorA
+  17   7626 Wood               Maxwell           HK      4     3    6     6      19    Origami Suitcase
+  17   7685 Rayathatha         Ayush             NR      5     6    6     2      19    Northville Last Clause
+  19   2245 Li                 Selina            SB      6     4    4     4      18    Don't Ask Don't Tell Our Scores
+  19   7579 Meyers             Trey              SB      6     3    3     6      18    Don't Ask Don't Tell Our Scores
+  19   7580 Quintanilla        Kimberly          SB      4     5    3     6      18    Don't Ask Don't Tell Our Scores
+  19   2380 Brie               Anda              NR      6     2    6     4      18    Northville Last Clause
+  19   2244 White              Tania             SB      5     3    4     6      18    Don't Ask Don't Tell Our Scores
+  19   9490 Lee                Alain             PB      6     3    3     6      18    The Macaroni Penguins
+  25   7425 jayaraman          Rohin             SV      4     6    4     3      17    Clause-trophobic
+  25   8673 Quach              Kenny             SB      4     6    4     3      17    Don't Ask Don't Tell Our Scores
+  27   8414 Tandon             Neal              JF      4     5    3     4      16    Haynes SeniorA
+  27   7129 Holman             Byron             DT      4     2    6     4      16    DPSCD Renaissance Lucky Charms
+  27   7120 SMALL              AMARA             DT      2     6    6     2      16    DPSCD Renaissance Lucky Charms
+  27   9347 Devereaux          Cydney            LV      2     4    4     6      16    WPAGL SR LING Individual
+  31   2491 Verma              Mahek             NR      2     5    2     6      15    Northville Last Clause
+  31   6988 Mack               Katie             SV      4     4    3     4      15    Origami Suitcase
+  31   6985 Holby              Megan             SV      4     3    6     2      15    Clause-trophobic
+  31   7421 Chen               Eric              SV      6     2    4     3      15    WPAGL SR LING Individual
+  31   9489 Kakushadze         Mirabelle         PB      4     4    4     3      15    Ride the Elliptical
+  31   8033 DiCerbo            Gianna            EL      2     6    4     3      15    WPAGL SR LING Individual
+  37   6991 Miller             Lydia             SV      6     2    2     4      14    Origami Suitcase
+  37   7381 Oodal              Veenya            PB      3     4    4     3      14    The Macaroni Penguins
+  37   1985 Bailey             Karlie            HK      4     4    4     2      14    Clause-trophobic
+  37   9186 Farabaugh          Michael           MA      4     4    4     2      14    Clause-trophobic
+  41   2467 Lacey-Lindsey      Antonio           DT      4     2    4     3      13    DPSCD Renaissance Lucky Charms
+  41   8291 Schwer             Leila             HK      3     4    4     2      13    Origami Suitcase
+  43   9665 Whitney            Nadia             DT      3     3    3     3      12    DPSCD Renaissance Lucky Charms
+  43   8912 Narayanan          Aditya            PB      2     4    4     2      12    Ride the Elliptical
+  43   6993 Ranaweera          Lihini            SV      3     3    3     3      12    Clause-trophobic
+  43   2063 Pears              Haley             ME      2     3    3     4      12    WPAGL SR LING Individual
+  43   8915 Villacrusis        Caitlin           PB      2     6    0     4      12    Ride the Elliptical
+  48   9662 Meadows            Toluwaleyi        DT      3     2    2     4      11    DPSCD Renaissance Lucky Charms
+  49   8292 Hatfield           Alexander         HK      2     2    2     4      10    WPAGL SR LING Individual
+  50   8908 Spence             Ameera            PB      0     0                  0
+
+
+
+                                                                                                        Page 1 of 2
+                                 2024 AGLOA National Tournament
+                               Senior Division LinguiSHTIK Standings as of 4/21/2024 11:49:52AM
+Section: A
+Rank     ID Team Name                                                                 GEO      1    2     3       4 Total
+   1   3495 We Don't Talk About Bruno                                                 AA      27   29    30      23   109
+   2   3444 Haynes SeniorA                                                            JF      27   25    26      24   102
+   3   3365 The Macaroni Penguins                                                     PB      24   22    25      25    96
+   4   3516 Northville Last Clause                                                    NR      23   24    23      24    94
+   5   3439 Don't Ask Don't Tell Our Scores                                           SB      25   21    18      25    89
+   6   3107 Origami Suitcase                                                          WP      23   19    21      22    85
+   7   3108 Clause-trophobic                                                          WP      19   20    21      12    72
+   8   3545 DPSCD Renaissance Lucky Charms                                            DT      16   15    21      16    68
+   8   3109 WPAGL SR LING Individual                                                  WP      14   17    17      20    68
+  10   3366 Ride the Elliptical                                                       PB      14   20    14      15    63
+
+
+Rank    ID LAST                FIRST             GEO     1     2    3     4 Total      Team
+   1   6880 Sridhar            Akshita           NO      6     6    6     6      24    Ride the Elliptical
+   1   7048 Chakravarty        Unmesh            JF      6     6    6     6      24    Haynes SeniorA
+   1   7882 Manteau            Andrew            HK      6     6    6     6      24    Origami Suitcase
+   1   8435 Garcia             Bruno             AA      6     6    6     6      24    We Don't Talk About Bruno
+   5   2675 Gao                Kai               PB      6     4    6     6      22    The Macaroni Penguins
+   5   2490 Song               Isaac             NR      6     5    5     6      22    Northville Last Clause
+   5   8436 Holst              Mason             AA      6     6    6     4      22    We Don't Talk About Bruno
+   5   7228 Xu                 Andy              AA      4     6    6     6      22    We Don't Talk About Bruno
+   9   8971 Bhakta             Anurup            JF      6     4    5     6      21    Haynes SeniorA
+   9   7558 Cheema             Musa              JF      5     4    6     6      21    Haynes SeniorA
+   9   7225 Chen               David             AA      6     5    6     4      21    We Don't Talk About Bruno
+   9   2673 Grave de Peralta   Ava               PB      3     6    6     6      21    The Macaroni Penguins
+   9   8468 Browning           Jaden             PB      6     5    6     4      21    The Macaroni Penguins
+  14   7087 Tascioglu          Emir              NR      4     6    4     6      20    Northville Last Clause
+  14   8434 Chen               Ryan              AA      5     6    6     3      20    We Don't Talk About Bruno
+  14   7562 Kim                Timothy           JF      6     6    6     2      20    Haynes SeniorA
+  17   7626 Wood               Maxwell           HK      4     3    6     6      19    Origami Suitcase
+  17   7685 Rayathatha         Ayush             NR      5     6    6     2      19    Northville Last Clause
+  19   2245 Li                 Selina            SB      6     4    4     4      18    Don't Ask Don't Tell Our Scores
+  19   7579 Meyers             Trey              SB      6     3    3     6      18    Don't Ask Don't Tell Our Scores
+  19   7580 Quintanilla        Kimberly          SB      4     5    3     6      18    Don't Ask Don't Tell Our Scores
+  19   2380 Brie               Anda              NR      6     2    6     4      18    Northville Last Clause
+  19   2244 White              Tania             SB      5     3    4     6      18    Don't Ask Don't Tell Our Scores
+  19   9490 Lee                Alain             PB      6     3    3     6      18    The Macaroni Penguins
+  25   7425 jayaraman          Rohin             SV      4     6    4     3      17    Clause-trophobic
+  25   8673 Quach              Kenny             SB      4     6    4     3      17    Don't Ask Don't Tell Our Scores
+  27   8414 Tandon             Neal              JF      4     5    3     4      16    Haynes SeniorA
+  27   7129 Holman             Byron             DT      4     2    6     4      16    DPSCD Renaissance Lucky Charms
+  27   7120 SMALL              AMARA             DT      2     6    6     2      16    DPSCD Renaissance Lucky Charms
+  27   9347 Devereaux          Cydney            LV      2     4    4     6      16    WPAGL SR LING Individual
+  31   2491 Verma              Mahek             NR      2     5    2     6      15    Northville Last Clause
+  31   6988 Mack               Katie             SV      4     4    3     4      15    Origami Suitcase
+  31   6985 Holby              Megan             SV      4     3    6     2      15    Clause-trophobic
+  31   7421 Chen               Eric              SV      6     2    4     3      15    WPAGL SR LING Individual
+  31   9489 Kakushadze         Mirabelle         PB      4     4    4     3      15    Ride the Elliptical
+  31   8033 DiCerbo            Gianna            EL      2     6    4     3      15    WPAGL SR LING Individual
+  37   6991 Miller             Lydia             SV      6     2    2     4      14    Origami Suitcase
+  37   7381 Oodal              Veenya            PB      3     4    4     3      14    The Macaroni Penguins
+  37   1985 Bailey             Karlie            HK      4     4    4     2      14    Clause-trophobic
+  37   9186 Farabaugh          Michael           MA      4     4    4     2      14    Clause-trophobic
+  41   2467 Lacey-Lindsey      Antonio           DT      4     2    4     3      13    DPSCD Renaissance Lucky Charms
+  41   8291 Schwer             Leila             HK      3     4    4     2      13    Origami Suitcase
+  43   9665 Whitney            Nadia             DT      3     3    3     3      12    DPSCD Renaissance Lucky Charms
+  43   8912 Narayanan          Aditya            PB      2     4    4     2      12    Ride the Elliptical
+  43   6993 Ranaweera          Lihini            SV      3     3    3     3      12    Clause-trophobic
+  43   2063 Pears              Haley             ME      2     3    3     4      12    WPAGL SR LING Individual
+  43   8915 Villacrusis        Caitlin           PB      2     6    0     4      12    Ride the Elliptical
+  48   9662 Meadows            Toluwaleyi        DT      3     2    2     4      11    DPSCD Renaissance Lucky Charms
+  49   8292 Hatfield           Alexander         HK      2     2    2     4      10    WPAGL SR LING Individual
+  50   8908 Spence             Ameera            PB      0     0                  0
+
+
+
+                                                                                                        Page 2 of 2
+

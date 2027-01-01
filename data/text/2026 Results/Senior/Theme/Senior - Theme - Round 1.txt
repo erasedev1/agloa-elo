@@ -1,0 +1,413 @@
+                      2026 AGLOA National Tournament
+                       Senior Division Theme Standings as of 4/26/2026 7:54:21PM
+Section: A
+Rank     ID Team Name                                                GEO  1        2     3       4 Total
+  1     362 Ginnickgagap                                             AA 314                          314
+  2     468 BC The Norse Nightmare                                   BE 312                          312
+  3     644 Northville Odin Din Done                                 NR 274                          274
+  4     639 Northville Sonic No More Knuckles                        NR 270                          270
+  4     571 Muffinheim                                               PB 270                          270
+  6     391 Kablaow                                                  CC 264                          264
+  7     127 Mythological Beings                                      WP 260                          260
+  7     390 MNCCS Kaboom                                             CC 260                          260
+  9     177 Avengers Assemble                                        IU 252                          252
+ 10     469 BC Noresemen                                             BE 244                          244
+ 11     130 9 Worlds                                                 WP 204                          204
+ 12     128 Potato Patch Fries                                       WP 202                          202
+ 13     621 Cass No Technique; All Skill                             DT 198                          198
+ 14     553 EQ Tastes Better than Prop                               JF 192                          192
+ 15     552 The AvenGers                                             JF 180                          180
+ 16     131 Jonas Valkryies                                          WP 176                          176
+ 17     669 River Rouge Roar Theme                                   RR 166                          166
+ 18     363 Tarun Tarun Tarun Sahur                                  AA 144                          144
+ 19     183 IU4 Theme Extra                                          ZZ 138                          138
+ 20     470 BC Individual SR Theme                                   ZZ  94                           94
+ 21     261 Senior Theme WPAGL Individuals                           ZZ  84                           84
+
+
+
+
+                                                                                       Page 1 of 7
+                             2026 AGLOA National Tournament
+                             Senior Division Theme Standings as of 4/26/2026 7:54:21PM
+Rank     ID LAST                FIRST            GEO    1    2     3     4 Total Team
+  1     8930   Wang              Jeffrey        AA    72                    72   Ginnickgagap
+  1     7843   Schriver          Lynndee        BF    72                    72   BC The Norse Nightmare
+  1     7914   Lyon              Heath          SV    72                    72   Potato Patch Fries
+  4    10244   Ladakos           Brooke         CV    70                    70   BC Noresemen
+  5     8294   Prescott          Annelise       NR    66                    66   Northville Odin Din Done
+  5     8527   Tang              Jennifer       AA    66                    66   Ginnickgagap
+  5     7484   Haas              Sam            BF    66                    66   BC The Norse Nightmare
+  5     7821   Rowles            Dominic        ML    66                    66   Mythological Beings
+  5     8904   Liang Chen        Wenning        PB    66                    66   IU4 Theme Extra
+  5     8905   Rawlik            Tessa          PB    66                    66   Muffinheim
+ 11     7669   Geyer             Rogan          AA    62                    62   Ginnickgagap
+ 11     9231   Austin            Titus          BF    62                    62   BC The Norse Nightmare
+ 11     8176   Maxim             Sam            ML    62                    62   Jonas Valkryies
+ 11     8063   Meng              Xuncheng       CC    62                    62   Kablaow
+ 15     7912   Lippert           Eli            SV    60                    60   Mythological Beings
+ 15     8426   Lee               Jayeun         AA    60                    60   Ginnickgagap
+ 15     9633   Sarkar            Mrittika       DT    60                    60   Cass No Technique; All Skill
+ 15     8147   Pochhareddy       Anvesh         NR    60                    60   Northville Sonic No More Knuckles
+ 15     9580   Saichandran       Vansh          NR    60                    60   Northville Sonic No More Knuckles
+ 20    10251   Chen              Eileen         HO    58                    58   BC Noresemen
+ 20     8306   Chattopadhyay     Rehaan         NR    58                    58   Northville Odin Din Done
+ 20     7720   Tian              Haochen        CC    58                    58   MNCCS Kaboom
+ 20     9486   Ho                Olivia         PB    58                    58   Senior Theme WPAGL Individuals
+ 20     8657   DeJeu             Will           BF    58                    58   BC The Norse Nightmare
+ 20     7487   Shaw              Christopher    GC    58                    58   Avengers Assemble
+ 20    10322   Minacapelli-Smith Saphira        PB    58                    58   Muffinheim
+ 27     9003   Jamadagni         Pradyumna      NR    56                    56   Northville Sonic No More Knuckles
+ 27     7619   McKinney          Mark           MO    56                    56   Avengers Assemble
+ 27    10321   Barnwal           Arihan         PB    56                    56   Muffinheim
+ 27     8300   Karanth           Puneet         NR    56                    56   Northville Odin Din Done
+ 27     7717   Zhang             Ella           CC    56                    56   MNCCS Kaboom
+ 32     2099   Gibson            Sam            BF    54                    54   BC The Norse Nightmare
+ 32     8808   Zhao              Diane          CC    54                    54   Kablaow
+ 32     7670   Wu                Jessica        AA    54                    54   Ginnickgagap
+ 32     8082   Yu                Andy           CC    54                    54   Kablaow
+ 32    10475   Mohieldin         Amr            JF    54                    54   The AvenGers
+ 32     7728   Lee               Victoria       CC    54                    54   MNCCS Kaboom
+ 38     8057   Bai               Yushi          CC    52                    52   Kablaow
+ 38     9177   Byrne             Owen           ML    52                    52   9 Worlds
+ 38     9016   Jacy              Onanna         DT    52                    52   Cass No Technique; All Skill
+ 38     7817   Lampus            Jack           KC    52                    52   Avengers Assemble
+ 38     7489   Hemmerlin         Deckoda        GC    52                    52   Avengers Assemble
+ 38     7716   Gong              Ada            CC    52                    52   MNCCS Kaboom
+ 44    10131   Roland            Jarrett        PB    50                    50   Muffinheim
+ 44     8151   Rayathatha        Ashni          NR    50                    50   Northville Sonic No More Knuckles
+ 44     8982   Triplett          Will           JF    50                    50   The AvenGers
+ 47    10169   Burket            Jenna          HK    48                    48   9 Worlds
+ 47    10402   Grant             Christian      RR    48                    48   River Rouge Roar Theme
+ 47     9402   Reinstadtler      Chloe          CV    48                    48   BC Noresemen
+ 47     7699   White             Caleb          JF    48                    48   EQ Tastes Better than Prop
+ 47     8366   Watterson         Ben            ML    48                    48   Mythological Beings
+ 47     7641   Budaraju          Ramya          NR    48                    48   Northville Odin Din Done
+ 53    10401   Tolbert           Karhree        RR    46                    46   River Rouge Roar Theme
+ 53     8186   Calderon          Gabriela       NR    46                    46   Northville Odin Din Done
+ 55     7908   Kravec            Michael        SV    44                    44   Potato Patch Fries
+ 55     7810   Chacon            Ethan          MN    44                    44   Mythological Beings
+ 55     8690   Mator             Talon          AV    44                    44   Jonas Valkryies
+ 55    10252   Zito              Kylie          HO    44                    44   BC Noresemen
+ 55     8148   Akinyemi          Ayo            NR    44                    44   Northville Sonic No More Knuckles
+ 60     9765   Watt              Kian           SV    42                    42   9 Worlds
+ 60    10175   Cooper            Josh           HK    42                    42   Mythological Beings
+ 60     8052   Li                Yitong         CC    42                    42   Kablaow
+ 63    10466   Gandhi            Arav           JF    40                    40   EQ Tastes Better than Prop
+ 63    10467   He                Keren          JF    40                    40   EQ Tastes Better than Prop
+ 63     7718   Ye                Huawei         CC    40                    40   MNCCS Kaboom
+ 63    10403   Turner            Jakari         RR    40                    40   River Rouge Roar Theme
+ 63    10170   Bischof           Jarod          HK    40                    40   9 Worlds
+ 63    10323   Storey            Geneveve       PB    40                    40   Muffinheim
+ 69    10439   Reason            Dante          DT    38                    38   Cass No Technique; All Skill
+ 70     8937   Zheng             Sophia         AA    34                    34   Tarun Tarun Tarun Sahur
+ 70    10171   Antol             Hunter         HK    34                    34   Jonas Valkryies
+ 70     7796   Hogan             Haylee         KC    34                    34   Avengers Assemble
+ 70    10471   Lieu              Hanson         JF    34                    34   EQ Tastes Better than Prop
+ 74    10174   Sikora            Andrew         HK    32                    32   Potato Patch Fries
+                                                                                              Page 2 of 7
+                             2026 AGLOA National Tournament
+                             Senior Division Theme Standings as of 4/26/2026 7:54:21PM
+  74    9018   Saeed            Zahid           DT    32                    32   Cass No Technique; All Skill
+  74    2528   Lee              Caleb           AA    32                    32   Tarun Tarun Tarun Sahur
+  74    8542   Lian             Winnie          JA    32                    32   BC Individual SR Theme
+  78    7159   Lin              Jeremy          JF    30                    30   EQ Tastes Better than Prop
+  78    7469   Bell             Mason           KC    30                    30   IU4 Theme Extra
+  80    8430   Iyer             Tarun           AA    28                    28   Tarun Tarun Tarun Sahur
+  80   10173   Wagner           Zane            HK    28                    28   Potato Patch Fries
+  82   10479   Reddy            Riya            JF    26                    26   The AvenGers
+  82    8431   Jovanovic        Luka            AA    26                    26   Tarun Tarun Tarun Sahur
+  82    9791   Greene           Tony            AV    26                    26   Senior Theme WPAGL Individuals
+  82    7919   Grupp            Maddox          SV    26                    26   Potato Patch Fries
+  82   10482   Tseng            Christine       JF    26                    26   The AvenGers
+  87    8035   Howlett          Shayne          BL    24                    24   BC Noresemen
+  87   10172   Manteau          Clayton         HK    24                    24   Jonas Valkryies
+  87    8841   Mateer           Anna            BE    24                    24   BC Individual SR Theme
+  87    9602   Aricioglu        Burak           AA    24                    24   Tarun Tarun Tarun Sahur
+  87   10461   Chakravarty      Ujesh           JF    24                    24   The AvenGers
+  92    9192   Portoulas        Felicity        LP    22                    22   9 Worlds
+  92    9577   Wu               Vincent         JA    22                    22   BC Individual SR Theme
+  92   10404   Jones            DeQuan          RR    22                    22   River Rouge Roar Theme
+  95    7793   Rodgers          Jessica         KC    18                    18   IU4 Theme Extra
+  96    9019   Young            Morgan          DT    16                    16   Cass No Technique; All Skill
+  96    7805   VanDeCar         Olivia          FR    16                    16   BC Individual SR Theme
+  96    7795   McFarland        Trinity         KC    16                    16   IU4 Theme Extra
+  99    7909   Esni             Arvand          SV    12                    12   Jonas Valkryies
+ 100   10398   Young            Alaura          RR    10                    10   River Rouge Roar Theme
+ 101    7853   Cunningham       Abby            GC     8                     8   IU4 Theme Extra
+Section: A
+Rank     ID Team Name                                                      GEO  1         2     3       4 Total
+  1     362 Ginnickgagap                                                   AA 314                           314
+  2     468 BC The Norse Nightmare                                         BE 312                           312
+  3     644 Northville Odin Din Done                                       NR 274                           274
+  4     639 Northville Sonic No More Knuckles                              NR 270                           270
+  4     571 Muffinheim                                                     PB 270                           270
+  6     391 Kablaow                                                        CC 264                           264
+  7     127 Mythological Beings                                            WP 260                           260
+  7     390 MNCCS Kaboom                                                   CC 260                           260
+  9     177 Avengers Assemble                                              IU 252                           252
+ 10     469 BC Noresemen                                                   BE 244                           244
+ 11     130 9 Worlds                                                       WP 204                           204
+ 12     128 Potato Patch Fries                                             WP 202                           202
+ 13     621 Cass No Technique; All Skill                                   DT 198                           198
+ 14     553 EQ Tastes Better than Prop                                     JF 192                           192
+ 15     552 The AvenGers                                                   JF 180                           180
+ 16     131 Jonas Valkryies                                                WP 176                           176
+ 17     669 River Rouge Roar Theme                                         RR 166                           166
+ 18     363 Tarun Tarun Tarun Sahur                                        AA 144                           144
+ 19     183 IU4 Theme Extra                                                ZZ 138                           138
+ 20     470 BC Individual SR Theme                                         ZZ  94                            94
+ 21     261 Senior Theme WPAGL Individuals                                 ZZ  84                            84
+
+
+
+
+                                                                                              Page 3 of 7
+                             2026 AGLOA National Tournament
+                             Senior Division Theme Standings as of 4/26/2026 7:54:21PM
+Rank     ID LAST                FIRST            GEO    1    2     3     4 Total Team
+  1     8930   Wang              Jeffrey        AA    72                    72   Ginnickgagap
+  1     7843   Schriver          Lynndee        BF    72                    72   BC The Norse Nightmare
+  1     7914   Lyon              Heath          SV    72                    72   Potato Patch Fries
+  4    10244   Ladakos           Brooke         CV    70                    70   BC Noresemen
+  5     8294   Prescott          Annelise       NR    66                    66   Northville Odin Din Done
+  5     8527   Tang              Jennifer       AA    66                    66   Ginnickgagap
+  5     7484   Haas              Sam            BF    66                    66   BC The Norse Nightmare
+  5     7821   Rowles            Dominic        ML    66                    66   Mythological Beings
+  5     8904   Liang Chen        Wenning        PB    66                    66   IU4 Theme Extra
+  5     8905   Rawlik            Tessa          PB    66                    66   Muffinheim
+ 11     7669   Geyer             Rogan          AA    62                    62   Ginnickgagap
+ 11     9231   Austin            Titus          BF    62                    62   BC The Norse Nightmare
+ 11     8176   Maxim             Sam            ML    62                    62   Jonas Valkryies
+ 11     8063   Meng              Xuncheng       CC    62                    62   Kablaow
+ 15     7912   Lippert           Eli            SV    60                    60   Mythological Beings
+ 15     8426   Lee               Jayeun         AA    60                    60   Ginnickgagap
+ 15     9633   Sarkar            Mrittika       DT    60                    60   Cass No Technique; All Skill
+ 15     8147   Pochhareddy       Anvesh         NR    60                    60   Northville Sonic No More Knuckles
+ 15     9580   Saichandran       Vansh          NR    60                    60   Northville Sonic No More Knuckles
+ 20    10251   Chen              Eileen         HO    58                    58   BC Noresemen
+ 20     8306   Chattopadhyay     Rehaan         NR    58                    58   Northville Odin Din Done
+ 20     7720   Tian              Haochen        CC    58                    58   MNCCS Kaboom
+ 20     9486   Ho                Olivia         PB    58                    58   Senior Theme WPAGL Individuals
+ 20     8657   DeJeu             Will           BF    58                    58   BC The Norse Nightmare
+ 20     7487   Shaw              Christopher    GC    58                    58   Avengers Assemble
+ 20    10322   Minacapelli-Smith Saphira        PB    58                    58   Muffinheim
+ 27     9003   Jamadagni         Pradyumna      NR    56                    56   Northville Sonic No More Knuckles
+ 27     7619   McKinney          Mark           MO    56                    56   Avengers Assemble
+ 27    10321   Barnwal           Arihan         PB    56                    56   Muffinheim
+ 27     8300   Karanth           Puneet         NR    56                    56   Northville Odin Din Done
+ 27     7717   Zhang             Ella           CC    56                    56   MNCCS Kaboom
+ 32     2099   Gibson            Sam            BF    54                    54   BC The Norse Nightmare
+ 32     8808   Zhao              Diane          CC    54                    54   Kablaow
+ 32     7670   Wu                Jessica        AA    54                    54   Ginnickgagap
+ 32     8082   Yu                Andy           CC    54                    54   Kablaow
+ 32    10475   Mohieldin         Amr            JF    54                    54   The AvenGers
+ 32     7728   Lee               Victoria       CC    54                    54   MNCCS Kaboom
+ 38     8057   Bai               Yushi          CC    52                    52   Kablaow
+ 38     9177   Byrne             Owen           ML    52                    52   9 Worlds
+ 38     9016   Jacy              Onanna         DT    52                    52   Cass No Technique; All Skill
+ 38     7817   Lampus            Jack           KC    52                    52   Avengers Assemble
+ 38     7489   Hemmerlin         Deckoda        GC    52                    52   Avengers Assemble
+ 38     7716   Gong              Ada            CC    52                    52   MNCCS Kaboom
+ 44    10131   Roland            Jarrett        PB    50                    50   Muffinheim
+ 44     8151   Rayathatha        Ashni          NR    50                    50   Northville Sonic No More Knuckles
+ 44     8982   Triplett          Will           JF    50                    50   The AvenGers
+ 47    10169   Burket            Jenna          HK    48                    48   9 Worlds
+ 47    10402   Grant             Christian      RR    48                    48   River Rouge Roar Theme
+ 47     9402   Reinstadtler      Chloe          CV    48                    48   BC Noresemen
+ 47     7699   White             Caleb          JF    48                    48   EQ Tastes Better than Prop
+ 47     8366   Watterson         Ben            ML    48                    48   Mythological Beings
+ 47     7641   Budaraju          Ramya          NR    48                    48   Northville Odin Din Done
+ 53    10401   Tolbert           Karhree        RR    46                    46   River Rouge Roar Theme
+ 53     8186   Calderon          Gabriela       NR    46                    46   Northville Odin Din Done
+ 55     7908   Kravec            Michael        SV    44                    44   Potato Patch Fries
+ 55     7810   Chacon            Ethan          MN    44                    44   Mythological Beings
+ 55     8690   Mator             Talon          AV    44                    44   Jonas Valkryies
+ 55    10252   Zito              Kylie          HO    44                    44   BC Noresemen
+ 55     8148   Akinyemi          Ayo            NR    44                    44   Northville Sonic No More Knuckles
+ 60     9765   Watt              Kian           SV    42                    42   9 Worlds
+ 60    10175   Cooper            Josh           HK    42                    42   Mythological Beings
+ 60     8052   Li                Yitong         CC    42                    42   Kablaow
+ 63    10466   Gandhi            Arav           JF    40                    40   EQ Tastes Better than Prop
+ 63    10467   He                Keren          JF    40                    40   EQ Tastes Better than Prop
+ 63     7718   Ye                Huawei         CC    40                    40   MNCCS Kaboom
+ 63    10403   Turner            Jakari         RR    40                    40   River Rouge Roar Theme
+ 63    10170   Bischof           Jarod          HK    40                    40   9 Worlds
+ 63    10323   Storey            Geneveve       PB    40                    40   Muffinheim
+ 69    10439   Reason            Dante          DT    38                    38   Cass No Technique; All Skill
+ 70     8937   Zheng             Sophia         AA    34                    34   Tarun Tarun Tarun Sahur
+ 70    10171   Antol             Hunter         HK    34                    34   Jonas Valkryies
+ 70     7796   Hogan             Haylee         KC    34                    34   Avengers Assemble
+ 70    10471   Lieu              Hanson         JF    34                    34   EQ Tastes Better than Prop
+ 74    10174   Sikora            Andrew         HK    32                    32   Potato Patch Fries
+                                                                                              Page 4 of 7
+                             2026 AGLOA National Tournament
+                             Senior Division Theme Standings as of 4/26/2026 7:54:21PM
+  74    9018   Saeed            Zahid           DT    32                    32   Cass No Technique; All Skill
+  74    2528   Lee              Caleb           AA    32                    32   Tarun Tarun Tarun Sahur
+  74    8542   Lian             Winnie          JA    32                    32   BC Individual SR Theme
+  78    7159   Lin              Jeremy          JF    30                    30   EQ Tastes Better than Prop
+  78    7469   Bell             Mason           KC    30                    30   IU4 Theme Extra
+  80    8430   Iyer             Tarun           AA    28                    28   Tarun Tarun Tarun Sahur
+  80   10173   Wagner           Zane            HK    28                    28   Potato Patch Fries
+  82   10479   Reddy            Riya            JF    26                    26   The AvenGers
+  82    8431   Jovanovic        Luka            AA    26                    26   Tarun Tarun Tarun Sahur
+  82    9791   Greene           Tony            AV    26                    26   Senior Theme WPAGL Individuals
+  82    7919   Grupp            Maddox          SV    26                    26   Potato Patch Fries
+  82   10482   Tseng            Christine       JF    26                    26   The AvenGers
+  87    8035   Howlett          Shayne          BL    24                    24   BC Noresemen
+  87   10172   Manteau          Clayton         HK    24                    24   Jonas Valkryies
+  87    8841   Mateer           Anna            BE    24                    24   BC Individual SR Theme
+  87    9602   Aricioglu        Burak           AA    24                    24   Tarun Tarun Tarun Sahur
+  87   10461   Chakravarty      Ujesh           JF    24                    24   The AvenGers
+  92    9192   Portoulas        Felicity        LP    22                    22   9 Worlds
+  92    9577   Wu               Vincent         JA    22                    22   BC Individual SR Theme
+  92   10404   Jones            DeQuan          RR    22                    22   River Rouge Roar Theme
+  95    7793   Rodgers          Jessica         KC    18                    18   IU4 Theme Extra
+  96    9019   Young            Morgan          DT    16                    16   Cass No Technique; All Skill
+  96    7805   VanDeCar         Olivia          FR    16                    16   BC Individual SR Theme
+  96    7795   McFarland        Trinity         KC    16                    16   IU4 Theme Extra
+  99    7909   Esni             Arvand          SV    12                    12   Jonas Valkryies
+ 100   10398   Young            Alaura          RR    10                    10   River Rouge Roar Theme
+ 101    7853   Cunningham       Abby            GC     8                     8   IU4 Theme Extra
+Section: A
+Rank     ID Team Name                                                      GEO  1         2     3       4 Total
+  1     362 Ginnickgagap                                                   AA 314                           314
+  2     468 BC The Norse Nightmare                                         BE 312                           312
+  3     644 Northville Odin Din Done                                       NR 274                           274
+  4     639 Northville Sonic No More Knuckles                              NR 270                           270
+  4     571 Muffinheim                                                     PB 270                           270
+  6     391 Kablaow                                                        CC 264                           264
+  7     127 Mythological Beings                                            WP 260                           260
+  7     390 MNCCS Kaboom                                                   CC 260                           260
+  9     177 Avengers Assemble                                              IU 252                           252
+ 10     469 BC Noresemen                                                   BE 244                           244
+ 11     130 9 Worlds                                                       WP 204                           204
+ 12     128 Potato Patch Fries                                             WP 202                           202
+ 13     621 Cass No Technique; All Skill                                   DT 198                           198
+ 14     553 EQ Tastes Better than Prop                                     JF 192                           192
+ 15     552 The AvenGers                                                   JF 180                           180
+ 16     131 Jonas Valkryies                                                WP 176                           176
+ 17     669 River Rouge Roar Theme                                         RR 166                           166
+ 18     363 Tarun Tarun Tarun Sahur                                        AA 144                           144
+ 19     183 IU4 Theme Extra                                                ZZ 138                           138
+ 20     470 BC Individual SR Theme                                         ZZ  94                            94
+ 21     261 Senior Theme WPAGL Individuals                                 ZZ  84                            84
+
+
+
+
+                                                                                              Page 5 of 7
+                             2026 AGLOA National Tournament
+                             Senior Division Theme Standings as of 4/26/2026 7:54:21PM
+Rank     ID LAST                FIRST            GEO    1    2     3     4 Total Team
+  1     8930   Wang              Jeffrey        AA    72                    72   Ginnickgagap
+  1     7843   Schriver          Lynndee        BF    72                    72   BC The Norse Nightmare
+  1     7914   Lyon              Heath          SV    72                    72   Potato Patch Fries
+  4    10244   Ladakos           Brooke         CV    70                    70   BC Noresemen
+  5     8294   Prescott          Annelise       NR    66                    66   Northville Odin Din Done
+  5     8527   Tang              Jennifer       AA    66                    66   Ginnickgagap
+  5     7484   Haas              Sam            BF    66                    66   BC The Norse Nightmare
+  5     7821   Rowles            Dominic        ML    66                    66   Mythological Beings
+  5     8904   Liang Chen        Wenning        PB    66                    66   IU4 Theme Extra
+  5     8905   Rawlik            Tessa          PB    66                    66   Muffinheim
+ 11     7669   Geyer             Rogan          AA    62                    62   Ginnickgagap
+ 11     9231   Austin            Titus          BF    62                    62   BC The Norse Nightmare
+ 11     8176   Maxim             Sam            ML    62                    62   Jonas Valkryies
+ 11     8063   Meng              Xuncheng       CC    62                    62   Kablaow
+ 15     7912   Lippert           Eli            SV    60                    60   Mythological Beings
+ 15     8426   Lee               Jayeun         AA    60                    60   Ginnickgagap
+ 15     9633   Sarkar            Mrittika       DT    60                    60   Cass No Technique; All Skill
+ 15     8147   Pochhareddy       Anvesh         NR    60                    60   Northville Sonic No More Knuckles
+ 15     9580   Saichandran       Vansh          NR    60                    60   Northville Sonic No More Knuckles
+ 20    10251   Chen              Eileen         HO    58                    58   BC Noresemen
+ 20     8306   Chattopadhyay     Rehaan         NR    58                    58   Northville Odin Din Done
+ 20     7720   Tian              Haochen        CC    58                    58   MNCCS Kaboom
+ 20     9486   Ho                Olivia         PB    58                    58   Senior Theme WPAGL Individuals
+ 20     8657   DeJeu             Will           BF    58                    58   BC The Norse Nightmare
+ 20     7487   Shaw              Christopher    GC    58                    58   Avengers Assemble
+ 20    10322   Minacapelli-Smith Saphira        PB    58                    58   Muffinheim
+ 27     9003   Jamadagni         Pradyumna      NR    56                    56   Northville Sonic No More Knuckles
+ 27     7619   McKinney          Mark           MO    56                    56   Avengers Assemble
+ 27    10321   Barnwal           Arihan         PB    56                    56   Muffinheim
+ 27     8300   Karanth           Puneet         NR    56                    56   Northville Odin Din Done
+ 27     7717   Zhang             Ella           CC    56                    56   MNCCS Kaboom
+ 32     2099   Gibson            Sam            BF    54                    54   BC The Norse Nightmare
+ 32     8808   Zhao              Diane          CC    54                    54   Kablaow
+ 32     7670   Wu                Jessica        AA    54                    54   Ginnickgagap
+ 32     8082   Yu                Andy           CC    54                    54   Kablaow
+ 32    10475   Mohieldin         Amr            JF    54                    54   The AvenGers
+ 32     7728   Lee               Victoria       CC    54                    54   MNCCS Kaboom
+ 38     8057   Bai               Yushi          CC    52                    52   Kablaow
+ 38     9177   Byrne             Owen           ML    52                    52   9 Worlds
+ 38     9016   Jacy              Onanna         DT    52                    52   Cass No Technique; All Skill
+ 38     7817   Lampus            Jack           KC    52                    52   Avengers Assemble
+ 38     7489   Hemmerlin         Deckoda        GC    52                    52   Avengers Assemble
+ 38     7716   Gong              Ada            CC    52                    52   MNCCS Kaboom
+ 44    10131   Roland            Jarrett        PB    50                    50   Muffinheim
+ 44     8151   Rayathatha        Ashni          NR    50                    50   Northville Sonic No More Knuckles
+ 44     8982   Triplett          Will           JF    50                    50   The AvenGers
+ 47    10169   Burket            Jenna          HK    48                    48   9 Worlds
+ 47    10402   Grant             Christian      RR    48                    48   River Rouge Roar Theme
+ 47     9402   Reinstadtler      Chloe          CV    48                    48   BC Noresemen
+ 47     7699   White             Caleb          JF    48                    48   EQ Tastes Better than Prop
+ 47     8366   Watterson         Ben            ML    48                    48   Mythological Beings
+ 47     7641   Budaraju          Ramya          NR    48                    48   Northville Odin Din Done
+ 53    10401   Tolbert           Karhree        RR    46                    46   River Rouge Roar Theme
+ 53     8186   Calderon          Gabriela       NR    46                    46   Northville Odin Din Done
+ 55     7908   Kravec            Michael        SV    44                    44   Potato Patch Fries
+ 55     7810   Chacon            Ethan          MN    44                    44   Mythological Beings
+ 55     8690   Mator             Talon          AV    44                    44   Jonas Valkryies
+ 55    10252   Zito              Kylie          HO    44                    44   BC Noresemen
+ 55     8148   Akinyemi          Ayo            NR    44                    44   Northville Sonic No More Knuckles
+ 60     9765   Watt              Kian           SV    42                    42   9 Worlds
+ 60    10175   Cooper            Josh           HK    42                    42   Mythological Beings
+ 60     8052   Li                Yitong         CC    42                    42   Kablaow
+ 63    10466   Gandhi            Arav           JF    40                    40   EQ Tastes Better than Prop
+ 63    10467   He                Keren          JF    40                    40   EQ Tastes Better than Prop
+ 63     7718   Ye                Huawei         CC    40                    40   MNCCS Kaboom
+ 63    10403   Turner            Jakari         RR    40                    40   River Rouge Roar Theme
+ 63    10170   Bischof           Jarod          HK    40                    40   9 Worlds
+ 63    10323   Storey            Geneveve       PB    40                    40   Muffinheim
+ 69    10439   Reason            Dante          DT    38                    38   Cass No Technique; All Skill
+ 70     8937   Zheng             Sophia         AA    34                    34   Tarun Tarun Tarun Sahur
+ 70    10171   Antol             Hunter         HK    34                    34   Jonas Valkryies
+ 70     7796   Hogan             Haylee         KC    34                    34   Avengers Assemble
+ 70    10471   Lieu              Hanson         JF    34                    34   EQ Tastes Better than Prop
+ 74    10174   Sikora            Andrew         HK    32                    32   Potato Patch Fries
+                                                                                              Page 6 of 7
+                            2026 AGLOA National Tournament
+                            Senior Division Theme Standings as of 4/26/2026 7:54:21PM
+ 74    9018   Saeed            Zahid           DT    32                    32   Cass No Technique; All Skill
+ 74    2528   Lee              Caleb           AA    32                    32   Tarun Tarun Tarun Sahur
+ 74    8542   Lian             Winnie          JA    32                    32   BC Individual SR Theme
+ 78    7159   Lin              Jeremy          JF    30                    30   EQ Tastes Better than Prop
+ 78    7469   Bell             Mason           KC    30                    30   IU4 Theme Extra
+ 80    8430   Iyer             Tarun           AA    28                    28   Tarun Tarun Tarun Sahur
+ 80   10173   Wagner           Zane            HK    28                    28   Potato Patch Fries
+ 82   10479   Reddy            Riya            JF    26                    26   The AvenGers
+ 82    8431   Jovanovic        Luka            AA    26                    26   Tarun Tarun Tarun Sahur
+ 82    9791   Greene           Tony            AV    26                    26   Senior Theme WPAGL Individuals
+ 82    7919   Grupp            Maddox          SV    26                    26   Potato Patch Fries
+ 82   10482   Tseng            Christine       JF    26                    26   The AvenGers
+ 87    8035   Howlett          Shayne          BL    24                    24   BC Noresemen
+ 87   10172   Manteau          Clayton         HK    24                    24   Jonas Valkryies
+ 87    8841   Mateer           Anna            BE    24                    24   BC Individual SR Theme
+ 87    9602   Aricioglu        Burak           AA    24                    24   Tarun Tarun Tarun Sahur
+ 87   10461   Chakravarty      Ujesh           JF    24                    24   The AvenGers
+ 92    9192   Portoulas        Felicity        LP    22                    22   9 Worlds
+ 92    9577   Wu               Vincent         JA    22                    22   BC Individual SR Theme
+ 92   10404   Jones            DeQuan          RR    22                    22   River Rouge Roar Theme
+ 95    7793   Rodgers          Jessica         KC    18                    18   IU4 Theme Extra
+ 96    9019   Young            Morgan          DT    16                    16   Cass No Technique; All Skill
+ 96    7805   VanDeCar         Olivia          FR    16                    16   BC Individual SR Theme
+ 96    7795   McFarland        Trinity         KC    16                    16   IU4 Theme Extra
+ 99    7909   Esni             Arvand          SV    12                    12   Jonas Valkryies
+100   10398   Young            Alaura          RR    10                    10   River Rouge Roar Theme
+101    7853   Cunningham       Abby            GC     8                     8   IU4 Theme Extra
+
+
+
+
+                                                                                             Page 7 of 7
+

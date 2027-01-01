@@ -1,0 +1,258 @@
+                          2024 AGLOA National Tournament
+                        Elementary Division Theme Standings as of 4/21/2024 8:38:57PM
+Section: A
+Rank     ID Team Name                                                     GEO       1     2     3           4 Total
+   1   3458 MNCCS GoTouchGrass                                            CC      220   270                     490
+   2   3460 MNCCS OWO                                                     CC      232   203                     435
+   3   3459 MNCCS Get Grammarly                                           CC      234   143                     377
+   4   3461 MNCCS WiFi Routers                                            CC      142   132                     274
+   5   3334 Rock Around the Roll                                          PB      194    69                     263
+   6   3335 Get Ready to Rumble                                           PB      172    82                     254
+   7   3395 The Beatles                                                   IU      178    66                     244
+   8   3463 MNCCS/Combo Bingchilling                                      CC      168    75                     243
+   9   3297 BCAGL Renegades                                               BV      150    76                     226
+  10   3220 Hey Jude                                                      WP      126    95                     221
+  11   3222 Blackbird                                                     WP      140    60                     200
+  12   3218 Yellow Submarine                                              WP      141    58                     199
+  13   3221 Eleanor Rigby                                                 WP      150    45                     195
+  14   3575 2 Hickory + 1 PB + 1 Beaver + 1 Martin E                      ZZ      130    58                     188
+  15   3219 Help!                                                         WP      136    16                     152
+  16   3223 WPAGL ELEM THEME Individuals                                  WP      116    30                     146
+  17   3304 BCAGL Jailhouse Rockers                                       BV      122    20                     142
+  18   3306 BCAGL Iron Maidens                                            BV       74    41                     115
+  19   3301 BCAGL Pittsburgh (Not Cleveland) Rocks                        BV       88    -2                      86
+
+
+
+
+                                                                                              Page 1 of 5
+                             2024 AGLOA National Tournament
+                           Elementary Division Theme Standings as of 4/21/2024 8:38:57PM
+Rank    ID LAST            FIRST             GEO    1     2     3     4 Total Team
+   1   9318 Wang           Michael          CC     48   72                120   MNCCS OWO
+   2   8890 Chan           Katherine        PB     56   54                110   Rock Around the Roll
+   2   9319 Tu             Leo              CC     56   54                110   MNCCS OWO
+   4   8775 Bai            Chloe            CC     40   63                103   MNCCS GoTouchGrass
+   4   8793 Wu             Jayden           CC     58   45                103   MNCCS Get Grammarly
+   6   8790 Wang           Brian            CC     46   56                102   MNCCS Get Grammarly
+   6   8791 Wu             Brian            CC     48   54                102   MNCCS GoTouchGrass
+   8   8784 Ma             George           CC     38   63                101   MNCCS GoTouchGrass
+   9   9321 Shi            Gavin            CC     54   41                 95   MNCCS OWO
+  10   8794 Xie            Ella             CC     48   45                 93   MNCCS GoTouchGrass
+  11   8789 Tang           Sophie           CC     46   45                 91   MNCCS GoTouchGrass
+  12   8873 Prosser        Logan            ML     22   63                 85   Hey Jude
+  13   8781 Jin            Yiheng           CC     32   45                 77   MNCCS WiFi Routers
+  14   8889 Chacon         Zoe              PB     46   30                 76   Get Ready to Rumble
+  15   8849 Farmer         Julian           BE     38   36                 74   BCAGL Renegades
+  15   9438 Cao            Claire           CC     44   30                 74   MNCCS/Combo Bingchilling
+  17   9183 Bloomburg      Preston          ML     36   36                 72   Blackbird
+  17   9300 Gibb           Henry            HI     36   36                 72   2 Hickory + 1 PB + 1 Beaver + 1 Martin E
+  19   8777 Cao            Callie           CC     46   23                 69   MNCCS Get Grammarly
+  20   8813 Barski         Lew              MR     40   28                 68   2 Hickory + 1 PB + 1 Beaver + 1 Martin E
+  21   9472 Maran          Matheus          PB     52   15                 67   Get Ready to Rumble
+  21   8854 Kuntz          Micah            BE     22   45                 67   BCAGL Iron Maidens
+  23   8749 Sambol         Rohn             MO     50   15                 65   The Beatles
+  24   9320 Sun            Antonio          CC     28   36                 64   MNCCS WiFi Routers
+  25   9180 Eshenbaugh     Dylan            ML     42   19                 61   Hey Jude
+  25   9316 Xia            Leo              CC     38   23                 61   MNCCS OWO
+  27   9181 Evan           Garren           ML     38   22                 60   Help!
+  27   8782 Kou            Jessica          CC     50   10                 60   MNCCS Get Grammarly
+  27   8780 Gu             Jasper           CC     24   36                 60   MNCCS WiFi Routers
+  30   9475 Shandalingam   Diya             PB     32   27                 59   WPAGL ELEM THEME Individuals
+  30   9182 Guadagnino     Frank            ML     32   27                 59   Yellow Submarine
+  32   9322 Yang           Dana             CC     40   18                 58   MNCCS/Combo Bingchilling
+  33   9219 Guiney         Willa            GC     32   23                 55   The Beatles
+  34   9465 Abrams         Micah            PB     40   12                 52   Rock Around the Roll
+  34   8716 Saylor         Xander           KC     38   14                 52   The Beatles
+  36   9159 Naughton       Keegan           HK     30   20                 50   Hey Jude
+  36   9398 Baughman       Cameron          RO     36   14                 50   BCAGL Jailhouse Rockers
+  36   9208 Gibbs          Skye             MS     32   18                 50   Eleanor Rigby
+  36   9467 Elshenawy      Noreena          PB     20   30                 50   Get Ready to Rumble
+  40   9172 Swope          Cameron          SV     42    7                 49   Eleanor Rigby
+  40   9313 Liu            Emma             CC     36   13                 49   MNCCS OWO
+  42   9466 Chowdhury      Mahd             PB     48    0                 48   Rock Around the Roll
+  42   9204 Galasso        Matteo           AV     35   13                 48   Yellow Submarine
+  44   9238 Culley         Brooks           SV     36   11                 47   Help!
+  45   9237 Dostilio       Joseph           SV     30   14                 44   Yellow Submarine
+  45   9326 Yu             Bo               CC     32   12                 44   MNCCS/Combo Bingchilling
+  45   8819 Martin         Layla            BL     32   12                 44   BCAGL Renegades
+  48   9144 McElravy       Deklan           KC     38    5                 43   The Beatles
+  48   8788 Su             Justin           CC     34    9                 43   MNCCS Get Grammarly
+  50   9230 Sims           Charron          BF     28   14                 42   BCAGL Pittsburgh (Not Cleveland) Rocks
+  51   8617 DeCola         Charlotte        MN     26   14                 40   Eleanor Rigby
+  51   9404 Roperti        Daniel           CV     24   16                 40   BCAGL Renegades
+  53   9412 Kachur         Eliana           BE     32    7                 39   MNCCS/Combo Bingchilling
+  53   9203 Mansour        Landon           AV     22   17                 39   Blackbird
+  55   9160 Perri          Luciano          HK     38    0                 38   Blackbird
+  55   8846 Daskalakis     Gia              BE     22   16                 38   BCAGL Renegades
+  55   9314 Liu            Lucas            CC     30    8                 38   MNCCS WiFi Routers
+  58   9184 Junker         Thomas           ML     30    7                 37   Eleanor Rigby
+  59   9473 Rajan          Jayani           PB     28    8                 36   Get Ready to Rumble
+  60   8778 Cao            Rosie            CC     28    7                 35   MNCCS WiFi Routers
+  61   9445 Carson         Kit              NB     26    8                 34   BCAGL Iron Maidens
+  61   9444 Circle         Evan             NB     32    2                 34   BCAGL Jailhouse Rockers
+  63   9405 Boyd           Bryce            CV     34   -4                 30   BCAGL Renegades
+  64   8718 Haug           Maverick         KC     20    9                 29   The Beatles
+  65   9459 Zaraspe        Joco             AM     34   -6                 28   BCAGL Pittsburgh (Not Cleveland) Rocks
+  65   9356 Luster         Landin           MA     28    0                 28   WPAGL ELEM THEME Individuals
+  65   9317 Wu             Max              CC     20    8                 28   MNCCS/Combo Bingchilling
+  68   8895 Mishra         Aadiv            PB     30   -3                 27   Rock Around the Roll
+  69   8862 O'Leary        Owen             BE     20    6                 26   BCAGL Jailhouse Rockers
+  69   9148 Ewing          Teagan           HK     30   -4                 26   Yellow Submarine
+  69   9209 Bowie          Rome're          MS     24    2                 26   Blackbird
+  69   9469 Gandla         Shaila           PB     20    6                 26   Rock Around the Roll
+  73   9242 Zezza          Zach             SV     32   -7                 25   Help!
+  73   9471 Iyer           Jay              PB     26   -1                 25   Get Ready to Rumble
+                                                                                                 Page 2 of 5
+                             2024 AGLOA National Tournament
+                           Elementary Division Theme Standings as of 4/21/2024 8:38:57PM
+  73   9171 Rumbaugh       Elliot           SV    20     5                 25    Blackbird
+  76   9146 Cook           Logan            HK    24     0                 24    Hey Jude
+  77   9474 Sauveur        Matthew          PB    22     1                 23    2 Hickory + 1 PB + 1 Beaver + 1 Martin E
+  78   9156 Kim            Vincent          MN    14     8                 22    Yellow Submarine
+  78   9217 Talpas         Nicky            RW    24    -2                 22    WPAGL ELEM THEME Individuals
+  80   8615 Jack           Denton           MN    18     3                 21    WPAGL ELEM THEME Individuals
+  81   8694 PaterGriggle   Tony             AV    20    -1                 19    Eleanor Rigby
+  82   9415 Milko          Timothy          BE    16     1                 17    2 Hickory + 1 PB + 1 Beaver + 1 Martin E
+  82   9390 Jones          Camden           BL    14     3                 17    BCAGL Jailhouse Rockers
+  84   9477 Sundaram       Talinn           PB    14     2                 16    WPAGL ELEM THEME Individuals
+  85   8858 Peabody        Mason            BE    20    -5                 15    BCAGL Jailhouse Rockers
+  85   9205 Durdyyeva      Soyli            AV    14     1                 15    Help!
+  87   9693 Best           Rayzerra         MS    26   -12                 14    BCAGL Iron Maidens
+  88   9443 Kwidis         Eleni            NB    14    -3                 11
+  89   9362 McGowan        Jameson          FR    22   -12                 10    BCAGL Pittsburgh (Not Cleveland) Rocks
+  90   8135 Malhi          Kabir            HI    16    -8                  8    2 Hickory + 1 PB + 1 Beaver + 1 Martin E
+  91   9397 Richard        Keziah           RO     4     2                  6    BCAGL Pittsburgh (Not Cleveland) Rocks
+  92   9153 Annready       Manasvik         MN    16   -11                  5    Help!
+  93   8916 Maharajan      Moorthy          SV     8    -7                  1    Hey Jude
+Section: A
+Rank     ID Team Name                                                           GEO     1     2     3           4 Total
+   1   3458 MNCCS GoTouchGrass                                                  CC    220   270                     490
+   2   3460 MNCCS OWO                                                           CC    232   203                     435
+   3   3459 MNCCS Get Grammarly                                                 CC    234   143                     377
+   4   3461 MNCCS WiFi Routers                                                  CC    142   132                     274
+   5   3334 Rock Around the Roll                                                PB    194    69                     263
+   6   3335 Get Ready to Rumble                                                 PB    172    82                     254
+   7   3395 The Beatles                                                         IU    178    66                     244
+   8   3463 MNCCS/Combo Bingchilling                                            CC    168    75                     243
+   9   3297 BCAGL Renegades                                                     BV    150    76                     226
+  10   3220 Hey Jude                                                            WP    126    95                     221
+  11   3222 Blackbird                                                           WP    140    60                     200
+  12   3218 Yellow Submarine                                                    WP    141    58                     199
+  13   3221 Eleanor Rigby                                                       WP    150    45                     195
+  14   3575 2 Hickory + 1 PB + 1 Beaver + 1 Martin E                            ZZ    130    58                     188
+  15   3219 Help!                                                               WP    136    16                     152
+  16   3223 WPAGL ELEM THEME Individuals                                        WP    116    30                     146
+  17   3304 BCAGL Jailhouse Rockers                                             BV    122    20                     142
+  18   3306 BCAGL Iron Maidens                                                  BV     74    41                     115
+  19   3301 BCAGL Pittsburgh (Not Cleveland) Rocks                              BV     88    -2                      86
+
+
+
+
+                                                                                                  Page 3 of 5
+                             2024 AGLOA National Tournament
+                           Elementary Division Theme Standings as of 4/21/2024 8:38:57PM
+Rank    ID LAST            FIRST             GEO    1     2     3     4 Total Team
+   1   9318 Wang           Michael          CC     48   72                120   MNCCS OWO
+   2   8890 Chan           Katherine        PB     56   54                110   Rock Around the Roll
+   2   9319 Tu             Leo              CC     56   54                110   MNCCS OWO
+   4   8775 Bai            Chloe            CC     40   63                103   MNCCS GoTouchGrass
+   4   8793 Wu             Jayden           CC     58   45                103   MNCCS Get Grammarly
+   6   8790 Wang           Brian            CC     46   56                102   MNCCS Get Grammarly
+   6   8791 Wu             Brian            CC     48   54                102   MNCCS GoTouchGrass
+   8   8784 Ma             George           CC     38   63                101   MNCCS GoTouchGrass
+   9   9321 Shi            Gavin            CC     54   41                 95   MNCCS OWO
+  10   8794 Xie            Ella             CC     48   45                 93   MNCCS GoTouchGrass
+  11   8789 Tang           Sophie           CC     46   45                 91   MNCCS GoTouchGrass
+  12   8873 Prosser        Logan            ML     22   63                 85   Hey Jude
+  13   8781 Jin            Yiheng           CC     32   45                 77   MNCCS WiFi Routers
+  14   8889 Chacon         Zoe              PB     46   30                 76   Get Ready to Rumble
+  15   8849 Farmer         Julian           BE     38   36                 74   BCAGL Renegades
+  15   9438 Cao            Claire           CC     44   30                 74   MNCCS/Combo Bingchilling
+  17   9183 Bloomburg      Preston          ML     36   36                 72   Blackbird
+  17   9300 Gibb           Henry            HI     36   36                 72   2 Hickory + 1 PB + 1 Beaver + 1 Martin E
+  19   8777 Cao            Callie           CC     46   23                 69   MNCCS Get Grammarly
+  20   8813 Barski         Lew              MR     40   28                 68   2 Hickory + 1 PB + 1 Beaver + 1 Martin E
+  21   9472 Maran          Matheus          PB     52   15                 67   Get Ready to Rumble
+  21   8854 Kuntz          Micah            BE     22   45                 67   BCAGL Iron Maidens
+  23   8749 Sambol         Rohn             MO     50   15                 65   The Beatles
+  24   9320 Sun            Antonio          CC     28   36                 64   MNCCS WiFi Routers
+  25   9180 Eshenbaugh     Dylan            ML     42   19                 61   Hey Jude
+  25   9316 Xia            Leo              CC     38   23                 61   MNCCS OWO
+  27   9181 Evan           Garren           ML     38   22                 60   Help!
+  27   8782 Kou            Jessica          CC     50   10                 60   MNCCS Get Grammarly
+  27   8780 Gu             Jasper           CC     24   36                 60   MNCCS WiFi Routers
+  30   9475 Shandalingam   Diya             PB     32   27                 59   WPAGL ELEM THEME Individuals
+  30   9182 Guadagnino     Frank            ML     32   27                 59   Yellow Submarine
+  32   9322 Yang           Dana             CC     40   18                 58   MNCCS/Combo Bingchilling
+  33   9219 Guiney         Willa            GC     32   23                 55   The Beatles
+  34   9465 Abrams         Micah            PB     40   12                 52   Rock Around the Roll
+  34   8716 Saylor         Xander           KC     38   14                 52   The Beatles
+  36   9159 Naughton       Keegan           HK     30   20                 50   Hey Jude
+  36   9398 Baughman       Cameron          RO     36   14                 50   BCAGL Jailhouse Rockers
+  36   9208 Gibbs          Skye             MS     32   18                 50   Eleanor Rigby
+  36   9467 Elshenawy      Noreena          PB     20   30                 50   Get Ready to Rumble
+  40   9172 Swope          Cameron          SV     42    7                 49   Eleanor Rigby
+  40   9313 Liu            Emma             CC     36   13                 49   MNCCS OWO
+  42   9466 Chowdhury      Mahd             PB     48    0                 48   Rock Around the Roll
+  42   9204 Galasso        Matteo           AV     35   13                 48   Yellow Submarine
+  44   9238 Culley         Brooks           SV     36   11                 47   Help!
+  45   9237 Dostilio       Joseph           SV     30   14                 44   Yellow Submarine
+  45   9326 Yu             Bo               CC     32   12                 44   MNCCS/Combo Bingchilling
+  45   8819 Martin         Layla            BL     32   12                 44   BCAGL Renegades
+  48   9144 McElravy       Deklan           KC     38    5                 43   The Beatles
+  48   8788 Su             Justin           CC     34    9                 43   MNCCS Get Grammarly
+  50   9230 Sims           Charron          BF     28   14                 42   BCAGL Pittsburgh (Not Cleveland) Rocks
+  51   8617 DeCola         Charlotte        MN     26   14                 40   Eleanor Rigby
+  51   9404 Roperti        Daniel           CV     24   16                 40   BCAGL Renegades
+  53   9412 Kachur         Eliana           BE     32    7                 39   MNCCS/Combo Bingchilling
+  53   9203 Mansour        Landon           AV     22   17                 39   Blackbird
+  55   9160 Perri          Luciano          HK     38    0                 38   Blackbird
+  55   8846 Daskalakis     Gia              BE     22   16                 38   BCAGL Renegades
+  55   9314 Liu            Lucas            CC     30    8                 38   MNCCS WiFi Routers
+  58   9184 Junker         Thomas           ML     30    7                 37   Eleanor Rigby
+  59   9473 Rajan          Jayani           PB     28    8                 36   Get Ready to Rumble
+  60   8778 Cao            Rosie            CC     28    7                 35   MNCCS WiFi Routers
+  61   9445 Carson         Kit              NB     26    8                 34   BCAGL Iron Maidens
+  61   9444 Circle         Evan             NB     32    2                 34   BCAGL Jailhouse Rockers
+  63   9405 Boyd           Bryce            CV     34   -4                 30   BCAGL Renegades
+  64   8718 Haug           Maverick         KC     20    9                 29   The Beatles
+  65   9459 Zaraspe        Joco             AM     34   -6                 28   BCAGL Pittsburgh (Not Cleveland) Rocks
+  65   9356 Luster         Landin           MA     28    0                 28   WPAGL ELEM THEME Individuals
+  65   9317 Wu             Max              CC     20    8                 28   MNCCS/Combo Bingchilling
+  68   8895 Mishra         Aadiv            PB     30   -3                 27   Rock Around the Roll
+  69   8862 O'Leary        Owen             BE     20    6                 26   BCAGL Jailhouse Rockers
+  69   9148 Ewing          Teagan           HK     30   -4                 26   Yellow Submarine
+  69   9209 Bowie          Rome're          MS     24    2                 26   Blackbird
+  69   9469 Gandla         Shaila           PB     20    6                 26   Rock Around the Roll
+  73   9242 Zezza          Zach             SV     32   -7                 25   Help!
+  73   9471 Iyer           Jay              PB     26   -1                 25   Get Ready to Rumble
+                                                                                                 Page 4 of 5
+                           2024 AGLOA National Tournament
+                         Elementary Division Theme Standings as of 4/21/2024 8:38:57PM
+73   9171 Rumbaugh       Elliot           SV    20     5                 25   Blackbird
+76   9146 Cook           Logan            HK    24     0                 24   Hey Jude
+77   9474 Sauveur        Matthew          PB    22     1                 23   2 Hickory + 1 PB + 1 Beaver + 1 Martin E
+78   9156 Kim            Vincent          MN    14     8                 22   Yellow Submarine
+78   9217 Talpas         Nicky            RW    24    -2                 22   WPAGL ELEM THEME Individuals
+80   8615 Jack           Denton           MN    18     3                 21   WPAGL ELEM THEME Individuals
+81   8694 PaterGriggle   Tony             AV    20    -1                 19   Eleanor Rigby
+82   9415 Milko          Timothy          BE    16     1                 17   2 Hickory + 1 PB + 1 Beaver + 1 Martin E
+82   9390 Jones          Camden           BL    14     3                 17   BCAGL Jailhouse Rockers
+84   9477 Sundaram       Talinn           PB    14     2                 16   WPAGL ELEM THEME Individuals
+85   8858 Peabody        Mason            BE    20    -5                 15   BCAGL Jailhouse Rockers
+85   9205 Durdyyeva      Soyli            AV    14     1                 15   Help!
+87   9693 Best           Rayzerra         MS    26   -12                 14   BCAGL Iron Maidens
+88   9443 Kwidis         Eleni            NB    14    -3                 11
+89   9362 McGowan        Jameson          FR    22   -12                 10   BCAGL Pittsburgh (Not Cleveland) Rocks
+90   8135 Malhi          Kabir            HI    16    -8                  8   2 Hickory + 1 PB + 1 Beaver + 1 Martin E
+91   9397 Richard        Keziah           RO     4     2                  6   BCAGL Pittsburgh (Not Cleveland) Rocks
+92   9153 Annready       Manasvik         MN    16   -11                  5   Help!
+93   8916 Maharajan      Moorthy          SV     8    -7                  1   Hey Jude
+
+
+
+
+                                                                                               Page 5 of 5
+

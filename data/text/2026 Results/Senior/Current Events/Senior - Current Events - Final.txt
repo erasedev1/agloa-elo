@@ -1,0 +1,416 @@
+                       2026 AGLOA National Tournament
+                    Senior Division Current Events Standings as of 4/27/2026 1:52:40PM
+Section: A
+Rank     ID Team Name                                                  GEO  1   2          3       4 Total
+  1     300 BC BFHS RTF                                                BE 250 237                      487
+  2     126 Fake News Reporters                                        WP 262 198                      460
+  3     178 TF14                                                       IU 224 210                      434
+  4     362 Ginnickgagap                                               AA 202 231                      433
+  5     171 Artemis                                                    WP 238 187                      425
+  6     170 Money Talks                                                WP 218 198                      416
+  7     391 Kablaow                                                    CC 204 204                      408
+  8     569 Muffin Yahoo!                                              PB 222 168                      390
+  9     552 The AvenGers                                               JF 210 165                      375
+ 10       6 Krewe de Cubes                                             NO 206 139                      345
+ 11     278 BC Lunar Pioneers                                          BE 202 140                      342
+ 12     639 Northville Sonic No More Knuckles                          NR 182 149                      331
+ 13     363 Tarun Tarun Tarun Sahur                                    AA 174 154                      328
+ 14     121 The AI-Illuminati                                          WP 182 128                      310
+ 15     390 MNCCS Kaboom                                               CC 156 144                      300
+ 16     633 Ren Flokirkenuinely                                        DT 152 114                      266
+ 16     174 WPAGL SENIOR CE Individuals                                ZZ 148 118                      266
+ 18     651 2 MO + 1 JA + 1 GC SR CE Individuals                       ZZ 136 74                       210
+ 19     621 Cass No Technique; All Skill                               DT 138 70                       208
+ 20     283 BC Genome Breakthroughs                                    BE 134 69                       203
+ 21     666 River Rouge Roar CE                                        RR 164 28                       192
+
+
+
+
+                                                                                         Page 1 of 7
+                             2026 AGLOA National Tournament
+                          Senior Division Current Events Standings as of 4/27/2026 1:52:40PM
+Rank     ID LAST                 FIRST             GEO    1     2    3     4 Total Team
+  1     7484   Haas              Sam             BF    58   72               130   BC BFHS RTF
+  2     9177   Byrne             Owen            ML    56   72               128   Money Talks
+  3     7669   Geyer             Rogan           AA    54   72               126   Ginnickgagap
+  4     8247   Stein             Amelia          NO    50   72               122   Krewe de Cubes
+  5     7487   Shaw              Christopher     GC    52   60               112   TF14
+  5     9486   Ho                Olivia          PB    58   54               112   Muffin Yahoo!
+  7     7919   Grupp             Maddox          SV    56   55               111   Fake News Reporters
+  8     8426   Lee               Jayeun          AA    44   63               107   Ginnickgagap
+  9     7843   Schriver          Lynndee         BF    56   48               104   BC BFHS RTF
+ 10     8863   McCanna           Payton          BE    52   50               102   BC Lunar Pioneers
+ 11     8052   Li                Yitong          CC    46   54               100   Kablaow
+ 11     8176   Maxim             Sam             ML    52   48               100   Fake News Reporters
+ 13    10322   Minacapelli-Smith Saphira         PB    42   54                96   Muffin Yahoo!
+ 13     7909   Esni              Arvand          SV    58   38                96   Fake News Reporters
+ 15     7720   Tian              Haochen         CC    36   59                95   MNCCS Kaboom
+ 15     9765   Watt              Kian            SV    50   45                95   Artemis
+ 17     7619   McKinney          Mark            MO    46   48                94   TF14
+ 17    10171   Antol             Hunter          HK    58   36                94   Artemis
+ 17     8430   Iyer              Tarun           AA    46   48                94   Tarun Tarun Tarun Sahur
+ 17     8147   Pochhareddy       Anvesh          NR    46   48                94   Northville Sonic No More Knuckles
+ 21     7810   Chacon            Ethan           MN    52   39                91   Artemis
+ 22     9791   Greene            Tony            AV    62   27                89   Fake News Reporters
+ 22     8132   Yorns             Peyton          MO    44   45                89   TF14
+ 24     8657   DeJeu             Will            BF    46   42                88   BC BFHS RTF
+ 24     2099   Gibson            Sam             BF    46   42                88   BC BFHS RTF
+ 26     8057   Bai               Yushi           CC    40   45                85   Kablaow
+ 27     8503   Horne             Shaun           DT    42   42                84   WPAGL SENIOR CE Individuals
+ 27    10174   Sikora            Andrew          HK    40   44                84   Artemis
+ 29     7928   Kauffman          Seth            MO    44   39                83   2 MO + 1 JA + 1 GC SR CE Individuals
+ 29     7821   Rowles            Dominic         ML    38   45                83   Money Talks
+ 29     8082   Yu                Andy            CC    44   39                83   Kablaow
+ 32    10475   Mohieldin         Amr             JF    28   54                82   The AvenGers
+ 32    10479   Reddy             Riya            JF    34   48                82   The AvenGers
+ 34     8930   Wang              Jeffrey         AA    48   33                81   Ginnickgagap
+ 35    10170   Bischof           Jarod           HK    50   30                80   The AI-Illuminati
+ 35     8808   Zhao              Diane           CC    50   30                80   Kablaow
+ 37     8690   Mator             Talon           AV    34   45                79   The AI-Illuminati
+ 37     8982   Triplett          Will            JF    46   33                79   The AvenGers
+ 39     7489   Hemmerlin         Deckoda         GC    42   36                78   TF14
+ 39     8527   Tang              Jennifer        AA    30   48                78   Ginnickgagap
+ 41     7718   Ye                Huawei          CC    38   39                77   MNCCS Kaboom
+ 41    10132   Martin Verdecie Dante             PB    44   33                77   WPAGL SENIOR CE Individuals
+ 41     9231   Austin            Titus           BF    44   33                77   BC BFHS RTF
+ 41    10169   Burket            Jenna           HK    38   39                77   The AI-Illuminati
+ 45     7912   Lippert           Eli             SV    44   30                74   Money Talks
+ 46     9402   Reinstadtler      Chloe           CV    34   39                73   BC Genome Breakthroughs
+ 46     8151   Rayathatha        Ashni           NR    34   39                73   Northville Sonic No More Knuckles
+ 48     9660   Clement           Olaoluwa        DT    36   36                72   Ren Flokirkenuinely
+ 48    10173   Wagner            Zane            HK    42   30                72   Money Talks
+ 48    10461   Chakravarty       Ujesh           JF    42   30                72   The AvenGers
+ 51     2528   Lee               Caleb           AA    32   39                71   Tarun Tarun Tarun Sahur
+ 52     7448   Ledet             Cruz            NO    50   20                70   Krewe de Cubes
+ 52     9580   Saichandran       Vansh           NR    38   32                70   Northville Sonic No More Knuckles
+ 54     8035   Howlett           Shayne          BL    42   27                69   BC Lunar Pioneers
+ 54     8663   Reynolds          Calla           FR    42   27                69   BC Lunar Pioneers
+ 56     8431   Jovanovic         Luka            AA    38   30                68   Tarun Tarun Tarun Sahur
+ 56     7716   Gong              Ada             CC    38   30                68   MNCCS Kaboom
+ 58    10399   Daniels-McNair    Autumn          RR    52   14                66   River Rouge Roar CE
+ 58     9633   Sarkar            Mrittika        DT    20   46                66   Cass No Technique; All Skill
+ 60     8148   Akinyemi          Ayo             NR    38   27                65   Northville Sonic No More Knuckles
+ 61     7908   Kravec            Michael         SV    34   30                64   Fake News Reporters
+ 62     8542   Lian              Winnie          JA    34   28                62   WPAGL SENIOR CE Individuals
+ 62    10323   Storey            Geneveve        PB    32   30                62   Muffin Yahoo!
+ 64     9192   Portoulas         Felicity        LP    38   23                61   Artemis
+ 64     9339   Conti             Angelo          MO    40   21                61   TF14
+ 64     7385   Tadiaman          Jana            PB    42   19                61   Muffin Yahoo!
+ 67     7853   Cunningham        Abby            GC    38   22                60   2 MO + 1 JA + 1 GC SR CE Individuals
+ 67     9602   Aricioglu         Burak           AA    24   36                60   Tarun Tarun Tarun Sahur
+ 67    10482   Tseng             Christine       JF    60    0                60   The AvenGers
+ 67     8063   Meng              Xuncheng        CC    24   36                60   Kablaow
+ 71    10131   Roland            Jarrett         PB    48   11                59   Muffin Yahoo!
+ 71     8366   Watterson         Ben             ML    38   21                59   Money Talks
+ 73     8218   Farnsworth        Jane            NO    34   24                58   Krewe de Cubes
+ 74     8232   McCammon          Cate            NO    38   19                57   Krewe de Cubes
+                                                                                                Page 2 of 7
+                               2026 AGLOA National Tournament
+                            Senior Division Current Events Standings as of 4/27/2026 1:52:40PM
+  75    9418   Schreibeis          Cara            BE    42   14                56   BC Genome Breakthroughs
+  75    9366   Blank               Colton          FR    38   18                56   BC Lunar Pioneers
+  75    9664   Roberts             Elise           DT    28   28                56   Ren Flokirkenuinely
+  78    8507   Piper               Darius          DT    40   14                54   Ren Flokirkenuinely
+  78   10439   Reason              Dante           DT    44   10                54   Cass No Technique; All Skill
+  80   10401   Tolbert             Karhree         RR    42    7                49   River Rouge Roar CE
+  81    7805   VanDeCar            Olivia          FR    28   18                46   BC Lunar Pioneers
+  82   10252   Zito                Kylie           HO    32   12                44   BC Genome Breakthroughs
+  83   10452   Lillard             Malik           DT    28   15                43   WPAGL SENIOR CE Individuals
+  83    8511   Ukomadu             Jeniffer        DT    20   23                43   Ren Flokirkenuinely
+  85    7670   Wu                  Jessica         AA    26   15                41   Ginnickgagap
+  85    8528   McConico            Ava             DT    28   13                41   Ren Flokirkenuinely
+  87    7923   Whippo              Joey            MO    28   12                40   2 MO + 1 JA + 1 GC SR CE Individuals
+  87   10172   Manteau             Clayton         HK    34    6                40   The AI-Illuminati
+  89    9019   Young               Morgan          DT    30    9                39   Cass No Technique; All Skill
+  89    7717   Zhang               Ella            CC    24   15                39   MNCCS Kaboom
+  91    9054   Matthews            Benjamin        NO    34    4                38   Krewe de Cubes
+  91   10404   Jones               DeQuan          RR    32    6                38   River Rouge Roar CE
+  93    9016   Jacy                Onanna          DT    34    3                37   Cass No Technique; All Skill
+  94    8937   Zheng               Sophia          AA    34    1                35   Tarun Tarun Tarun Sahur
+  95   10175   Cooper              Josh            HK    26    8                34   The AI-Illuminati
+  96    8841   Mateer              Anna            BE    26    4                30   BC Genome Breakthroughs
+  97    9003   Jamadagni           Pradyumna       NR    26    3                29   Northville Sonic No More Knuckles
+  98    9577   Wu                  Vincent         JA    26    1                27   2 MO + 1 JA + 1 GC SR CE Individuals
+  99   10402   Grant               Christian       RR    20    1                21   River Rouge Roar CE
+  99    7728   Lee                 Victoria        CC    20    1                21   MNCCS Kaboom
+ 101   10403   Turner              Jakari          RR    18    0                18   River Rouge Roar CE
+ 102    9018   Saeed               Zahid           DT    10    2                12   Cass No Technique; All Skill
+Section: A
+Rank     ID Team Name                                                          GEO  1   2           3       4 Total
+  1     300 BC BFHS RTF                                                        BE 250 237                       487
+  2     126 Fake News Reporters                                                WP 262 198                       460
+  3     178 TF14                                                               IU 224 210                       434
+  4     362 Ginnickgagap                                                       AA 202 231                       433
+  5     171 Artemis                                                            WP 238 187                       425
+  6     170 Money Talks                                                        WP 218 198                       416
+  7     391 Kablaow                                                            CC 204 204                       408
+  8     569 Muffin Yahoo!                                                      PB 222 168                       390
+  9     552 The AvenGers                                                       JF 210 165                       375
+ 10       6 Krewe de Cubes                                                     NO 206 139                       345
+ 11     278 BC Lunar Pioneers                                                  BE 202 140                       342
+ 12     639 Northville Sonic No More Knuckles                                  NR 182 149                       331
+ 13     363 Tarun Tarun Tarun Sahur                                            AA 174 154                       328
+ 14     121 The AI-Illuminati                                                  WP 182 128                       310
+ 15     390 MNCCS Kaboom                                                       CC 156 144                       300
+ 16     633 Ren Flokirkenuinely                                                DT 152 114                       266
+ 16     174 WPAGL SENIOR CE Individuals                                        ZZ 148 118                       266
+ 18     651 2 MO + 1 JA + 1 GC SR CE Individuals                               ZZ 136 74                        210
+ 19     621 Cass No Technique; All Skill                                       DT 138 70                        208
+ 20     283 BC Genome Breakthroughs                                            BE 134 69                        203
+ 21     666 River Rouge Roar CE                                                RR 164 28                        192
+
+
+
+
+                                                                                                  Page 3 of 7
+                             2026 AGLOA National Tournament
+                          Senior Division Current Events Standings as of 4/27/2026 1:52:40PM
+Rank     ID LAST                 FIRST             GEO    1     2    3     4 Total Team
+  1     7484   Haas              Sam             BF    58   72               130   BC BFHS RTF
+  2     9177   Byrne             Owen            ML    56   72               128   Money Talks
+  3     7669   Geyer             Rogan           AA    54   72               126   Ginnickgagap
+  4     8247   Stein             Amelia          NO    50   72               122   Krewe de Cubes
+  5     7487   Shaw              Christopher     GC    52   60               112   TF14
+  5     9486   Ho                Olivia          PB    58   54               112   Muffin Yahoo!
+  7     7919   Grupp             Maddox          SV    56   55               111   Fake News Reporters
+  8     8426   Lee               Jayeun          AA    44   63               107   Ginnickgagap
+  9     7843   Schriver          Lynndee         BF    56   48               104   BC BFHS RTF
+ 10     8863   McCanna           Payton          BE    52   50               102   BC Lunar Pioneers
+ 11     8052   Li                Yitong          CC    46   54               100   Kablaow
+ 11     8176   Maxim             Sam             ML    52   48               100   Fake News Reporters
+ 13    10322   Minacapelli-Smith Saphira         PB    42   54                96   Muffin Yahoo!
+ 13     7909   Esni              Arvand          SV    58   38                96   Fake News Reporters
+ 15     7720   Tian              Haochen         CC    36   59                95   MNCCS Kaboom
+ 15     9765   Watt              Kian            SV    50   45                95   Artemis
+ 17     7619   McKinney          Mark            MO    46   48                94   TF14
+ 17    10171   Antol             Hunter          HK    58   36                94   Artemis
+ 17     8430   Iyer              Tarun           AA    46   48                94   Tarun Tarun Tarun Sahur
+ 17     8147   Pochhareddy       Anvesh          NR    46   48                94   Northville Sonic No More Knuckles
+ 21     7810   Chacon            Ethan           MN    52   39                91   Artemis
+ 22     9791   Greene            Tony            AV    62   27                89   Fake News Reporters
+ 22     8132   Yorns             Peyton          MO    44   45                89   TF14
+ 24     8657   DeJeu             Will            BF    46   42                88   BC BFHS RTF
+ 24     2099   Gibson            Sam             BF    46   42                88   BC BFHS RTF
+ 26     8057   Bai               Yushi           CC    40   45                85   Kablaow
+ 27     8503   Horne             Shaun           DT    42   42                84   WPAGL SENIOR CE Individuals
+ 27    10174   Sikora            Andrew          HK    40   44                84   Artemis
+ 29     7928   Kauffman          Seth            MO    44   39                83   2 MO + 1 JA + 1 GC SR CE Individuals
+ 29     7821   Rowles            Dominic         ML    38   45                83   Money Talks
+ 29     8082   Yu                Andy            CC    44   39                83   Kablaow
+ 32    10475   Mohieldin         Amr             JF    28   54                82   The AvenGers
+ 32    10479   Reddy             Riya            JF    34   48                82   The AvenGers
+ 34     8930   Wang              Jeffrey         AA    48   33                81   Ginnickgagap
+ 35    10170   Bischof           Jarod           HK    50   30                80   The AI-Illuminati
+ 35     8808   Zhao              Diane           CC    50   30                80   Kablaow
+ 37     8690   Mator             Talon           AV    34   45                79   The AI-Illuminati
+ 37     8982   Triplett          Will            JF    46   33                79   The AvenGers
+ 39     7489   Hemmerlin         Deckoda         GC    42   36                78   TF14
+ 39     8527   Tang              Jennifer        AA    30   48                78   Ginnickgagap
+ 41     7718   Ye                Huawei          CC    38   39                77   MNCCS Kaboom
+ 41    10132   Martin Verdecie Dante             PB    44   33                77   WPAGL SENIOR CE Individuals
+ 41     9231   Austin            Titus           BF    44   33                77   BC BFHS RTF
+ 41    10169   Burket            Jenna           HK    38   39                77   The AI-Illuminati
+ 45     7912   Lippert           Eli             SV    44   30                74   Money Talks
+ 46     9402   Reinstadtler      Chloe           CV    34   39                73   BC Genome Breakthroughs
+ 46     8151   Rayathatha        Ashni           NR    34   39                73   Northville Sonic No More Knuckles
+ 48     9660   Clement           Olaoluwa        DT    36   36                72   Ren Flokirkenuinely
+ 48    10173   Wagner            Zane            HK    42   30                72   Money Talks
+ 48    10461   Chakravarty       Ujesh           JF    42   30                72   The AvenGers
+ 51     2528   Lee               Caleb           AA    32   39                71   Tarun Tarun Tarun Sahur
+ 52     7448   Ledet             Cruz            NO    50   20                70   Krewe de Cubes
+ 52     9580   Saichandran       Vansh           NR    38   32                70   Northville Sonic No More Knuckles
+ 54     8035   Howlett           Shayne          BL    42   27                69   BC Lunar Pioneers
+ 54     8663   Reynolds          Calla           FR    42   27                69   BC Lunar Pioneers
+ 56     8431   Jovanovic         Luka            AA    38   30                68   Tarun Tarun Tarun Sahur
+ 56     7716   Gong              Ada             CC    38   30                68   MNCCS Kaboom
+ 58    10399   Daniels-McNair    Autumn          RR    52   14                66   River Rouge Roar CE
+ 58     9633   Sarkar            Mrittika        DT    20   46                66   Cass No Technique; All Skill
+ 60     8148   Akinyemi          Ayo             NR    38   27                65   Northville Sonic No More Knuckles
+ 61     7908   Kravec            Michael         SV    34   30                64   Fake News Reporters
+ 62     8542   Lian              Winnie          JA    34   28                62   WPAGL SENIOR CE Individuals
+ 62    10323   Storey            Geneveve        PB    32   30                62   Muffin Yahoo!
+ 64     9192   Portoulas         Felicity        LP    38   23                61   Artemis
+ 64     9339   Conti             Angelo          MO    40   21                61   TF14
+ 64     7385   Tadiaman          Jana            PB    42   19                61   Muffin Yahoo!
+ 67     7853   Cunningham        Abby            GC    38   22                60   2 MO + 1 JA + 1 GC SR CE Individuals
+ 67     9602   Aricioglu         Burak           AA    24   36                60   Tarun Tarun Tarun Sahur
+ 67    10482   Tseng             Christine       JF    60    0                60   The AvenGers
+ 67     8063   Meng              Xuncheng        CC    24   36                60   Kablaow
+ 71    10131   Roland            Jarrett         PB    48   11                59   Muffin Yahoo!
+ 71     8366   Watterson         Ben             ML    38   21                59   Money Talks
+ 73     8218   Farnsworth        Jane            NO    34   24                58   Krewe de Cubes
+ 74     8232   McCammon          Cate            NO    38   19                57   Krewe de Cubes
+                                                                                                Page 4 of 7
+                               2026 AGLOA National Tournament
+                            Senior Division Current Events Standings as of 4/27/2026 1:52:40PM
+  75    9418   Schreibeis          Cara            BE    42   14                56   BC Genome Breakthroughs
+  75    9366   Blank               Colton          FR    38   18                56   BC Lunar Pioneers
+  75    9664   Roberts             Elise           DT    28   28                56   Ren Flokirkenuinely
+  78    8507   Piper               Darius          DT    40   14                54   Ren Flokirkenuinely
+  78   10439   Reason              Dante           DT    44   10                54   Cass No Technique; All Skill
+  80   10401   Tolbert             Karhree         RR    42    7                49   River Rouge Roar CE
+  81    7805   VanDeCar            Olivia          FR    28   18                46   BC Lunar Pioneers
+  82   10252   Zito                Kylie           HO    32   12                44   BC Genome Breakthroughs
+  83   10452   Lillard             Malik           DT    28   15                43   WPAGL SENIOR CE Individuals
+  83    8511   Ukomadu             Jeniffer        DT    20   23                43   Ren Flokirkenuinely
+  85    7670   Wu                  Jessica         AA    26   15                41   Ginnickgagap
+  85    8528   McConico            Ava             DT    28   13                41   Ren Flokirkenuinely
+  87    7923   Whippo              Joey            MO    28   12                40   2 MO + 1 JA + 1 GC SR CE Individuals
+  87   10172   Manteau             Clayton         HK    34    6                40   The AI-Illuminati
+  89    9019   Young               Morgan          DT    30    9                39   Cass No Technique; All Skill
+  89    7717   Zhang               Ella            CC    24   15                39   MNCCS Kaboom
+  91    9054   Matthews            Benjamin        NO    34    4                38   Krewe de Cubes
+  91   10404   Jones               DeQuan          RR    32    6                38   River Rouge Roar CE
+  93    9016   Jacy                Onanna          DT    34    3                37   Cass No Technique; All Skill
+  94    8937   Zheng               Sophia          AA    34    1                35   Tarun Tarun Tarun Sahur
+  95   10175   Cooper              Josh            HK    26    8                34   The AI-Illuminati
+  96    8841   Mateer              Anna            BE    26    4                30   BC Genome Breakthroughs
+  97    9003   Jamadagni           Pradyumna       NR    26    3                29   Northville Sonic No More Knuckles
+  98    9577   Wu                  Vincent         JA    26    1                27   2 MO + 1 JA + 1 GC SR CE Individuals
+  99   10402   Grant               Christian       RR    20    1                21   River Rouge Roar CE
+  99    7728   Lee                 Victoria        CC    20    1                21   MNCCS Kaboom
+ 101   10403   Turner              Jakari          RR    18    0                18   River Rouge Roar CE
+ 102    9018   Saeed               Zahid           DT    10    2                12   Cass No Technique; All Skill
+Section: A
+Rank     ID Team Name                                                          GEO  1   2           3       4 Total
+  1     300 BC BFHS RTF                                                        BE 250 237                       487
+  2     126 Fake News Reporters                                                WP 262 198                       460
+  3     178 TF14                                                               IU 224 210                       434
+  4     362 Ginnickgagap                                                       AA 202 231                       433
+  5     171 Artemis                                                            WP 238 187                       425
+  6     170 Money Talks                                                        WP 218 198                       416
+  7     391 Kablaow                                                            CC 204 204                       408
+  8     569 Muffin Yahoo!                                                      PB 222 168                       390
+  9     552 The AvenGers                                                       JF 210 165                       375
+ 10       6 Krewe de Cubes                                                     NO 206 139                       345
+ 11     278 BC Lunar Pioneers                                                  BE 202 140                       342
+ 12     639 Northville Sonic No More Knuckles                                  NR 182 149                       331
+ 13     363 Tarun Tarun Tarun Sahur                                            AA 174 154                       328
+ 14     121 The AI-Illuminati                                                  WP 182 128                       310
+ 15     390 MNCCS Kaboom                                                       CC 156 144                       300
+ 16     633 Ren Flokirkenuinely                                                DT 152 114                       266
+ 16     174 WPAGL SENIOR CE Individuals                                        ZZ 148 118                       266
+ 18     651 2 MO + 1 JA + 1 GC SR CE Individuals                               ZZ 136 74                        210
+ 19     621 Cass No Technique; All Skill                                       DT 138 70                        208
+ 20     283 BC Genome Breakthroughs                                            BE 134 69                        203
+ 21     666 River Rouge Roar CE                                                RR 164 28                        192
+
+
+
+
+                                                                                                  Page 5 of 7
+                             2026 AGLOA National Tournament
+                          Senior Division Current Events Standings as of 4/27/2026 1:52:40PM
+Rank     ID LAST                 FIRST             GEO    1     2    3     4 Total Team
+  1     7484   Haas              Sam             BF    58   72               130   BC BFHS RTF
+  2     9177   Byrne             Owen            ML    56   72               128   Money Talks
+  3     7669   Geyer             Rogan           AA    54   72               126   Ginnickgagap
+  4     8247   Stein             Amelia          NO    50   72               122   Krewe de Cubes
+  5     7487   Shaw              Christopher     GC    52   60               112   TF14
+  5     9486   Ho                Olivia          PB    58   54               112   Muffin Yahoo!
+  7     7919   Grupp             Maddox          SV    56   55               111   Fake News Reporters
+  8     8426   Lee               Jayeun          AA    44   63               107   Ginnickgagap
+  9     7843   Schriver          Lynndee         BF    56   48               104   BC BFHS RTF
+ 10     8863   McCanna           Payton          BE    52   50               102   BC Lunar Pioneers
+ 11     8052   Li                Yitong          CC    46   54               100   Kablaow
+ 11     8176   Maxim             Sam             ML    52   48               100   Fake News Reporters
+ 13    10322   Minacapelli-Smith Saphira         PB    42   54                96   Muffin Yahoo!
+ 13     7909   Esni              Arvand          SV    58   38                96   Fake News Reporters
+ 15     7720   Tian              Haochen         CC    36   59                95   MNCCS Kaboom
+ 15     9765   Watt              Kian            SV    50   45                95   Artemis
+ 17     7619   McKinney          Mark            MO    46   48                94   TF14
+ 17    10171   Antol             Hunter          HK    58   36                94   Artemis
+ 17     8430   Iyer              Tarun           AA    46   48                94   Tarun Tarun Tarun Sahur
+ 17     8147   Pochhareddy       Anvesh          NR    46   48                94   Northville Sonic No More Knuckles
+ 21     7810   Chacon            Ethan           MN    52   39                91   Artemis
+ 22     9791   Greene            Tony            AV    62   27                89   Fake News Reporters
+ 22     8132   Yorns             Peyton          MO    44   45                89   TF14
+ 24     8657   DeJeu             Will            BF    46   42                88   BC BFHS RTF
+ 24     2099   Gibson            Sam             BF    46   42                88   BC BFHS RTF
+ 26     8057   Bai               Yushi           CC    40   45                85   Kablaow
+ 27     8503   Horne             Shaun           DT    42   42                84   WPAGL SENIOR CE Individuals
+ 27    10174   Sikora            Andrew          HK    40   44                84   Artemis
+ 29     7928   Kauffman          Seth            MO    44   39                83   2 MO + 1 JA + 1 GC SR CE Individuals
+ 29     7821   Rowles            Dominic         ML    38   45                83   Money Talks
+ 29     8082   Yu                Andy            CC    44   39                83   Kablaow
+ 32    10475   Mohieldin         Amr             JF    28   54                82   The AvenGers
+ 32    10479   Reddy             Riya            JF    34   48                82   The AvenGers
+ 34     8930   Wang              Jeffrey         AA    48   33                81   Ginnickgagap
+ 35    10170   Bischof           Jarod           HK    50   30                80   The AI-Illuminati
+ 35     8808   Zhao              Diane           CC    50   30                80   Kablaow
+ 37     8690   Mator             Talon           AV    34   45                79   The AI-Illuminati
+ 37     8982   Triplett          Will            JF    46   33                79   The AvenGers
+ 39     7489   Hemmerlin         Deckoda         GC    42   36                78   TF14
+ 39     8527   Tang              Jennifer        AA    30   48                78   Ginnickgagap
+ 41     7718   Ye                Huawei          CC    38   39                77   MNCCS Kaboom
+ 41    10132   Martin Verdecie Dante             PB    44   33                77   WPAGL SENIOR CE Individuals
+ 41     9231   Austin            Titus           BF    44   33                77   BC BFHS RTF
+ 41    10169   Burket            Jenna           HK    38   39                77   The AI-Illuminati
+ 45     7912   Lippert           Eli             SV    44   30                74   Money Talks
+ 46     9402   Reinstadtler      Chloe           CV    34   39                73   BC Genome Breakthroughs
+ 46     8151   Rayathatha        Ashni           NR    34   39                73   Northville Sonic No More Knuckles
+ 48     9660   Clement           Olaoluwa        DT    36   36                72   Ren Flokirkenuinely
+ 48    10173   Wagner            Zane            HK    42   30                72   Money Talks
+ 48    10461   Chakravarty       Ujesh           JF    42   30                72   The AvenGers
+ 51     2528   Lee               Caleb           AA    32   39                71   Tarun Tarun Tarun Sahur
+ 52     7448   Ledet             Cruz            NO    50   20                70   Krewe de Cubes
+ 52     9580   Saichandran       Vansh           NR    38   32                70   Northville Sonic No More Knuckles
+ 54     8035   Howlett           Shayne          BL    42   27                69   BC Lunar Pioneers
+ 54     8663   Reynolds          Calla           FR    42   27                69   BC Lunar Pioneers
+ 56     8431   Jovanovic         Luka            AA    38   30                68   Tarun Tarun Tarun Sahur
+ 56     7716   Gong              Ada             CC    38   30                68   MNCCS Kaboom
+ 58    10399   Daniels-McNair    Autumn          RR    52   14                66   River Rouge Roar CE
+ 58     9633   Sarkar            Mrittika        DT    20   46                66   Cass No Technique; All Skill
+ 60     8148   Akinyemi          Ayo             NR    38   27                65   Northville Sonic No More Knuckles
+ 61     7908   Kravec            Michael         SV    34   30                64   Fake News Reporters
+ 62     8542   Lian              Winnie          JA    34   28                62   WPAGL SENIOR CE Individuals
+ 62    10323   Storey            Geneveve        PB    32   30                62   Muffin Yahoo!
+ 64     9192   Portoulas         Felicity        LP    38   23                61   Artemis
+ 64     9339   Conti             Angelo          MO    40   21                61   TF14
+ 64     7385   Tadiaman          Jana            PB    42   19                61   Muffin Yahoo!
+ 67     7853   Cunningham        Abby            GC    38   22                60   2 MO + 1 JA + 1 GC SR CE Individuals
+ 67     9602   Aricioglu         Burak           AA    24   36                60   Tarun Tarun Tarun Sahur
+ 67    10482   Tseng             Christine       JF    60    0                60   The AvenGers
+ 67     8063   Meng              Xuncheng        CC    24   36                60   Kablaow
+ 71    10131   Roland            Jarrett         PB    48   11                59   Muffin Yahoo!
+ 71     8366   Watterson         Ben             ML    38   21                59   Money Talks
+ 73     8218   Farnsworth        Jane            NO    34   24                58   Krewe de Cubes
+ 74     8232   McCammon          Cate            NO    38   19                57   Krewe de Cubes
+                                                                                                Page 6 of 7
+                              2026 AGLOA National Tournament
+                           Senior Division Current Events Standings as of 4/27/2026 1:52:40PM
+ 75    9418   Schreibeis          Cara            BE    42   14                56   BC Genome Breakthroughs
+ 75    9366   Blank               Colton          FR    38   18                56   BC Lunar Pioneers
+ 75    9664   Roberts             Elise           DT    28   28                56   Ren Flokirkenuinely
+ 78    8507   Piper               Darius          DT    40   14                54   Ren Flokirkenuinely
+ 78   10439   Reason              Dante           DT    44   10                54   Cass No Technique; All Skill
+ 80   10401   Tolbert             Karhree         RR    42    7                49   River Rouge Roar CE
+ 81    7805   VanDeCar            Olivia          FR    28   18                46   BC Lunar Pioneers
+ 82   10252   Zito                Kylie           HO    32   12                44   BC Genome Breakthroughs
+ 83   10452   Lillard             Malik           DT    28   15                43   WPAGL SENIOR CE Individuals
+ 83    8511   Ukomadu             Jeniffer        DT    20   23                43   Ren Flokirkenuinely
+ 85    7670   Wu                  Jessica         AA    26   15                41   Ginnickgagap
+ 85    8528   McConico            Ava             DT    28   13                41   Ren Flokirkenuinely
+ 87    7923   Whippo              Joey            MO    28   12                40   2 MO + 1 JA + 1 GC SR CE Individuals
+ 87   10172   Manteau             Clayton         HK    34    6                40   The AI-Illuminati
+ 89    9019   Young               Morgan          DT    30    9                39   Cass No Technique; All Skill
+ 89    7717   Zhang               Ella            CC    24   15                39   MNCCS Kaboom
+ 91    9054   Matthews            Benjamin        NO    34    4                38   Krewe de Cubes
+ 91   10404   Jones               DeQuan          RR    32    6                38   River Rouge Roar CE
+ 93    9016   Jacy                Onanna          DT    34    3                37   Cass No Technique; All Skill
+ 94    8937   Zheng               Sophia          AA    34    1                35   Tarun Tarun Tarun Sahur
+ 95   10175   Cooper              Josh            HK    26    8                34   The AI-Illuminati
+ 96    8841   Mateer              Anna            BE    26    4                30   BC Genome Breakthroughs
+ 97    9003   Jamadagni           Pradyumna       NR    26    3                29   Northville Sonic No More Knuckles
+ 98    9577   Wu                  Vincent         JA    26    1                27   2 MO + 1 JA + 1 GC SR CE Individuals
+ 99   10402   Grant               Christian       RR    20    1                21   River Rouge Roar CE
+ 99    7728   Lee                 Victoria        CC    20    1                21   MNCCS Kaboom
+101   10403   Turner              Jakari          RR    18    0                18   River Rouge Roar CE
+102    9018   Saeed               Zahid           DT    10    2                12   Cass No Technique; All Skill
+
+
+
+
+                                                                                                 Page 7 of 7
+

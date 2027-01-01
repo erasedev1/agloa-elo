@@ -1,0 +1,559 @@
+                          2026 AGLOA National Tournament
+                         Middle Division Presidents Standings as of 4/25/2026 12:20:32PM
+Section: A
+Rank      ID Team Name                                                       GEO       1   2     3           4 Total
+   1     376 LeAcademic James                                                AA      296                         296
+   2      11 What's the Worst That Could Happen?                             NO      294                         294
+   3     228 It's MY Cherry Tree                                             IU      282                         282
+   3     459 John Banana                                                     PB      282                         282
+   5     436 Strawberry Prop Tarts                                           SB      276                         276
+   6      12 Masters of the AG V                                             NO      254                         254
+   6     545 Team Zhang                                                      JF      254                         254
+   8     377 AG Anunoby                                                      AA      252                         252
+   9     460 The Dishonest Abes                                              PB      248                         248
+  10     608 CharMeck Big Brainers                                           CM      232                         232
+  11     378 Genuine Team Name                                               AA      212                         212
+  12      13 Adrian Owes Us 5 Bucks                                          NO      208                         208
+  13     299 BC Old HickoryΓÇÖs Crew                                         BE      204                         204
+  13     104 Executive Level                                                 WP      204                         204
+  15     559 Pres Pros                                                       PB      174                         174
+  16     229 We'll Be Back                                                   IU      172                         172
+  17     461 Alexander Hamilton                                              PB      170                         170
+  18     547 Dubai Chewy Cookies                                             JF      164                         164
+  19     105 Give Me the Benjamins                                           WP      142                         142
+  20     474 BC Polk-ing Fun                                                 BE      136                         136
+  21     548 D-Jetz                                                          JF      134                         134
+  21     385 The Unstoppables                                                PH      134                         134
+  23     624 Clippert Southwest Eagles                                       DT      130                         130
+  24     163 We Are Very Smart                                               PH      124                         124
+  25     141 WPAGL MID PRES Individuals                                      ZZ      112                         112
+  26     475 BC Grant Us The Dub                                             BE       82                          82
+  27     626 FLICS Cinnamon Sticks                                           DT       80                          80
+  28     625 FLICS Pop Rocks                                                 DT       72                          72
+
+
+
+
+                                                                                               Page 1 of 9
+                                   2026 AGLOA National Tournament
+                                  Middle Division Presidents Standings as of 4/25/2026 12:20:32PM
+Rank     ID LAST                     FIRST              GEO     1     2      3     4 Total Team
+   1    9285   Jones                Langston          NO     70                       70   Masters of the AG V
+   2    9723   Rivenburgh           Marie             NO     68                       68   What's the Worst That Could Happen?
+   3    9956   Subbu Arumugam       Jyothsana         AA     66                       66   LeAcademic James
+   3   10331   Gibson               Adrian            NO     66                       66   Adrian Owes Us 5 Bucks
+   5    8666   Tustin               Alexander         SR     64                       64   It's MY Cherry Tree
+   5    9294   Saquet               Veronica          NO     64                       64   What's the Worst That Could Happen?
+   5    9541   Xu                   Jennifer          JF     64                       64   Team Zhang
+   5   10016   Pattam               Roshan            JF     64                       64   Team Zhang
+   5   10490   Raval                Hetvi             CM     64                       64   CharMeck Big Brainers
+  10    9548   Bastoe               Micah             SB     60                       60   Strawberry Prop Tarts
+  10    8678   Brocklehurst         Penn              LV     60                       60   It's MY Cherry Tree
+  10   10372   Dong                 Shuhao            AA     60                       60   Genuine Team Name
+  10    8928   Chowdhury            Priyam            AA     60                       60   LeAcademic James
+  10    9287   Kirchem              Charles           NO     60                       60   Masters of the AG V
+  10    9404   Roperti              Daniel            CV     60                       60   BC Old HickoryΓÇÖs Crew
+  10    8111   McMullin             Jack              SB     60                       60   Strawberry Prop Tarts
+  10   10009   Wu                   Elaine            AA     60                       60   AG Anunoby
+  10   10317   Zurita               Aaron             PB     60                       60   John Banana
+  19   10305   Bobolia              Nicholas          PB     58                       58   John Banana
+  19    8927   Sivaramakrishnan     Siddharth         AA     58                       58   LeAcademic James
+  19    8925   Lee                  Jaeyoung          AA     58                       58   LeAcademic James
+  19   10315   Sharief              Zain              PB     58                       58   John Banana
+  19   10313   Sandoval             Dominic           PB     58                       58   The Dishonest Abes
+  24    9290   Davis                Henry             NO     56                       56   What's the Worst That Could Happen?
+  24    9964   Wasnik               Ishaan            AA     56                       56   AG Anunoby
+  26   10117   Zulmar               Wiseline          PB     54                       54   The Dishonest Abes
+  26    8716   Saylor               Xander            KC     54                       54   It's MY Cherry Tree
+  26    9540   Ashad                Saffat            JF     54                       54   Team Zhang
+  26    8446   Rajesh               Ashwath           PB     54                       54   John Banana
+  26    8926   Sharma               Vihaan            AA     54                       54   LeAcademic James
+  26    9549   Bauer                Tyler             SB     54                       54   Strawberry Prop Tarts
+  26    9725   Neill                Claire            NO     54                       54   What's the Worst That Could Happen?
+  26   10412   Kass                 Curtis            SB     54                       54   Strawberry Prop Tarts
+  26    9356   Luster               Landin            MA     54                       54   WPAGL MID PRES Individuals
+  26    9144   McElravy             Deklan            KC     54                       54   It's MY Cherry Tree
+  36    9466   Chowdhury            Mahd              PB     52                       52   John Banana
+  36    8206   Bartlett             Lucie             NO     52                       52   What's the Worst That Could Happen?
+  36    9461   Fu                   Emma              AA     52                       52   AG Anunoby
+  36    8802   Vimal                Ashwath           CM     52                       52   CharMeck Big Brainers
+  36   10406   Ashida               Daniel            AA     52                       52   AG Anunoby
+  41    9727   Bergman              Raymond           NO     50                       50   Masters of the AG V
+  41    9220   Verbois              Elise             GC     50                       50   It's MY Cherry Tree
+  41    9289   Stein                Elliot            NO     50                       50   Masters of the AG V
+  41    9465   Abrams               Micah             PB     50                       50   The Dishonest Abes
+  45   10206   Rigatti              Miles             ML     48                       48   Executive Level
+  45    8136   Lowry                Kaleb             HI     48                       48   We'll Be Back
+  45    9726   Steger               Samantha          NO     48                       48   Adrian Owes Us 5 Bucks
+  45   10017   Paragi               Adhrit            JF     48                       48   Team Zhang
+  45    8648   Olson                Grant             HO     48                       48   BC Old HickoryΓÇÖs Crew
+  45   10032   Capstick             Jonah             SB     48                       48   Strawberry Prop Tarts
+  45   10181   Naughton             Keegan            HK     48                       48   Executive Level
+  45    8890   Chan                 Katherine         PB     48                       48   The Dishonest Abes
+  53   10307   Chen                 Miya              PB     46                       46   Pres Pros
+  53   10240   McKissick            Molly             CV     46                       46   BC Old HickoryΓÇÖs Crew
+  53   10462   Chen                 Ethan             JF     46                       46   D-Jetz
+  53   10491   Liu                  Phelia            CM     46                       46   CharMeck Big Brainers
+  53    9460   Giddu                Rohit             AA     46                       46   Genuine Team Name
+  53   10470   Kumbala              Himani            JF     46                       46   Dubai Chewy Cookies
+  59   10166   Summerville          Luke              KC     44                       44   We'll Be Back
+  59    9475   Shandalingam         Diya              PB     44                       44   Pres Pros
+  61    9952   Lu                   Alexander         AA     42                       42   Genuine Team Name
+  61   10306   Cassini              Noah              PB     42                       42   Alexander Hamilton
+  63    8772   Browne               Emily             SV     40                       40   Executive Level
+  64   10125   Nambiar              Jithin            PB     38                       38   The Dishonest Abes
+  64    9041   Tonda                Mara              PH     38                       38   The Unstoppables
+  64   10488   Yeruva               Serena            CM     38                       38   CharMeck Big Brainers
+  64   10262   Sckena               Rudy              LP     38                       38   Give Me the Benjamins
+  64   10308   Devireddy            Khyati            PB     38                       38   Alexander Hamilton
+  64   10373   Chen                 Luca              AA     38                       38   Genuine Team Name
+  64    8559   Gutierrez            Edgar             DT     38                       38   Clippert Southwest Eagles
+  71    9172   Swope                Cameron           SV     36                       36   Give Me the Benjamins
+  71   10114   Siddiqui             Arham             PB     36                       36   Pres Pros
+  71   10465   Edwards              Jasper            JF     36                       36   Dubai Chewy Cookies
+  71    9902   Donaldson            Landon            SV     36                       36   Executive Level
+                                                                                                         Page 2 of 9
+                               2026 AGLOA National Tournament
+                              Middle Division Presidents Standings as of 4/25/2026 12:20:32PM
+ 71   10120   Vishakh           Rishik             PB     36                       36   Alexander Hamilton
+ 71   10309   Jakubowski        Maksymilian        PB     36                       36   Alexander Hamilton
+ 71    9042   Tonda             Sara               PH     36                       36   The Unstoppables
+ 71   10445   Jones             Emily              DT     36                       36   FLICS Cinnamon Sticks
+ 71    9230   Sims              Charron            BF     36                       36   BC Polk-ing Fun
+ 80    8825   Wible             Matthew            HI     34                       34   We'll Be Back
+ 80    9903   Iesue             Lucas              SV     34                       34   Give Me the Benjamins
+ 80   10332   Dietzway          Collin             NO     34                       34   Adrian Owes Us 5 Bucks
+ 80   10312   Le                Max                PB     34                       34   Pres Pros
+ 80   10476   Paragi            Rutu               JF     34                       34   Dubai Chewy Cookies
+ 85   10472   Liu               Tony               JF     32                       32   D-Jetz
+ 85    8826   Wible             Ryan               HI     32                       32   We'll Be Back
+ 85    9953   Chen              Alex               AA     32                       32   AG Anunoby
+ 85    8765   kaye              brennan            SV     32                       32   Executive Level
+ 85    8334   Chowdhary         Rishi              CM     32                       32   CharMeck Big Brainers
+ 85   10387   Nilsen            Elaina             BX     32                       32   BC Old HickoryΓÇÖs Crew
+ 85   10230   Smith             Harry              RW     32                       32   WPAGL MID PRES Individuals
+ 85   10329   Judge             Charlotte          NO     32                       32   Adrian Owes Us 5 Bucks
+ 85    9500   Chen              Chloe!!            PH     32                       32   We Are Very Smart
+ 94   10020   Rajesh            Ananya             JF     30                       30   Dubai Chewy Cookies
+ 94   10357   Tatlow            Logan              NB     30                       30   BC Polk-ing Fun
+ 94    2094   Williams          Michael            RO     30                       30   BC Polk-ing Fun
+ 94   10048   Pitt              Zendayah           DT     30                       30   FLICS Pop Rocks
+ 98    9046   Slinin            Ellie              PH     28                       28   We Are Very Smart
+ 98   10330   Galey             Felix              NO     28                       28   Adrian Owes Us 5 Bucks
+ 98    9044   White             Allie              PH     28                       28   The Unstoppables
+101    8992   Montaivo          Angel              DT     26                       26   Clippert Southwest Eagles
+101    8852   Honey             Logan              BE     26                       26   WPAGL MID PRES Individuals
+101   10464   Dong              Valor              JF     26                       26   D-Jetz
+101   10374   Yuan              Audrey             AA     26                       26   Genuine Team Name
+101    9634   Urbina            Matthew            DT     26                       26   Clippert Southwest Eagles
+106    9071   Wiggins           Trip               NO     24                       24   Masters of the AG V
+106    8990   McCoy             Michael            DT     24                       24   Clippert Southwest Eagles
+106    9744   Parekh            Rohan              ML     24                       24   Give Me the Benjamins
+106   10019   Muralidhar        Dhyuti             JF     24                       24   Team Zhang
+110    9501   Glover            Kennedy            PH     22                       22   We Are Very Smart
+110    9503   Skott             Nathan?            PH     22                       22   We Are Very Smart
+112    9826   Collins           Ivy                BF     20                       20   BC Polk-ing Fun
+112    9043   Brantley          Morgan             PH     20                       20   We Are Very Smart
+112    9413   Cothen            Margie             BE     20                       20   BC Grant Us The Dub
+112    9919   Ramsey            Alex               BE     20                       20   BC Grant Us The Dub
+112    9039   Prather           Jonethan           PH     20                       20   The Unstoppables
+112    9361   Schomburg         Lucas              FR     20                       20   BC Polk-ing Fun
+118   10478   Rana              Zaenab             JF     18                       18   D-Jetz
+118   10310   Kamal             Ayaan              PB     18                       18   Alexander Hamilton
+118   10216   Jones             Olivia             BF     18                       18   BC Old HickoryΓÇÖs Crew
+118   10474   Mohieldin         Sayid              JF     18                       18   Dubai Chewy Cookies
+118    9827   Dengler           Jase               BF     18                       18   BC Grant Us The Dub
+118    8847   Rodgers           Henry              BE     18                       18   BC Grant Us The Dub
+124   10429   Alduais           Faris              DT     16                       16   Clippert Southwest Eagles
+124   10051   Cooper            Shyne              DT     16                       16   FLICS Pop Rocks
+126   10447   Bronaugh          Ava                DT     14                       14   FLICS Cinnamon Sticks
+126    9228   Schandelmeier     Paige              BU     14                       14   We'll Be Back
+126   10314   Shah              Raayan             PB     14                       14   Pres Pros
+126   10444   Coleman           Elise              DT     14                       14   FLICS Cinnamon Sticks
+130   10021   Yu                Zhiming            JF     12                       12   D-Jetz
+130   10360   Mudedla           Lipika             PH     12                       12   The Unstoppables
+130   10446   McSwain           Khalif             DT     12                       12   FLICS Cinnamon Sticks
+133   10448   Johnson           Davon              DT     10                       10   FLICS Pop Rocks
+133   10050   Muhammad          Samiyah            DT     10                       10   FLICS Pop Rocks
+133   10182   Rujak             Layla              HK     10                       10   Give Me the Benjamins
+136    8846   Daskalakis        Gia                BE      6                        6   BC Grant Us The Dub
+136   10505   Mbah              Ava                DT      6                        6   FLICS Pop Rocks
+138   10053   Bell              Aubrie             DT      4                        4   FLICS Cinnamon Sticks
+
+
+
+
+                                                                                                      Page 3 of 9
+                          2026 AGLOA National Tournament
+                         Middle Division Presidents Standings as of 4/25/2026 12:20:32PM
+Section: A
+Rank      ID Team Name                                                       GEO       1   2     3           4 Total
+   1     376 LeAcademic James                                                AA      296                         296
+   2      11 What's the Worst That Could Happen?                             NO      294                         294
+   3     228 It's MY Cherry Tree                                             IU      282                         282
+   3     459 John Banana                                                     PB      282                         282
+   5     436 Strawberry Prop Tarts                                           SB      276                         276
+   6      12 Masters of the AG V                                             NO      254                         254
+   6     545 Team Zhang                                                      JF      254                         254
+   8     377 AG Anunoby                                                      AA      252                         252
+   9     460 The Dishonest Abes                                              PB      248                         248
+  10     608 CharMeck Big Brainers                                           CM      232                         232
+  11     378 Genuine Team Name                                               AA      212                         212
+  12      13 Adrian Owes Us 5 Bucks                                          NO      208                         208
+  13     299 BC Old HickoryΓÇÖs Crew                                         BE      204                         204
+  13     104 Executive Level                                                 WP      204                         204
+  15     559 Pres Pros                                                       PB      174                         174
+  16     229 We'll Be Back                                                   IU      172                         172
+  17     461 Alexander Hamilton                                              PB      170                         170
+  18     547 Dubai Chewy Cookies                                             JF      164                         164
+  19     105 Give Me the Benjamins                                           WP      142                         142
+  20     474 BC Polk-ing Fun                                                 BE      136                         136
+  21     548 D-Jetz                                                          JF      134                         134
+  21     385 The Unstoppables                                                PH      134                         134
+  23     624 Clippert Southwest Eagles                                       DT      130                         130
+  24     163 We Are Very Smart                                               PH      124                         124
+  25     141 WPAGL MID PRES Individuals                                      ZZ      112                         112
+  26     475 BC Grant Us The Dub                                             BE       82                          82
+  27     626 FLICS Cinnamon Sticks                                           DT       80                          80
+  28     625 FLICS Pop Rocks                                                 DT       72                          72
+
+
+
+
+                                                                                               Page 4 of 9
+                                   2026 AGLOA National Tournament
+                                  Middle Division Presidents Standings as of 4/25/2026 12:20:32PM
+Rank     ID LAST                     FIRST              GEO     1     2      3     4 Total Team
+   1    9285   Jones                Langston          NO     70                       70   Masters of the AG V
+   2    9723   Rivenburgh           Marie             NO     68                       68   What's the Worst That Could Happen?
+   3    9956   Subbu Arumugam       Jyothsana         AA     66                       66   LeAcademic James
+   3   10331   Gibson               Adrian            NO     66                       66   Adrian Owes Us 5 Bucks
+   5    8666   Tustin               Alexander         SR     64                       64   It's MY Cherry Tree
+   5    9294   Saquet               Veronica          NO     64                       64   What's the Worst That Could Happen?
+   5    9541   Xu                   Jennifer          JF     64                       64   Team Zhang
+   5   10016   Pattam               Roshan            JF     64                       64   Team Zhang
+   5   10490   Raval                Hetvi             CM     64                       64   CharMeck Big Brainers
+  10    9548   Bastoe               Micah             SB     60                       60   Strawberry Prop Tarts
+  10    8678   Brocklehurst         Penn              LV     60                       60   It's MY Cherry Tree
+  10   10372   Dong                 Shuhao            AA     60                       60   Genuine Team Name
+  10    8928   Chowdhury            Priyam            AA     60                       60   LeAcademic James
+  10    9287   Kirchem              Charles           NO     60                       60   Masters of the AG V
+  10    9404   Roperti              Daniel            CV     60                       60   BC Old HickoryΓÇÖs Crew
+  10    8111   McMullin             Jack              SB     60                       60   Strawberry Prop Tarts
+  10   10009   Wu                   Elaine            AA     60                       60   AG Anunoby
+  10   10317   Zurita               Aaron             PB     60                       60   John Banana
+  19   10305   Bobolia              Nicholas          PB     58                       58   John Banana
+  19    8927   Sivaramakrishnan     Siddharth         AA     58                       58   LeAcademic James
+  19    8925   Lee                  Jaeyoung          AA     58                       58   LeAcademic James
+  19   10315   Sharief              Zain              PB     58                       58   John Banana
+  19   10313   Sandoval             Dominic           PB     58                       58   The Dishonest Abes
+  24    9290   Davis                Henry             NO     56                       56   What's the Worst That Could Happen?
+  24    9964   Wasnik               Ishaan            AA     56                       56   AG Anunoby
+  26   10117   Zulmar               Wiseline          PB     54                       54   The Dishonest Abes
+  26    8716   Saylor               Xander            KC     54                       54   It's MY Cherry Tree
+  26    9540   Ashad                Saffat            JF     54                       54   Team Zhang
+  26    8446   Rajesh               Ashwath           PB     54                       54   John Banana
+  26    8926   Sharma               Vihaan            AA     54                       54   LeAcademic James
+  26    9549   Bauer                Tyler             SB     54                       54   Strawberry Prop Tarts
+  26    9725   Neill                Claire            NO     54                       54   What's the Worst That Could Happen?
+  26   10412   Kass                 Curtis            SB     54                       54   Strawberry Prop Tarts
+  26    9356   Luster               Landin            MA     54                       54   WPAGL MID PRES Individuals
+  26    9144   McElravy             Deklan            KC     54                       54   It's MY Cherry Tree
+  36    9466   Chowdhury            Mahd              PB     52                       52   John Banana
+  36    8206   Bartlett             Lucie             NO     52                       52   What's the Worst That Could Happen?
+  36    9461   Fu                   Emma              AA     52                       52   AG Anunoby
+  36    8802   Vimal                Ashwath           CM     52                       52   CharMeck Big Brainers
+  36   10406   Ashida               Daniel            AA     52                       52   AG Anunoby
+  41    9727   Bergman              Raymond           NO     50                       50   Masters of the AG V
+  41    9220   Verbois              Elise             GC     50                       50   It's MY Cherry Tree
+  41    9289   Stein                Elliot            NO     50                       50   Masters of the AG V
+  41    9465   Abrams               Micah             PB     50                       50   The Dishonest Abes
+  45   10206   Rigatti              Miles             ML     48                       48   Executive Level
+  45    8136   Lowry                Kaleb             HI     48                       48   We'll Be Back
+  45    9726   Steger               Samantha          NO     48                       48   Adrian Owes Us 5 Bucks
+  45   10017   Paragi               Adhrit            JF     48                       48   Team Zhang
+  45    8648   Olson                Grant             HO     48                       48   BC Old HickoryΓÇÖs Crew
+  45   10032   Capstick             Jonah             SB     48                       48   Strawberry Prop Tarts
+  45   10181   Naughton             Keegan            HK     48                       48   Executive Level
+  45    8890   Chan                 Katherine         PB     48                       48   The Dishonest Abes
+  53   10307   Chen                 Miya              PB     46                       46   Pres Pros
+  53   10240   McKissick            Molly             CV     46                       46   BC Old HickoryΓÇÖs Crew
+  53   10462   Chen                 Ethan             JF     46                       46   D-Jetz
+  53   10491   Liu                  Phelia            CM     46                       46   CharMeck Big Brainers
+  53    9460   Giddu                Rohit             AA     46                       46   Genuine Team Name
+  53   10470   Kumbala              Himani            JF     46                       46   Dubai Chewy Cookies
+  59   10166   Summerville          Luke              KC     44                       44   We'll Be Back
+  59    9475   Shandalingam         Diya              PB     44                       44   Pres Pros
+  61    9952   Lu                   Alexander         AA     42                       42   Genuine Team Name
+  61   10306   Cassini              Noah              PB     42                       42   Alexander Hamilton
+  63    8772   Browne               Emily             SV     40                       40   Executive Level
+  64   10125   Nambiar              Jithin            PB     38                       38   The Dishonest Abes
+  64    9041   Tonda                Mara              PH     38                       38   The Unstoppables
+  64   10488   Yeruva               Serena            CM     38                       38   CharMeck Big Brainers
+  64   10262   Sckena               Rudy              LP     38                       38   Give Me the Benjamins
+  64   10308   Devireddy            Khyati            PB     38                       38   Alexander Hamilton
+  64   10373   Chen                 Luca              AA     38                       38   Genuine Team Name
+  64    8559   Gutierrez            Edgar             DT     38                       38   Clippert Southwest Eagles
+  71    9172   Swope                Cameron           SV     36                       36   Give Me the Benjamins
+  71   10114   Siddiqui             Arham             PB     36                       36   Pres Pros
+  71   10465   Edwards              Jasper            JF     36                       36   Dubai Chewy Cookies
+  71    9902   Donaldson            Landon            SV     36                       36   Executive Level
+                                                                                                         Page 5 of 9
+                               2026 AGLOA National Tournament
+                              Middle Division Presidents Standings as of 4/25/2026 12:20:32PM
+ 71   10120   Vishakh           Rishik             PB     36                       36   Alexander Hamilton
+ 71   10309   Jakubowski        Maksymilian        PB     36                       36   Alexander Hamilton
+ 71    9042   Tonda             Sara               PH     36                       36   The Unstoppables
+ 71   10445   Jones             Emily              DT     36                       36   FLICS Cinnamon Sticks
+ 71    9230   Sims              Charron            BF     36                       36   BC Polk-ing Fun
+ 80    8825   Wible             Matthew            HI     34                       34   We'll Be Back
+ 80    9903   Iesue             Lucas              SV     34                       34   Give Me the Benjamins
+ 80   10332   Dietzway          Collin             NO     34                       34   Adrian Owes Us 5 Bucks
+ 80   10312   Le                Max                PB     34                       34   Pres Pros
+ 80   10476   Paragi            Rutu               JF     34                       34   Dubai Chewy Cookies
+ 85   10472   Liu               Tony               JF     32                       32   D-Jetz
+ 85    8826   Wible             Ryan               HI     32                       32   We'll Be Back
+ 85    9953   Chen              Alex               AA     32                       32   AG Anunoby
+ 85    8765   kaye              brennan            SV     32                       32   Executive Level
+ 85    8334   Chowdhary         Rishi              CM     32                       32   CharMeck Big Brainers
+ 85   10387   Nilsen            Elaina             BX     32                       32   BC Old HickoryΓÇÖs Crew
+ 85   10230   Smith             Harry              RW     32                       32   WPAGL MID PRES Individuals
+ 85   10329   Judge             Charlotte          NO     32                       32   Adrian Owes Us 5 Bucks
+ 85    9500   Chen              Chloe!!            PH     32                       32   We Are Very Smart
+ 94   10020   Rajesh            Ananya             JF     30                       30   Dubai Chewy Cookies
+ 94   10357   Tatlow            Logan              NB     30                       30   BC Polk-ing Fun
+ 94    2094   Williams          Michael            RO     30                       30   BC Polk-ing Fun
+ 94   10048   Pitt              Zendayah           DT     30                       30   FLICS Pop Rocks
+ 98    9046   Slinin            Ellie              PH     28                       28   We Are Very Smart
+ 98   10330   Galey             Felix              NO     28                       28   Adrian Owes Us 5 Bucks
+ 98    9044   White             Allie              PH     28                       28   The Unstoppables
+101    8992   Montaivo          Angel              DT     26                       26   Clippert Southwest Eagles
+101    8852   Honey             Logan              BE     26                       26   WPAGL MID PRES Individuals
+101   10464   Dong              Valor              JF     26                       26   D-Jetz
+101   10374   Yuan              Audrey             AA     26                       26   Genuine Team Name
+101    9634   Urbina            Matthew            DT     26                       26   Clippert Southwest Eagles
+106    9071   Wiggins           Trip               NO     24                       24   Masters of the AG V
+106    8990   McCoy             Michael            DT     24                       24   Clippert Southwest Eagles
+106    9744   Parekh            Rohan              ML     24                       24   Give Me the Benjamins
+106   10019   Muralidhar        Dhyuti             JF     24                       24   Team Zhang
+110    9501   Glover            Kennedy            PH     22                       22   We Are Very Smart
+110    9503   Skott             Nathan?            PH     22                       22   We Are Very Smart
+112    9826   Collins           Ivy                BF     20                       20   BC Polk-ing Fun
+112    9043   Brantley          Morgan             PH     20                       20   We Are Very Smart
+112    9413   Cothen            Margie             BE     20                       20   BC Grant Us The Dub
+112    9919   Ramsey            Alex               BE     20                       20   BC Grant Us The Dub
+112    9039   Prather           Jonethan           PH     20                       20   The Unstoppables
+112    9361   Schomburg         Lucas              FR     20                       20   BC Polk-ing Fun
+118   10478   Rana              Zaenab             JF     18                       18   D-Jetz
+118   10310   Kamal             Ayaan              PB     18                       18   Alexander Hamilton
+118   10216   Jones             Olivia             BF     18                       18   BC Old HickoryΓÇÖs Crew
+118   10474   Mohieldin         Sayid              JF     18                       18   Dubai Chewy Cookies
+118    9827   Dengler           Jase               BF     18                       18   BC Grant Us The Dub
+118    8847   Rodgers           Henry              BE     18                       18   BC Grant Us The Dub
+124   10429   Alduais           Faris              DT     16                       16   Clippert Southwest Eagles
+124   10051   Cooper            Shyne              DT     16                       16   FLICS Pop Rocks
+126   10447   Bronaugh          Ava                DT     14                       14   FLICS Cinnamon Sticks
+126    9228   Schandelmeier     Paige              BU     14                       14   We'll Be Back
+126   10314   Shah              Raayan             PB     14                       14   Pres Pros
+126   10444   Coleman           Elise              DT     14                       14   FLICS Cinnamon Sticks
+130   10021   Yu                Zhiming            JF     12                       12   D-Jetz
+130   10360   Mudedla           Lipika             PH     12                       12   The Unstoppables
+130   10446   McSwain           Khalif             DT     12                       12   FLICS Cinnamon Sticks
+133   10448   Johnson           Davon              DT     10                       10   FLICS Pop Rocks
+133   10050   Muhammad          Samiyah            DT     10                       10   FLICS Pop Rocks
+133   10182   Rujak             Layla              HK     10                       10   Give Me the Benjamins
+136    8846   Daskalakis        Gia                BE      6                        6   BC Grant Us The Dub
+136   10505   Mbah              Ava                DT      6                        6   FLICS Pop Rocks
+138   10053   Bell              Aubrie             DT      4                        4   FLICS Cinnamon Sticks
+
+
+
+
+                                                                                                      Page 6 of 9
+                          2026 AGLOA National Tournament
+                         Middle Division Presidents Standings as of 4/25/2026 12:20:32PM
+Section: A
+Rank      ID Team Name                                                       GEO       1   2     3           4 Total
+   1     376 LeAcademic James                                                AA      296                         296
+   2      11 What's the Worst That Could Happen?                             NO      294                         294
+   3     228 It's MY Cherry Tree                                             IU      282                         282
+   3     459 John Banana                                                     PB      282                         282
+   5     436 Strawberry Prop Tarts                                           SB      276                         276
+   6      12 Masters of the AG V                                             NO      254                         254
+   6     545 Team Zhang                                                      JF      254                         254
+   8     377 AG Anunoby                                                      AA      252                         252
+   9     460 The Dishonest Abes                                              PB      248                         248
+  10     608 CharMeck Big Brainers                                           CM      232                         232
+  11     378 Genuine Team Name                                               AA      212                         212
+  12      13 Adrian Owes Us 5 Bucks                                          NO      208                         208
+  13     299 BC Old HickoryΓÇÖs Crew                                         BE      204                         204
+  13     104 Executive Level                                                 WP      204                         204
+  15     559 Pres Pros                                                       PB      174                         174
+  16     229 We'll Be Back                                                   IU      172                         172
+  17     461 Alexander Hamilton                                              PB      170                         170
+  18     547 Dubai Chewy Cookies                                             JF      164                         164
+  19     105 Give Me the Benjamins                                           WP      142                         142
+  20     474 BC Polk-ing Fun                                                 BE      136                         136
+  21     548 D-Jetz                                                          JF      134                         134
+  21     385 The Unstoppables                                                PH      134                         134
+  23     624 Clippert Southwest Eagles                                       DT      130                         130
+  24     163 We Are Very Smart                                               PH      124                         124
+  25     141 WPAGL MID PRES Individuals                                      ZZ      112                         112
+  26     475 BC Grant Us The Dub                                             BE       82                          82
+  27     626 FLICS Cinnamon Sticks                                           DT       80                          80
+  28     625 FLICS Pop Rocks                                                 DT       72                          72
+
+
+
+
+                                                                                               Page 7 of 9
+                                   2026 AGLOA National Tournament
+                                  Middle Division Presidents Standings as of 4/25/2026 12:20:32PM
+Rank     ID LAST                     FIRST              GEO     1     2      3     4 Total Team
+   1    9285   Jones                Langston          NO     70                       70   Masters of the AG V
+   2    9723   Rivenburgh           Marie             NO     68                       68   What's the Worst That Could Happen?
+   3    9956   Subbu Arumugam       Jyothsana         AA     66                       66   LeAcademic James
+   3   10331   Gibson               Adrian            NO     66                       66   Adrian Owes Us 5 Bucks
+   5    8666   Tustin               Alexander         SR     64                       64   It's MY Cherry Tree
+   5    9294   Saquet               Veronica          NO     64                       64   What's the Worst That Could Happen?
+   5    9541   Xu                   Jennifer          JF     64                       64   Team Zhang
+   5   10016   Pattam               Roshan            JF     64                       64   Team Zhang
+   5   10490   Raval                Hetvi             CM     64                       64   CharMeck Big Brainers
+  10    9548   Bastoe               Micah             SB     60                       60   Strawberry Prop Tarts
+  10    8678   Brocklehurst         Penn              LV     60                       60   It's MY Cherry Tree
+  10   10372   Dong                 Shuhao            AA     60                       60   Genuine Team Name
+  10    8928   Chowdhury            Priyam            AA     60                       60   LeAcademic James
+  10    9287   Kirchem              Charles           NO     60                       60   Masters of the AG V
+  10    9404   Roperti              Daniel            CV     60                       60   BC Old HickoryΓÇÖs Crew
+  10    8111   McMullin             Jack              SB     60                       60   Strawberry Prop Tarts
+  10   10009   Wu                   Elaine            AA     60                       60   AG Anunoby
+  10   10317   Zurita               Aaron             PB     60                       60   John Banana
+  19   10305   Bobolia              Nicholas          PB     58                       58   John Banana
+  19    8927   Sivaramakrishnan     Siddharth         AA     58                       58   LeAcademic James
+  19    8925   Lee                  Jaeyoung          AA     58                       58   LeAcademic James
+  19   10315   Sharief              Zain              PB     58                       58   John Banana
+  19   10313   Sandoval             Dominic           PB     58                       58   The Dishonest Abes
+  24    9290   Davis                Henry             NO     56                       56   What's the Worst That Could Happen?
+  24    9964   Wasnik               Ishaan            AA     56                       56   AG Anunoby
+  26   10117   Zulmar               Wiseline          PB     54                       54   The Dishonest Abes
+  26    8716   Saylor               Xander            KC     54                       54   It's MY Cherry Tree
+  26    9540   Ashad                Saffat            JF     54                       54   Team Zhang
+  26    8446   Rajesh               Ashwath           PB     54                       54   John Banana
+  26    8926   Sharma               Vihaan            AA     54                       54   LeAcademic James
+  26    9549   Bauer                Tyler             SB     54                       54   Strawberry Prop Tarts
+  26    9725   Neill                Claire            NO     54                       54   What's the Worst That Could Happen?
+  26   10412   Kass                 Curtis            SB     54                       54   Strawberry Prop Tarts
+  26    9356   Luster               Landin            MA     54                       54   WPAGL MID PRES Individuals
+  26    9144   McElravy             Deklan            KC     54                       54   It's MY Cherry Tree
+  36    9466   Chowdhury            Mahd              PB     52                       52   John Banana
+  36    8206   Bartlett             Lucie             NO     52                       52   What's the Worst That Could Happen?
+  36    9461   Fu                   Emma              AA     52                       52   AG Anunoby
+  36    8802   Vimal                Ashwath           CM     52                       52   CharMeck Big Brainers
+  36   10406   Ashida               Daniel            AA     52                       52   AG Anunoby
+  41    9727   Bergman              Raymond           NO     50                       50   Masters of the AG V
+  41    9220   Verbois              Elise             GC     50                       50   It's MY Cherry Tree
+  41    9289   Stein                Elliot            NO     50                       50   Masters of the AG V
+  41    9465   Abrams               Micah             PB     50                       50   The Dishonest Abes
+  45   10206   Rigatti              Miles             ML     48                       48   Executive Level
+  45    8136   Lowry                Kaleb             HI     48                       48   We'll Be Back
+  45    9726   Steger               Samantha          NO     48                       48   Adrian Owes Us 5 Bucks
+  45   10017   Paragi               Adhrit            JF     48                       48   Team Zhang
+  45    8648   Olson                Grant             HO     48                       48   BC Old HickoryΓÇÖs Crew
+  45   10032   Capstick             Jonah             SB     48                       48   Strawberry Prop Tarts
+  45   10181   Naughton             Keegan            HK     48                       48   Executive Level
+  45    8890   Chan                 Katherine         PB     48                       48   The Dishonest Abes
+  53   10307   Chen                 Miya              PB     46                       46   Pres Pros
+  53   10240   McKissick            Molly             CV     46                       46   BC Old HickoryΓÇÖs Crew
+  53   10462   Chen                 Ethan             JF     46                       46   D-Jetz
+  53   10491   Liu                  Phelia            CM     46                       46   CharMeck Big Brainers
+  53    9460   Giddu                Rohit             AA     46                       46   Genuine Team Name
+  53   10470   Kumbala              Himani            JF     46                       46   Dubai Chewy Cookies
+  59   10166   Summerville          Luke              KC     44                       44   We'll Be Back
+  59    9475   Shandalingam         Diya              PB     44                       44   Pres Pros
+  61    9952   Lu                   Alexander         AA     42                       42   Genuine Team Name
+  61   10306   Cassini              Noah              PB     42                       42   Alexander Hamilton
+  63    8772   Browne               Emily             SV     40                       40   Executive Level
+  64   10125   Nambiar              Jithin            PB     38                       38   The Dishonest Abes
+  64    9041   Tonda                Mara              PH     38                       38   The Unstoppables
+  64   10488   Yeruva               Serena            CM     38                       38   CharMeck Big Brainers
+  64   10262   Sckena               Rudy              LP     38                       38   Give Me the Benjamins
+  64   10308   Devireddy            Khyati            PB     38                       38   Alexander Hamilton
+  64   10373   Chen                 Luca              AA     38                       38   Genuine Team Name
+  64    8559   Gutierrez            Edgar             DT     38                       38   Clippert Southwest Eagles
+  71    9172   Swope                Cameron           SV     36                       36   Give Me the Benjamins
+  71   10114   Siddiqui             Arham             PB     36                       36   Pres Pros
+  71   10465   Edwards              Jasper            JF     36                       36   Dubai Chewy Cookies
+  71    9902   Donaldson            Landon            SV     36                       36   Executive Level
+                                                                                                         Page 8 of 9
+                               2026 AGLOA National Tournament
+                              Middle Division Presidents Standings as of 4/25/2026 12:20:32PM
+ 71   10120   Vishakh           Rishik             PB     36                       36   Alexander Hamilton
+ 71   10309   Jakubowski        Maksymilian        PB     36                       36   Alexander Hamilton
+ 71    9042   Tonda             Sara               PH     36                       36   The Unstoppables
+ 71   10445   Jones             Emily              DT     36                       36   FLICS Cinnamon Sticks
+ 71    9230   Sims              Charron            BF     36                       36   BC Polk-ing Fun
+ 80    8825   Wible             Matthew            HI     34                       34   We'll Be Back
+ 80    9903   Iesue             Lucas              SV     34                       34   Give Me the Benjamins
+ 80   10332   Dietzway          Collin             NO     34                       34   Adrian Owes Us 5 Bucks
+ 80   10312   Le                Max                PB     34                       34   Pres Pros
+ 80   10476   Paragi            Rutu               JF     34                       34   Dubai Chewy Cookies
+ 85   10472   Liu               Tony               JF     32                       32   D-Jetz
+ 85    8826   Wible             Ryan               HI     32                       32   We'll Be Back
+ 85    9953   Chen              Alex               AA     32                       32   AG Anunoby
+ 85    8765   kaye              brennan            SV     32                       32   Executive Level
+ 85    8334   Chowdhary         Rishi              CM     32                       32   CharMeck Big Brainers
+ 85   10387   Nilsen            Elaina             BX     32                       32   BC Old HickoryΓÇÖs Crew
+ 85   10230   Smith             Harry              RW     32                       32   WPAGL MID PRES Individuals
+ 85   10329   Judge             Charlotte          NO     32                       32   Adrian Owes Us 5 Bucks
+ 85    9500   Chen              Chloe!!            PH     32                       32   We Are Very Smart
+ 94   10020   Rajesh            Ananya             JF     30                       30   Dubai Chewy Cookies
+ 94   10357   Tatlow            Logan              NB     30                       30   BC Polk-ing Fun
+ 94    2094   Williams          Michael            RO     30                       30   BC Polk-ing Fun
+ 94   10048   Pitt              Zendayah           DT     30                       30   FLICS Pop Rocks
+ 98    9046   Slinin            Ellie              PH     28                       28   We Are Very Smart
+ 98   10330   Galey             Felix              NO     28                       28   Adrian Owes Us 5 Bucks
+ 98    9044   White             Allie              PH     28                       28   The Unstoppables
+101    8992   Montaivo          Angel              DT     26                       26   Clippert Southwest Eagles
+101    8852   Honey             Logan              BE     26                       26   WPAGL MID PRES Individuals
+101   10464   Dong              Valor              JF     26                       26   D-Jetz
+101   10374   Yuan              Audrey             AA     26                       26   Genuine Team Name
+101    9634   Urbina            Matthew            DT     26                       26   Clippert Southwest Eagles
+106    9071   Wiggins           Trip               NO     24                       24   Masters of the AG V
+106    8990   McCoy             Michael            DT     24                       24   Clippert Southwest Eagles
+106    9744   Parekh            Rohan              ML     24                       24   Give Me the Benjamins
+106   10019   Muralidhar        Dhyuti             JF     24                       24   Team Zhang
+110    9501   Glover            Kennedy            PH     22                       22   We Are Very Smart
+110    9503   Skott             Nathan?            PH     22                       22   We Are Very Smart
+112    9826   Collins           Ivy                BF     20                       20   BC Polk-ing Fun
+112    9043   Brantley          Morgan             PH     20                       20   We Are Very Smart
+112    9413   Cothen            Margie             BE     20                       20   BC Grant Us The Dub
+112    9919   Ramsey            Alex               BE     20                       20   BC Grant Us The Dub
+112    9039   Prather           Jonethan           PH     20                       20   The Unstoppables
+112    9361   Schomburg         Lucas              FR     20                       20   BC Polk-ing Fun
+118   10478   Rana              Zaenab             JF     18                       18   D-Jetz
+118   10310   Kamal             Ayaan              PB     18                       18   Alexander Hamilton
+118   10216   Jones             Olivia             BF     18                       18   BC Old HickoryΓÇÖs Crew
+118   10474   Mohieldin         Sayid              JF     18                       18   Dubai Chewy Cookies
+118    9827   Dengler           Jase               BF     18                       18   BC Grant Us The Dub
+118    8847   Rodgers           Henry              BE     18                       18   BC Grant Us The Dub
+124   10429   Alduais           Faris              DT     16                       16   Clippert Southwest Eagles
+124   10051   Cooper            Shyne              DT     16                       16   FLICS Pop Rocks
+126   10447   Bronaugh          Ava                DT     14                       14   FLICS Cinnamon Sticks
+126    9228   Schandelmeier     Paige              BU     14                       14   We'll Be Back
+126   10314   Shah              Raayan             PB     14                       14   Pres Pros
+126   10444   Coleman           Elise              DT     14                       14   FLICS Cinnamon Sticks
+130   10021   Yu                Zhiming            JF     12                       12   D-Jetz
+130   10360   Mudedla           Lipika             PH     12                       12   The Unstoppables
+130   10446   McSwain           Khalif             DT     12                       12   FLICS Cinnamon Sticks
+133   10448   Johnson           Davon              DT     10                       10   FLICS Pop Rocks
+133   10050   Muhammad          Samiyah            DT     10                       10   FLICS Pop Rocks
+133   10182   Rujak             Layla              HK     10                       10   Give Me the Benjamins
+136    8846   Daskalakis        Gia                BE      6                        6   BC Grant Us The Dub
+136   10505   Mbah              Ava                DT      6                        6   FLICS Pop Rocks
+138   10053   Bell              Aubrie             DT      4                        4   FLICS Cinnamon Sticks
+
+
+
+
+                                                                                                      Page 9 of 9
+

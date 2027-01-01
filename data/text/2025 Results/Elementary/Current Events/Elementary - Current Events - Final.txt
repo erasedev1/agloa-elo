@@ -1,0 +1,449 @@
+                           2025 AGLOA National Tournament
+                      Elementary Division Current Events Standings as of 4/27/2025 7:24:57PM
+Section: A
+Rank     ID Team Name                                                        GEO       1         2     3           4 Total
+   1   3830 Key Bridge Cleanup Crew                                          WP      117       256                     373
+   2   4075 News Crew                                                        PB      126       212                     338
+   3   4013 Bunche/Chrysler The Mathematicians                               DT       87       224                     311
+   4   4074 The Newscasters                                                  PB      118       186                     304
+   5   3826 AI-Generator                                                     WP      101       198                     299
+   6   3976 Finding Cubes                                                    UM      121       170                     291
+   7   3831 From Biden to Harris                                             WP       79       210                     289
+   7   4010 Bunche/Chrysler Lightning Bolts                                  DT       79       210                     289
+   9   3864 We Want Greenland                                                IU       94       192                     286
+  10   3862 Current Winners                                                  IU       65       210                     275
+  11   3723 BCAGL Fake News Fighters                                         BV       96       178                     274
+  12   3958 Steam Supreme                                                    AA       67       204                     271
+  13   3729 BCAGL Radio Wave Warriors                                        BV       61       208                     269
+  14   3969 MNCCS Overweight Donuts                                          CC       47       216                     263
+  15   4031 A Minor Vibe                                                     PH       69       189                     258
+  16   3724 BCAGL The Print Press Pioneers                                   BV       59       197                     256
+  17   4076 The Reporters                                                    PB       64       170                     234
+  17   4001 Scholars GOAT                                                    CM       64       170                     234
+  19   3836 PA CE Combo                                                      WP       49       176                     225
+  20   3828 Early Voters                                                     WP       46       178                     224
+  21   3731 BCAGL The Viral Visionaries                                      BV       52       158                     210
+  22   3834 Shogun Hacks!                                                    WP       62       144                     206
+  22   3833 We Saw the Eclipse!                                              WP       -2       208                     206
+  22   3863 If We Don't Win It's Leo's Fault                                 IU       38       168                     206
+  25   3829 Oppenheimher                                                     WP       33       172                     205
+  26   4032 No Cap, All Rizz                                                 PH       44       156                     200
+  27   3999 U Snooze U Lose                                                  UE       31       164                     195
+  28   3832 Helene Milton                                                    WP       19       174                     193
+  29   3827 No Martial Law                                                   WP       47       144                     191
+  30   3835 Campbell's Soup                                                  WP       20       168                     188
+  31   3727 BCAGL The Headline Hackers                                       BV        3       178                     181
+  32   3970 MNCCS Factorials                                                 CC        7       140                     147
+  33   3957 Get Your Pi On                                                   AA       40       100                     140
+  34   4147 Lowkey Legends - CE                                              PH       19       110     0               129
+
+
+
+
+                                                                                                     Page 1 of 8
+                                   2025 AGLOA National Tournament
+                              Elementary Division Current Events Standings as of 4/27/2025 7:24:57PM
+Rank     ID LAST                    FIRST              GEO      1    2     3      4 Total Team
+   1    9148   Ewing                Teagan            HK     61    72                133   Key Bridge Cleanup Crew
+   2    9474   Sauveur              Matthew           PB     58    60                118   News Crew
+   3    9888   Schwartz             Reed              SV     44    66                110   From Biden to Harris
+   4   10004   Dixon                Letron            UM     47    60                107   Finding Cubes
+   5    9625   Whitfield            Kayode            DT     45    56                101   Bunche/Chrysler The Mathematicians
+   6    9912   Li                   Aiden             CC     30    62                 92   MNCCS Overweight Donuts
+   7    9475   Shandalingam         Diya              PB     39    50                 89   The Reporters
+   8    9266   Raval                Hetvi             CM     38    50                 88   Scholars GOAT
+   8    9819   Tate                 Cameron           BF     48    40                 88   BCAGL Fake News Fighters
+   8    8890   Chan                 Katherine         PB     42    46                 88   The Newscasters
+   8    9886   Kandipuppa           Anaya             SV     44    44                 88   PA CE Combo
+  12    9503   Skott                Nathan            PH     33    52                 85   A Minor Vibe
+  13    9621   Dinkins              Courtney          DT     25    54                 79   Bunche/Chrysler The Mathematicians
+  14    9788   Gassner              Wyatt             SH     36    42                 78   We Want Greenland
+  14   10102   Foldes               Alexander (AJ)    PB     42    36                 78   The Newscasters
+  16   10105   Kerper               Justin            PB     29    48                 77   The Newscasters
+  17    9911   King                 Kate              CC     28    48                 76   Lowkey Legends - CE
+  18    9414   Hale                 Xavier            BE     22    52                 74   BCAGL Radio Wave Warriors
+  18    9741   Kadap                Jaden             ML     26    48                 74   AI-Generator
+  18    9300   Gibb                 Henry             HI     32    42                 74   We Want Greenland
+  21    9897   Pattnaik             Adweta            SV     21    52                 73   Helene Milton
+  22    9939   Johnson              Ameera            DT     14    58                 72   Bunche/Chrysler Lightning Bolts
+  22    9422   Bovalino             Evan              BE     20    52                 72   BCAGL Radio Wave Warriors
+  22    9902   Donaldson            Landon            SV     26    46                 72   Key Bridge Cleanup Crew
+  25    8826   Wible                Ryan              HI      9    62                 71   Current Winners
+  26    8678   Brocklehurst         Penn              LV     24    46                 70   Current Winners
+  26   10115   Unnam                Shaurya           PB     28    42                 70   News Crew
+  28   10106   Lubeski              Soleil            PB     36    32                 68   News Crew
+  29    9457   Fodor                Britney           AM     37    30                 67   BCAGL The Print Press Pioneers
+  29    9181   Evan                 Garren            ML     17    50                 67   AI-Generator
+  31    9894   Komlos               Phoebe            SV      7    58                 65   We Saw the Eclipse!
+  31    9744   Parekh               Rohan             ML     23    42                 65   Oppenheimher
+  31    9230   Sims                 Charron           BF     25    40                 65   BCAGL Fake News Fighters
+  31    9895   Hauck                Ella              SV      3    62                 65   Key Bridge Cleanup Crew
+  31    9908   Chen                 Bizhen            CC     27    38                 65   MNCCS Factorials
+  36    9413   Cothen               Margie            BE     22    42                 64   BCAGL The Viral Visionaries
+  37   10042   Wilborn              Cayla             DT     21    42                 63   Bunche/Chrysler Lightning Bolts
+  38   10005   Barden               Charles           UM     28    34                 62   Finding Cubes
+  38    9738   Ding                 Alexander         ML     22    40                 62   AI-Generator
+  38    9931   Valentino            Angelo            RV     16    46                 62   PA CE Combo
+  38    9624   McCall               Brendan           DT     24    38                 62   Bunche/Chrysler Lightning Bolts
+  38    9959   Lou                  Adam              AA     20    42                 62   Steam Supreme
+  38    9859   Paganie              Mia               AM     18    44                 62   BCAGL The Headline Hackers
+  44    9423   Jeffers              Grant             BE      6    55                 61   BCAGL The Print Press Pioneers
+  44    9889   Roth                 Jace              SV     19    42                 61   Campbell's Soup
+  44    9941   Berhanu              Joseph            AA      7    54                 61   Steam Supreme
+  44    9750   Webler               Charles           ML     21    40                 61   Early Voters
+  48   10098   Barreca              Wyatt             PB     18    42                 60   The Reporters
+  49    9942   Sayles               Anna              AA     19    40                 59   Steam Supreme
+  49    9781   Johns                Ethan             WM     21    38                 59   We Want Greenland
+  51    9265   Sharma               Ayanna            CM     18    40                 58   Scholars GOAT
+  52    9046   Slinin               Ellie             PH     13    44                 57   A Minor Vibe
+  52   10111   Pasad                Vivaan            PB     15    42                 57   The Reporters
+  52   10007   Moss                 Baleigh           UM     35    22                 57   Finding Cubes
+  55    9397   Richard              Keziah            RO      2    54                 56   BCAGL Fake News Fighters
+  56    9144   McElravy             Deklan            KC      7    48                 55   If We Don't Win It's Leo's Fault
+  56    9504   Reuter               Trey              PH     23    32                 55   No Cap, All Rizz
+  56    9501   Glover               Kennedy           PH     15    40                 55   A Minor Vibe
+  56    9790   Burks                Caden             AV      9    46                 55   Key Bridge Cleanup Crew
+  56    9901   Fleeher              Gavin             SV     21    34                 55   Shogun Hacks!
+  61    9883   Hewlett              Jack              SV     10    44                 54   Shogun Hacks!
+  61   10041   Williamson           Mina              DT      2    52                 54   Bunche/Chrysler The Mathematicians
+  63    9746   Stoner               Jack              ML     25    28                 53   AI-Generator
+  63    9803   Gildersleeve         Leo               GC     13    40                 53   If We Don't Win It's Leo's Fault
+  63    9745   Prosser              Liam              ML     11    42                 53   Early Voters
+  66    9907   Morrison             Kooper            NB     14    38                 52   BCAGL The Viral Visionaries
+  66    9960   Wu                   Brayden           AA      8    44                 52   Steam Supreme
+  68    9751   Woodruff             James             ML     21    30                 51   No Martial Law
+  68    9795   Joseph               Indigo            MS      7    44                 51   From Biden to Harris
+  68    8825   Wible                Matthew           HI      9    42                 51   Current Winners
+  71    9743   Milburn              Kyle              ML     20    30                 50   No Martial Law
+  71    9219   Guiney               Willa             GC     10    40                 50   If We Don't Win It's Leo's Fault
+  71    9940   King                 Carlos            DT      8    42                 50   Bunche/Chrysler Lightning Bolts
+  71   10109   Orejarena            Christopher       PB     22    28                 50   News Crew
+                                                                                                         Page 2 of 8
+                                2025 AGLOA National Tournament
+                           Elementary Division Current Events Standings as of 4/27/2025 7:24:57PM
+ 75    9910   Ji                 Jason             CC      3    46                 49   MNCCS Overweight Donuts
+ 75    9718   Dombrowksi         Connor            MN     21    28                 49   From Biden to Harris
+ 77    9180   Eshenbaugh         Dylan             ML      6    42                 48   Early Voters
+ 77    9903   Iesue              Lucas             SV      8    40                 48   We Saw the Eclipse!
+ 77    9796   Johnson            Xaria             MS     18    30                 48   Key Bridge Cleanup Crew
+ 77    9913   Lou                Chelsea           CC      8    40                 48   MNCCS Overweight Donuts
+ 81    9806   Wolfe              Sarah             GC      5    42                 47   Current Winners
+ 81    9854   Patterson          Thomas            CV     15    32                 47   BCAGL Radio Wave Warriors
+ 83    9892   Kirchhof           Lillian           SV      4    42                 46   Campbell's Soup
+ 83    9856   Harmon             Wyatt             AM     -2    48                 46   BCAGL The Print Press Pioneers
+ 85    9039   Prather            Jonethan          PH     13    32                 45   No Cap, All Rizz
+ 85    9923   Ziegler            Haylee            BE     15    30                 45   BCAGL The Headline Hackers
+ 85    9891   Jacobs             Josh              SV      1    44                 45   Campbell's Soup
+ 85    9043   Brantley           Morgan            PH      5    40                 45   No Cap, All Rizz
+ 89    9945   Jeong              Ian               AA     20    24                 44   Get Your Pi On
+ 89    9769   Violet             Rudy              HK      2    42                 44   From Biden to Harris
+ 91    9855   Schweikert         Mason             AM      3    40                 43   BCAGL The Print Press Pioneers
+ 91   10054   Asberry            Sylvester         UE      9    34                 43   U Snooze U Lose
+ 91    9737   Airuvelil          Roshan            ML     11    32                 43   AI-Generator
+ 94   10057   Knight             Jacob             UE      6    36                 42   U Snooze U Lose
+ 94    9938   Jackson            Lyric             DT     12    30                 42   Bunche/Chrysler Lightning Bolts
+ 94    9042   Tonda              Sara              PH      0    42                 42   No Cap, All Rizz
+ 94    9917   Xia                Avery             CC      2    40                 42   MNCCS Overweight Donuts
+ 98    9742   Lortz              Brody             ML      9    32                 41   No Martial Law
+ 98   10040   Williamson         Mila              DT     15    26                 41   Bunche/Chrysler The Mathematicians
+ 98    9410   Rietscha           Charisma          BE     15    26                 41   BCAGL The Viral Visionaries
+101    9885   Johns              Lily              SV      2    38                 40   We Saw the Eclipse!
+101    9827   Dengler            Jase              BF      4    36                 40   BCAGL Radio Wave Warriors
+101    9716   Elgohari           Adam              MN      4    36                 40   Helene Milton
+104    9918   Baker              Addison           BX     15    24                 39   BCAGL The Print Press Pioneers
+104   10055   Able               Zoe               UE      1    38                 39   U Snooze U Lose
+104    9882   Budney             Max               SV      5    34                 39   Campbell's Soup
+104    9041   Tonda              Mara              PH      4    35                 39   A Minor Vibe
+108    9749   Tokarczyk          Stas              ML      6    32                 38   Oppenheimher
+108    9755   Dunbar             William           ML     14    24                 38   Oppenheimher
+108    9893   Guzzo              Nico              SV    -18    56                 38   We Saw the Eclipse!
+108    9761   Menold             Giovanni          GV      2    36                 38   We Want Greenland
+108    9220   Verbois            Elise             GC     16    22                 38   If We Don't Win It's Leo's Fault
+113    9739   Dobbins            Arthur            ML      9    28                 37   Early Voters
+113   10025   Rao                Achyutha          AA     13    24                 37   Steam Supreme
+113    9154   Neilson            Kate              MN     -3    40                 37   PA CE Combo
+113    9715   Johnson            Greta             MN      9    28                 37   Shogun Hacks!
+113    9846   Conti              Lydia             MO      3    34                 37   We Want Greenland
+118    9929   Hendershot         Ethan             BE      0    36                 36   BCAGL Radio Wave Warriors
+118    9915   Xie                Joshua            CC      0    36                 36   MNCCS Factorials
+118   10039   Thomas             Kacy              DT      0    36                 36   Bunche/Chrysler The Mathematicians
+118    9804   Greleski           Ayla              GC     18    18                 36   Current Winners
+118   10052   Parker             Jaiden            UE      4    32                 36   U Snooze U Lose
+123    9841   Wilcox             Brentley          BL      3    32                 35   BCAGL Fake News Fighters
+123   10056   Horne              Lyric             UE     11    24                 35   U Snooze U Lose
+123    9899   Grider             Nora              SV     19    16                 35   Shogun Hacks!
+123    9898   Kazmarek           Ashlynn           SV      5    30                 35   From Biden to Harris
+123    9717   Utz                Isaiah            MN     -3    38                 35   Helene Milton
+123    9442   Berger             Brooke            NB      9    26                 35   BCAGL The Viral Visionaries
+129   10104   Kamal              Fayyad            PB     -2    36                 34   The Newscasters
+129    9424   Rowse              Linden            BE     -6    40                 34   BCAGL The Headline Hackers
+131   10006   Galloway           Tristan           UM      9    24                 33   Finding Cubes
+131    9260   Goyal              Kabir             CM     -3    36                 33   Scholars GOAT
+133    9944   Muthyala           Eli               AA      4    28                 32   Get Your Pi On
+133   10099   Bartolini          Micah             PB    -18    50                 32   News Crew
+133    9740   Dutta              Aadit             ML     -8    40                 32   Oppenheimher
+133   10003   Kesington          Sydney            UM      2    30                 32   Finding Cubes
+133    9747   Strauss            Fritz             ML     -2    34                 32   Oppenheimher
+133    9995   Raval              Anshvi            CM     10    22                 32   Scholars GOAT
+133    9438   Cao                Claire            CC      4    28                 32   MNCCS Overweight Donuts
+140    9932   Sanders            Markus            RV     18    12                 30   BCAGL Fake News Fighters
+140    9506   Hackney            Tristan           PH     -8    38                 30   Lowkey Legends - CE
+142    9943   Pierne             Leo               AA      7    22                 29   Get Your Pi On
+143    9906   Godfrey            Connor            NB     -8    36                 28   The Reporters
+144    9887   Mossor             Alyssa            SV      3    24                 27   PA CE Combo
+144   10113   Shah               Aria              PB      7    20                 27   The Newscasters
+144    9916   Zhou               Michelle          CC     -5    32                 27   MNCCS Factorials
+147    9904   Humphries          Addison           SV      3    22                 25   Shogun Hacks!
+147    9753   Zhou               Jeffrey           ML     -3    28                 25   No Martial Law
+147    9748   Tedesco            Dominic           ML     -1    26                 25   Early Voters
+                                                                                                      Page 3 of 8
+                                2025 AGLOA National Tournament
+                           Elementary Division Current Events Standings as of 4/27/2025 7:24:57PM
+150   9752   Workman             Henry             ML      0    24                 24   No Martial Law
+151   9040   Barber              Clark             PH     -1    24     0           23   Lowkey Legends - CE
+151   9996   Penmetsa            Myla              CM      1    22                 23   Scholars GOAT
+151   9774   Phillips            Austin            HK     -7    30                 23   Helene Milton
+154   9500   Chen                Chloe             PH      4    18                 22   A Minor Vibe
+154   9713   Zeiler              Vincent           MN      4    18                 22   Helene Milton
+154   9833   Kaskalavich         Naomi             FR    -12    34                 22   BCAGL The Headline Hackers
+157   9961   Zheng               Sabrina           AA      3    16                 19   Get Your Pi On
+158   9858   Smith               Trinity           AM    -12    30                 18   BCAGL The Headline Hackers
+158   9443   Kwidis              Eleni             NB     -8    26                 18   BCAGL The Viral Visionaries
+160   9946   Dong                Shuyu             AA      6    10                 16   Get Your Pi On
+161   9884   Estock              Hailey            SV     -1    16                 15   We Saw the Eclipse!
+162   9115   Prather             Sarah             PH      3    10                 13   No Cap, All Rizz
+163   9770   Perri               Rosalie           HK    -11    22                 11   PA CE Combo
+164   9914   Tang                Allen             CC    -10    20                 10   MNCCS Factorials
+164   9732   Bayer, Ella         NULL              KC     -8    18                 10   If We Don't Win It's Leo's Fault
+166   9909   Hu                  Yunke (Lily)      CC     -5    14                  9   MNCCS Factorials
+167   9714   Clermont            Cosette           MN     -9     6                 -3   Campbell's Soup
+
+
+
+
+                                                                                                      Page 4 of 8
+                           2025 AGLOA National Tournament
+                      Elementary Division Current Events Standings as of 4/27/2025 7:24:57PM
+Section: A
+Rank     ID Team Name                                                        GEO       1         2     3           4 Total
+   1   3830 Key Bridge Cleanup Crew                                          WP      117       256                     373
+   2   4075 News Crew                                                        PB      126       212                     338
+   3   4013 Bunche/Chrysler The Mathematicians                               DT       87       224                     311
+   4   4074 The Newscasters                                                  PB      118       186                     304
+   5   3826 AI-Generator                                                     WP      101       198                     299
+   6   3976 Finding Cubes                                                    UM      121       170                     291
+   7   3831 From Biden to Harris                                             WP       79       210                     289
+   7   4010 Bunche/Chrysler Lightning Bolts                                  DT       79       210                     289
+   9   3864 We Want Greenland                                                IU       94       192                     286
+  10   3862 Current Winners                                                  IU       65       210                     275
+  11   3723 BCAGL Fake News Fighters                                         BV       96       178                     274
+  12   3958 Steam Supreme                                                    AA       67       204                     271
+  13   3729 BCAGL Radio Wave Warriors                                        BV       61       208                     269
+  14   3969 MNCCS Overweight Donuts                                          CC       47       216                     263
+  15   4031 A Minor Vibe                                                     PH       69       189                     258
+  16   3724 BCAGL The Print Press Pioneers                                   BV       59       197                     256
+  17   4076 The Reporters                                                    PB       64       170                     234
+  17   4001 Scholars GOAT                                                    CM       64       170                     234
+  19   3836 PA CE Combo                                                      WP       49       176                     225
+  20   3828 Early Voters                                                     WP       46       178                     224
+  21   3731 BCAGL The Viral Visionaries                                      BV       52       158                     210
+  22   3834 Shogun Hacks!                                                    WP       62       144                     206
+  22   3833 We Saw the Eclipse!                                              WP       -2       208                     206
+  22   3863 If We Don't Win It's Leo's Fault                                 IU       38       168                     206
+  25   3829 Oppenheimher                                                     WP       33       172                     205
+  26   4032 No Cap, All Rizz                                                 PH       44       156                     200
+  27   3999 U Snooze U Lose                                                  UE       31       164                     195
+  28   3832 Helene Milton                                                    WP       19       174                     193
+  29   3827 No Martial Law                                                   WP       47       144                     191
+  30   3835 Campbell's Soup                                                  WP       20       168                     188
+  31   3727 BCAGL The Headline Hackers                                       BV        3       178                     181
+  32   3970 MNCCS Factorials                                                 CC        7       140                     147
+  33   3957 Get Your Pi On                                                   AA       40       100                     140
+  34   4147 Lowkey Legends - CE                                              PH       19       110     0               129
+
+
+
+
+                                                                                                     Page 5 of 8
+                                   2025 AGLOA National Tournament
+                              Elementary Division Current Events Standings as of 4/27/2025 7:24:57PM
+Rank     ID LAST                    FIRST              GEO      1    2     3      4 Total Team
+   1    9148   Ewing                Teagan            HK     61    72                133   Key Bridge Cleanup Crew
+   2    9474   Sauveur              Matthew           PB     58    60                118   News Crew
+   3    9888   Schwartz             Reed              SV     44    66                110   From Biden to Harris
+   4   10004   Dixon                Letron            UM     47    60                107   Finding Cubes
+   5    9625   Whitfield            Kayode            DT     45    56                101   Bunche/Chrysler The Mathematicians
+   6    9912   Li                   Aiden             CC     30    62                 92   MNCCS Overweight Donuts
+   7    9475   Shandalingam         Diya              PB     39    50                 89   The Reporters
+   8    9266   Raval                Hetvi             CM     38    50                 88   Scholars GOAT
+   8    9819   Tate                 Cameron           BF     48    40                 88   BCAGL Fake News Fighters
+   8    8890   Chan                 Katherine         PB     42    46                 88   The Newscasters
+   8    9886   Kandipuppa           Anaya             SV     44    44                 88   PA CE Combo
+  12    9503   Skott                Nathan            PH     33    52                 85   A Minor Vibe
+  13    9621   Dinkins              Courtney          DT     25    54                 79   Bunche/Chrysler The Mathematicians
+  14    9788   Gassner              Wyatt             SH     36    42                 78   We Want Greenland
+  14   10102   Foldes               Alexander (AJ)    PB     42    36                 78   The Newscasters
+  16   10105   Kerper               Justin            PB     29    48                 77   The Newscasters
+  17    9911   King                 Kate              CC     28    48                 76   Lowkey Legends - CE
+  18    9414   Hale                 Xavier            BE     22    52                 74   BCAGL Radio Wave Warriors
+  18    9741   Kadap                Jaden             ML     26    48                 74   AI-Generator
+  18    9300   Gibb                 Henry             HI     32    42                 74   We Want Greenland
+  21    9897   Pattnaik             Adweta            SV     21    52                 73   Helene Milton
+  22    9939   Johnson              Ameera            DT     14    58                 72   Bunche/Chrysler Lightning Bolts
+  22    9422   Bovalino             Evan              BE     20    52                 72   BCAGL Radio Wave Warriors
+  22    9902   Donaldson            Landon            SV     26    46                 72   Key Bridge Cleanup Crew
+  25    8826   Wible                Ryan              HI      9    62                 71   Current Winners
+  26    8678   Brocklehurst         Penn              LV     24    46                 70   Current Winners
+  26   10115   Unnam                Shaurya           PB     28    42                 70   News Crew
+  28   10106   Lubeski              Soleil            PB     36    32                 68   News Crew
+  29    9457   Fodor                Britney           AM     37    30                 67   BCAGL The Print Press Pioneers
+  29    9181   Evan                 Garren            ML     17    50                 67   AI-Generator
+  31    9894   Komlos               Phoebe            SV      7    58                 65   We Saw the Eclipse!
+  31    9744   Parekh               Rohan             ML     23    42                 65   Oppenheimher
+  31    9230   Sims                 Charron           BF     25    40                 65   BCAGL Fake News Fighters
+  31    9895   Hauck                Ella              SV      3    62                 65   Key Bridge Cleanup Crew
+  31    9908   Chen                 Bizhen            CC     27    38                 65   MNCCS Factorials
+  36    9413   Cothen               Margie            BE     22    42                 64   BCAGL The Viral Visionaries
+  37   10042   Wilborn              Cayla             DT     21    42                 63   Bunche/Chrysler Lightning Bolts
+  38   10005   Barden               Charles           UM     28    34                 62   Finding Cubes
+  38    9738   Ding                 Alexander         ML     22    40                 62   AI-Generator
+  38    9931   Valentino            Angelo            RV     16    46                 62   PA CE Combo
+  38    9624   McCall               Brendan           DT     24    38                 62   Bunche/Chrysler Lightning Bolts
+  38    9959   Lou                  Adam              AA     20    42                 62   Steam Supreme
+  38    9859   Paganie              Mia               AM     18    44                 62   BCAGL The Headline Hackers
+  44    9423   Jeffers              Grant             BE      6    55                 61   BCAGL The Print Press Pioneers
+  44    9889   Roth                 Jace              SV     19    42                 61   Campbell's Soup
+  44    9941   Berhanu              Joseph            AA      7    54                 61   Steam Supreme
+  44    9750   Webler               Charles           ML     21    40                 61   Early Voters
+  48   10098   Barreca              Wyatt             PB     18    42                 60   The Reporters
+  49    9942   Sayles               Anna              AA     19    40                 59   Steam Supreme
+  49    9781   Johns                Ethan             WM     21    38                 59   We Want Greenland
+  51    9265   Sharma               Ayanna            CM     18    40                 58   Scholars GOAT
+  52    9046   Slinin               Ellie             PH     13    44                 57   A Minor Vibe
+  52   10111   Pasad                Vivaan            PB     15    42                 57   The Reporters
+  52   10007   Moss                 Baleigh           UM     35    22                 57   Finding Cubes
+  55    9397   Richard              Keziah            RO      2    54                 56   BCAGL Fake News Fighters
+  56    9144   McElravy             Deklan            KC      7    48                 55   If We Don't Win It's Leo's Fault
+  56    9504   Reuter               Trey              PH     23    32                 55   No Cap, All Rizz
+  56    9501   Glover               Kennedy           PH     15    40                 55   A Minor Vibe
+  56    9790   Burks                Caden             AV      9    46                 55   Key Bridge Cleanup Crew
+  56    9901   Fleeher              Gavin             SV     21    34                 55   Shogun Hacks!
+  61    9883   Hewlett              Jack              SV     10    44                 54   Shogun Hacks!
+  61   10041   Williamson           Mina              DT      2    52                 54   Bunche/Chrysler The Mathematicians
+  63    9746   Stoner               Jack              ML     25    28                 53   AI-Generator
+  63    9803   Gildersleeve         Leo               GC     13    40                 53   If We Don't Win It's Leo's Fault
+  63    9745   Prosser              Liam              ML     11    42                 53   Early Voters
+  66    9907   Morrison             Kooper            NB     14    38                 52   BCAGL The Viral Visionaries
+  66    9960   Wu                   Brayden           AA      8    44                 52   Steam Supreme
+  68    9751   Woodruff             James             ML     21    30                 51   No Martial Law
+  68    9795   Joseph               Indigo            MS      7    44                 51   From Biden to Harris
+  68    8825   Wible                Matthew           HI      9    42                 51   Current Winners
+  71    9743   Milburn              Kyle              ML     20    30                 50   No Martial Law
+  71    9219   Guiney               Willa             GC     10    40                 50   If We Don't Win It's Leo's Fault
+  71    9940   King                 Carlos            DT      8    42                 50   Bunche/Chrysler Lightning Bolts
+  71   10109   Orejarena            Christopher       PB     22    28                 50   News Crew
+                                                                                                         Page 6 of 8
+                                2025 AGLOA National Tournament
+                           Elementary Division Current Events Standings as of 4/27/2025 7:24:57PM
+ 75    9910   Ji                 Jason             CC      3    46                 49   MNCCS Overweight Donuts
+ 75    9718   Dombrowksi         Connor            MN     21    28                 49   From Biden to Harris
+ 77    9180   Eshenbaugh         Dylan             ML      6    42                 48   Early Voters
+ 77    9903   Iesue              Lucas             SV      8    40                 48   We Saw the Eclipse!
+ 77    9796   Johnson            Xaria             MS     18    30                 48   Key Bridge Cleanup Crew
+ 77    9913   Lou                Chelsea           CC      8    40                 48   MNCCS Overweight Donuts
+ 81    9806   Wolfe              Sarah             GC      5    42                 47   Current Winners
+ 81    9854   Patterson          Thomas            CV     15    32                 47   BCAGL Radio Wave Warriors
+ 83    9892   Kirchhof           Lillian           SV      4    42                 46   Campbell's Soup
+ 83    9856   Harmon             Wyatt             AM     -2    48                 46   BCAGL The Print Press Pioneers
+ 85    9039   Prather            Jonethan          PH     13    32                 45   No Cap, All Rizz
+ 85    9923   Ziegler            Haylee            BE     15    30                 45   BCAGL The Headline Hackers
+ 85    9891   Jacobs             Josh              SV      1    44                 45   Campbell's Soup
+ 85    9043   Brantley           Morgan            PH      5    40                 45   No Cap, All Rizz
+ 89    9945   Jeong              Ian               AA     20    24                 44   Get Your Pi On
+ 89    9769   Violet             Rudy              HK      2    42                 44   From Biden to Harris
+ 91    9855   Schweikert         Mason             AM      3    40                 43   BCAGL The Print Press Pioneers
+ 91   10054   Asberry            Sylvester         UE      9    34                 43   U Snooze U Lose
+ 91    9737   Airuvelil          Roshan            ML     11    32                 43   AI-Generator
+ 94   10057   Knight             Jacob             UE      6    36                 42   U Snooze U Lose
+ 94    9938   Jackson            Lyric             DT     12    30                 42   Bunche/Chrysler Lightning Bolts
+ 94    9042   Tonda              Sara              PH      0    42                 42   No Cap, All Rizz
+ 94    9917   Xia                Avery             CC      2    40                 42   MNCCS Overweight Donuts
+ 98    9742   Lortz              Brody             ML      9    32                 41   No Martial Law
+ 98   10040   Williamson         Mila              DT     15    26                 41   Bunche/Chrysler The Mathematicians
+ 98    9410   Rietscha           Charisma          BE     15    26                 41   BCAGL The Viral Visionaries
+101    9885   Johns              Lily              SV      2    38                 40   We Saw the Eclipse!
+101    9827   Dengler            Jase              BF      4    36                 40   BCAGL Radio Wave Warriors
+101    9716   Elgohari           Adam              MN      4    36                 40   Helene Milton
+104    9918   Baker              Addison           BX     15    24                 39   BCAGL The Print Press Pioneers
+104   10055   Able               Zoe               UE      1    38                 39   U Snooze U Lose
+104    9882   Budney             Max               SV      5    34                 39   Campbell's Soup
+104    9041   Tonda              Mara              PH      4    35                 39   A Minor Vibe
+108    9749   Tokarczyk          Stas              ML      6    32                 38   Oppenheimher
+108    9755   Dunbar             William           ML     14    24                 38   Oppenheimher
+108    9893   Guzzo              Nico              SV    -18    56                 38   We Saw the Eclipse!
+108    9761   Menold             Giovanni          GV      2    36                 38   We Want Greenland
+108    9220   Verbois            Elise             GC     16    22                 38   If We Don't Win It's Leo's Fault
+113    9739   Dobbins            Arthur            ML      9    28                 37   Early Voters
+113   10025   Rao                Achyutha          AA     13    24                 37   Steam Supreme
+113    9154   Neilson            Kate              MN     -3    40                 37   PA CE Combo
+113    9715   Johnson            Greta             MN      9    28                 37   Shogun Hacks!
+113    9846   Conti              Lydia             MO      3    34                 37   We Want Greenland
+118    9929   Hendershot         Ethan             BE      0    36                 36   BCAGL Radio Wave Warriors
+118    9915   Xie                Joshua            CC      0    36                 36   MNCCS Factorials
+118   10039   Thomas             Kacy              DT      0    36                 36   Bunche/Chrysler The Mathematicians
+118    9804   Greleski           Ayla              GC     18    18                 36   Current Winners
+118   10052   Parker             Jaiden            UE      4    32                 36   U Snooze U Lose
+123    9841   Wilcox             Brentley          BL      3    32                 35   BCAGL Fake News Fighters
+123   10056   Horne              Lyric             UE     11    24                 35   U Snooze U Lose
+123    9899   Grider             Nora              SV     19    16                 35   Shogun Hacks!
+123    9898   Kazmarek           Ashlynn           SV      5    30                 35   From Biden to Harris
+123    9717   Utz                Isaiah            MN     -3    38                 35   Helene Milton
+123    9442   Berger             Brooke            NB      9    26                 35   BCAGL The Viral Visionaries
+129   10104   Kamal              Fayyad            PB     -2    36                 34   The Newscasters
+129    9424   Rowse              Linden            BE     -6    40                 34   BCAGL The Headline Hackers
+131   10006   Galloway           Tristan           UM      9    24                 33   Finding Cubes
+131    9260   Goyal              Kabir             CM     -3    36                 33   Scholars GOAT
+133    9944   Muthyala           Eli               AA      4    28                 32   Get Your Pi On
+133   10099   Bartolini          Micah             PB    -18    50                 32   News Crew
+133    9740   Dutta              Aadit             ML     -8    40                 32   Oppenheimher
+133   10003   Kesington          Sydney            UM      2    30                 32   Finding Cubes
+133    9747   Strauss            Fritz             ML     -2    34                 32   Oppenheimher
+133    9995   Raval              Anshvi            CM     10    22                 32   Scholars GOAT
+133    9438   Cao                Claire            CC      4    28                 32   MNCCS Overweight Donuts
+140    9932   Sanders            Markus            RV     18    12                 30   BCAGL Fake News Fighters
+140    9506   Hackney            Tristan           PH     -8    38                 30   Lowkey Legends - CE
+142    9943   Pierne             Leo               AA      7    22                 29   Get Your Pi On
+143    9906   Godfrey            Connor            NB     -8    36                 28   The Reporters
+144    9887   Mossor             Alyssa            SV      3    24                 27   PA CE Combo
+144   10113   Shah               Aria              PB      7    20                 27   The Newscasters
+144    9916   Zhou               Michelle          CC     -5    32                 27   MNCCS Factorials
+147    9904   Humphries          Addison           SV      3    22                 25   Shogun Hacks!
+147    9753   Zhou               Jeffrey           ML     -3    28                 25   No Martial Law
+147    9748   Tedesco            Dominic           ML     -1    26                 25   Early Voters
+                                                                                                      Page 7 of 8
+                                2025 AGLOA National Tournament
+                           Elementary Division Current Events Standings as of 4/27/2025 7:24:57PM
+150   9752   Workman             Henry             ML      0    24                 24   No Martial Law
+151   9040   Barber              Clark             PH     -1    24     0           23   Lowkey Legends - CE
+151   9996   Penmetsa            Myla              CM      1    22                 23   Scholars GOAT
+151   9774   Phillips            Austin            HK     -7    30                 23   Helene Milton
+154   9500   Chen                Chloe             PH      4    18                 22   A Minor Vibe
+154   9713   Zeiler              Vincent           MN      4    18                 22   Helene Milton
+154   9833   Kaskalavich         Naomi             FR    -12    34                 22   BCAGL The Headline Hackers
+157   9961   Zheng               Sabrina           AA      3    16                 19   Get Your Pi On
+158   9858   Smith               Trinity           AM    -12    30                 18   BCAGL The Headline Hackers
+158   9443   Kwidis              Eleni             NB     -8    26                 18   BCAGL The Viral Visionaries
+160   9946   Dong                Shuyu             AA      6    10                 16   Get Your Pi On
+161   9884   Estock              Hailey            SV     -1    16                 15   We Saw the Eclipse!
+162   9115   Prather             Sarah             PH      3    10                 13   No Cap, All Rizz
+163   9770   Perri               Rosalie           HK    -11    22                 11   PA CE Combo
+164   9914   Tang                Allen             CC    -10    20                 10   MNCCS Factorials
+164   9732   Bayer, Ella         NULL              KC     -8    18                 10   If We Don't Win It's Leo's Fault
+166   9909   Hu                  Yunke (Lily)      CC     -5    14                  9   MNCCS Factorials
+167   9714   Clermont            Cosette           MN     -9     6                 -3   Campbell's Soup
+
+
+
+
+                                                                                                      Page 8 of 8
+

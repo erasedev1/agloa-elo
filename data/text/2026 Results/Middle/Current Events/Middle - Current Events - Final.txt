@@ -1,0 +1,422 @@
+                            2026 AGLOA National Tournament
+                        Middle Division Current Events Standings as of 4/27/2026 12:41:22PM
+Section: A
+Rank      ID Team Name                                                        GEO       1       2     3           4 Total
+   1     454 CNN                                                              PB      264     276                     540
+   2     455 Everybody Hates Rishik                                           PB      222     212                     434
+   3     516 Goat Tribe                                                       UM      183     168                     351
+   4     544 Red Jackets'                                                     DT      186     153                     339
+   5     119 War of Words                                                     ZZ      180     156                     336
+   6     142 WPAGL MID CE INDIVIDUALS                                         ZZ      150     170                     320
+   7     163 We Are Very Smart                                                PH      178     141                     319
+   8     610 CharMeck Headline Thinkers                                       CM      176     133                     309
+   9     508 Lions Pride                                                      UM      180     127                     307
+  10     225 Death Cap Mushrooms                                              IU      166     140                     306
+  11     558 The Underscorers                                                 PB      180     112                     292
+  12     120 Current Currants                                                 WP      172     117                     289
+  13     273 BC World Affairs Watch                                           BE      126      98                     224
+  13     139 Anthropic Capricorns                                             ZZ      120     104                     224
+  15     266 BC Crisis Responders                                             BE      138      85                     223
+  16     267 BC Box Office Breakers                                           BE      134      80                     214
+  17     122 Draft Dodgers                                                    WP      100     105                     205
+  18     515 Bates S.H.I.E.L.D                                                DT      129      43                     172
+  19     396 MNCCS Slay Girly                                                 CC      102      66                     168
+  20     624 Clippert Southwest Eagles                                        DT      128      28                     156
+  21     385 The Unstoppables                                                 PH      106      48                     154
+  22     670 The Dream Theme                                                  ZZ       66      76                     142
+
+
+
+
+                                                                                                    Page 1 of 7
+                                  2026 AGLOA National Tournament
+                              Middle Division Current Events Standings as of 4/27/2026 12:41:22PM
+Rank     ID LAST                   FIRST              GEO     1     2     3      4 Total Team
+   1    8446   Rajesh             Ashwath            PB     62   63                 125   CNN
+   2    9625   Whitfield          Kayode             DT     54   63                 117   Red Jackets'
+   3   10317   Zurita             Aaron              PB     56   57                 113   CNN
+   4   10305   Bobolia            Nicholas           PB     62   48                 110   The Underscorers
+   5   10125   Nambiar            Jithin             PB     54   54                 108   Everybody Hates Rishik
+   6    9356   Luster             Landin             MA     44   63                 107   War of Words
+   7    8825   Wible              Matthew            HI     54   52                 106   Death Cap Mushrooms
+   8   10313   Sandoval           Dominic            PB     56   48                 104   Everybody Hates Rishik
+   9   10120   Vishakh            Rishik             PB     40   63                 103   CNN
+  10    9503   Skott              Nathan?            PH     38   63                 101   We Are Very Smart
+  10   10310   Kamal              Ayaan              PB     56   45                 101   CNN
+  12    8765   kaye               brennan            SV     46   54                 100   War of Words
+  13    9466   Chowdhury          Mahd               PB     54   45                  99   Everybody Hates Rishik
+  14   10315   Sharief            Zain               PB     50   48                  98   CNN
+  15    9219   Guiney             Willa              GC     48   48                  96   Death Cap Mushrooms
+  16    9217   Talpas             Nicky              RW     38   57                  95   The Dream Theme
+  17    9475   Shandalingam       Diya               PB     48   45                  93   WPAGL MID CE INDIVIDUALS
+  18   10306   Cassini            Noah               PB     38   48                  86   The Underscorers
+  19    9046   Slinin             Ellie              PH     50   33                  83   We Are Very Smart
+  19   10210   Lewandoski         Connor             MN     38   45                  83   Draft Dodgers
+  21   10221   Lodha              Navya              MA     28   54                  82   WPAGL MID CE INDIVIDUALS
+  21    9230   Sims               Charron            BF     48   34                  82   BC Crisis Responders
+  21   10004   Dixon              Letron             UM     40   42                  82   Goat Tribe
+  24   10255   Kelly              Charlie            HO     42   39                  81   BC World Affairs Watch
+  24   10459   Johnson            Alexandria         UM     36   45                  81   Goat Tribe
+  26   10493   Pandit             Siddharth          CM     36   43                  79   CharMeck Headline Thinkers
+  26    8694   PaterGriggle       Tony               AV     28   51                  79   WPAGL MID CE INDIVIDUALS
+  28   10311   Lachireddy         Yash               PB     26   52                  78   Everybody Hates Rishik
+  28   10429   Alduais            Faris              DT     50   28                  78   Clippert Southwest Eagles
+  28   10490   Raval              Hetvi              CM     54   24                  78   CharMeck Headline Thinkers
+  31    9902   Donaldson          Landon             SV     34   43                  77   Current Currants
+  32   10502   Granger            Aubrey             UM     42   31                  73   Lions Pride
+  33   10007   Moss               Baleigh            UM     36   36                  72   Goat Tribe
+  33    9789   Santucci           Max                AV     36   36                  72   War of Words
+  33    9319   Tu                 Leo                CC     36   36                  72   MNCCS Slay Girly
+  36    9624   McCall             Brendan            DT     36   32                  68   Red Jackets'
+  36    9465   Abrams             Micah              PB     46   22                  68   The Underscorers
+  36   10488   Yeruva             Serena             CM     44   24                  68   CharMeck Headline Thinkers
+  36   10241   Apple              Aurora             CV     32   36                  68   BC Box Office Breakers
+  40    9285   Jones              Langston           NO     46   20                  66   WPAGL MID CE INDIVIDUALS
+  40   10503   Rosa               Ariel              UM     52   14                  66   Lions Pride
+  40    9718   Dombrowksi         Connor             MN     42   24                  66   Anthropic Capricorns
+  43   10504   Little             Levi               UM     32   33                  65   Lions Pride
+  43    9594   Rawlings           Miles              UM     38   27                  65   Lions Pride
+  45    9903   Iesue              Lucas              SV     36   27                  63   Draft Dodgers
+  45   10003   Kesington          Sydney             UM     36   27                  63   Goat Tribe
+  45    8782   Kou                Jessica            CC     30   33                  63   MNCCS Slay Girly
+  48    8772   Browne             Emily              SV     48   13                  61   Current Currants
+  48    8764   Sbrolla            Alexander          SV     34   27                  61   Current Currants
+  50    9935   Glasker            Jzar               DT     23   36                  59    Bates S.H.I.E.L.D
+  50    9156   Kim                Vincent            MN     26   33                  59   Draft Dodgers
+  52   10181   Naughton           Keegan             HK     38   19                  57   Current Currants
+  53    8852   Honey              Logan              BE     32   24                  56   BC Crisis Responders
+  53    9622   Howard             Mekhi              DT     28   28                  56   Red Jackets'
+  53    9886   Kandikuppa         Anaya              SV     32   24                  56   Anthropic Capricorns
+  56    8802   Vimal              Ashwath            CM     26   29                  55   CharMeck Headline Thinkers
+  57   10418   Butler             Vernon             DT     38   16                  54    Bates S.H.I.E.L.D
+  58    8661   Murphy             Lincoln            FR     34   19                  53   BC Box Office Breakers
+  58   10006   Galloway           Tristan            UM     35   18                  53   Goat Tribe
+  58    9919   Ramsey             Alex               BE     20   33                  53   Anthropic Capricorns
+  61    9397   Richard            Keziah             RO     34   18                  52   BC World Affairs Watch
+  61    9621   Dinkins            Courtney           DT     34   18                  52   Red Jackets'
+  63    9043   Brantley           Morgan             PH     32   19                  51   We Are Very Smart
+  64    9501   Glover             Kennedy            PH     32   18                  50   We Are Very Smart
+  65   10219   Foltz              Samantha           MA     38   10                  48
+  65    8846   Daskalakis         Gia                BE     28   20                  48   BC World Affairs Watch
+  67    8847   Rodgers            Henry              BE     24   23                  47   BC Box Office Breakers
+  67    9725   Neill              Claire             NO     28   19                  47   The Dream Theme
+  69   10426   Hall               Elgin              DT     34   12                  46   Red Jackets'
+  70    8890   Chan               Katherine          PB     32   13                  45   Everybody Hates Rishik
+  71    9041   Tonda              Mara               PH     32   12                  44   The Unstoppables
+  72    9413   Cothen             Margie             BE     22   21                  43   BC World Affairs Watch
+  73    8990   McCoy              Michael            DT     20   21                  41   Clippert Southwest Eagles
+  74   10416   Barden Jr.         Charles            UM     16   22                  38   Lions Pride
+                                                                                                        Page 2 of 7
+                                 2026 AGLOA National Tournament
+                             Middle Division Current Events Standings as of 4/27/2026 12:41:22PM
+  74     9042   Tonda            Sara               PH     22    16                 38   The Unstoppables
+  74    10268   Beichner         Drake              SR     18    20                 38   Death Cap Mushrooms
+  77    10262   Sckena           Rudy               LP     30     7                 37   War of Words
+  78     9827   Dengler          Jase               BF     14    22                 36   BC Crisis Responders
+  79     9804   Greleski         Ayla               GC     16    19                 35   Death Cap Mushrooms
+  80     9500   Chen             Chloe!!            PH     26     8                 34   We Are Very Smart
+  81     9744   Parekh           Rohan              ML     12    21                 33   Anthropic Capricorns
+  81     2094   Williams         Michael            RO     32     1                 33   BC Box Office Breakers
+  81    10206   Rigatti          Miles              ML     18    15                 33   Current Currants
+  84    10198   Robinson         Noah               GC     30     1                 31   Death Cap Mushrooms
+  85     8559   Gutierrez        Edgar              DT     24     6                 30   Clippert Southwest Eagles
+  86     8334   Chowdhary        Rishi              CM     16    13                 29   CharMeck Headline Thinkers
+  87     9039   Prather          Jonethan           PH     24     4                 28   The Unstoppables
+  88    10357   Tatlow           Logan              NB     26     1                 27   BC Crisis Responders
+  89     9044   White            Allie              PH      8    17                 25   The Unstoppables
+  90    10422   Pitts            Sarah              DT     24     0                 24    Bates S.H.I.E.L.D
+  91    10216   Jones            Olivia             BF     18     4                 22   BC Crisis Responders
+  92     9153   Annreddy         Manasvik           MN     24    -4                 20   War of Words
+  93    10360   Mudedla          Lipika             PH     20    -1                 19   The Unstoppables
+  94     8790   Wang             Brian              CC     18     0                 18   MNCCS Slay Girly
+  94    10423   Porter           Dominic            DT     20    -2                 18    Bates S.H.I.E.L.D
+  96     9937   Singletary       Nataliah           DT     24    -7                 17    Bates S.H.I.E.L.D
+  96    10309   Jakubowski       Maksymilian        PB     14     3                 17   The Underscorers
+  98    10182   Rujak            Layla              HK     14     2                 16   Anthropic Capricorns
+  99     8777   Cao              Callie             CC     18    -3                 15   MNCCS Slay Girly
+ 100    10217   Reeher           Aniela             BF     12     1                 13   BC Box Office Breakers
+ 101    10114   Siddiqui         Arham              PB     20    -9                 11   The Underscorers
+ 102     8992   Montaivo         Angel              DT     18   -12                  6   Clippert Southwest Eagles
+ 103     9634   Urbina           Matthew            DT     16   -15                  1   Clippert Southwest Eagles
+Section: A
+Rank      ID Team Name                                                             GEO       1       2     3           4 Total
+   1     454 CNN                                                                   PB      264     276                     540
+   2     455 Everybody Hates Rishik                                                PB      222     212                     434
+   3     516 Goat Tribe                                                            UM      183     168                     351
+   4     544 Red Jackets'                                                          DT      186     153                     339
+   5     119 War of Words                                                          ZZ      180     156                     336
+   6     142 WPAGL MID CE INDIVIDUALS                                              ZZ      150     170                     320
+   7     163 We Are Very Smart                                                     PH      178     141                     319
+   8     610 CharMeck Headline Thinkers                                            CM      176     133                     309
+   9     508 Lions Pride                                                           UM      180     127                     307
+  10     225 Death Cap Mushrooms                                                   IU      166     140                     306
+  11     558 The Underscorers                                                      PB      180     112                     292
+  12     120 Current Currants                                                      WP      172     117                     289
+  13     273 BC World Affairs Watch                                                BE      126      98                     224
+  13     139 Anthropic Capricorns                                                  ZZ      120     104                     224
+  15     266 BC Crisis Responders                                                  BE      138      85                     223
+  16     267 BC Box Office Breakers                                                BE      134      80                     214
+  17     122 Draft Dodgers                                                         WP      100     105                     205
+  18     515 Bates S.H.I.E.L.D                                                     DT      129      43                     172
+  19     396 MNCCS Slay Girly                                                      CC      102      66                     168
+  20     624 Clippert Southwest Eagles                                             DT      128      28                     156
+  21     385 The Unstoppables                                                      PH      106      48                     154
+  22     670 The Dream Theme                                                       ZZ       66      76                     142
+
+
+
+
+                                                                                                         Page 3 of 7
+                                  2026 AGLOA National Tournament
+                              Middle Division Current Events Standings as of 4/27/2026 12:41:22PM
+Rank     ID LAST                   FIRST              GEO     1     2     3      4 Total Team
+   1    8446   Rajesh             Ashwath            PB     62   63                 125   CNN
+   2    9625   Whitfield          Kayode             DT     54   63                 117   Red Jackets'
+   3   10317   Zurita             Aaron              PB     56   57                 113   CNN
+   4   10305   Bobolia            Nicholas           PB     62   48                 110   The Underscorers
+   5   10125   Nambiar            Jithin             PB     54   54                 108   Everybody Hates Rishik
+   6    9356   Luster             Landin             MA     44   63                 107   War of Words
+   7    8825   Wible              Matthew            HI     54   52                 106   Death Cap Mushrooms
+   8   10313   Sandoval           Dominic            PB     56   48                 104   Everybody Hates Rishik
+   9   10120   Vishakh            Rishik             PB     40   63                 103   CNN
+  10    9503   Skott              Nathan?            PH     38   63                 101   We Are Very Smart
+  10   10310   Kamal              Ayaan              PB     56   45                 101   CNN
+  12    8765   kaye               brennan            SV     46   54                 100   War of Words
+  13    9466   Chowdhury          Mahd               PB     54   45                  99   Everybody Hates Rishik
+  14   10315   Sharief            Zain               PB     50   48                  98   CNN
+  15    9219   Guiney             Willa              GC     48   48                  96   Death Cap Mushrooms
+  16    9217   Talpas             Nicky              RW     38   57                  95   The Dream Theme
+  17    9475   Shandalingam       Diya               PB     48   45                  93   WPAGL MID CE INDIVIDUALS
+  18   10306   Cassini            Noah               PB     38   48                  86   The Underscorers
+  19    9046   Slinin             Ellie              PH     50   33                  83   We Are Very Smart
+  19   10210   Lewandoski         Connor             MN     38   45                  83   Draft Dodgers
+  21   10221   Lodha              Navya              MA     28   54                  82   WPAGL MID CE INDIVIDUALS
+  21    9230   Sims               Charron            BF     48   34                  82   BC Crisis Responders
+  21   10004   Dixon              Letron             UM     40   42                  82   Goat Tribe
+  24   10255   Kelly              Charlie            HO     42   39                  81   BC World Affairs Watch
+  24   10459   Johnson            Alexandria         UM     36   45                  81   Goat Tribe
+  26   10493   Pandit             Siddharth          CM     36   43                  79   CharMeck Headline Thinkers
+  26    8694   PaterGriggle       Tony               AV     28   51                  79   WPAGL MID CE INDIVIDUALS
+  28   10311   Lachireddy         Yash               PB     26   52                  78   Everybody Hates Rishik
+  28   10429   Alduais            Faris              DT     50   28                  78   Clippert Southwest Eagles
+  28   10490   Raval              Hetvi              CM     54   24                  78   CharMeck Headline Thinkers
+  31    9902   Donaldson          Landon             SV     34   43                  77   Current Currants
+  32   10502   Granger            Aubrey             UM     42   31                  73   Lions Pride
+  33   10007   Moss               Baleigh            UM     36   36                  72   Goat Tribe
+  33    9789   Santucci           Max                AV     36   36                  72   War of Words
+  33    9319   Tu                 Leo                CC     36   36                  72   MNCCS Slay Girly
+  36    9624   McCall             Brendan            DT     36   32                  68   Red Jackets'
+  36    9465   Abrams             Micah              PB     46   22                  68   The Underscorers
+  36   10488   Yeruva             Serena             CM     44   24                  68   CharMeck Headline Thinkers
+  36   10241   Apple              Aurora             CV     32   36                  68   BC Box Office Breakers
+  40    9285   Jones              Langston           NO     46   20                  66   WPAGL MID CE INDIVIDUALS
+  40   10503   Rosa               Ariel              UM     52   14                  66   Lions Pride
+  40    9718   Dombrowksi         Connor             MN     42   24                  66   Anthropic Capricorns
+  43   10504   Little             Levi               UM     32   33                  65   Lions Pride
+  43    9594   Rawlings           Miles              UM     38   27                  65   Lions Pride
+  45    9903   Iesue              Lucas              SV     36   27                  63   Draft Dodgers
+  45   10003   Kesington          Sydney             UM     36   27                  63   Goat Tribe
+  45    8782   Kou                Jessica            CC     30   33                  63   MNCCS Slay Girly
+  48    8772   Browne             Emily              SV     48   13                  61   Current Currants
+  48    8764   Sbrolla            Alexander          SV     34   27                  61   Current Currants
+  50    9935   Glasker            Jzar               DT     23   36                  59    Bates S.H.I.E.L.D
+  50    9156   Kim                Vincent            MN     26   33                  59   Draft Dodgers
+  52   10181   Naughton           Keegan             HK     38   19                  57   Current Currants
+  53    8852   Honey              Logan              BE     32   24                  56   BC Crisis Responders
+  53    9622   Howard             Mekhi              DT     28   28                  56   Red Jackets'
+  53    9886   Kandikuppa         Anaya              SV     32   24                  56   Anthropic Capricorns
+  56    8802   Vimal              Ashwath            CM     26   29                  55   CharMeck Headline Thinkers
+  57   10418   Butler             Vernon             DT     38   16                  54    Bates S.H.I.E.L.D
+  58    8661   Murphy             Lincoln            FR     34   19                  53   BC Box Office Breakers
+  58   10006   Galloway           Tristan            UM     35   18                  53   Goat Tribe
+  58    9919   Ramsey             Alex               BE     20   33                  53   Anthropic Capricorns
+  61    9397   Richard            Keziah             RO     34   18                  52   BC World Affairs Watch
+  61    9621   Dinkins            Courtney           DT     34   18                  52   Red Jackets'
+  63    9043   Brantley           Morgan             PH     32   19                  51   We Are Very Smart
+  64    9501   Glover             Kennedy            PH     32   18                  50   We Are Very Smart
+  65   10219   Foltz              Samantha           MA     38   10                  48
+  65    8846   Daskalakis         Gia                BE     28   20                  48   BC World Affairs Watch
+  67    8847   Rodgers            Henry              BE     24   23                  47   BC Box Office Breakers
+  67    9725   Neill              Claire             NO     28   19                  47   The Dream Theme
+  69   10426   Hall               Elgin              DT     34   12                  46   Red Jackets'
+  70    8890   Chan               Katherine          PB     32   13                  45   Everybody Hates Rishik
+  71    9041   Tonda              Mara               PH     32   12                  44   The Unstoppables
+  72    9413   Cothen             Margie             BE     22   21                  43   BC World Affairs Watch
+  73    8990   McCoy              Michael            DT     20   21                  41   Clippert Southwest Eagles
+  74   10416   Barden Jr.         Charles            UM     16   22                  38   Lions Pride
+                                                                                                        Page 4 of 7
+                                 2026 AGLOA National Tournament
+                             Middle Division Current Events Standings as of 4/27/2026 12:41:22PM
+  74     9042   Tonda            Sara               PH     22    16                 38   The Unstoppables
+  74    10268   Beichner         Drake              SR     18    20                 38   Death Cap Mushrooms
+  77    10262   Sckena           Rudy               LP     30     7                 37   War of Words
+  78     9827   Dengler          Jase               BF     14    22                 36   BC Crisis Responders
+  79     9804   Greleski         Ayla               GC     16    19                 35   Death Cap Mushrooms
+  80     9500   Chen             Chloe!!            PH     26     8                 34   We Are Very Smart
+  81     9744   Parekh           Rohan              ML     12    21                 33   Anthropic Capricorns
+  81     2094   Williams         Michael            RO     32     1                 33   BC Box Office Breakers
+  81    10206   Rigatti          Miles              ML     18    15                 33   Current Currants
+  84    10198   Robinson         Noah               GC     30     1                 31   Death Cap Mushrooms
+  85     8559   Gutierrez        Edgar              DT     24     6                 30   Clippert Southwest Eagles
+  86     8334   Chowdhary        Rishi              CM     16    13                 29   CharMeck Headline Thinkers
+  87     9039   Prather          Jonethan           PH     24     4                 28   The Unstoppables
+  88    10357   Tatlow           Logan              NB     26     1                 27   BC Crisis Responders
+  89     9044   White            Allie              PH      8    17                 25   The Unstoppables
+  90    10422   Pitts            Sarah              DT     24     0                 24    Bates S.H.I.E.L.D
+  91    10216   Jones            Olivia             BF     18     4                 22   BC Crisis Responders
+  92     9153   Annreddy         Manasvik           MN     24    -4                 20   War of Words
+  93    10360   Mudedla          Lipika             PH     20    -1                 19   The Unstoppables
+  94     8790   Wang             Brian              CC     18     0                 18   MNCCS Slay Girly
+  94    10423   Porter           Dominic            DT     20    -2                 18    Bates S.H.I.E.L.D
+  96     9937   Singletary       Nataliah           DT     24    -7                 17    Bates S.H.I.E.L.D
+  96    10309   Jakubowski       Maksymilian        PB     14     3                 17   The Underscorers
+  98    10182   Rujak            Layla              HK     14     2                 16   Anthropic Capricorns
+  99     8777   Cao              Callie             CC     18    -3                 15   MNCCS Slay Girly
+ 100    10217   Reeher           Aniela             BF     12     1                 13   BC Box Office Breakers
+ 101    10114   Siddiqui         Arham              PB     20    -9                 11   The Underscorers
+ 102     8992   Montaivo         Angel              DT     18   -12                  6   Clippert Southwest Eagles
+ 103     9634   Urbina           Matthew            DT     16   -15                  1   Clippert Southwest Eagles
+Section: A
+Rank      ID Team Name                                                             GEO       1       2     3           4 Total
+   1     454 CNN                                                                   PB      264     276                     540
+   2     455 Everybody Hates Rishik                                                PB      222     212                     434
+   3     516 Goat Tribe                                                            UM      183     168                     351
+   4     544 Red Jackets'                                                          DT      186     153                     339
+   5     119 War of Words                                                          ZZ      180     156                     336
+   6     142 WPAGL MID CE INDIVIDUALS                                              ZZ      150     170                     320
+   7     163 We Are Very Smart                                                     PH      178     141                     319
+   8     610 CharMeck Headline Thinkers                                            CM      176     133                     309
+   9     508 Lions Pride                                                           UM      180     127                     307
+  10     225 Death Cap Mushrooms                                                   IU      166     140                     306
+  11     558 The Underscorers                                                      PB      180     112                     292
+  12     120 Current Currants                                                      WP      172     117                     289
+  13     273 BC World Affairs Watch                                                BE      126      98                     224
+  13     139 Anthropic Capricorns                                                  ZZ      120     104                     224
+  15     266 BC Crisis Responders                                                  BE      138      85                     223
+  16     267 BC Box Office Breakers                                                BE      134      80                     214
+  17     122 Draft Dodgers                                                         WP      100     105                     205
+  18     515 Bates S.H.I.E.L.D                                                     DT      129      43                     172
+  19     396 MNCCS Slay Girly                                                      CC      102      66                     168
+  20     624 Clippert Southwest Eagles                                             DT      128      28                     156
+  21     385 The Unstoppables                                                      PH      106      48                     154
+  22     670 The Dream Theme                                                       ZZ       66      76                     142
+
+
+
+
+                                                                                                         Page 5 of 7
+                                  2026 AGLOA National Tournament
+                              Middle Division Current Events Standings as of 4/27/2026 12:41:22PM
+Rank     ID LAST                   FIRST              GEO     1     2     3      4 Total Team
+   1    8446   Rajesh             Ashwath            PB     62   63                 125   CNN
+   2    9625   Whitfield          Kayode             DT     54   63                 117   Red Jackets'
+   3   10317   Zurita             Aaron              PB     56   57                 113   CNN
+   4   10305   Bobolia            Nicholas           PB     62   48                 110   The Underscorers
+   5   10125   Nambiar            Jithin             PB     54   54                 108   Everybody Hates Rishik
+   6    9356   Luster             Landin             MA     44   63                 107   War of Words
+   7    8825   Wible              Matthew            HI     54   52                 106   Death Cap Mushrooms
+   8   10313   Sandoval           Dominic            PB     56   48                 104   Everybody Hates Rishik
+   9   10120   Vishakh            Rishik             PB     40   63                 103   CNN
+  10    9503   Skott              Nathan?            PH     38   63                 101   We Are Very Smart
+  10   10310   Kamal              Ayaan              PB     56   45                 101   CNN
+  12    8765   kaye               brennan            SV     46   54                 100   War of Words
+  13    9466   Chowdhury          Mahd               PB     54   45                  99   Everybody Hates Rishik
+  14   10315   Sharief            Zain               PB     50   48                  98   CNN
+  15    9219   Guiney             Willa              GC     48   48                  96   Death Cap Mushrooms
+  16    9217   Talpas             Nicky              RW     38   57                  95   The Dream Theme
+  17    9475   Shandalingam       Diya               PB     48   45                  93   WPAGL MID CE INDIVIDUALS
+  18   10306   Cassini            Noah               PB     38   48                  86   The Underscorers
+  19    9046   Slinin             Ellie              PH     50   33                  83   We Are Very Smart
+  19   10210   Lewandoski         Connor             MN     38   45                  83   Draft Dodgers
+  21   10221   Lodha              Navya              MA     28   54                  82   WPAGL MID CE INDIVIDUALS
+  21    9230   Sims               Charron            BF     48   34                  82   BC Crisis Responders
+  21   10004   Dixon              Letron             UM     40   42                  82   Goat Tribe
+  24   10255   Kelly              Charlie            HO     42   39                  81   BC World Affairs Watch
+  24   10459   Johnson            Alexandria         UM     36   45                  81   Goat Tribe
+  26   10493   Pandit             Siddharth          CM     36   43                  79   CharMeck Headline Thinkers
+  26    8694   PaterGriggle       Tony               AV     28   51                  79   WPAGL MID CE INDIVIDUALS
+  28   10311   Lachireddy         Yash               PB     26   52                  78   Everybody Hates Rishik
+  28   10429   Alduais            Faris              DT     50   28                  78   Clippert Southwest Eagles
+  28   10490   Raval              Hetvi              CM     54   24                  78   CharMeck Headline Thinkers
+  31    9902   Donaldson          Landon             SV     34   43                  77   Current Currants
+  32   10502   Granger            Aubrey             UM     42   31                  73   Lions Pride
+  33   10007   Moss               Baleigh            UM     36   36                  72   Goat Tribe
+  33    9789   Santucci           Max                AV     36   36                  72   War of Words
+  33    9319   Tu                 Leo                CC     36   36                  72   MNCCS Slay Girly
+  36    9624   McCall             Brendan            DT     36   32                  68   Red Jackets'
+  36    9465   Abrams             Micah              PB     46   22                  68   The Underscorers
+  36   10488   Yeruva             Serena             CM     44   24                  68   CharMeck Headline Thinkers
+  36   10241   Apple              Aurora             CV     32   36                  68   BC Box Office Breakers
+  40    9285   Jones              Langston           NO     46   20                  66   WPAGL MID CE INDIVIDUALS
+  40   10503   Rosa               Ariel              UM     52   14                  66   Lions Pride
+  40    9718   Dombrowksi         Connor             MN     42   24                  66   Anthropic Capricorns
+  43   10504   Little             Levi               UM     32   33                  65   Lions Pride
+  43    9594   Rawlings           Miles              UM     38   27                  65   Lions Pride
+  45    9903   Iesue              Lucas              SV     36   27                  63   Draft Dodgers
+  45   10003   Kesington          Sydney             UM     36   27                  63   Goat Tribe
+  45    8782   Kou                Jessica            CC     30   33                  63   MNCCS Slay Girly
+  48    8772   Browne             Emily              SV     48   13                  61   Current Currants
+  48    8764   Sbrolla            Alexander          SV     34   27                  61   Current Currants
+  50    9935   Glasker            Jzar               DT     23   36                  59    Bates S.H.I.E.L.D
+  50    9156   Kim                Vincent            MN     26   33                  59   Draft Dodgers
+  52   10181   Naughton           Keegan             HK     38   19                  57   Current Currants
+  53    8852   Honey              Logan              BE     32   24                  56   BC Crisis Responders
+  53    9622   Howard             Mekhi              DT     28   28                  56   Red Jackets'
+  53    9886   Kandikuppa         Anaya              SV     32   24                  56   Anthropic Capricorns
+  56    8802   Vimal              Ashwath            CM     26   29                  55   CharMeck Headline Thinkers
+  57   10418   Butler             Vernon             DT     38   16                  54    Bates S.H.I.E.L.D
+  58    8661   Murphy             Lincoln            FR     34   19                  53   BC Box Office Breakers
+  58   10006   Galloway           Tristan            UM     35   18                  53   Goat Tribe
+  58    9919   Ramsey             Alex               BE     20   33                  53   Anthropic Capricorns
+  61    9397   Richard            Keziah             RO     34   18                  52   BC World Affairs Watch
+  61    9621   Dinkins            Courtney           DT     34   18                  52   Red Jackets'
+  63    9043   Brantley           Morgan             PH     32   19                  51   We Are Very Smart
+  64    9501   Glover             Kennedy            PH     32   18                  50   We Are Very Smart
+  65   10219   Foltz              Samantha           MA     38   10                  48
+  65    8846   Daskalakis         Gia                BE     28   20                  48   BC World Affairs Watch
+  67    8847   Rodgers            Henry              BE     24   23                  47   BC Box Office Breakers
+  67    9725   Neill              Claire             NO     28   19                  47   The Dream Theme
+  69   10426   Hall               Elgin              DT     34   12                  46   Red Jackets'
+  70    8890   Chan               Katherine          PB     32   13                  45   Everybody Hates Rishik
+  71    9041   Tonda              Mara               PH     32   12                  44   The Unstoppables
+  72    9413   Cothen             Margie             BE     22   21                  43   BC World Affairs Watch
+  73    8990   McCoy              Michael            DT     20   21                  41   Clippert Southwest Eagles
+  74   10416   Barden Jr.         Charles            UM     16   22                  38   Lions Pride
+                                                                                                        Page 6 of 7
+                               2026 AGLOA National Tournament
+                           Middle Division Current Events Standings as of 4/27/2026 12:41:22PM
+ 74    9042   Tonda            Sara               PH     22    16                 38   The Unstoppables
+ 74   10268   Beichner         Drake              SR     18    20                 38   Death Cap Mushrooms
+ 77   10262   Sckena           Rudy               LP     30     7                 37   War of Words
+ 78    9827   Dengler          Jase               BF     14    22                 36   BC Crisis Responders
+ 79    9804   Greleski         Ayla               GC     16    19                 35   Death Cap Mushrooms
+ 80    9500   Chen             Chloe!!            PH     26     8                 34   We Are Very Smart
+ 81    9744   Parekh           Rohan              ML     12    21                 33   Anthropic Capricorns
+ 81    2094   Williams         Michael            RO     32     1                 33   BC Box Office Breakers
+ 81   10206   Rigatti          Miles              ML     18    15                 33   Current Currants
+ 84   10198   Robinson         Noah               GC     30     1                 31   Death Cap Mushrooms
+ 85    8559   Gutierrez        Edgar              DT     24     6                 30   Clippert Southwest Eagles
+ 86    8334   Chowdhary        Rishi              CM     16    13                 29   CharMeck Headline Thinkers
+ 87    9039   Prather          Jonethan           PH     24     4                 28   The Unstoppables
+ 88   10357   Tatlow           Logan              NB     26     1                 27   BC Crisis Responders
+ 89    9044   White            Allie              PH      8    17                 25   The Unstoppables
+ 90   10422   Pitts            Sarah              DT     24     0                 24    Bates S.H.I.E.L.D
+ 91   10216   Jones            Olivia             BF     18     4                 22   BC Crisis Responders
+ 92    9153   Annreddy         Manasvik           MN     24    -4                 20   War of Words
+ 93   10360   Mudedla          Lipika             PH     20    -1                 19   The Unstoppables
+ 94    8790   Wang             Brian              CC     18     0                 18   MNCCS Slay Girly
+ 94   10423   Porter           Dominic            DT     20    -2                 18    Bates S.H.I.E.L.D
+ 96    9937   Singletary       Nataliah           DT     24    -7                 17    Bates S.H.I.E.L.D
+ 96   10309   Jakubowski       Maksymilian        PB     14     3                 17   The Underscorers
+ 98   10182   Rujak            Layla              HK     14     2                 16   Anthropic Capricorns
+ 99    8777   Cao              Callie             CC     18    -3                 15   MNCCS Slay Girly
+100   10217   Reeher           Aniela             BF     12     1                 13   BC Box Office Breakers
+101   10114   Siddiqui         Arham              PB     20    -9                 11   The Underscorers
+102    8992   Montaivo         Angel              DT     18   -12                  6   Clippert Southwest Eagles
+103    9634   Urbina           Matthew            DT     16   -15                  1   Clippert Southwest Eagles
+
+
+
+
+                                                                                                     Page 7 of 7
+

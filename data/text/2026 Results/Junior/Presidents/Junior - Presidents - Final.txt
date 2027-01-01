@@ -1,0 +1,136 @@
+                             2026 AGLOA National Tournament
+                            Junior Division Presidents Standings as of 4/26/2026 4:00:26PM
+Rank     ID LAST                 FIRST             GEO    1    2     3     4 Total Team
+  1     8931   He                Andy            AA    62   62               124   Nick's Bubble Guppies
+  2     9481   Hoffman           Cole            PB    58   58               116   Beef Steak Diplomacy
+  3     8024   Neal              Zachary         KC    52   60               112   Trust Busters
+  4     9179   Carney            Teddy           ML    62   46               108   Fun-Raisers
+  4     7402   DellaVecchia      Andrew          PB    58   50               108   Beef Steak Diplomacy
+  6    10100   Bartolini         Mason           PB    58   48               106   Beef Steak Diplomacy
+  6     8440   Delos Reyes       Conchessa       PB    58   48               106   Beef Steak Diplomacy
+  8    10319   Martin Verdecie   Enzo            PB    52   52               104   Quincy Adams Jackson
+  9     8421   Chen              Varick          AA    48   47                95   Nick's Bubble Guppies
+ 10     9966   Lu                Jason           AA    42   50                92   Nick's Bubble Guppies
+ 10     9271   Rivenburgh        Augustin        NO    42   50                92   Masters of the Universe
+ 12     9536   Duvoisin          Abigail         JF    48   40                88   Why you gotta be Sameen?
+ 13     8228   Johnston          Avery           NO    48   36                84   First Ladies
+ 14     8370   Smith             Graham          ML    34   48                82   Fun-Raisers
+ 14     9272   Sithisomwong      Panu            NO    40   42                82   Masters of the Universe
+ 16     9543   Chavez            Elbin           SB    50   26                76   The Freshtastic Four + Carter
+ 16     9478   Arra              Anvith          PB    42   34                76   Quincy Adams Jackson
+ 16     8246   Sparacello        Lucy            NO    30   46                76   First Ladies
+ 19     8015   Chen              Ethan           AA    34   40                74   Fishing For Nick
+ 19     8101   Kudiak            Cole            LV    46   28                74   Trust Busters
+ 19    10119   Wijegunawardana   Lithika         PB    38   36                74   Beef Steak Diplomacy
+ 22     9545   Higginbotham      Kenneth         SB    42   30                72   The Freshtastic Four + Carter
+ 22     9275   Matthews          Christian       NO    36   36                72   Masters of the Universe
+ 24    10018   Chin              Tiffany         JF    40   30                70   Sigh
+ 25    10463   Davis             Bryce           JF    28   38                66   We have no EQuals
+ 25     8071   Krantz            Cooper          WM    38   28                66   Trust Busters
+ 27     8226   Hymel             Therese         NO    42   22                64   First Ladies
+ 27     9538   Dong              Roy             JF    32   32                64   Why you gotta be Sameen?
+ 29     9809   Felder            Jonah           LP    24   38                62   Fun-Raisers
+ 29     8253   Wever             James           NO    28   34                62   Redemption Arc
+ 29     8341   Emerson           Anabell         NO    36   26                62   First Ladies
+ 32     9597   Murali            Kavin           AA    32   28                60   Fishing For Nick
+ 32     9763   Habib             Riad            GV    22   38                60   Our Shot
+ 32     8714   Serafine          Andrew          KC    32   28                60   Trust Busters
+ 32     8019   Peterson          Ellie           KC    28   32                60   Trust Busters
+ 36     9067   Radish            Felix           NO    30   26                56   Masters of the Universe
+ 36     8225   Hymel             Camille         NO    42   14                56   First Ladies
+ 36    10483   Xie               Alyvia          JF    28   28                56   We have no EQuals
+ 39     8173   Harpine           Tyler           AV    40   14                54   Fun-Raisers
+ 40     8392   Bai               Allen           AA    28   24                52   Fishing For Nick
+ 40    10394   Locke             Colin           RV    22   30                52   BC Abe Lincoln Ate That
+ 40    10143   Fallaha           Yousef          NO    22   30                52   Redemption Arc
+ 40    10179   Scott             Greyson         HK    30   22                52   Laughy Tafty
+ 40     8391   Kim               Chloe           AA    38   14                52   Fishing For Nick
+ 45     9575   Lai               Sophie          AA    24   26                50   Nick's Bubble Guppies
+ 45    10480   Tandon            Dev             JF    18   32                50   Why you gotta be Sameen?
+ 45     9546   Jamhour           Jade            SB    22   28                50   The Freshtastic Four + Carter
+ 48    10468   Henry             Jasmine         JF    20   26                46   Why you gotta be Sameen?
+ 48     8425   Iyer              Arjun           AA    24   22                46   Nick's Bubble Guppies
+ 48     8259   Armstrong         Jacob           MA    14   32                46   Oval Officers
+ 48     9223   Knechtel          Sarah           WE    16   30                46   Our Shot
+ 52    10123   Scheffing         Isabella        PB    34   10                44   Quincy Adams Jackson
+ 52     8012   Miller            Avery           BF    24   20                44   BC Abe Lincoln Ate That
+ 52    10413   Garcia            Genesis         SB    24   20                44   The Freshtastic Four + Carter
+ 52     9800   Verbois           Katie           GC    34   10                44   Our Shot
+ 56     9274   Nguyen            David           NO    22   20                42   Masters of the Universe
+ 56     8221   Goertz            Reid            NO    22   20                42   Redemption Arc
+ 56     8214   Delbert           Holden          NO    14   28                42   Redemption Arc
+ 56    10477   Parten            Leeland         JF    24   18                42   We have no EQuals
+ 60     9403   Russell           Zoe             CV    12   28                40   BC Abe Lincoln Ate That
+ 61    10260   Grooms            Hannah          LP    10   28                38   Skenes Mustache
+ 61    10460   Alsaba            Asfia           JF    24   14                38   We have no EQuals
+ 61    10031   Tran              Carter          SB    22   16                38   The Freshtastic Four + Carter
+ 64     9392   Shaffer           Jesse           BL    18   18                36   BC Abe Lincoln Ate That
+ 64    10180   Cromwell          Preston         HK    24   12                36   Laughy Tafty
+ 64    10318   Lee               Alina           PB    20   16                36   Quincy Adams Jackson
+ 64    10204   Byrne             Patrick         ML    10   26                36   Skenes Mustache
+ 68    10142   Sibal             Ian             NO    16   18                34   Redemption Arc
+ 68    10177   Newbrough         Emily           HK     4   30                34   Laughy Tafty
+ 68     8045   Donnelly          Abby            GC    22   12                34   Our Shot
+ 68     9811   Panella           Sophie          LP    22   12                34   Fun-Raisers
+ 68     8713   Kiser             Cody            KC    10   24                34   IU4 Junior Pres Extras
+ 73    10438   Travis            Darjay          DT     8   24                32   Southeastern COPY
+ 73    10168   Bayer             Ian             KC    12   20                32   IU4 Junior Pres Extras
+                                                                                                Page 2 of 7
+                             2026 AGLOA National Tournament
+                            Junior Division Presidents Standings as of 4/26/2026 4:00:26PM
+  75    8945   Triplett          Max             JF    22   8                 30   Sigh
+  75    9922   Weaver            Elena           BE    24   6                 30   BC JR Pres Individual
+  75   10435   Echols            Christopher     DT    12  18                 30   Southeastern COPY
+  75   10469   Hossain           Sameen          JF    28   2                 30   Why you gotta be Sameen?
+  75    9358   Schneider         Maeve           MA    12  18                 30   Oval Officers
+  75   10026   Chan              Matthew         JF    10  20                 30   Sigh
+  75    8710   Smith             Sophia          KC    18  12                 30   IU4 Junior Pres Extras
+  82    9733   Claypool          Peyton          KC    12  16                 28   Our Shot
+  83   10320   Spett             Julia           PB     6  20                 26   IU4 Junior Pres Extras
+  83   10473   Manoj Kumar       Anjana          JF    14  12                 26   Sigh
+  83    9537   Pattam            Maya            JF     6  20                 26   We have no EQuals
+  86    8975   Cao               Ella            JF     6  18                 24   Sigh
+  86    8733   Mandani           Samruddhi       MA    16   8                 24   Oval Officers
+  86    8662   VanDeCar          Katelyn         FR    14  10                 24   BC Abe Lincoln Ate That
+  86    9360   Blyzwick          Abby            MA    14  10                 24   Oval Officers
+  90   10178   Harris            Josh            HK    12  10                 22   Laughy Tafty
+  91    8654   Rager             Brayden         BF     8  12                 20   BC JR Pres Individual
+  92   10437   Phillips          Za'Layah        DT    12   6                 18   Southeastern COPY
+  92   10436   Echols            Mya             DT    12   6                 18   Southeastern COPY
+  92    8476   Choi              Isabella        AA     6  12                 18   Fishing For Nick
+  95   10259   Barnes            Chloe           LP     4  12                 16   Skenes Mustache
+  96   10434   Bryant-Bailey     Jordyn          DT    15   0                 15   Southeastern COPY
+  97   10176   Drosdow           Beau            HK     4  10                 14   Laughy Tafty
+  98   10118   Wijegunawardana   Nethuki         PB    10   2                 12   Quincy Adams Jackson
+  99    8738   Mick              Ellis           LP     2   6                  8   Skenes Mustache
+ 100   10261   Doerschner        Avery           LP     0   6                  6   Skenes Mustache
+ 101    8066   Mou               Aiden           CC    -1 -11                -12   IU4 Junior Pres Extras
+Section: A
+Rank     ID Team Name                                                         GEO  1   2          3       4 Total
+  1     588 Beef Steak Diplomacy                                              PB 270 240                      510
+  2     383 Nick's Bubble Guppies                                             AA 200 207                      407
+  3     204 Trust Busters                                                     IU 196 176                      372
+  4       8 Masters of the Universe                                           NO 170 174                      344
+  5     331 First Ladies                                                      NO 198 144                      342
+  6     106 Fun-Raisers                                                       WP 182 158                      340
+  7     442 The Freshtastic Four + Carter                                     SB 160 120                      280
+  8     549 Why you gotta be Sameen?                                          JF 146 132                      278
+  9     589 Quincy Adams Jackson                                              PB 158 114                      272
+ 10     369 Fishing For Nick                                                  AA 138 118                      256
+ 11      10 Redemption Arc                                                    NO 102 130                      232
+ 12     550 We have no EQuals                                                 JF 110 118                      228
+ 13     206 Our Shot                                                          IU 106 106                      212
+ 14     293 BC Abe Lincoln Ate That                                           BE  90 106                      196
+ 15     551 Sigh                                                              JF  92 88                       180
+ 16     107 Laughy Tafty                                                      WP  74 84                       158
+ 17     109 Oval Officers                                                     ZZ  56 68                       124
+ 18     630 Southeastern COPY                                                 DT  59 54                       113
+ 19     202 IU4 Junior Pres Extras                                            ZZ  45 65                       110
+ 20     108 Skenes Mustache                                                   WP  26 78                       104
+ 21     296 BC JR Pres Individual                                             BE  32 18                        50
+
+
+
+
+                                                                                                Page 3 of 7
+

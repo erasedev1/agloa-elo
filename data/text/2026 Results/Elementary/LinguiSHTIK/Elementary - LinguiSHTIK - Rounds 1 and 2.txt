@@ -1,0 +1,604 @@
+                       2026 AGLOA National Tournament
+                   Elementary Division LinguiSHTIK Standings as of 4/25/2026 10:47:05AM
+Section: A
+Rank     ID Team Name                                                  GEO      1     2     3       4 Total
+  1      65 MNCCS Cheese                                               CC      26    26                  52
+  1     381 The Tangerines                                             AA      24    28                  52
+  3     422 The Ling Kings                                             PB      26    24                  50
+  4     382 Ronal-Do Not Disturb                                       AA      22    24                  46
+  5     238 We is Good at Ling                                         IU      20    24                  44
+  6      27 The Yinz-terjections                                       WP      24    18                  42
+  7     530 Bates The Avengers'                                        DT      19    21                  40
+  8     641 Northville Thunder Blades                                  NR      21    17                  38
+  9      28 Raiders of the Lost Clause                                 WP      16    16                  32
+ 10      29 Elem Ling WPAGL Individuals                                ZZ      15    16                  31
+ 11     323 BC Pragmatic Pros                                          BE      15    14                  29
+ 12     477 BC Phoneme Phanatics                                       BE      12    12                  24
+
+Section: B
+Rank     ID Team Name                                                  GEO      1     2     3       4 Total
+  1     379 1 Brain, 4 Problems                                        AA      28    30                  58
+  2      63 MNCCS Hamooda Habibi                                       CC      30    25                  55
+  3     239 Me Eat Pizza                                               IU      20    30                  50
+  4     392 Haw Haw He                                                 AA      20    21                  41
+  5     426 Yu Kan'd Spal                                              PB      21    17                  38
+  6     313 BC Syntax Squad                                            BE      16    17                  33
+  7     253 The Pittsburgh Prepositions                                WP      19    10                  29
+  8     543 Det. Guardians of the Galaxy                               DT      12    16                  28
+  9     478 BC Grammar Glasiators                                      BE      10    10                  20
+
+Section: C
+Rank     ID Team Name                                                  GEO      1     2     3       4 Total
+  1     380 His Accidency                                              AA      26    25                  51
+  2     640 Northville Out 4 Redemption                                NR      27    22                  49
+  3      66 MNCCS Meaws                                                CC      24    24                  48
+  4     425 Da Cocomelons                                              PB      23    21                  44
+  5     241 Ding A Lings                                               IU      16    23                  39
+  6     240 Sentence Stackers                                          IU      18    18                  36
+  7      26 Call SV-IO-DO!                                             WP      18    16                  34
+  8     325 BC Language Titans                                         BE      13    19                  32
+  9     354 BC EL LING Individual                                      ZZ       9     6                  15
+
+
+
+
+                                                                                          Page 1 of 9
+                                2026 AGLOA National Tournament
+                        Elementary Division LinguiSHTIK Standings as of 4/25/2026 10:47:05AM
+Rank     ID LAST                FIRST             GEO   1    2     3     4 Total Team
+  1    10340   You               Victoria       CC     6     6               12   MNCCS Cheese
+  1     9299   Raatz             Connor         HI     6     6               12   Me Eat Pizza
+  1     9983   Yendrapalli       Diya           NR     6     6               12   Northville Out 4 Redemption
+  1    10335   Ihalaranaweera    Sahas          AA     6     6               12   The Tangerines
+  1     9960   Wu                Brayden        AA     6     6               12   1 Brain, 4 Problems
+  1     9917   Xia               Avery          CC     6     6               12   MNCCS Hamooda Habibi
+  1    10338   Xiao              Su             CC     6     6               12   MNCCS Meaws
+  1     9915   Xie               Joshua         CC     6     6               12   MNCCS Cheese
+  1     9943   Pierne            Leo            AA     6     6               12   His Accidency
+  1    10345   Ye                Ange           CC     6     6               12   MNCCS Cheese
+  1     9961   Zheng             Sabrina        AA     6     6               12   1 Brain, 4 Problems
+  1     9982   Yan               Ethan          NR     6     6               12   Northville Out 4 Redemption
+  1     9839   Madsen            James          ME     6     6               12   We is Good at Ling
+  1     9913   Lou               Chelsea        CC     6     6               12   MNCCS Hamooda Habibi
+  1    10336   Lin               Christina      AA     6     6               12   Ronal-Do Not Disturb
+  1    10417   Anderson          Alyssa         DT     6     6               12   Bates The Avengers'
+  1    10099   Bartolini         Micah          PB     6     6               12   The Ling Kings
+  1     9941   Berhanu           Joseph         AA     6     6               12   1 Brain, 4 Problems
+  1     9914   Tang              Allen          CC     6     6               12   MNCCS Cheese
+  1     9948   Tan               Andy           AA     6     6               12   1 Brain, 4 Problems
+  1     9910   Ji                Jason          CC     6     6               12   MNCCS Hamooda Habibi
+  1    10367   Jung              Claire         AA     6     6               12   The Tangerines
+  1    10300   Tanen             Micah          PB     6     6               12   Da Cocomelons
+ 24    10420   Parks             Bailey         DT     5     6               11   Bates The Avengers'
+ 24     8645   Williams          Airam          HO     5     6               11   BC Language Titans
+ 24     9909   Hu                Yunke (Lily)   CC     6     5               11   MNCCS Meaws
+ 24    10371   Eom               Jeongwon       AA     5     6               11   Ronal-Do Not Disturb
+ 24     9950   Chen              Austin         AA     5     6               11   The Tangerines
+ 24    10334   Wang              Ruiyi          AA     6     5               11   His Accidency
+ 24    10109   Orejarena         Christopher    PB     5     6               11   The Ling Kings
+ 24     9713   Zeiler            Vincent        MN     6     5               11   The Yinz-terjections
+ 32    10358   Arasakumar        Varan          AA     4     6               10   1 Brain, 4 Problems
+ 32     9959   Lou               Adam           AA     6     4               10   His Accidency
+ 32    10274   Johns             Anna           SV     6     4               10   Call SV-IO-DO!
+ 32    10339   Lu                Anna           CC     4     6               10   MNCCS Meaws
+ 32    10115   Unnam             Shaurya        PB     5     5               10   Da Cocomelons
+ 32    10287   Courtney          Liam           ME     4     6               10   We is Good at Ling
+ 32     9944   Muthyala          Eli            AA     6     4               10   His Accidency
+ 32    10108   Nemzer            Joseph         PB     6     4               10   The Ling Kings
+ 32    10369   Zhu               Anna           AA     4     6               10   Ronal-Do Not Disturb
+ 32     9817   Powers            Tanner         LV     4     6               10   Me Eat Pizza
+ 32    10364   Boopathi          Prasanna       AA     4     6               10   Haw Haw He
+ 32     9805   Moore             Simon          GC     4     6               10   Me Eat Pizza
+ 32    10508   Reddy             Gautham        NR     4     6               10   Northville Thunder Blades
+ 32     9438   Cao               Claire         CC     6     4               10   MNCCS Hamooda Habibi
+ 46    10276   Montgomery        Maddie         SV     6     3                9   The Yinz-terjections
+ 46    10507   Venkatesh         Raghav         NR     6     3                9   Northville Thunder Blades
+ 46    10354   Hough             Joseph         NB     4     5                9   BC Language Titans
+ 46     9740   Dutta             Aadit          ML     4     5                9   Elem Ling WPAGL Individuals
+ 46     9900   Vogan             Quinn          SV     5     4                9   Raiders of the Lost Clause
+ 46    10107   Maram             Hasya Reddy    PB     3     6                9   Yu Kan'd Spal
+ 46    10299   Santana           Lionel         PB     4     5                9   Da Cocomelons
+ 46    10511   Tiruveedhula      Aaravsai       NR     3     6                9   Northville Out 4 Redemption
+ 46     9908   Chen              Bizhen         CC     6     3                9   MNCCS Hamooda Habibi
+ 46    10361   Yim               Roy            AA     6     3                9   Haw Haw He
+ 46    10110   Pandit            Kavya          PB     6     3                9   Da Cocomelons
+ 46    10365   Wijesekara        Yehas          AA     5     4                9   The Tangerines
+ 46     9879   Sciaretta         Vincenzo       HI     3     6                9   Me Eat Pizza
+ 46     9762   Sepos             Jacqueline     GV     3     6                9   Me Eat Pizza
+ 46     9471   Iyer              Jay            PB     3     6                9   The Ling Kings
+ 46    10281   Boopathi          Ruhan          SV     6     3                9   The Pittsburgh Prepositions
+ 46     9781   Johns             Ethan          WM     3     6                9   Ding A Lings
+ 63    10363   Li                Brayden        AA     4     4                8   Haw Haw He
+ 63    10328   Mikulski          Lucas          WM     4     4                8   Ding A Lings
+ 63    10288   Roch              Casen          ME     4     4                8   We is Good at Ling
+ 63    10382   Doughty           Jackson        BE     4     4                8   BC Syntax Squad
+ 63    10510   Kuthiala          Shiv           NR     6     2                8   Northville Out 4 Redemption
+ 63     9951   Fu                Curtis         AA     2     6                8   His Accidency
+ 63    10273   Moulton           Lizzie         SV     6     2                8   The Yinz-terjections
+ 63    10366   Hasan             Muhammad       AA     2     6                8   The Tangerines
+ 63     9981   Gogna             Neil           NR     6     2                8   Northville Out 4 Redemption
+ 63    10289   Rohac             Jolene         ME     4     4                8   We is Good at Ling
+ 63    10239   Lane              Shane          LA     4     4                8   Sentence Stackers
+ 63    10284   Panella           Antonio        LA     4     4                8   Sentence Stackers
+                                                                                               Page 2 of 9
+                              2026 AGLOA National Tournament
+                       Elementary Division LinguiSHTIK Standings as of 4/25/2026 10:47:05AM
+ 63   10236   Pauline          Brooklyn       LA      4     4                8   Sentence Stackers
+ 63    9888   Schwartz         Reed           SV      4     4                8   The Yinz-terjections
+ 63   10112   Ramallo          Renzo          PB      6     2                8   The Ling Kings
+ 63   10041   Williamson       Mina           DT      4     4                8   Det. Guardians of the Galaxy
+ 63   10231   Sutton           Oscar          GC      2     6                8   Ding A Lings
+ 63   10389   Yu               Jasmine        AA      4     4                8   Haw Haw He
+ 63   10280   Chittock         Adam           SV      5     3                8   The Pittsburgh Prepositions
+ 63    9916   Zhou             Michelle       CC      4     4                8   MNCCS Meaws
+ 63   10380   Voytko           Cordelia       BE      2     6                8   BC Language Titans
+ 63   10301   Thompson         Arnas          PB      6     2                8   Yu Kan'd Spal
+ 63   10303   Ved              Aarav          PB      6     2                8   Yu Kan'd Spal
+ 86    9891   Jacobs           Josh           SV      2     5                7   Call SV-IO-DO!
+ 86   10370   Jeong            Jiwook         AA      4     3                7   Ronal-Do Not Disturb
+ 86   10296   Boyles           Brooks         MO      4     3                7   Ding A Lings
+ 86    9761   Menold           Giovanni       GV      4     3                7   Elem Ling WPAGL Individuals
+ 86   10421   Polk             Windsor        DT      3     4                7   Bates The Avengers'
+ 86   10509   Prescott         William        NR      4     3                7   Northville Thunder Blades
+ 86   10512   Patil            Nishika        NR      4     3                7   Northville Thunder Blades
+ 86   10282   Brown            Liam           SV      5     2                7   Raiders of the Lost Clause
+ 86   10233   Morimando        Reagan         HI      3     4                7   Ding A Lings
+ 86    9911   King             Kate           CC      4     3                7   MNCCS Meaws
+ 86    9927   Goerdt           Lilliana       BE      5     2                7   BC Pragmatic Pros
+ 86   10102   Foldes           Alexander (AJ) PB      4     3                7   Yu Kan'd Spal
+ 86   10400   Rush             Micah          BE      5     2                7   BC Syntax Squad
+ 86   10237   Audia            Emma           LA      4     3                7   Sentence Stackers
+100   10356   Hough            Nathan         NB      4     2                6   BC Grammar Glasiators
+100   10386   Abraham          Reese          SV      4     2                6   The Pittsburgh Prepositions
+100    9925   Kudritz          Jonah          BE      4     2                6   BC Pragmatic Pros
+100   10384   Mastrangelo      Penelope       BE      3     3                6   BC Syntax Squad
+100   10362   Lee              Sunshin        AA      2     4                6   Haw Haw He
+100   10277   Morton           Eloise         SV      4     2                6   The Pittsburgh Prepositions
+100    9938   Jackson          Lyric          DT      2     4                6   Det. Guardians of the Galaxy
+100   10376   Martinez         Solomon        BE      2     4                6   BC Pragmatic Pros
+100    9899   Grider           Nora           SV      4     2                6   Call SV-IO-DO!
+100    9840   Hazi             Henry          ME      2     4                6   We is Good at Ling
+100   10272   Tunstall         Madison        SV      2     4                6   The Yinz-terjections
+100   10375   Eaton            Luke           BE      2     4                6   BC Syntax Squad
+100   10368   Tsan             Isaac          AA      3     3                6   Ronal-Do Not Disturb
+100   10243   Cutlip           Bryce          CV      2     4                6   BC Phoneme Phanatics
+100    9883   Hewlett          Jack           SV      2     4                6   Raiders of the Lost Clause
+100   10302   Tirumala         Reyansh        PB      3     3                6   Elem Ling WPAGL Individuals
+100   10379   Vassallo         Chase          BE      2     4                6   BC Syntax Squad
+100    9921   Grimm            Dyer           BE      4     2                6   BC Phoneme Phanatics
+100   10424   Ross             Christina      DT      3     3                6   Bates The Avengers'
+100   10200   Robinson         Jonah          GC      4     2                6   BC EL LING Individual
+100   10298   Oudadsse         Lina           PB      2     4                6   Yu Kan'd Spal
+100    9889   Roth             Jace           SV      4     2                6   Call SV-IO-DO!
+122   10039   Thomas           Kacy           DT      2     3                5   Det. Guardians of the Galaxy
+122    9746   Stoner           Jack           ML      2     3                5   Elem Ling WPAGL Individuals
+122   10349   Wistuk-Hirst     Alivia         NB      2     3                5   BC Grammar Glasiators
+122   10232   Sciaretta        Elliana        HI      3     2                5   BC EL LING Individual
+122   10425   Walker           Victoria       DT      2     3                5   Det. Guardians of the Galaxy
+122   10275   Perry            Danika         SV      2     3                5   Raiders of the Lost Clause
+122    9924   Meyer            Jacoby         BE      2     3                5   BC Grammar Glasiators
+122    9884   Estock           Hailey         SV      2     3                5   Call SV-IO-DO!
+122   10235   Ligerakis        Adamantia      LA      2     3                5   Sentence Stackers
+122   10353   Felger           Hayden         NB      2     3                5   BC Pragmatic Pros
+122   10506   Bajaj            Veer           NR      3     2                5   Northville Thunder Blades
+122   10279   Taquabo          Kaleb          SV      2     3                5   Raiders of the Lost Clause
+122   10383   Cunningham       Miles          BE      2     3                5   BC Pragmatic Pros
+135   10341   Kou              Olivia         CC      2     2                4   MNCCS Cheese
+135   10378   Swogger          Austin         BE      2     2                4   BC Grammar Glasiators
+135   10350   Reitz            Avery          NB      2     2                4   BC Language Titans
+135    9748   Tedesco          Dominic        ML      2     2                4   Elem Ling WPAGL Individuals
+135   10214   Wolf             Ryker          BF      2     2                4   BC Phoneme Phanatics
+135   10304   Vishnuvardhan    Dhruv          PB      2     2                4   Da Cocomelons
+135   10419   Dixon            Simone         DT      2     2                4   Bates The Avengers'
+135   10405   Curtis           Lucas          BE      2     2                4   BC EL LING Individual
+135   10213   Gurney           Patrick        BF      2     2                4   BC Phoneme Phanatics
+135   10381   Damesimo         Henry          BE      2     2                4   BC Phoneme Phanatics
+135   10040   Williamson       Mila           DT      2     2                4   Det. Guardians of the Galaxy
+146   10377   Fetrow           Austin         BE      0     0                0   BC Grammar Glasiators
+
+
+
+                                                                                              Page 3 of 9
+                       2026 AGLOA National Tournament
+                   Elementary Division LinguiSHTIK Standings as of 4/25/2026 10:47:05AM
+Section: A
+Rank     ID Team Name                                                  GEO      1     2     3       4 Total
+  1      65 MNCCS Cheese                                               CC      26    26                  52
+  1     381 The Tangerines                                             AA      24    28                  52
+  3     422 The Ling Kings                                             PB      26    24                  50
+  4     382 Ronal-Do Not Disturb                                       AA      22    24                  46
+  5     238 We is Good at Ling                                         IU      20    24                  44
+  6      27 The Yinz-terjections                                       WP      24    18                  42
+  7     530 Bates The Avengers'                                        DT      19    21                  40
+  8     641 Northville Thunder Blades                                  NR      21    17                  38
+  9      28 Raiders of the Lost Clause                                 WP      16    16                  32
+ 10      29 Elem Ling WPAGL Individuals                                ZZ      15    16                  31
+ 11     323 BC Pragmatic Pros                                          BE      15    14                  29
+ 12     477 BC Phoneme Phanatics                                       BE      12    12                  24
+
+Section: B
+Rank     ID Team Name                                                  GEO      1     2     3       4 Total
+  1     379 1 Brain, 4 Problems                                        AA      28    30                  58
+  2      63 MNCCS Hamooda Habibi                                       CC      30    25                  55
+  3     239 Me Eat Pizza                                               IU      20    30                  50
+  4     392 Haw Haw He                                                 AA      20    21                  41
+  5     426 Yu Kan'd Spal                                              PB      21    17                  38
+  6     313 BC Syntax Squad                                            BE      16    17                  33
+  7     253 The Pittsburgh Prepositions                                WP      19    10                  29
+  8     543 Det. Guardians of the Galaxy                               DT      12    16                  28
+  9     478 BC Grammar Glasiators                                      BE      10    10                  20
+
+Section: C
+Rank     ID Team Name                                                  GEO      1     2     3       4 Total
+  1     380 His Accidency                                              AA      26    25                  51
+  2     640 Northville Out 4 Redemption                                NR      27    22                  49
+  3      66 MNCCS Meaws                                                CC      24    24                  48
+  4     425 Da Cocomelons                                              PB      23    21                  44
+  5     241 Ding A Lings                                               IU      16    23                  39
+  6     240 Sentence Stackers                                          IU      18    18                  36
+  7      26 Call SV-IO-DO!                                             WP      18    16                  34
+  8     325 BC Language Titans                                         BE      13    19                  32
+  9     354 BC EL LING Individual                                      ZZ       9     6                  15
+
+
+
+
+                                                                                          Page 4 of 9
+                                2026 AGLOA National Tournament
+                        Elementary Division LinguiSHTIK Standings as of 4/25/2026 10:47:05AM
+Rank     ID LAST                FIRST             GEO   1    2     3     4 Total Team
+  1    10340   You               Victoria       CC     6     6               12   MNCCS Cheese
+  1     9299   Raatz             Connor         HI     6     6               12   Me Eat Pizza
+  1     9983   Yendrapalli       Diya           NR     6     6               12   Northville Out 4 Redemption
+  1    10335   Ihalaranaweera    Sahas          AA     6     6               12   The Tangerines
+  1     9960   Wu                Brayden        AA     6     6               12   1 Brain, 4 Problems
+  1     9917   Xia               Avery          CC     6     6               12   MNCCS Hamooda Habibi
+  1    10338   Xiao              Su             CC     6     6               12   MNCCS Meaws
+  1     9915   Xie               Joshua         CC     6     6               12   MNCCS Cheese
+  1     9943   Pierne            Leo            AA     6     6               12   His Accidency
+  1    10345   Ye                Ange           CC     6     6               12   MNCCS Cheese
+  1     9961   Zheng             Sabrina        AA     6     6               12   1 Brain, 4 Problems
+  1     9982   Yan               Ethan          NR     6     6               12   Northville Out 4 Redemption
+  1     9839   Madsen            James          ME     6     6               12   We is Good at Ling
+  1     9913   Lou               Chelsea        CC     6     6               12   MNCCS Hamooda Habibi
+  1    10336   Lin               Christina      AA     6     6               12   Ronal-Do Not Disturb
+  1    10417   Anderson          Alyssa         DT     6     6               12   Bates The Avengers'
+  1    10099   Bartolini         Micah          PB     6     6               12   The Ling Kings
+  1     9941   Berhanu           Joseph         AA     6     6               12   1 Brain, 4 Problems
+  1     9914   Tang              Allen          CC     6     6               12   MNCCS Cheese
+  1     9948   Tan               Andy           AA     6     6               12   1 Brain, 4 Problems
+  1     9910   Ji                Jason          CC     6     6               12   MNCCS Hamooda Habibi
+  1    10367   Jung              Claire         AA     6     6               12   The Tangerines
+  1    10300   Tanen             Micah          PB     6     6               12   Da Cocomelons
+ 24    10420   Parks             Bailey         DT     5     6               11   Bates The Avengers'
+ 24     8645   Williams          Airam          HO     5     6               11   BC Language Titans
+ 24     9909   Hu                Yunke (Lily)   CC     6     5               11   MNCCS Meaws
+ 24    10371   Eom               Jeongwon       AA     5     6               11   Ronal-Do Not Disturb
+ 24     9950   Chen              Austin         AA     5     6               11   The Tangerines
+ 24    10334   Wang              Ruiyi          AA     6     5               11   His Accidency
+ 24    10109   Orejarena         Christopher    PB     5     6               11   The Ling Kings
+ 24     9713   Zeiler            Vincent        MN     6     5               11   The Yinz-terjections
+ 32    10358   Arasakumar        Varan          AA     4     6               10   1 Brain, 4 Problems
+ 32     9959   Lou               Adam           AA     6     4               10   His Accidency
+ 32    10274   Johns             Anna           SV     6     4               10   Call SV-IO-DO!
+ 32    10339   Lu                Anna           CC     4     6               10   MNCCS Meaws
+ 32    10115   Unnam             Shaurya        PB     5     5               10   Da Cocomelons
+ 32    10287   Courtney          Liam           ME     4     6               10   We is Good at Ling
+ 32     9944   Muthyala          Eli            AA     6     4               10   His Accidency
+ 32    10108   Nemzer            Joseph         PB     6     4               10   The Ling Kings
+ 32    10369   Zhu               Anna           AA     4     6               10   Ronal-Do Not Disturb
+ 32     9817   Powers            Tanner         LV     4     6               10   Me Eat Pizza
+ 32    10364   Boopathi          Prasanna       AA     4     6               10   Haw Haw He
+ 32     9805   Moore             Simon          GC     4     6               10   Me Eat Pizza
+ 32    10508   Reddy             Gautham        NR     4     6               10   Northville Thunder Blades
+ 32     9438   Cao               Claire         CC     6     4               10   MNCCS Hamooda Habibi
+ 46    10276   Montgomery        Maddie         SV     6     3                9   The Yinz-terjections
+ 46    10507   Venkatesh         Raghav         NR     6     3                9   Northville Thunder Blades
+ 46    10354   Hough             Joseph         NB     4     5                9   BC Language Titans
+ 46     9740   Dutta             Aadit          ML     4     5                9   Elem Ling WPAGL Individuals
+ 46     9900   Vogan             Quinn          SV     5     4                9   Raiders of the Lost Clause
+ 46    10107   Maram             Hasya Reddy    PB     3     6                9   Yu Kan'd Spal
+ 46    10299   Santana           Lionel         PB     4     5                9   Da Cocomelons
+ 46    10511   Tiruveedhula      Aaravsai       NR     3     6                9   Northville Out 4 Redemption
+ 46     9908   Chen              Bizhen         CC     6     3                9   MNCCS Hamooda Habibi
+ 46    10361   Yim               Roy            AA     6     3                9   Haw Haw He
+ 46    10110   Pandit            Kavya          PB     6     3                9   Da Cocomelons
+ 46    10365   Wijesekara        Yehas          AA     5     4                9   The Tangerines
+ 46     9879   Sciaretta         Vincenzo       HI     3     6                9   Me Eat Pizza
+ 46     9762   Sepos             Jacqueline     GV     3     6                9   Me Eat Pizza
+ 46     9471   Iyer              Jay            PB     3     6                9   The Ling Kings
+ 46    10281   Boopathi          Ruhan          SV     6     3                9   The Pittsburgh Prepositions
+ 46     9781   Johns             Ethan          WM     3     6                9   Ding A Lings
+ 63    10363   Li                Brayden        AA     4     4                8   Haw Haw He
+ 63    10328   Mikulski          Lucas          WM     4     4                8   Ding A Lings
+ 63    10288   Roch              Casen          ME     4     4                8   We is Good at Ling
+ 63    10382   Doughty           Jackson        BE     4     4                8   BC Syntax Squad
+ 63    10510   Kuthiala          Shiv           NR     6     2                8   Northville Out 4 Redemption
+ 63     9951   Fu                Curtis         AA     2     6                8   His Accidency
+ 63    10273   Moulton           Lizzie         SV     6     2                8   The Yinz-terjections
+ 63    10366   Hasan             Muhammad       AA     2     6                8   The Tangerines
+ 63     9981   Gogna             Neil           NR     6     2                8   Northville Out 4 Redemption
+ 63    10289   Rohac             Jolene         ME     4     4                8   We is Good at Ling
+ 63    10239   Lane              Shane          LA     4     4                8   Sentence Stackers
+ 63    10284   Panella           Antonio        LA     4     4                8   Sentence Stackers
+                                                                                               Page 5 of 9
+                              2026 AGLOA National Tournament
+                       Elementary Division LinguiSHTIK Standings as of 4/25/2026 10:47:05AM
+ 63   10236   Pauline          Brooklyn       LA      4     4                8   Sentence Stackers
+ 63    9888   Schwartz         Reed           SV      4     4                8   The Yinz-terjections
+ 63   10112   Ramallo          Renzo          PB      6     2                8   The Ling Kings
+ 63   10041   Williamson       Mina           DT      4     4                8   Det. Guardians of the Galaxy
+ 63   10231   Sutton           Oscar          GC      2     6                8   Ding A Lings
+ 63   10389   Yu               Jasmine        AA      4     4                8   Haw Haw He
+ 63   10280   Chittock         Adam           SV      5     3                8   The Pittsburgh Prepositions
+ 63    9916   Zhou             Michelle       CC      4     4                8   MNCCS Meaws
+ 63   10380   Voytko           Cordelia       BE      2     6                8   BC Language Titans
+ 63   10301   Thompson         Arnas          PB      6     2                8   Yu Kan'd Spal
+ 63   10303   Ved              Aarav          PB      6     2                8   Yu Kan'd Spal
+ 86    9891   Jacobs           Josh           SV      2     5                7   Call SV-IO-DO!
+ 86   10370   Jeong            Jiwook         AA      4     3                7   Ronal-Do Not Disturb
+ 86   10296   Boyles           Brooks         MO      4     3                7   Ding A Lings
+ 86    9761   Menold           Giovanni       GV      4     3                7   Elem Ling WPAGL Individuals
+ 86   10421   Polk             Windsor        DT      3     4                7   Bates The Avengers'
+ 86   10509   Prescott         William        NR      4     3                7   Northville Thunder Blades
+ 86   10512   Patil            Nishika        NR      4     3                7   Northville Thunder Blades
+ 86   10282   Brown            Liam           SV      5     2                7   Raiders of the Lost Clause
+ 86   10233   Morimando        Reagan         HI      3     4                7   Ding A Lings
+ 86    9911   King             Kate           CC      4     3                7   MNCCS Meaws
+ 86    9927   Goerdt           Lilliana       BE      5     2                7   BC Pragmatic Pros
+ 86   10102   Foldes           Alexander (AJ) PB      4     3                7   Yu Kan'd Spal
+ 86   10400   Rush             Micah          BE      5     2                7   BC Syntax Squad
+ 86   10237   Audia            Emma           LA      4     3                7   Sentence Stackers
+100   10356   Hough            Nathan         NB      4     2                6   BC Grammar Glasiators
+100   10386   Abraham          Reese          SV      4     2                6   The Pittsburgh Prepositions
+100    9925   Kudritz          Jonah          BE      4     2                6   BC Pragmatic Pros
+100   10384   Mastrangelo      Penelope       BE      3     3                6   BC Syntax Squad
+100   10362   Lee              Sunshin        AA      2     4                6   Haw Haw He
+100   10277   Morton           Eloise         SV      4     2                6   The Pittsburgh Prepositions
+100    9938   Jackson          Lyric          DT      2     4                6   Det. Guardians of the Galaxy
+100   10376   Martinez         Solomon        BE      2     4                6   BC Pragmatic Pros
+100    9899   Grider           Nora           SV      4     2                6   Call SV-IO-DO!
+100    9840   Hazi             Henry          ME      2     4                6   We is Good at Ling
+100   10272   Tunstall         Madison        SV      2     4                6   The Yinz-terjections
+100   10375   Eaton            Luke           BE      2     4                6   BC Syntax Squad
+100   10368   Tsan             Isaac          AA      3     3                6   Ronal-Do Not Disturb
+100   10243   Cutlip           Bryce          CV      2     4                6   BC Phoneme Phanatics
+100    9883   Hewlett          Jack           SV      2     4                6   Raiders of the Lost Clause
+100   10302   Tirumala         Reyansh        PB      3     3                6   Elem Ling WPAGL Individuals
+100   10379   Vassallo         Chase          BE      2     4                6   BC Syntax Squad
+100    9921   Grimm            Dyer           BE      4     2                6   BC Phoneme Phanatics
+100   10424   Ross             Christina      DT      3     3                6   Bates The Avengers'
+100   10200   Robinson         Jonah          GC      4     2                6   BC EL LING Individual
+100   10298   Oudadsse         Lina           PB      2     4                6   Yu Kan'd Spal
+100    9889   Roth             Jace           SV      4     2                6   Call SV-IO-DO!
+122   10039   Thomas           Kacy           DT      2     3                5   Det. Guardians of the Galaxy
+122    9746   Stoner           Jack           ML      2     3                5   Elem Ling WPAGL Individuals
+122   10349   Wistuk-Hirst     Alivia         NB      2     3                5   BC Grammar Glasiators
+122   10232   Sciaretta        Elliana        HI      3     2                5   BC EL LING Individual
+122   10425   Walker           Victoria       DT      2     3                5   Det. Guardians of the Galaxy
+122   10275   Perry            Danika         SV      2     3                5   Raiders of the Lost Clause
+122    9924   Meyer            Jacoby         BE      2     3                5   BC Grammar Glasiators
+122    9884   Estock           Hailey         SV      2     3                5   Call SV-IO-DO!
+122   10235   Ligerakis        Adamantia      LA      2     3                5   Sentence Stackers
+122   10353   Felger           Hayden         NB      2     3                5   BC Pragmatic Pros
+122   10506   Bajaj            Veer           NR      3     2                5   Northville Thunder Blades
+122   10279   Taquabo          Kaleb          SV      2     3                5   Raiders of the Lost Clause
+122   10383   Cunningham       Miles          BE      2     3                5   BC Pragmatic Pros
+135   10341   Kou              Olivia         CC      2     2                4   MNCCS Cheese
+135   10378   Swogger          Austin         BE      2     2                4   BC Grammar Glasiators
+135   10350   Reitz            Avery          NB      2     2                4   BC Language Titans
+135    9748   Tedesco          Dominic        ML      2     2                4   Elem Ling WPAGL Individuals
+135   10214   Wolf             Ryker          BF      2     2                4   BC Phoneme Phanatics
+135   10304   Vishnuvardhan    Dhruv          PB      2     2                4   Da Cocomelons
+135   10419   Dixon            Simone         DT      2     2                4   Bates The Avengers'
+135   10405   Curtis           Lucas          BE      2     2                4   BC EL LING Individual
+135   10213   Gurney           Patrick        BF      2     2                4   BC Phoneme Phanatics
+135   10381   Damesimo         Henry          BE      2     2                4   BC Phoneme Phanatics
+135   10040   Williamson       Mila           DT      2     2                4   Det. Guardians of the Galaxy
+146   10377   Fetrow           Austin         BE      0     0                0   BC Grammar Glasiators
+
+
+
+                                                                                              Page 6 of 9
+                       2026 AGLOA National Tournament
+                   Elementary Division LinguiSHTIK Standings as of 4/25/2026 10:47:05AM
+Section: A
+Rank     ID Team Name                                                  GEO      1     2     3       4 Total
+  1      65 MNCCS Cheese                                               CC      26    26                  52
+  1     381 The Tangerines                                             AA      24    28                  52
+  3     422 The Ling Kings                                             PB      26    24                  50
+  4     382 Ronal-Do Not Disturb                                       AA      22    24                  46
+  5     238 We is Good at Ling                                         IU      20    24                  44
+  6      27 The Yinz-terjections                                       WP      24    18                  42
+  7     530 Bates The Avengers'                                        DT      19    21                  40
+  8     641 Northville Thunder Blades                                  NR      21    17                  38
+  9      28 Raiders of the Lost Clause                                 WP      16    16                  32
+ 10      29 Elem Ling WPAGL Individuals                                ZZ      15    16                  31
+ 11     323 BC Pragmatic Pros                                          BE      15    14                  29
+ 12     477 BC Phoneme Phanatics                                       BE      12    12                  24
+
+Section: B
+Rank     ID Team Name                                                  GEO      1     2     3       4 Total
+  1     379 1 Brain, 4 Problems                                        AA      28    30                  58
+  2      63 MNCCS Hamooda Habibi                                       CC      30    25                  55
+  3     239 Me Eat Pizza                                               IU      20    30                  50
+  4     392 Haw Haw He                                                 AA      20    21                  41
+  5     426 Yu Kan'd Spal                                              PB      21    17                  38
+  6     313 BC Syntax Squad                                            BE      16    17                  33
+  7     253 The Pittsburgh Prepositions                                WP      19    10                  29
+  8     543 Det. Guardians of the Galaxy                               DT      12    16                  28
+  9     478 BC Grammar Glasiators                                      BE      10    10                  20
+
+Section: C
+Rank     ID Team Name                                                  GEO      1     2     3       4 Total
+  1     380 His Accidency                                              AA      26    25                  51
+  2     640 Northville Out 4 Redemption                                NR      27    22                  49
+  3      66 MNCCS Meaws                                                CC      24    24                  48
+  4     425 Da Cocomelons                                              PB      23    21                  44
+  5     241 Ding A Lings                                               IU      16    23                  39
+  6     240 Sentence Stackers                                          IU      18    18                  36
+  7      26 Call SV-IO-DO!                                             WP      18    16                  34
+  8     325 BC Language Titans                                         BE      13    19                  32
+  9     354 BC EL LING Individual                                      ZZ       9     6                  15
+
+
+
+
+                                                                                          Page 7 of 9
+                                2026 AGLOA National Tournament
+                        Elementary Division LinguiSHTIK Standings as of 4/25/2026 10:47:05AM
+Rank     ID LAST                FIRST             GEO   1    2     3     4 Total Team
+  1    10340   You               Victoria       CC     6     6               12   MNCCS Cheese
+  1     9299   Raatz             Connor         HI     6     6               12   Me Eat Pizza
+  1     9983   Yendrapalli       Diya           NR     6     6               12   Northville Out 4 Redemption
+  1    10335   Ihalaranaweera    Sahas          AA     6     6               12   The Tangerines
+  1     9960   Wu                Brayden        AA     6     6               12   1 Brain, 4 Problems
+  1     9917   Xia               Avery          CC     6     6               12   MNCCS Hamooda Habibi
+  1    10338   Xiao              Su             CC     6     6               12   MNCCS Meaws
+  1     9915   Xie               Joshua         CC     6     6               12   MNCCS Cheese
+  1     9943   Pierne            Leo            AA     6     6               12   His Accidency
+  1    10345   Ye                Ange           CC     6     6               12   MNCCS Cheese
+  1     9961   Zheng             Sabrina        AA     6     6               12   1 Brain, 4 Problems
+  1     9982   Yan               Ethan          NR     6     6               12   Northville Out 4 Redemption
+  1     9839   Madsen            James          ME     6     6               12   We is Good at Ling
+  1     9913   Lou               Chelsea        CC     6     6               12   MNCCS Hamooda Habibi
+  1    10336   Lin               Christina      AA     6     6               12   Ronal-Do Not Disturb
+  1    10417   Anderson          Alyssa         DT     6     6               12   Bates The Avengers'
+  1    10099   Bartolini         Micah          PB     6     6               12   The Ling Kings
+  1     9941   Berhanu           Joseph         AA     6     6               12   1 Brain, 4 Problems
+  1     9914   Tang              Allen          CC     6     6               12   MNCCS Cheese
+  1     9948   Tan               Andy           AA     6     6               12   1 Brain, 4 Problems
+  1     9910   Ji                Jason          CC     6     6               12   MNCCS Hamooda Habibi
+  1    10367   Jung              Claire         AA     6     6               12   The Tangerines
+  1    10300   Tanen             Micah          PB     6     6               12   Da Cocomelons
+ 24    10420   Parks             Bailey         DT     5     6               11   Bates The Avengers'
+ 24     8645   Williams          Airam          HO     5     6               11   BC Language Titans
+ 24     9909   Hu                Yunke (Lily)   CC     6     5               11   MNCCS Meaws
+ 24    10371   Eom               Jeongwon       AA     5     6               11   Ronal-Do Not Disturb
+ 24     9950   Chen              Austin         AA     5     6               11   The Tangerines
+ 24    10334   Wang              Ruiyi          AA     6     5               11   His Accidency
+ 24    10109   Orejarena         Christopher    PB     5     6               11   The Ling Kings
+ 24     9713   Zeiler            Vincent        MN     6     5               11   The Yinz-terjections
+ 32    10358   Arasakumar        Varan          AA     4     6               10   1 Brain, 4 Problems
+ 32     9959   Lou               Adam           AA     6     4               10   His Accidency
+ 32    10274   Johns             Anna           SV     6     4               10   Call SV-IO-DO!
+ 32    10339   Lu                Anna           CC     4     6               10   MNCCS Meaws
+ 32    10115   Unnam             Shaurya        PB     5     5               10   Da Cocomelons
+ 32    10287   Courtney          Liam           ME     4     6               10   We is Good at Ling
+ 32     9944   Muthyala          Eli            AA     6     4               10   His Accidency
+ 32    10108   Nemzer            Joseph         PB     6     4               10   The Ling Kings
+ 32    10369   Zhu               Anna           AA     4     6               10   Ronal-Do Not Disturb
+ 32     9817   Powers            Tanner         LV     4     6               10   Me Eat Pizza
+ 32    10364   Boopathi          Prasanna       AA     4     6               10   Haw Haw He
+ 32     9805   Moore             Simon          GC     4     6               10   Me Eat Pizza
+ 32    10508   Reddy             Gautham        NR     4     6               10   Northville Thunder Blades
+ 32     9438   Cao               Claire         CC     6     4               10   MNCCS Hamooda Habibi
+ 46    10276   Montgomery        Maddie         SV     6     3                9   The Yinz-terjections
+ 46    10507   Venkatesh         Raghav         NR     6     3                9   Northville Thunder Blades
+ 46    10354   Hough             Joseph         NB     4     5                9   BC Language Titans
+ 46     9740   Dutta             Aadit          ML     4     5                9   Elem Ling WPAGL Individuals
+ 46     9900   Vogan             Quinn          SV     5     4                9   Raiders of the Lost Clause
+ 46    10107   Maram             Hasya Reddy    PB     3     6                9   Yu Kan'd Spal
+ 46    10299   Santana           Lionel         PB     4     5                9   Da Cocomelons
+ 46    10511   Tiruveedhula      Aaravsai       NR     3     6                9   Northville Out 4 Redemption
+ 46     9908   Chen              Bizhen         CC     6     3                9   MNCCS Hamooda Habibi
+ 46    10361   Yim               Roy            AA     6     3                9   Haw Haw He
+ 46    10110   Pandit            Kavya          PB     6     3                9   Da Cocomelons
+ 46    10365   Wijesekara        Yehas          AA     5     4                9   The Tangerines
+ 46     9879   Sciaretta         Vincenzo       HI     3     6                9   Me Eat Pizza
+ 46     9762   Sepos             Jacqueline     GV     3     6                9   Me Eat Pizza
+ 46     9471   Iyer              Jay            PB     3     6                9   The Ling Kings
+ 46    10281   Boopathi          Ruhan          SV     6     3                9   The Pittsburgh Prepositions
+ 46     9781   Johns             Ethan          WM     3     6                9   Ding A Lings
+ 63    10363   Li                Brayden        AA     4     4                8   Haw Haw He
+ 63    10328   Mikulski          Lucas          WM     4     4                8   Ding A Lings
+ 63    10288   Roch              Casen          ME     4     4                8   We is Good at Ling
+ 63    10382   Doughty           Jackson        BE     4     4                8   BC Syntax Squad
+ 63    10510   Kuthiala          Shiv           NR     6     2                8   Northville Out 4 Redemption
+ 63     9951   Fu                Curtis         AA     2     6                8   His Accidency
+ 63    10273   Moulton           Lizzie         SV     6     2                8   The Yinz-terjections
+ 63    10366   Hasan             Muhammad       AA     2     6                8   The Tangerines
+ 63     9981   Gogna             Neil           NR     6     2                8   Northville Out 4 Redemption
+ 63    10289   Rohac             Jolene         ME     4     4                8   We is Good at Ling
+ 63    10239   Lane              Shane          LA     4     4                8   Sentence Stackers
+ 63    10284   Panella           Antonio        LA     4     4                8   Sentence Stackers
+                                                                                               Page 8 of 9
+                              2026 AGLOA National Tournament
+                       Elementary Division LinguiSHTIK Standings as of 4/25/2026 10:47:05AM
+ 63   10236   Pauline          Brooklyn       LA      4     4                8   Sentence Stackers
+ 63    9888   Schwartz         Reed           SV      4     4                8   The Yinz-terjections
+ 63   10112   Ramallo          Renzo          PB      6     2                8   The Ling Kings
+ 63   10041   Williamson       Mina           DT      4     4                8   Det. Guardians of the Galaxy
+ 63   10231   Sutton           Oscar          GC      2     6                8   Ding A Lings
+ 63   10389   Yu               Jasmine        AA      4     4                8   Haw Haw He
+ 63   10280   Chittock         Adam           SV      5     3                8   The Pittsburgh Prepositions
+ 63    9916   Zhou             Michelle       CC      4     4                8   MNCCS Meaws
+ 63   10380   Voytko           Cordelia       BE      2     6                8   BC Language Titans
+ 63   10301   Thompson         Arnas          PB      6     2                8   Yu Kan'd Spal
+ 63   10303   Ved              Aarav          PB      6     2                8   Yu Kan'd Spal
+ 86    9891   Jacobs           Josh           SV      2     5                7   Call SV-IO-DO!
+ 86   10370   Jeong            Jiwook         AA      4     3                7   Ronal-Do Not Disturb
+ 86   10296   Boyles           Brooks         MO      4     3                7   Ding A Lings
+ 86    9761   Menold           Giovanni       GV      4     3                7   Elem Ling WPAGL Individuals
+ 86   10421   Polk             Windsor        DT      3     4                7   Bates The Avengers'
+ 86   10509   Prescott         William        NR      4     3                7   Northville Thunder Blades
+ 86   10512   Patil            Nishika        NR      4     3                7   Northville Thunder Blades
+ 86   10282   Brown            Liam           SV      5     2                7   Raiders of the Lost Clause
+ 86   10233   Morimando        Reagan         HI      3     4                7   Ding A Lings
+ 86    9911   King             Kate           CC      4     3                7   MNCCS Meaws
+ 86    9927   Goerdt           Lilliana       BE      5     2                7   BC Pragmatic Pros
+ 86   10102   Foldes           Alexander (AJ) PB      4     3                7   Yu Kan'd Spal
+ 86   10400   Rush             Micah          BE      5     2                7   BC Syntax Squad
+ 86   10237   Audia            Emma           LA      4     3                7   Sentence Stackers
+100   10356   Hough            Nathan         NB      4     2                6   BC Grammar Glasiators
+100   10386   Abraham          Reese          SV      4     2                6   The Pittsburgh Prepositions
+100    9925   Kudritz          Jonah          BE      4     2                6   BC Pragmatic Pros
+100   10384   Mastrangelo      Penelope       BE      3     3                6   BC Syntax Squad
+100   10362   Lee              Sunshin        AA      2     4                6   Haw Haw He
+100   10277   Morton           Eloise         SV      4     2                6   The Pittsburgh Prepositions
+100    9938   Jackson          Lyric          DT      2     4                6   Det. Guardians of the Galaxy
+100   10376   Martinez         Solomon        BE      2     4                6   BC Pragmatic Pros
+100    9899   Grider           Nora           SV      4     2                6   Call SV-IO-DO!
+100    9840   Hazi             Henry          ME      2     4                6   We is Good at Ling
+100   10272   Tunstall         Madison        SV      2     4                6   The Yinz-terjections
+100   10375   Eaton            Luke           BE      2     4                6   BC Syntax Squad
+100   10368   Tsan             Isaac          AA      3     3                6   Ronal-Do Not Disturb
+100   10243   Cutlip           Bryce          CV      2     4                6   BC Phoneme Phanatics
+100    9883   Hewlett          Jack           SV      2     4                6   Raiders of the Lost Clause
+100   10302   Tirumala         Reyansh        PB      3     3                6   Elem Ling WPAGL Individuals
+100   10379   Vassallo         Chase          BE      2     4                6   BC Syntax Squad
+100    9921   Grimm            Dyer           BE      4     2                6   BC Phoneme Phanatics
+100   10424   Ross             Christina      DT      3     3                6   Bates The Avengers'
+100   10200   Robinson         Jonah          GC      4     2                6   BC EL LING Individual
+100   10298   Oudadsse         Lina           PB      2     4                6   Yu Kan'd Spal
+100    9889   Roth             Jace           SV      4     2                6   Call SV-IO-DO!
+122   10039   Thomas           Kacy           DT      2     3                5   Det. Guardians of the Galaxy
+122    9746   Stoner           Jack           ML      2     3                5   Elem Ling WPAGL Individuals
+122   10349   Wistuk-Hirst     Alivia         NB      2     3                5   BC Grammar Glasiators
+122   10232   Sciaretta        Elliana        HI      3     2                5   BC EL LING Individual
+122   10425   Walker           Victoria       DT      2     3                5   Det. Guardians of the Galaxy
+122   10275   Perry            Danika         SV      2     3                5   Raiders of the Lost Clause
+122    9924   Meyer            Jacoby         BE      2     3                5   BC Grammar Glasiators
+122    9884   Estock           Hailey         SV      2     3                5   Call SV-IO-DO!
+122   10235   Ligerakis        Adamantia      LA      2     3                5   Sentence Stackers
+122   10353   Felger           Hayden         NB      2     3                5   BC Pragmatic Pros
+122   10506   Bajaj            Veer           NR      3     2                5   Northville Thunder Blades
+122   10279   Taquabo          Kaleb          SV      2     3                5   Raiders of the Lost Clause
+122   10383   Cunningham       Miles          BE      2     3                5   BC Pragmatic Pros
+135   10341   Kou              Olivia         CC      2     2                4   MNCCS Cheese
+135   10378   Swogger          Austin         BE      2     2                4   BC Grammar Glasiators
+135   10350   Reitz            Avery          NB      2     2                4   BC Language Titans
+135    9748   Tedesco          Dominic        ML      2     2                4   Elem Ling WPAGL Individuals
+135   10214   Wolf             Ryker          BF      2     2                4   BC Phoneme Phanatics
+135   10304   Vishnuvardhan    Dhruv          PB      2     2                4   Da Cocomelons
+135   10419   Dixon            Simone         DT      2     2                4   Bates The Avengers'
+135   10405   Curtis           Lucas          BE      2     2                4   BC EL LING Individual
+135   10213   Gurney           Patrick        BF      2     2                4   BC Phoneme Phanatics
+135   10381   Damesimo         Henry          BE      2     2                4   BC Phoneme Phanatics
+135   10040   Williamson       Mila           DT      2     2                4   Det. Guardians of the Galaxy
+146   10377   Fetrow           Austin         BE      0     0                0   BC Grammar Glasiators
+
+
+
+                                                                                              Page 9 of 9
+

@@ -1,0 +1,115 @@
+                    2023 AGLOA National Tournament
+                 Senior Division Current Events Standings as of 4/23/2023 12:45:24PM
+Section: A
+Rank  ID Team Name                                                   GEO  1   2          3       4 Total
+  1 2804 "B"Team Stole Our Name                                      PB 258 246                      504
+  2 2738 BCAGL Better than 2020                                      BV 272 208                      480
+  3 2880 Age of Omicron                                              WP 246 141                      387
+  4 3007 Nancy Reagan's Fan Club                                     NO 212 159                      371
+  5 2805 "A" Team Never Had A Name                                   PB 202 159                      361
+  6 2828 We Devour                                                   AA 198 155                      353
+  7 2829 We Stay Hungry                                              AA 222 108                      330
+  8 3002 Detroit Renaissance The Lost Chapter                        DT 174 136                      310
+  9 2881 Putin Us To Shame                                           WP 192 113                      305
+ 10 2739 BCAGL STARLINK                                              BV 168 115                      283
+ 11 2989 Detroit Cass Endgame                                        DT 152 70                       222
+ 12 2883 A Messi Victory                                             WP 142 59                       201
+ 13 3004 Detroit Renaissance The X Factor                            DT 128 65                       193
+ 14 2741 2BC + 1 OilCity + 1 Franklin + 1 NO                         BV 124 29                       153
+ 15 3025 Silent Knights                                              UP 148   1                      149
+ 16 3024 Mission Implausible                                         UP 102 28                       130
+
+
+
+
+                                                                                       Page 1 of 3
+                               2023 AGLOA National Tournament
+                         Senior Division Current Events Standings as of 4/23/2023 12:45:24PM
+Rank    ID LAST              FIRST             GEO    1     2    3    4 Total Team
+  1    1807 Rogers             Wade          NO     58  72               130   Nancy Reagan's Fan Club
+  2    6816 Woods              Andrew        BL     66  63               129   BCAGL Better than 2020
+  3    8912 Narayanan          Aditya        PB     62  57               119   "B"Team Stole Our Name
+  4    8469 Levy               Nate          PB     58  57               115   "B"Team Stole Our Name
+  5    7531 Eicholtz           Dominic       BL     62  42               104   BCAGL Better than 2020
+  6    7403 King               Cameron       PB     52  51               103   "B"Team Stole Our Name
+  7    2498 Weinberg           Jessica       PB     54  45                99   "A" Team Never Had A Name
+  7    7108 Khazanchi          Ria           MA     54  45                99   Age of Omicron
+  7    8911 Morales            Piero         PB     48  51                99   "B"Team Stole Our Name
+ 10    8207 Becker             Mason         NO     44  54                98   Nancy Reagan's Fan Club
+ 11    8034 Farone             Caleb         BL     52  42                94   BCAGL Better than 2020
+ 12    8017 Cunning            Travis        BF     48  43                91   BCAGL Better than 2020
+ 13    8266 Raghavan           Anish         MA     48  39                87   Putin Us To Shame
+ 13    7659 DAWSON-HORN        KIAHNA        DT     42  45                87   Detroit Renaissance The Lost Chapter
+ 15    2526 Meza               Alfredo       AA     40  45                85   We Devour
+ 15    8051 Morrison           Kade          OC     52  33                85   2BC + 1 OilCity + 1 Franklin + 1 NO
+ 17    8915 Villacrusis        Caitlin       PB     54  30                84   "A" Team Never Had A Name
+ 17    8435 Garcia             Bruno         AA     48  36                84   We Stay Hungry
+ 17    7105 Surapaneni         Aarav         MA     54  30                84   Age of Omicron
+ 20    8202 Dieng              Mafary        DT     38  45                83   Detroit Renaissance The Lost Chapter
+ 21    8436 Holst              Mason         AA     52  30                82   We Stay Hungry
+ 22    8434 Chen               Ryan          AA     42  39                81   We Stay Hungry
+ 22    8527 Tang               Jennifer      AA     42  39                81   We Devour
+ 24    6847 Turyan             Gracie        BE     50  30                80   BCAGL STARLINK
+ 25    8515 Walker             Arielle       DT     46  33                79   Detroit Cass Endgame
+ 26    7210 Lee                David         AA     44  33                77   We Devour
+ 27    8204 Alig               Parker        NO     40  33                73   Nancy Reagan's Fan Club
+ 28    7104 Bhanushali         Krushna       MA     50  22                72   Age of Omicron
+ 29    2291 Guduru             Kaveri        MA     54  16                70   Age of Omicron
+ 30    2673 Grave de Peralta   Ava           PB     38  30                68   "B"Team Stole Our Name
+ 31    8698 Pulivarthi         Srita         MA     48  19                67   A Messi Victory
+ 32    8909 Casal              Alex          PB     30  35                65   "A" Team Never Had A Name
+ 33    8913 Ouyang             Theodore      PB     28  36                64   "A" Team Never Had A Name
+ 34    7612 Wooley             Olivia        BE     44  18                62   BCAGL Better than 2020
+ 34    6913 Kindig             Dennis        MN     34  28                62   Age of Omicron
+ 36    8291 Schwer             Leila         HK     46  15                61   Putin Us To Shame
+ 37    1722 Osborne            Brandon       BE     38  22                60   BCAGL STARLINK
+ 37    9047 Lindsey-Lacey      Antonio       DT     36  24                60   Detroit Renaissance The X Factor
+ 39    8201 Gordon             Tayshawn      DT     38  21                59   Detroit Renaissance The X Factor
+ 40    7882 Manteau            Andrew        HK     36  22                58   Putin Us To Shame
+ 41     705 Shavit             Simon         AA     44  13                57   We Devour
+ 41    7107 D'Aniello          Meghan        MA     36  21                57   Putin Us To Shame
+ 43    7134 LEWIS              ISAIAH        DT     34  21                55   Detroit Renaissance The Lost Chapter
+ 44    9017 Lane               Zania         DT     32  21                53   Detroit Cass Endgame
+ 44    1791 Varkey             Tony          AA     28  25                53   We Devour
+ 46    7225 Chen               David         AA     48   3                51   We Stay Hungry
+ 46    7129 Holman             Byron         DT     28  23                51   Detroit Renaissance The X Factor
+ 48    8343 Shearer            Jackson       CV     26  24                50   BCAGL STARLINK
+ 49    8910 Dorcelus-Cetoute   Samuel        PB     36  13                49   "A" Team Never Had A Name
+ 49    7610 Garrett            Reed          BE     28  21                49   BCAGL STARLINK
+ 51    9092 Wiggins            Javari        UH     36   9                45   Silent Knights
+ 51    9089 Anderson           Caris         UH     24  21                45   Mission Implausible
+ 53    8645 Pletcher           Ethan         HW     26  18                44   BCAGL STARLINK
+ 53    8263 Ellis              Savannah      MA     26  18                44   A Messi Victory
+ 55    7179 Gregory            Antonio       DT     34   9                43   Detroit Renaissance The Lost Chapter
+ 55    8239 Patel              Dylan         NO     34   9                43   2BC + 1 OilCity + 1 Franklin + 1 NO
+ 57    8200 Harrison           Marlin        DT     26  16                42   Detroit Renaissance The Lost Chapter
+ 57    8292 Hatfield           Alex          HK     26  16                42   Putin Us To Shame
+ 57    9086 Rucker             Shyla         UH     20  22                42   Mission Implausible
+ 57    9013 Hardges            Jayla         DT     26  16                42   Detroit Cass Endgame
+ 61    6876 Bartlett           Max           NO     38   3                41   Nancy Reagan's Fan Club
+ 62    7505 Starr              Madison       MA     36   2                38   A Messi Victory
+ 62    1985 Bailey             Karlie        HK     20  18                38   A Messi Victory
+ 64    7671 Gopal              Aakash        AA     32   0                32   We Stay Hungry
+ 64    9091 Williams           Taylor        UH     26   6                32   Silent Knights
+ 66    9085 Hines              Jeniya        UH     24   6                30   Mission Implausible
+ 67    2594 Smith              Christian     NO     32  -3                29   Nancy Reagan's Fan Club
+ 67    9087 Woodall-Brown      Kaedynce      UH     22   7                29   Mission Implausible
+ 69    9090 Shaw               Dakota        UH     38 -10                28   Silent Knights
+ 70    8520 Butler-Dawson      Azar          DT     18   9                27   Detroit Cass Endgame
+ 71    9097 Muhammad           Nisa-Allah    UH     22   4                26   Silent Knights
+ 72    6855 Maize              Audrey        BE     38 -13                25   2BC + 1 OilCity + 1 Franklin + 1 NO
+
+                                                                                               Page 2 of 3
+                      2023 AGLOA National Tournament
+                   Senior Division Current Events Standings as of 4/23/2023 12:45:24PM
+73   9038 Allen        Jayden          DT     26  -3                23   Detroit Renaissance The X Factor
+74   8516 Wakil        Mohammad        DT     30  -9                21   Detroit Cass Endgame
+75   9104 Baugh        Recardo         UH     26  -8                18   Silent Knights
+76   7625 Wood         Callie          HK     12   2                14   A Messi Victory
+77   9088 Myrick       Mya             UH     12 -28               -16   Mission Implausible
+
+
+
+
+                                                                                         Page 3 of 3
+

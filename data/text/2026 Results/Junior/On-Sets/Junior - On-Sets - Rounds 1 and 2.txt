@@ -1,0 +1,431 @@
+                      2026 AGLOA National Tournament
+                      Junior Division On-Sets Standings as of 4/24/2026 9:27:02PM
+Section: A
+Rank     ID Team Name                                                 GEO      1     2     3       4 Total
+  1     369 Fishing For Nick                                          AA      26    26                  52
+  2       8 Masters of the Universe                                   NO      26    24                  50
+  3      10 Redemption Arc                                            NO      22    24                  46
+  4     393 MNCCS Cake bakes Aiden                                    CC      19    24                  43
+  5     550 We have no EQuals                                         JF      22    20                  42
+  5     525 Otters Raft                                               UM      20    22                  42
+  7     116 Subsetters                                                ZZ      19    21                  40
+  8     622 Cass Loki Cooked                                          DT      19    20                  39
+  9     160 Dangerous Intersections                                   ZZ      18    19                  37
+ 10     628 Renaissance Jelly                                         DT      21    12                  33
+ 11     196 An Appropriate Team Name                                  IU      16    15                  31
+ 12     161 Junior WPAGL OS INDIVIDUALS                               ZZ       8     9                  17
+
+Section: B
+Rank     ID Team Name                                                 GEO      1     2     3       4 Total
+  1     383 Nick's Bubble Guppies                                     AA      26    29                  55
+  2     331 First Ladies                                              NO      26    25                  51
+  3     549 Why you gotta be Sameen?                                  JF      25    22                  47
+  4     442 The Freshtastic Four + Carter                             SB      22    21                  43
+  5     115 Pittsburgh Nullers                                        ZZ      22    19                  41
+  6     551 Sigh                                                      JF      16    21                  37
+  7     623 Cass Norse Code                                           DT      15    15                  30
+  7     630 Southeastern COPY                                         DT      18    12                  30
+  9     197 Truman                                                    IU      10    16                  26
+
+
+
+
+                                                                                         Page 1 of 7
+                               2026 AGLOA National Tournament
+                               Junior Division On-Sets Standings as of 4/24/2026 9:27:02PM
+Rank     ID LAST                   FIRST            GEO    1     2     3    4 Total Team
+  1    10463   Davis              Bryce            JF     6    6               12   We have no EQuals
+  1     9543   Chavez             Elbin            SB     6    6               12   The Freshtastic Four + Carter
+  1     8421   Chen               Varick           AA     6    6               12   Nick's Bubble Guppies
+  1     8078   Xie                Ryan             CC     6    6               12   MNCCS Cake bakes Aiden
+  1    10483   Xie                Alyvia           JF     6    6               12   We have no EQuals
+  1     8476   Choi               Isabella         AA     6    6               12   Fishing For Nick
+  1    10180   Cromwell           Preston          HK     6    6               12   Pittsburgh Nullers
+  1     8425   Iyer               Arjun            AA     6    6               12   Nick's Bubble Guppies
+  1     8226   Hymel              Therese          NO     6    6               12   First Ladies
+  1     9575   Lai                Sophie           AA     6    6               12   Nick's Bubble Guppies
+  1     9538   Dong               Roy              JF     6    6               12   Why you gotta be Sameen?
+  1     9757   Singh              Jai              MA     6    6               12   Dangerous Intersections
+  1     9067   Radish             Felix            NO     6    6               12   Masters of the Universe
+  1     8228   Johnston           Avery            NO     6    6               12   First Ladies
+ 15    10468   Henry              Jasmine          JF     6    5               11   Why you gotta be Sameen?
+ 15     8931   He                 Andy             AA     6    5               11   Nick's Bubble Guppies
+ 15     8980   Brown              Jaiden           DT     6    5               11   Cass Norse Code
+ 15     8253   Wever              James            NO     5    6               11   Redemption Arc
+ 15     9536   Duvoisin           Abigail          JF     6    5               11   Why you gotta be Sameen?
+ 15     9809   Felder             Jonah            LP     5    6               11   Subsetters
+ 15     8225   Hymel              Camille          NO     5    6               11   First Ladies
+ 22     9275   Matthews           Christian        NO     6    4               10   Masters of the Universe
+ 22     8246   Sparacello         Lucy             NO     5    5               10   First Ladies
+ 22     8391   Kim                Chloe            AA     4    6               10   Fishing For Nick
+ 22     9271   Rivenburgh         Augustin         NO     4    6               10   Masters of the Universe
+ 22    10143   Fallaha            Yousef           NO     4    6               10   Redemption Arc
+ 22     9274   Nguyen             David            NO     6    4               10   Masters of the Universe
+ 22     9597   Murali             Kavin            AA     6    4               10   Fishing For Nick
+ 22    10500   Knight             Sunde            UM     6    4               10   Otters Raft
+ 22     8920   Jemison            Nicole           UM     4    6               10   Otters Raft
+ 22    10451   Grant              Aven             DT     6    4               10   Renaissance Jelly
+ 22     8786   Liu                Andrew           CC     6    4               10   MNCCS Cake bakes Aiden
+ 22     8015   Chen               Ethan            AA     6    4               10   Fishing For Nick
+ 22     8392   Bai                Allen            AA     4    6               10   Fishing For Nick
+ 22     9618   Toussaint          Vivica           DT     6    4               10   Cass Loki Cooked
+ 36    10018   Chin               Tiffany          JF     3    6                9   Sigh
+ 36    10176   Drosdow            Beau             HK     3    6                9   Subsetters
+ 36     8221   Goertz             Reid             NO     5    4                9   Redemption Arc
+ 36    10413   Garcia             Genesis          SB     5    4                9   The Freshtastic Four + Carter
+ 36    10501   Hutcherson         Tayvon           UM     5    4                9   Otters Raft
+ 36     8732   Lodha              Anay             MA     3    6                9   Pittsburgh Nullers
+ 42     9546   Jamhour            Jade             SB     4    4                8   The Freshtastic Four + Carter
+ 42     8922   Jones              Kaleb            UM     2    6                8   Otters Raft
+ 42     8061   Wen                Nathan           CC     2    6                8   MNCCS Cake bakes Aiden
+ 42     8214   Delbert            Holden           NO     2    6                8   Redemption Arc
+ 42     9966   Lu                 Jason            AA     2    6                8   Nick's Bubble Guppies
+ 42     9336   Domitrovich        Landon           MO     2    6                8   An Appropriate Team Name
+ 42    10443   Weje               Selena           DT     4    4                8   Cass Loki Cooked
+ 42     8975   Cao                Ella             JF     4    4                8   Sigh
+ 42     8761   meeder             alexander        SV     4    4                8   Subsetters
+ 42     8190   Garcia             Ivan             DT     2    6                8   Cass Loki Cooked
+ 42     9537   Pattam             Maya             JF     6    2                8   We have no EQuals
+ 42    10438   Travis             Darjay           DT     5    3                8   Southeastern COPY
+ 42     9272   Sithisomwong       Panu             NO     4    4                8   Masters of the Universe
+ 42    10142   Sibal              Ian              NO     6    2                8   Redemption Arc
+ 42    10177   Newbrough          Emily            HK     5    3                8   Pittsburgh Nullers
+ 42     9614   Murphy             Kamryn           DT     6    2                8   Renaissance Jelly
+ 58     8779   Chen               Daniel           CC     3    4                7   MNCCS Cake bakes Aiden
+ 58     8747   Paladino           Brayden          MO     5    2                7   An Appropriate Team Name
+ 58     9545   Higginbotham       Kenneth          SB     5    2                7   The Freshtastic Four + Carter
+ 58    10473   Manoj Kumar        Anjana           JF     4    3                7   Sigh
+ 58     8285   Kopchinsky         Eli              SV     4    3                7   Subsetters
+ 58     8713   Kiser              Cody             KC     4    3                7   Junior WPAGL OS INDIVIDUALS
+ 58    10031   Tran               Carter           SB     2    5                7   The Freshtastic Four + Carter
+ 58    10434   Bryant-Bailey      Jordyn           DT     4    3                7   Southeastern COPY
+ 58    10026   Chan               Matthew          JF     3    4                7   Sigh
+ 58     8984   Parks              Raymond          DT     3    4                7   Cass Loki Cooked
+ 58    10480   Tandon             Dev              JF     4    3                7   Why you gotta be Sameen?
+ 58     8751   Smith              Kase             MO     5    2                7   An Appropriate Team Name
+ 58    10179   Scott              Greyson          HK     4    3                7   Dangerous Intersections
+ 71     8693   Yungwirth          Jonathan         AV     4    2                6   Pittsburgh Nullers
+ 71    10436   Echols             Mya              DT     4    2                6   Southeastern COPY
+ 71     8341   Emerson            Anabell          NO     4    2                6   First Ladies
+ 71     8370   Smith              Graham           ML     2    4                6   Dangerous Intersections
+                                                                                                 Page 2 of 7
+                            2026 AGLOA National Tournament
+                            Junior Division On-Sets Standings as of 4/24/2026 9:27:02PM
+  71   10178   Harris          Josh             HK     4    2                6    Dangerous Intersections
+  71    8945   Triplett        Max              JF     2    4                6    Sigh
+  71    9332   Shannon         Jacob            MO     2    4                6    Truman
+  71   10204   Byrne           Patrick          ML     4    2                6    Pittsburgh Nullers
+  71    8066   Mou             Aiden            CC     2    4                6    MNCCS Cake bakes Aiden
+  71   10293   Hawks           Miller           FK     2    4                6    Truman
+  71   10460   Alsaba          Asfia            JF     2    4                6    We have no EQuals
+  71    9179   Carney          Teddy            ML     2    4                6    Dangerous Intersections
+  71    8258   Dhar            Praytush         MA     2    4                6    Junior WPAGL OS INDIVIDUALS
+  71    9611   Lewis           KaCi'            DT     4    2                6    Renaissance Jelly
+  71   10469   Hossain         Sameen           JF     3    3                6    Why you gotta be Sameen?
+  71   10442   Dixon           Summer           DT     2    4                6    Cass Norse Code
+  71    9603   Clement         Heru             DT     4    2                6    Cass Loki Cooked
+  88    9733   Claypool        Peyton           KC     2    3                5    Truman
+  88   10292   Frey            Jonathan         LV     2    3                5    Truman
+  88   10441   Rahman          Safiya           DT     3    2                5    Cass Norse Code
+  88   10248   Wolfe           Ellie            GA     2    3                5    An Appropriate Team Name
+  88    8923   Johnson         Ja'Laya          UM     3    2                5    Otters Raft
+  88   10435   Echols          Christopher      DT     3    2                5    Southeastern COPY
+  88    8729   Vaseeharan      Viveshan         MA     3    2                5    Subsetters
+  88    9564   Ward            Trenton          DT     3    2                5    Renaissance Jelly
+  96   10450   Beal            Cameron          DT     2    2                4    Renaissance Jelly
+  96   10247   Whitfield       Isaac            GV     2    2                4    Truman
+  96    8981   Glenn           Wesley           DT     2    2                4    Cass Norse Code
+  96   10477   Parten          Leeland          JF     2    2                4    We have no EQuals
+  96   10269   Stahlman        Jeric            OC     2    2                4    An Appropriate Team Name
+  96   10437   Phillips        Za'Layah         DT     2    2                4    Southeastern COPY
+  96    9612   Miller          Marsaun          DT     2    2                4    Cass Norse Code
+  96   10270   Polonsky        Mary             OC     2    2                4    Junior WPAGL OS INDIVIDUALS
+ 104   10129   Eason           Leah             PB     0                     0
+Section: A
+Rank     ID Team Name                                                       GEO      1     2     3       4 Total
+  1     369 Fishing For Nick                                                AA      26    26                  52
+  2       8 Masters of the Universe                                         NO      26    24                  50
+  3      10 Redemption Arc                                                  NO      22    24                  46
+  4     393 MNCCS Cake bakes Aiden                                          CC      19    24                  43
+  5     550 We have no EQuals                                               JF      22    20                  42
+  5     525 Otters Raft                                                     UM      20    22                  42
+  7     116 Subsetters                                                      ZZ      19    21                  40
+  8     622 Cass Loki Cooked                                                DT      19    20                  39
+  9     160 Dangerous Intersections                                         ZZ      18    19                  37
+ 10     628 Renaissance Jelly                                               DT      21    12                  33
+ 11     196 An Appropriate Team Name                                        IU      16    15                  31
+ 12     161 Junior WPAGL OS INDIVIDUALS                                     ZZ       8     9                  17
+
+Section: B
+Rank     ID Team Name                                                       GEO      1     2     3       4 Total
+  1     383 Nick's Bubble Guppies                                           AA      26    29                  55
+  2     331 First Ladies                                                    NO      26    25                  51
+  3     549 Why you gotta be Sameen?                                        JF      25    22                  47
+  4     442 The Freshtastic Four + Carter                                   SB      22    21                  43
+  5     115 Pittsburgh Nullers                                              ZZ      22    19                  41
+  6     551 Sigh                                                            JF      16    21                  37
+  7     623 Cass Norse Code                                                 DT      15    15                  30
+  7     630 Southeastern COPY                                               DT      18    12                  30
+  9     197 Truman                                                          IU      10    16                  26
+
+
+
+
+                                                                                               Page 3 of 7
+                               2026 AGLOA National Tournament
+                               Junior Division On-Sets Standings as of 4/24/2026 9:27:02PM
+Rank     ID LAST                   FIRST            GEO    1     2     3    4 Total Team
+  1    10463   Davis              Bryce            JF     6    6               12   We have no EQuals
+  1     9543   Chavez             Elbin            SB     6    6               12   The Freshtastic Four + Carter
+  1     8421   Chen               Varick           AA     6    6               12   Nick's Bubble Guppies
+  1     8078   Xie                Ryan             CC     6    6               12   MNCCS Cake bakes Aiden
+  1    10483   Xie                Alyvia           JF     6    6               12   We have no EQuals
+  1     8476   Choi               Isabella         AA     6    6               12   Fishing For Nick
+  1    10180   Cromwell           Preston          HK     6    6               12   Pittsburgh Nullers
+  1     8425   Iyer               Arjun            AA     6    6               12   Nick's Bubble Guppies
+  1     8226   Hymel              Therese          NO     6    6               12   First Ladies
+  1     9575   Lai                Sophie           AA     6    6               12   Nick's Bubble Guppies
+  1     9538   Dong               Roy              JF     6    6               12   Why you gotta be Sameen?
+  1     9757   Singh              Jai              MA     6    6               12   Dangerous Intersections
+  1     9067   Radish             Felix            NO     6    6               12   Masters of the Universe
+  1     8228   Johnston           Avery            NO     6    6               12   First Ladies
+ 15    10468   Henry              Jasmine          JF     6    5               11   Why you gotta be Sameen?
+ 15     8931   He                 Andy             AA     6    5               11   Nick's Bubble Guppies
+ 15     8980   Brown              Jaiden           DT     6    5               11   Cass Norse Code
+ 15     8253   Wever              James            NO     5    6               11   Redemption Arc
+ 15     9536   Duvoisin           Abigail          JF     6    5               11   Why you gotta be Sameen?
+ 15     9809   Felder             Jonah            LP     5    6               11   Subsetters
+ 15     8225   Hymel              Camille          NO     5    6               11   First Ladies
+ 22     9275   Matthews           Christian        NO     6    4               10   Masters of the Universe
+ 22     8246   Sparacello         Lucy             NO     5    5               10   First Ladies
+ 22     8391   Kim                Chloe            AA     4    6               10   Fishing For Nick
+ 22     9271   Rivenburgh         Augustin         NO     4    6               10   Masters of the Universe
+ 22    10143   Fallaha            Yousef           NO     4    6               10   Redemption Arc
+ 22     9274   Nguyen             David            NO     6    4               10   Masters of the Universe
+ 22     9597   Murali             Kavin            AA     6    4               10   Fishing For Nick
+ 22    10500   Knight             Sunde            UM     6    4               10   Otters Raft
+ 22     8920   Jemison            Nicole           UM     4    6               10   Otters Raft
+ 22    10451   Grant              Aven             DT     6    4               10   Renaissance Jelly
+ 22     8786   Liu                Andrew           CC     6    4               10   MNCCS Cake bakes Aiden
+ 22     8015   Chen               Ethan            AA     6    4               10   Fishing For Nick
+ 22     8392   Bai                Allen            AA     4    6               10   Fishing For Nick
+ 22     9618   Toussaint          Vivica           DT     6    4               10   Cass Loki Cooked
+ 36    10018   Chin               Tiffany          JF     3    6                9   Sigh
+ 36    10176   Drosdow            Beau             HK     3    6                9   Subsetters
+ 36     8221   Goertz             Reid             NO     5    4                9   Redemption Arc
+ 36    10413   Garcia             Genesis          SB     5    4                9   The Freshtastic Four + Carter
+ 36    10501   Hutcherson         Tayvon           UM     5    4                9   Otters Raft
+ 36     8732   Lodha              Anay             MA     3    6                9   Pittsburgh Nullers
+ 42     9546   Jamhour            Jade             SB     4    4                8   The Freshtastic Four + Carter
+ 42     8922   Jones              Kaleb            UM     2    6                8   Otters Raft
+ 42     8061   Wen                Nathan           CC     2    6                8   MNCCS Cake bakes Aiden
+ 42     8214   Delbert            Holden           NO     2    6                8   Redemption Arc
+ 42     9966   Lu                 Jason            AA     2    6                8   Nick's Bubble Guppies
+ 42     9336   Domitrovich        Landon           MO     2    6                8   An Appropriate Team Name
+ 42    10443   Weje               Selena           DT     4    4                8   Cass Loki Cooked
+ 42     8975   Cao                Ella             JF     4    4                8   Sigh
+ 42     8761   meeder             alexander        SV     4    4                8   Subsetters
+ 42     8190   Garcia             Ivan             DT     2    6                8   Cass Loki Cooked
+ 42     9537   Pattam             Maya             JF     6    2                8   We have no EQuals
+ 42    10438   Travis             Darjay           DT     5    3                8   Southeastern COPY
+ 42     9272   Sithisomwong       Panu             NO     4    4                8   Masters of the Universe
+ 42    10142   Sibal              Ian              NO     6    2                8   Redemption Arc
+ 42    10177   Newbrough          Emily            HK     5    3                8   Pittsburgh Nullers
+ 42     9614   Murphy             Kamryn           DT     6    2                8   Renaissance Jelly
+ 58     8779   Chen               Daniel           CC     3    4                7   MNCCS Cake bakes Aiden
+ 58     8747   Paladino           Brayden          MO     5    2                7   An Appropriate Team Name
+ 58     9545   Higginbotham       Kenneth          SB     5    2                7   The Freshtastic Four + Carter
+ 58    10473   Manoj Kumar        Anjana           JF     4    3                7   Sigh
+ 58     8285   Kopchinsky         Eli              SV     4    3                7   Subsetters
+ 58     8713   Kiser              Cody             KC     4    3                7   Junior WPAGL OS INDIVIDUALS
+ 58    10031   Tran               Carter           SB     2    5                7   The Freshtastic Four + Carter
+ 58    10434   Bryant-Bailey      Jordyn           DT     4    3                7   Southeastern COPY
+ 58    10026   Chan               Matthew          JF     3    4                7   Sigh
+ 58     8984   Parks              Raymond          DT     3    4                7   Cass Loki Cooked
+ 58    10480   Tandon             Dev              JF     4    3                7   Why you gotta be Sameen?
+ 58     8751   Smith              Kase             MO     5    2                7   An Appropriate Team Name
+ 58    10179   Scott              Greyson          HK     4    3                7   Dangerous Intersections
+ 71     8693   Yungwirth          Jonathan         AV     4    2                6   Pittsburgh Nullers
+ 71    10436   Echols             Mya              DT     4    2                6   Southeastern COPY
+ 71     8341   Emerson            Anabell          NO     4    2                6   First Ladies
+ 71     8370   Smith              Graham           ML     2    4                6   Dangerous Intersections
+                                                                                                 Page 4 of 7
+                            2026 AGLOA National Tournament
+                            Junior Division On-Sets Standings as of 4/24/2026 9:27:02PM
+  71   10178   Harris          Josh             HK     4    2                6    Dangerous Intersections
+  71    8945   Triplett        Max              JF     2    4                6    Sigh
+  71    9332   Shannon         Jacob            MO     2    4                6    Truman
+  71   10204   Byrne           Patrick          ML     4    2                6    Pittsburgh Nullers
+  71    8066   Mou             Aiden            CC     2    4                6    MNCCS Cake bakes Aiden
+  71   10293   Hawks           Miller           FK     2    4                6    Truman
+  71   10460   Alsaba          Asfia            JF     2    4                6    We have no EQuals
+  71    9179   Carney          Teddy            ML     2    4                6    Dangerous Intersections
+  71    8258   Dhar            Praytush         MA     2    4                6    Junior WPAGL OS INDIVIDUALS
+  71    9611   Lewis           KaCi'            DT     4    2                6    Renaissance Jelly
+  71   10469   Hossain         Sameen           JF     3    3                6    Why you gotta be Sameen?
+  71   10442   Dixon           Summer           DT     2    4                6    Cass Norse Code
+  71    9603   Clement         Heru             DT     4    2                6    Cass Loki Cooked
+  88    9733   Claypool        Peyton           KC     2    3                5    Truman
+  88   10292   Frey            Jonathan         LV     2    3                5    Truman
+  88   10441   Rahman          Safiya           DT     3    2                5    Cass Norse Code
+  88   10248   Wolfe           Ellie            GA     2    3                5    An Appropriate Team Name
+  88    8923   Johnson         Ja'Laya          UM     3    2                5    Otters Raft
+  88   10435   Echols          Christopher      DT     3    2                5    Southeastern COPY
+  88    8729   Vaseeharan      Viveshan         MA     3    2                5    Subsetters
+  88    9564   Ward            Trenton          DT     3    2                5    Renaissance Jelly
+  96   10450   Beal            Cameron          DT     2    2                4    Renaissance Jelly
+  96   10247   Whitfield       Isaac            GV     2    2                4    Truman
+  96    8981   Glenn           Wesley           DT     2    2                4    Cass Norse Code
+  96   10477   Parten          Leeland          JF     2    2                4    We have no EQuals
+  96   10269   Stahlman        Jeric            OC     2    2                4    An Appropriate Team Name
+  96   10437   Phillips        Za'Layah         DT     2    2                4    Southeastern COPY
+  96    9612   Miller          Marsaun          DT     2    2                4    Cass Norse Code
+  96   10270   Polonsky        Mary             OC     2    2                4    Junior WPAGL OS INDIVIDUALS
+ 104   10129   Eason           Leah             PB     0                     0
+Section: A
+Rank     ID Team Name                                                       GEO      1     2     3       4 Total
+  1     369 Fishing For Nick                                                AA      26    26                  52
+  2       8 Masters of the Universe                                         NO      26    24                  50
+  3      10 Redemption Arc                                                  NO      22    24                  46
+  4     393 MNCCS Cake bakes Aiden                                          CC      19    24                  43
+  5     550 We have no EQuals                                               JF      22    20                  42
+  5     525 Otters Raft                                                     UM      20    22                  42
+  7     116 Subsetters                                                      ZZ      19    21                  40
+  8     622 Cass Loki Cooked                                                DT      19    20                  39
+  9     160 Dangerous Intersections                                         ZZ      18    19                  37
+ 10     628 Renaissance Jelly                                               DT      21    12                  33
+ 11     196 An Appropriate Team Name                                        IU      16    15                  31
+ 12     161 Junior WPAGL OS INDIVIDUALS                                     ZZ       8     9                  17
+
+Section: B
+Rank     ID Team Name                                                       GEO      1     2     3       4 Total
+  1     383 Nick's Bubble Guppies                                           AA      26    29                  55
+  2     331 First Ladies                                                    NO      26    25                  51
+  3     549 Why you gotta be Sameen?                                        JF      25    22                  47
+  4     442 The Freshtastic Four + Carter                                   SB      22    21                  43
+  5     115 Pittsburgh Nullers                                              ZZ      22    19                  41
+  6     551 Sigh                                                            JF      16    21                  37
+  7     623 Cass Norse Code                                                 DT      15    15                  30
+  7     630 Southeastern COPY                                               DT      18    12                  30
+  9     197 Truman                                                          IU      10    16                  26
+
+
+
+
+                                                                                               Page 5 of 7
+                               2026 AGLOA National Tournament
+                               Junior Division On-Sets Standings as of 4/24/2026 9:27:02PM
+Rank     ID LAST                   FIRST            GEO    1     2     3    4 Total Team
+  1    10463   Davis              Bryce            JF     6    6               12   We have no EQuals
+  1     9543   Chavez             Elbin            SB     6    6               12   The Freshtastic Four + Carter
+  1     8421   Chen               Varick           AA     6    6               12   Nick's Bubble Guppies
+  1     8078   Xie                Ryan             CC     6    6               12   MNCCS Cake bakes Aiden
+  1    10483   Xie                Alyvia           JF     6    6               12   We have no EQuals
+  1     8476   Choi               Isabella         AA     6    6               12   Fishing For Nick
+  1    10180   Cromwell           Preston          HK     6    6               12   Pittsburgh Nullers
+  1     8425   Iyer               Arjun            AA     6    6               12   Nick's Bubble Guppies
+  1     8226   Hymel              Therese          NO     6    6               12   First Ladies
+  1     9575   Lai                Sophie           AA     6    6               12   Nick's Bubble Guppies
+  1     9538   Dong               Roy              JF     6    6               12   Why you gotta be Sameen?
+  1     9757   Singh              Jai              MA     6    6               12   Dangerous Intersections
+  1     9067   Radish             Felix            NO     6    6               12   Masters of the Universe
+  1     8228   Johnston           Avery            NO     6    6               12   First Ladies
+ 15    10468   Henry              Jasmine          JF     6    5               11   Why you gotta be Sameen?
+ 15     8931   He                 Andy             AA     6    5               11   Nick's Bubble Guppies
+ 15     8980   Brown              Jaiden           DT     6    5               11   Cass Norse Code
+ 15     8253   Wever              James            NO     5    6               11   Redemption Arc
+ 15     9536   Duvoisin           Abigail          JF     6    5               11   Why you gotta be Sameen?
+ 15     9809   Felder             Jonah            LP     5    6               11   Subsetters
+ 15     8225   Hymel              Camille          NO     5    6               11   First Ladies
+ 22     9275   Matthews           Christian        NO     6    4               10   Masters of the Universe
+ 22     8246   Sparacello         Lucy             NO     5    5               10   First Ladies
+ 22     8391   Kim                Chloe            AA     4    6               10   Fishing For Nick
+ 22     9271   Rivenburgh         Augustin         NO     4    6               10   Masters of the Universe
+ 22    10143   Fallaha            Yousef           NO     4    6               10   Redemption Arc
+ 22     9274   Nguyen             David            NO     6    4               10   Masters of the Universe
+ 22     9597   Murali             Kavin            AA     6    4               10   Fishing For Nick
+ 22    10500   Knight             Sunde            UM     6    4               10   Otters Raft
+ 22     8920   Jemison            Nicole           UM     4    6               10   Otters Raft
+ 22    10451   Grant              Aven             DT     6    4               10   Renaissance Jelly
+ 22     8786   Liu                Andrew           CC     6    4               10   MNCCS Cake bakes Aiden
+ 22     8015   Chen               Ethan            AA     6    4               10   Fishing For Nick
+ 22     8392   Bai                Allen            AA     4    6               10   Fishing For Nick
+ 22     9618   Toussaint          Vivica           DT     6    4               10   Cass Loki Cooked
+ 36    10018   Chin               Tiffany          JF     3    6                9   Sigh
+ 36    10176   Drosdow            Beau             HK     3    6                9   Subsetters
+ 36     8221   Goertz             Reid             NO     5    4                9   Redemption Arc
+ 36    10413   Garcia             Genesis          SB     5    4                9   The Freshtastic Four + Carter
+ 36    10501   Hutcherson         Tayvon           UM     5    4                9   Otters Raft
+ 36     8732   Lodha              Anay             MA     3    6                9   Pittsburgh Nullers
+ 42     9546   Jamhour            Jade             SB     4    4                8   The Freshtastic Four + Carter
+ 42     8922   Jones              Kaleb            UM     2    6                8   Otters Raft
+ 42     8061   Wen                Nathan           CC     2    6                8   MNCCS Cake bakes Aiden
+ 42     8214   Delbert            Holden           NO     2    6                8   Redemption Arc
+ 42     9966   Lu                 Jason            AA     2    6                8   Nick's Bubble Guppies
+ 42     9336   Domitrovich        Landon           MO     2    6                8   An Appropriate Team Name
+ 42    10443   Weje               Selena           DT     4    4                8   Cass Loki Cooked
+ 42     8975   Cao                Ella             JF     4    4                8   Sigh
+ 42     8761   meeder             alexander        SV     4    4                8   Subsetters
+ 42     8190   Garcia             Ivan             DT     2    6                8   Cass Loki Cooked
+ 42     9537   Pattam             Maya             JF     6    2                8   We have no EQuals
+ 42    10438   Travis             Darjay           DT     5    3                8   Southeastern COPY
+ 42     9272   Sithisomwong       Panu             NO     4    4                8   Masters of the Universe
+ 42    10142   Sibal              Ian              NO     6    2                8   Redemption Arc
+ 42    10177   Newbrough          Emily            HK     5    3                8   Pittsburgh Nullers
+ 42     9614   Murphy             Kamryn           DT     6    2                8   Renaissance Jelly
+ 58     8779   Chen               Daniel           CC     3    4                7   MNCCS Cake bakes Aiden
+ 58     8747   Paladino           Brayden          MO     5    2                7   An Appropriate Team Name
+ 58     9545   Higginbotham       Kenneth          SB     5    2                7   The Freshtastic Four + Carter
+ 58    10473   Manoj Kumar        Anjana           JF     4    3                7   Sigh
+ 58     8285   Kopchinsky         Eli              SV     4    3                7   Subsetters
+ 58     8713   Kiser              Cody             KC     4    3                7   Junior WPAGL OS INDIVIDUALS
+ 58    10031   Tran               Carter           SB     2    5                7   The Freshtastic Four + Carter
+ 58    10434   Bryant-Bailey      Jordyn           DT     4    3                7   Southeastern COPY
+ 58    10026   Chan               Matthew          JF     3    4                7   Sigh
+ 58     8984   Parks              Raymond          DT     3    4                7   Cass Loki Cooked
+ 58    10480   Tandon             Dev              JF     4    3                7   Why you gotta be Sameen?
+ 58     8751   Smith              Kase             MO     5    2                7   An Appropriate Team Name
+ 58    10179   Scott              Greyson          HK     4    3                7   Dangerous Intersections
+ 71     8693   Yungwirth          Jonathan         AV     4    2                6   Pittsburgh Nullers
+ 71    10436   Echols             Mya              DT     4    2                6   Southeastern COPY
+ 71     8341   Emerson            Anabell          NO     4    2                6   First Ladies
+ 71     8370   Smith              Graham           ML     2    4                6   Dangerous Intersections
+                                                                                                 Page 6 of 7
+                           2026 AGLOA National Tournament
+                           Junior Division On-Sets Standings as of 4/24/2026 9:27:02PM
+ 71   10178   Harris          Josh             HK     4    2                6   Dangerous Intersections
+ 71    8945   Triplett        Max              JF     2    4                6   Sigh
+ 71    9332   Shannon         Jacob            MO     2    4                6   Truman
+ 71   10204   Byrne           Patrick          ML     4    2                6   Pittsburgh Nullers
+ 71    8066   Mou             Aiden            CC     2    4                6   MNCCS Cake bakes Aiden
+ 71   10293   Hawks           Miller           FK     2    4                6   Truman
+ 71   10460   Alsaba          Asfia            JF     2    4                6   We have no EQuals
+ 71    9179   Carney          Teddy            ML     2    4                6   Dangerous Intersections
+ 71    8258   Dhar            Praytush         MA     2    4                6   Junior WPAGL OS INDIVIDUALS
+ 71    9611   Lewis           KaCi'            DT     4    2                6   Renaissance Jelly
+ 71   10469   Hossain         Sameen           JF     3    3                6   Why you gotta be Sameen?
+ 71   10442   Dixon           Summer           DT     2    4                6   Cass Norse Code
+ 71    9603   Clement         Heru             DT     4    2                6   Cass Loki Cooked
+ 88    9733   Claypool        Peyton           KC     2    3                5   Truman
+ 88   10292   Frey            Jonathan         LV     2    3                5   Truman
+ 88   10441   Rahman          Safiya           DT     3    2                5   Cass Norse Code
+ 88   10248   Wolfe           Ellie            GA     2    3                5   An Appropriate Team Name
+ 88    8923   Johnson         Ja'Laya          UM     3    2                5   Otters Raft
+ 88   10435   Echols          Christopher      DT     3    2                5   Southeastern COPY
+ 88    8729   Vaseeharan      Viveshan         MA     3    2                5   Subsetters
+ 88    9564   Ward            Trenton          DT     3    2                5   Renaissance Jelly
+ 96   10450   Beal            Cameron          DT     2    2                4   Renaissance Jelly
+ 96   10247   Whitfield       Isaac            GV     2    2                4   Truman
+ 96    8981   Glenn           Wesley           DT     2    2                4   Cass Norse Code
+ 96   10477   Parten          Leeland          JF     2    2                4   We have no EQuals
+ 96   10269   Stahlman        Jeric            OC     2    2                4   An Appropriate Team Name
+ 96   10437   Phillips        Za'Layah         DT     2    2                4   Southeastern COPY
+ 96    9612   Miller          Marsaun          DT     2    2                4   Cass Norse Code
+ 96   10270   Polonsky        Mary             OC     2    2                4   Junior WPAGL OS INDIVIDUALS
+104   10129   Eason           Leah             PB     0                     0
+
+
+
+
+                                                                                             Page 7 of 7
+

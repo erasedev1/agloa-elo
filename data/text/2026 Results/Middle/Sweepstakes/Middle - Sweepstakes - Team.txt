@@ -1,0 +1,45 @@
+                                              Academic Games National Championships
+              Middle DIVISION SWEEPTAKES RESULTS
+#Teams Playing Each game: E(38) O(34) L(25) P(41) M(28) A(29) W(0) C(22)
+
+Place ID     GEO   Team Name(s)                           Math (Score)    LA (Score)   SS (Score)   4th (Score)   Total
+    1 376   (AA) LeAcademic James                         O(2)            L(1)         M(1)         P(1)            5.0
+                  Jaeyoung Lee
+                  Vihaan Sharma
+                  Siddharth Sivaramakrishnan
+                  Priyam Chowdhury
+                  Jyothsana Subbu Arumugam
+    2 487   (CC) MNCCS Flubbery Five                      E(1)            L(3)         A(5)         O(1)           10.0
+                  Chloe Bai
+                  George Ma
+                  Sophie Tang
+                  Brian Wu
+                  Ella Xie
+    3 634   (NR) Northville Sea Pickles                   E(5)            L(4)         A(1)         O(5)           15.0
+                  Vindhya Patel
+                  Landen Geng
+                  Joy Wu
+                  Eshaan Nagoji
+                  Yudhish Kancharla
+    4 377   (AA) AG Anunoby                               E(5)            L(2)         M(4.5)       O(5)           16.5
+    5 436   (SB) Strawberry Prop Tarts                    O(5)            P(6)         M(6)         E(7)           24.0
+    6 11    (NO) What's the Worst That Could Happen?
+                                                 O(7)                     P(5)         M(2)         E(12)          26.0
+    7 488   (CC) MNCCS Zesty Besties                      E(2)            P(18.5)      A(3)         O(3)           26.5
+    8 545   (JF) Team Zhang                               O(9)            L(10)        M(7)         A(8)           34.0
+    9 378   (AA) Genuine Team Name                        E(9)            L(6)         M(11)        O(9)           35.0
+   10 12    (NO) Masters of the AG V                      O(11)           P(10)        M(8)         E(14.5)        43.5
+   11 635   (NR) Northville Scubas                        O(13)           L(5)         A(13)        E(16.5)        47.5
+   12 516   (UM) Goat Tribe                               O(14)           P(20)        A(15)        C(3)           52.0
+   13 546   (JF) The Flying Pigs                          O(12)           L(13)        A(14)        E(19)          58.0
+   14 13    (NO) Adrian Owes Us 5 Bucks                   E(20)           P(7.5)       M(12)        O(20.5)        60.0
+   15 544   (DT) Red Jackets'                             O(17)           P(25)        A(20)        C(4)           66.0
+   16 547   (JF) Dubai Chewy Cookies                      O(22.5)         P(17)        M(16)        A(18)          73.5
+   17 508   (UM) Lions Pride                              O(15)           P(30)        A(22)        C(9)           76.0
+   18 548   (JF) D-Jetz                                   O(27)           L(19)        M(18)        E(27.5)        91.5
+   19 163   (PH) We Are Very Smart                        O(32)           P(33.5)      M(20)        C(7)           92.5
+   19 515   (DT)    Bates S.H.I.E.L.D                     E(26)           L(21.5)      A(27)        C(18)          92.5
+   21 627   (DT) Munger Ibuprofen                         O(22.5)         L(21.5)      A(24)        E(27.5)        95.5
+   22 624   (DT) Clippert Southwest Eagles                E(21.5)         P(41)        M(24)        C(20)         106.5
+   23 385   (PH) The Unstoppables                         O(30)           P(40)        M(21)        C(21)         112.0
+

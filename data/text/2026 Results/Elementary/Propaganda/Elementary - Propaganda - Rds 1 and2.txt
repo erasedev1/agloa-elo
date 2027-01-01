@@ -1,0 +1,907 @@
+                       2026 AGLOA National Tournament
+                   Elementary Division Propaganda Standings as of 4/25/2026 9:35:35PM
+Section: A
+Rank     ID Team Name                                                 GEO  1   2          3       4 Total
+  1     417 The Propaganda Prophets                                   PB 160 132                      292
+  2     249 MinWageMaxRage                                            IU 152 132                      284
+  2      63 MNCCS Hamooda Habibi                                      CC 154 130                      284
+  4     381 The Tangerines                                            AA 128 152                      280
+  5     379 1 Brain, 4 Problems                                       AA 140 134                      274
+  6      61 NOLA Knowledge Krewe                                      NO 132 140                      272
+  7     270 BC Wishful Think Tanks                                    BE 126 144                      270
+  7     613 CharMeck G.O.A.T                                          CM 138 132                      270
+  9     251 Winning out of Context                                    IU 124 142                      266
+  9     485 ╧Çrates                                                   SB 152 114                      266
+ 11      65 MNCCS Cheese                                              CC 138 120                      258
+ 12      37 Steel City Strawperson Slayers                            WP 136 120                      256
+ 13      59 Guardians of the Golden Thinker                           NO 102 146                      248
+ 13     420 The Strawmen                                              PB 136 112                      248
+ 15      66 MNCCS Meaws                                               CC 106 138                      244
+ 16     380 His Accidency                                             AA 112 124                      236
+ 17     522 Tiger Ambush                                              UM 118 114                      232
+ 17      38 Appeal to Yinzer                                          WP 112 120                      232
+ 19     640 Northville Out 4 Redemption                               NR 104 118                      222
+ 20     641 Northville Thunder Blades                                 NR  80 140                      220
+ 21     530 Bates The Avengers'                                       DT  78 138                      216
+ 22     556 Proficient Proppers                                       ZZ  86 126                      212
+ 23      60 Keep the Ball Rolling                                     NO  94 114                      208
+ 24      62 NOAGL Elementary All Stars                                NO  82 122                      204
+ 24     250 Zero Just Luck                                            IU 112 92                       204
+ 26     308 BC Prejudice Patrol                                       BE  62 140                      202
+ 27     252 Technique Thinkers                                        IU  96 104                      200
+ 28     272 BC Rationalization Nation                                 BE  68 130                      198
+ 29      39 Persuasion Pierogies                                      WP  98 97                       195
+ 30      42 Primanti Persuasion Patrol                                WP  78 116                      194
+ 31     382 Ronal-Do Not Disturb                                      AA  74 114                      188
+ 31     543 Det. Guardians of the Galaxy                              DT  80 108                      188
+ 33      67 MNCCS Dino Nuggets                                        CC  88 98                       186
+ 33     392 Haw Haw He                                                AA  78 108                      186
+ 35     421 The Propaganda Pros                                       PB  74 96                       170
+ 36      43 The Logic Stillers                                        WP  48 118                      166
+ 37     275 BC Tabloid Titans                                         BE  56 104                      160
+ 37      40 Technique Heinz 57                                        WP  64 96                       160
+ 39     279 BC Metaphor Maniacs                                       BE  52 104                      156
+ 40     276 BC Ambiguity Ambassadors                                  BE  52 96                       148
+ 41     277 BC Emotional Terminators                                  BE  46 98                       144
+ 42     554 U Can Run But U Can't Hide                                UE  60 76                       136
+ 43     619 Detroit Goal Setters                                      DT  10 98                       108
+ 44     661 Golden Gamers PROP                                        ZZ  40 64                       104
+ 45     281 BC OutΓÇæofΓÇæContext Quoters                             BE  18 78                        96
+ 46     282 BC El Prop Individual                                     BE   8 26                        34
+                                                                                        Page 1 of 18
+                    2026 AGLOA National Tournament
+                Elementary Division Propaganda Standings as of 4/25/2026 9:35:35PM
+47   255 Elem PROP WPAGL Individuals                               WP      10    18                  28
+
+
+
+
+                                                                                      Page 2 of 18
+                                2026 AGLOA National Tournament
+                         Elementary Division Propaganda Standings as of 4/25/2026 9:35:35PM
+Rank     ID LAST                FIRST             GEO   1    2     3     4 Total Team
+  1    10303   Ved               Aarav          PB    36   30               66   The Strawmen
+  1     9948   Tan               Andy           AA    36   30               66   1 Brain, 4 Problems
+  1     9260   Goyal             Kabir          CM    30   36               66   CharMeck G.O.A.T
+  1    10276   Montgomery        Maddie         SV    36   30               66   Steel City Strawperson Slayers
+  1    10345   Ye                Ange           CC    30   36               66   MNCCS Cheese
+  1     9908   Chen              Bizhen         CC    36   30               66   MNCCS Hamooda Habibi
+  1     9910   Ji                Jason          CC    36   30               66   MNCCS Hamooda Habibi
+  8     9941   Berhanu           Joseph         AA    30   34               64   1 Brain, 4 Problems
+  8    10110   Pandit            Kavya          PB    34   30               64   The Propaganda Prophets
+  8    10333   Pflugh            Farah          CV    28   36               64   BC Wishful Think Tanks
+  8    10151   Wilensky          James          NO    28   36               64   NOLA Knowledge Krewe
+ 12    10235   Ligerakis         Adamantia      LA    26   36               62   Winning out of Context
+ 12    10365   Wijesekara        Yehas          AA    26   36               62   The Tangerines
+ 14    10146   Hasney            Juliette       NO    30   30               60   NOLA Knowledge Krewe
+ 14    10108   Nemzer            Joseph         PB    30   30               60   Proficient Proppers
+ 14     9839   Madsen            James          ME    36   24               60   MinWageMaxRage
+ 14    10301   Thompson          Arnas          PB    36   24               60   The Propaganda Prophets
+ 14    10107   Maram             Hasya Reddy    PB    30   30               60   The Propaganda Prophets
+ 14    10408   Gagnard           Luke           SB    36   24               60   ╧Çrates
+ 14    10200   Robinson          Jonah          GC    36   24               60   Winning out of Context
+ 14     9805   Moore             Simon          GC    36   24               60   MinWageMaxRage
+ 14    10409   Dali              Miriam         SB    30   30               60   ╧Çrates
+ 14    10156   Sparacello        Mary Vivian    NO    24   36               60   Guardians of the Golden Thinker
+ 24    10328   Mikulski          Lucas          WM    26   32               58   Winning out of Context
+ 24    10335   Ihalaranaweera    Sahas          AA    30   28               58   The Tangerines
+ 24     9818   Schriver          Dyllan         BF    26   32               58   BC Rationalization Nation
+ 24     9950   Chen              Austin         AA    30   28               58   The Tangerines
+ 24    10334   Wang              Ruiyi          AA    26   32               58   His Accidency
+ 24     9916   Zhou              Michelle       CC    28   30               58   MNCCS Meaws
+ 24    10104   Kamal             Fayyad         PB    34   24               58   Proficient Proppers
+ 31    10512   Patil             Nishika        NR    30   26               56   Northville Thunder Blades
+ 31     9840   Hazi              Henry          ME    26   30               56   MinWageMaxRage
+ 31    10371   Eom               Jeongwon       AA    26   30               56   Ronal-Do Not Disturb
+ 31    10340   You               Victoria       CC    32   24               56   MNCCS Cheese
+ 31    10339   Lu                Anna           CC    26   30               56   MNCCS Meaws
+ 31     9889   Roth              Jace           SV    30   26               56   Appeal to Yinzer
+ 31    10279   Taquabo           Kaleb          SV    28   28               56   Primanti Persuasion Patrol
+ 38    10152   Velander          Alice          NO    24   30               54   NOAGL Elementary All Stars
+ 38     9900   Vogan             Quinn          SV    28   26               54   Appeal to Yinzer
+ 38    10361   Yim               Roy            AA    28   26               54   Haw Haw He
+ 38     9917   Xia               Avery          CC    36   18               54   MNCCS Hamooda Habibi
+ 38     9995   Raval             Anshvi         CM    28   26               54   CharMeck G.O.A.T
+ 38    10112   Ramallo           Renzo          PB    30   24               54   The Propaganda Prophets
+ 38    10485   Deepak            Laksh          CM    32   22               54   CharMeck G.O.A.T
+ 38     9982   Yan               Ethan          NR    24   30               54   Northville Out 4 Redemption
+ 38    10383   Cunningham        Miles          BE    24   30               54   BC Ambiguity Ambassadors
+ 38    10035   Shreve            Dominick       SB    24   30               54   ╧Çrates
+ 38    10273   Moulton           Lizzie         SV    24   30               54   Steel City Strawperson Slayers
+ 38     9943   Pierne            Leo            AA    30   24               54   His Accidency
+ 38     9851   Roperti           Nina           CV    30   24               54   BC Wishful Think Tanks
+ 38     9909   Hu                Yunke (Lily)   CC    24   30               54   MNCCS Meaws
+ 38     9961   Zheng             Sabrina        AA    30   24               54   1 Brain, 4 Problems
+ 38    10099   Bartolini         Micah          PB    30   24               54   The Propaganda Prophets
+ 38    10291   Brocklehurst      Griffin        LV    36   18               54   Zero Just Luck
+ 38     9915   Xie               Joshua         CC    30   24               54   MNCCS Cheese
+ 38     9781   Johns             Ethan          WM    24   30               54   MinWageMaxRage
+ 38    10148   Balash            Jacob          NO    28   26               54   NOLA Knowledge Krewe
+ 38     9853   Saykin            Micah          CV    24   30               54   BC Wishful Think Tanks
+ 38     9883   Hewlett           Jack           SV    26   28               54   Persuasion Pierogies
+ 38    10231   Sutton            Oscar          GC    30   24               54   MinWageMaxRage
+ 61    10367   Jung              Claire         AA    22   30               52   The Tangerines
+ 61    10294   Bshero            David          MO    26   26               52   Technique Thinkers
+ 61    10245   Forman            Brady          CV    22   30               52   BC Wishful Think Tanks
+ 61    10281   Boopathi          Ruhan          SV    22   30               52   Technique Heinz 57
+ 61    10358   Arasakumar        Varan          AA    28   24               52   1 Brain, 4 Problems
+ 61    10498   Dorsey            Noah           UM    28   24               52   Tiger Ambush
+ 61    10155   Richard           Thomas         NO    20   32               52   Guardians of the Golden Thinker
+ 61    10236   Pauline           Brooklyn       LA    26   26               52   Technique Thinkers
+ 61    10346   Zhang             Baowen         CC    28   24               52   MNCCS Dino Nuggets
+ 70    10344   Yu                Emma           CC    30   20               50   MNCCS Dino Nuggets
+ 70     9913   Lou               Chelsea        CC    26   24               50   MNCCS Hamooda Habibi
+ 70    10115   Unnam             Shaurya        PB    30   20               50   The Strawmen
+ 70    10150   Bartkowiak        Hudson         NO    20   30               50   NOLA Knowledge Krewe
+ 70    10366   Hasan             Muhammad       AA    20   30               50   The Tangerines
+                                                                                              Page 3 of 18
+                               2026 AGLOA National Tournament
+                        Elementary Division Propaganda Standings as of 4/25/2026 9:35:35PM
+ 70   10299   Santana           Lionel         PB    28   22               50   The Propaganda Pros
+ 70   10237   Audia             Emma           LA    26   24               50   Zero Just Luck
+ 70   10158   Dickey            Kate           NO    28   22               50   Keep the Ball Rolling
+ 70   10507   Venkatesh         Raghav         NR    18   32               50   Northville Thunder Blades
+ 70    9899   Grider            Nora           SV    26   24               50   Steel City Strawperson Slayers
+ 70   10510   Kuthiala          Shiv           NR    28   22               50   Northville Out 4 Redemption
+ 70    9471   Iyer              Jay            PB    26   24               50   The Strawmen
+ 70   10149   Erhardt           Sarah          NO    20   30               50   Guardians of the Golden Thinker
+ 70   10486   Chowdhary         Avik           CM    30   20               50   CharMeck G.O.A.T
+ 84   10497   Asberry           Slyvester      UM    24   24               48   Tiger Ambush
+ 84   10363   Li                Brayden        AA    24   24               48   Haw Haw He
+ 84   10417   Anderson          Alyssa         DT    22   26               48   Bates The Avengers'
+ 84   10232   Sciaretta         Elliana        HI    24   24               48   Technique Thinkers
+ 84   10496   Parker            Jaiden         UM    28   20               48   Tiger Ambush
+ 84   10380   Voytko            Cordelia       BE    18   30               48   BC Prejudice Patrol
+ 84   10421   Polk              Windsor        DT    22   26               48   Bates The Avengers'
+ 84    9855   Schweikert        Mason          AM    22   26               48   BC Prejudice Patrol
+ 84    9715   Johnson           Greta          MN    28   20               48   Steel City Strawperson Slayers
+ 84   10453   Callahan          Austin         UE    26   22               48   U Can Run But U Can't Hide
+ 84    9438   Cao               Claire         CC    20   28               48   MNCCS Hamooda Habibi
+ 84   10161   Gauthier          Luciana        NO    30   18               48   Keep the Ball Rolling
+ 84   10410   Caballero         Grayson        SB    30   18               48   ╧Çrates
+ 97   10388   Duca              Eva            BX    22   24               46   BC Wishful Think Tanks
+ 97    9259   Gokulakrishnan    Adithan        CM    18   28               46   CharMeck G.O.A.T
+ 97    9951   Fu                Curtis         AA    22   24               46   His Accidency
+ 97   10428   Richards          Christian      DT    10   36               46   Detroit Goal Setters
+ 97   10499   Jones             Jackson        UM    20   26               46   Tiger Ambush
+ 97   10338   Xiao              Su             CC    22   24               46   MNCCS Meaws
+ 97   10419   Dixon             Simone         DT    20   26               46   Bates The Avengers'
+ 97    9938   Jackson           Lyric          DT    18   28               46   Det. Guardians of the Galaxy
+ 97    9926   O'Leary           Liam           BE    10   36               46   BC Prejudice Patrol
+ 97    9927   Goerdt            Lilliana       BE    18   28               46   BC Tabloid Titans
+ 97    9888   Schwartz          Reed           SV    14   32               46   Appeal to Yinzer
+108    9981   Gogna             Neil           NR    22   22               44   Northville Out 4 Redemption
+108    9742   Lortz             Brody          ML    20   24               44   Primanti Persuasion Patrol
+108   10420   Parks             Bailey         DT    12   32               44   Bates The Avengers'
+108   10341   Kou               Olivia         CC    24   20               44   MNCCS Cheese
+108   10249   Flowers           Rosalee        AV    16   28               44   Primanti Persuasion Patrol
+108   10209   Ogurchak          Levi           MN    26   18               44   Appeal to Yinzer
+108   10411   Acosta            Gracie         SB    32   12               44   ╧Çrates
+108   10296   Boyles            Brooks         MO    18   26               44   Winning out of Context
+108   10102   Foldes            Alexander (AJ) PB    22   22               44   The Strawmen
+108   10157   Davies            Trevor         NO    14   30               44   Guardians of the Golden Thinker
+108   10139   Patel             Tilak          NO    16   28               44   NOAGL Elementary All Stars
+108   10147   Heytens           Isaac          NO    26   18               44   NOLA Knowledge Krewe
+120    9983   Yendrapalli       Diya           NR     6   36               42   Northville Out 4 Redemption
+120   10324   Murphy            Nolan          FR    14   28               42   BC Rationalization Nation
+120   10039   Thomas            Kacy           DT    20   22               42   Det. Guardians of the Galaxy
+120   10167   Green             Kim            KC    18   24               42   Winning out of Context
+120   10272   Tunstall          Madison        SV    24   18               42   Persuasion Pierogies
+120    9944   Muthyala          Eli            AA    24   18               42   His Accidency
+120   10201   Verbois           Peter          GC    28   14               42   Zero Just Luck
+120   10212   Nyeholt           Ezra           BF    16   26               42   BC Metaphor Maniacs
+120   10153   Meinen            Dermot         NO    24   18               42   Guardians of the Golden Thinker
+120   10506   Bajaj             Veer           NR    16   26               42   Northville Thunder Blades
+120   10040   Williamson        Mila           DT    12   30               42   Det. Guardians of the Galaxy
+131    9747   Strauss           Fritz          ML    18   22               40   The Logic Stillers
+131    9831   Howat             Nathan         NO    20   20               40   Keep the Ball Rolling
+131    9891   Jacobs            Josh           SV    20   20               40   Technique Heinz 57
+131   10184   Krishna           Satvik         ML    16   24               40   The Logic Stillers
+131   10285   Lillis            Claire Marie NO      16   24               40   Keep the Ball Rolling
+131   10336   Lin               Christina      AA    16   24               40   Ronal-Do Not Disturb
+131    9828   Mahl              Andrew         NO    16   24               40   NOAGL Elementary All Stars
+131   10384   Mastrangelo       Penelope       BE    10   30               40   BC Emotional Terminators
+131   10041   Williamson        Mina           DT    24   16               40   Det. Guardians of the Galaxy
+131   10302   Tirumala          Reyansh        PB    16   24               40   The Propaganda Pros
+131   10390   Gebhart           Charlotte      RV    16   24               40   BC Rationalization Nation
+131   10368   Tsan              Isaac          AA    16   24               40   Ronal-Do Not Disturb
+143   10300   Tanen             Micah          PB    22   16               38   The Strawmen
+143   10489   Das               Sahas          CM     6   32               38   Proficient Proppers
+143   10274   Johns             Anna           SV    22   16               38   Steel City Strawperson Slayers
+143   10495   Horne             Lyric          UM    18   20               38   Tiger Ambush
+143    9960   Wu                Brayden        AA    16   22               38   1 Brain, 4 Problems
+143   10164   Scalise           Luke           NO    14   24               38   NOAGL Elementary All Stars
+143   10509   Prescott          William        NR     6   32               38   Northville Thunder Blades
+                                                                                             Page 4 of 18
+                              2026 AGLOA National Tournament
+                        Elementary Division Propaganda Standings as of 4/25/2026 9:35:35PM
+143    8645   Williams         Airam           HO    18   20               38   BC Tabloid Titans
+143    9914   Tang             Allen           CC    22   16               38   MNCCS Cheese
+152    9959   Lou              Adam            AA    10   26               36   His Accidency
+152   10381   Damesimo         Henry           BE     8   28               36   BC Ambiguity Ambassadors
+152    9755   Dunbar           William         ML     6   30               36   The Logic Stillers
+152    9115   Prather          Sarah           PH    14   22               36   Golden Gamers PROP
+156   10208   Kim              Kaitlin         MN    14   20               34   Persuasion Pierogies
+156    9925   Kudritz          Jonah           BE     6   28               34   BC Tabloid Titans
+156   10326   Carr             Alexa           FR    14   20               34   BC Ambiguity Ambassadors
+156   10405   Curtis           Lucas           BE     8   26               34   BC Rationalization Nation
+156   10377   Fetrow           Austin          BE    10   24               34   BC Metaphor Maniacs
+156   10389   Yu               Jasmine         AA    16   18               34   Haw Haw He
+156    9884   Estock           Hailey          SV    16   18               34   Technique Heinz 57
+156   10508   Reddy            Gautham         NR    10   24               34   Northville Thunder Blades
+156   10375   Eaton            Luke            BE     8   26               34   BC El Prop Individual
+165   10282   Brown            Liam            SV     8   25               33   Persuasion Pierogies
+166    9713   Zeiler           Vincent         MN    14   18               32   Appeal to Yinzer
+166   10342   Moerland         Henry           CC    10   22               32   MNCCS Dino Nuggets
+166   10457   Hill             Mia             UE    14   18               32   U Can Run But U Can't Hide
+166   10396   Corless          Graham          BL    10   22               32   BC Emotional Terminators
+166    9714   Clermont         Cosette         MN    26    6               32   Persuasion Pierogies
+166   10304   Vishnuvardhan    Dhruv           PB    12   20               32   The Propaganda Pros
+166   10362   Lee              Sunshin         AA    16   16               32   Haw Haw He
+166   10353   Felger           Hayden          NB    12   20               32   BC Tabloid Titans
+166   10347   Gonzalez         Eric            CC     8   24               32   MNCCS Dino Nuggets
+166   10511   Tiruveedhula     Aaravsai        NR    24    8               32   Northville Out 4 Redemption
+166    9299   Raatz            Connor          HI    14   18               32   Zero Just Luck
+177   10337   Pili├⌐           Iris            NO     0   30               30   Keep the Ball Rolling
+177    9924   Meyer            Jacoby          BE     2   28               30   BC Prejudice Patrol
+177   10382   Doughty          Jackson         BE    10   20               30   BC Prejudice Patrol
+177    9745   Prosser          Liam            ML     6   24               30   The Logic Stillers
+177   10424   Ross             Christina       DT     2   28               30   Bates The Avengers'
+177    9911   King             Kate            CC     6   24               30   MNCCS Meaws
+183   10386   Abraham          Reese           SV    10   18               28   Elem PROP WPAGL Individuals
+183   10298   Oudadsse         Lina            PB     4   24               28   Proficient Proppers
+183   10286   Ashley           Steven          NO    12   16               28   NOAGL Elementary All Stars
+183   10370   Jeong            Jiwook          AA     2   26               28   Ronal-Do Not Disturb
+183   10378   Swogger          Austin          BE     8   20               28   BC Metaphor Maniacs
+183   10393   Zewe             Evelyn          RV    10   18               28   BC Metaphor Maniacs
+183   10400   Rush             Micah           BE     8   20               28   BC OutΓÇæofΓÇæContext Quoters
+183   10295   Jones            Zachary         MO    12   16               28   Proficient Proppers
+183    9748   Tedesco          Dominic         ML    12   16               28   Primanti Persuasion Patrol
+183   10440   Ashaur           Affan           IL    12   16               28   Golden Gamers PROP
+193    9879   Sciaretta        Vincenzo        HI     8   18               26   Zero Just Luck
+193   10165   Walton           Jacob           NB     4   22               26   BC Emotional Terminators
+195   10246   Reed             Sacha           GV    10   14               24   Technique Thinkers
+195   10225   Gilbert          Taylor          AM     6   18               24   BC Ambiguity Ambassadors
+195   10280   Chittock         Adam            SV     4   20               24   Technique Heinz 57
+195   10456   Kesington        Skylar          UE    12   12               24   U Can Run But U Can't Hide
+195   10379   Vassallo         Chase           BE     8   16               24   BC Metaphor Maniacs
+195   10109   Orejarena        Christopher     PB     6   18               24   The Propaganda Pros
+195   10297   Hammad           Dean            PB    12   12               24   The Propaganda Pros
+195   10254   Kelly            Alfie           HO    16    8               24   BC Emotional Terminators
+195   10233   Morimando        Reagan          HI    10   14               24   Technique Thinkers
+195   10369   Zhu              Anna            AA    14   10               24   Ronal-Do Not Disturb
+195   10376   Martinez         Solomon         BE     4   20               24   BC Rationalization Nation
+206    9940   King             Carlos          DT     4   18               22   Detroit Goal Setters
+206    9740   Dutta            Aadit           ML     2   20               22   Primanti Persuasion Patrol
+206   10226   Hokenbrough      Tegan           AM     4   18               22   BC OutΓÇæofΓÇæContext Quoters
+206   10350   Reitz            Avery           NB     6   16               22   BC Emotional Terminators
+210   10454   Fulton           Carlei          UE     8   12               20   U Can Run But U Can't Hide
+210    9746   Stoner           Jack            ML     2   18               20   The Logic Stillers
+210   10343   Song             Brandon         CC    12    8               20   MNCCS Dino Nuggets
+213   10364   Boopathi         Prasanna        AA    -6   24               18   Haw Haw He
+213   10356   Hough            Nathan          NB     2   16               18   BC OutΓÇæofΓÇæContext Quoters
+213   10425   Walker           Victoria        DT     6   12               18   Det. Guardians of the Galaxy
+216    9506   Hackney          Tristan         PH     4   12               16   Golden Gamers PROP
+216   10521   Vinson           Devon           DT     0   16               16   Detroit Goal Setters
+218    9921   Grimm            Dyer            BE     4   10               14   BC OutΓÇæofΓÇæContext Quoters
+218   10431   Joyner           Royce           DT    -6   20               14   Detroit Goal Setters
+218   10458   Woods            Madison         UE     8    6               14   Golden Gamers PROP
+218   10349   Wistuk-Hirst     Alivia          NB     0   14               14   BC OutΓÇæofΓÇæContext Quoters
+222   10455   Buchanan         Sean            UE     0   12               12   U Can Run But U Can't Hide
+223   10430   Coleman          Chase           DT     2    8               10   Detroit Goal Setters
+223   10359   Zurn             Annabelle       PH     2    8               10   Golden Gamers PROP
+                                                                                             Page 5 of 18
+                          2026 AGLOA National Tournament
+                      Elementary Division Propaganda Standings as of 4/25/2026 9:35:35PM
+223    9833 Kaskalavich      Naomi           FR     2     8              10   BC Tabloid Titans
+223   10207 Dilla            Wiley           MN     2     8              10   Technique Heinz 57
+
+
+
+
+                                                                                           Page 6 of 18
+                       2026 AGLOA National Tournament
+                   Elementary Division Propaganda Standings as of 4/25/2026 9:35:35PM
+Section: A
+Rank     ID Team Name                                                 GEO  1   2          3       4 Total
+  1     417 The Propaganda Prophets                                   PB 160 132                      292
+  2     249 MinWageMaxRage                                            IU 152 132                      284
+  2      63 MNCCS Hamooda Habibi                                      CC 154 130                      284
+  4     381 The Tangerines                                            AA 128 152                      280
+  5     379 1 Brain, 4 Problems                                       AA 140 134                      274
+  6      61 NOLA Knowledge Krewe                                      NO 132 140                      272
+  7     270 BC Wishful Think Tanks                                    BE 126 144                      270
+  7     613 CharMeck G.O.A.T                                          CM 138 132                      270
+  9     251 Winning out of Context                                    IU 124 142                      266
+  9     485 ╧Çrates                                                   SB 152 114                      266
+ 11      65 MNCCS Cheese                                              CC 138 120                      258
+ 12      37 Steel City Strawperson Slayers                            WP 136 120                      256
+ 13      59 Guardians of the Golden Thinker                           NO 102 146                      248
+ 13     420 The Strawmen                                              PB 136 112                      248
+ 15      66 MNCCS Meaws                                               CC 106 138                      244
+ 16     380 His Accidency                                             AA 112 124                      236
+ 17     522 Tiger Ambush                                              UM 118 114                      232
+ 17      38 Appeal to Yinzer                                          WP 112 120                      232
+ 19     640 Northville Out 4 Redemption                               NR 104 118                      222
+ 20     641 Northville Thunder Blades                                 NR  80 140                      220
+ 21     530 Bates The Avengers'                                       DT  78 138                      216
+ 22     556 Proficient Proppers                                       ZZ  86 126                      212
+ 23      60 Keep the Ball Rolling                                     NO  94 114                      208
+ 24      62 NOAGL Elementary All Stars                                NO  82 122                      204
+ 24     250 Zero Just Luck                                            IU 112 92                       204
+ 26     308 BC Prejudice Patrol                                       BE  62 140                      202
+ 27     252 Technique Thinkers                                        IU  96 104                      200
+ 28     272 BC Rationalization Nation                                 BE  68 130                      198
+ 29      39 Persuasion Pierogies                                      WP  98 97                       195
+ 30      42 Primanti Persuasion Patrol                                WP  78 116                      194
+ 31     382 Ronal-Do Not Disturb                                      AA  74 114                      188
+ 31     543 Det. Guardians of the Galaxy                              DT  80 108                      188
+ 33      67 MNCCS Dino Nuggets                                        CC  88 98                       186
+ 33     392 Haw Haw He                                                AA  78 108                      186
+ 35     421 The Propaganda Pros                                       PB  74 96                       170
+ 36      43 The Logic Stillers                                        WP  48 118                      166
+ 37     275 BC Tabloid Titans                                         BE  56 104                      160
+ 37      40 Technique Heinz 57                                        WP  64 96                       160
+ 39     279 BC Metaphor Maniacs                                       BE  52 104                      156
+ 40     276 BC Ambiguity Ambassadors                                  BE  52 96                       148
+ 41     277 BC Emotional Terminators                                  BE  46 98                       144
+ 42     554 U Can Run But U Can't Hide                                UE  60 76                       136
+ 43     619 Detroit Goal Setters                                      DT  10 98                       108
+ 44     661 Golden Gamers PROP                                        ZZ  40 64                       104
+ 45     281 BC OutΓÇæofΓÇæContext Quoters                             BE  18 78                        96
+ 46     282 BC El Prop Individual                                     BE   8 26                        34
+                                                                                        Page 7 of 18
+                    2026 AGLOA National Tournament
+                Elementary Division Propaganda Standings as of 4/25/2026 9:35:35PM
+47   255 Elem PROP WPAGL Individuals                               WP      10    18                  28
+
+
+
+
+                                                                                      Page 8 of 18
+                                2026 AGLOA National Tournament
+                         Elementary Division Propaganda Standings as of 4/25/2026 9:35:35PM
+Rank     ID LAST                FIRST             GEO   1    2     3     4 Total Team
+  1    10303   Ved               Aarav          PB    36   30               66   The Strawmen
+  1     9948   Tan               Andy           AA    36   30               66   1 Brain, 4 Problems
+  1     9260   Goyal             Kabir          CM    30   36               66   CharMeck G.O.A.T
+  1    10276   Montgomery        Maddie         SV    36   30               66   Steel City Strawperson Slayers
+  1    10345   Ye                Ange           CC    30   36               66   MNCCS Cheese
+  1     9908   Chen              Bizhen         CC    36   30               66   MNCCS Hamooda Habibi
+  1     9910   Ji                Jason          CC    36   30               66   MNCCS Hamooda Habibi
+  8     9941   Berhanu           Joseph         AA    30   34               64   1 Brain, 4 Problems
+  8    10110   Pandit            Kavya          PB    34   30               64   The Propaganda Prophets
+  8    10333   Pflugh            Farah          CV    28   36               64   BC Wishful Think Tanks
+  8    10151   Wilensky          James          NO    28   36               64   NOLA Knowledge Krewe
+ 12    10235   Ligerakis         Adamantia      LA    26   36               62   Winning out of Context
+ 12    10365   Wijesekara        Yehas          AA    26   36               62   The Tangerines
+ 14    10146   Hasney            Juliette       NO    30   30               60   NOLA Knowledge Krewe
+ 14    10108   Nemzer            Joseph         PB    30   30               60   Proficient Proppers
+ 14     9839   Madsen            James          ME    36   24               60   MinWageMaxRage
+ 14    10301   Thompson          Arnas          PB    36   24               60   The Propaganda Prophets
+ 14    10107   Maram             Hasya Reddy    PB    30   30               60   The Propaganda Prophets
+ 14    10408   Gagnard           Luke           SB    36   24               60   ╧Çrates
+ 14    10200   Robinson          Jonah          GC    36   24               60   Winning out of Context
+ 14     9805   Moore             Simon          GC    36   24               60   MinWageMaxRage
+ 14    10409   Dali              Miriam         SB    30   30               60   ╧Çrates
+ 14    10156   Sparacello        Mary Vivian    NO    24   36               60   Guardians of the Golden Thinker
+ 24    10328   Mikulski          Lucas          WM    26   32               58   Winning out of Context
+ 24    10335   Ihalaranaweera    Sahas          AA    30   28               58   The Tangerines
+ 24     9818   Schriver          Dyllan         BF    26   32               58   BC Rationalization Nation
+ 24     9950   Chen              Austin         AA    30   28               58   The Tangerines
+ 24    10334   Wang              Ruiyi          AA    26   32               58   His Accidency
+ 24     9916   Zhou              Michelle       CC    28   30               58   MNCCS Meaws
+ 24    10104   Kamal             Fayyad         PB    34   24               58   Proficient Proppers
+ 31    10512   Patil             Nishika        NR    30   26               56   Northville Thunder Blades
+ 31     9840   Hazi              Henry          ME    26   30               56   MinWageMaxRage
+ 31    10371   Eom               Jeongwon       AA    26   30               56   Ronal-Do Not Disturb
+ 31    10340   You               Victoria       CC    32   24               56   MNCCS Cheese
+ 31    10339   Lu                Anna           CC    26   30               56   MNCCS Meaws
+ 31     9889   Roth              Jace           SV    30   26               56   Appeal to Yinzer
+ 31    10279   Taquabo           Kaleb          SV    28   28               56   Primanti Persuasion Patrol
+ 38    10152   Velander          Alice          NO    24   30               54   NOAGL Elementary All Stars
+ 38     9900   Vogan             Quinn          SV    28   26               54   Appeal to Yinzer
+ 38    10361   Yim               Roy            AA    28   26               54   Haw Haw He
+ 38     9917   Xia               Avery          CC    36   18               54   MNCCS Hamooda Habibi
+ 38     9995   Raval             Anshvi         CM    28   26               54   CharMeck G.O.A.T
+ 38    10112   Ramallo           Renzo          PB    30   24               54   The Propaganda Prophets
+ 38    10485   Deepak            Laksh          CM    32   22               54   CharMeck G.O.A.T
+ 38     9982   Yan               Ethan          NR    24   30               54   Northville Out 4 Redemption
+ 38    10383   Cunningham        Miles          BE    24   30               54   BC Ambiguity Ambassadors
+ 38    10035   Shreve            Dominick       SB    24   30               54   ╧Çrates
+ 38    10273   Moulton           Lizzie         SV    24   30               54   Steel City Strawperson Slayers
+ 38     9943   Pierne            Leo            AA    30   24               54   His Accidency
+ 38     9851   Roperti           Nina           CV    30   24               54   BC Wishful Think Tanks
+ 38     9909   Hu                Yunke (Lily)   CC    24   30               54   MNCCS Meaws
+ 38     9961   Zheng             Sabrina        AA    30   24               54   1 Brain, 4 Problems
+ 38    10099   Bartolini         Micah          PB    30   24               54   The Propaganda Prophets
+ 38    10291   Brocklehurst      Griffin        LV    36   18               54   Zero Just Luck
+ 38     9915   Xie               Joshua         CC    30   24               54   MNCCS Cheese
+ 38     9781   Johns             Ethan          WM    24   30               54   MinWageMaxRage
+ 38    10148   Balash            Jacob          NO    28   26               54   NOLA Knowledge Krewe
+ 38     9853   Saykin            Micah          CV    24   30               54   BC Wishful Think Tanks
+ 38     9883   Hewlett           Jack           SV    26   28               54   Persuasion Pierogies
+ 38    10231   Sutton            Oscar          GC    30   24               54   MinWageMaxRage
+ 61    10367   Jung              Claire         AA    22   30               52   The Tangerines
+ 61    10294   Bshero            David          MO    26   26               52   Technique Thinkers
+ 61    10245   Forman            Brady          CV    22   30               52   BC Wishful Think Tanks
+ 61    10281   Boopathi          Ruhan          SV    22   30               52   Technique Heinz 57
+ 61    10358   Arasakumar        Varan          AA    28   24               52   1 Brain, 4 Problems
+ 61    10498   Dorsey            Noah           UM    28   24               52   Tiger Ambush
+ 61    10155   Richard           Thomas         NO    20   32               52   Guardians of the Golden Thinker
+ 61    10236   Pauline           Brooklyn       LA    26   26               52   Technique Thinkers
+ 61    10346   Zhang             Baowen         CC    28   24               52   MNCCS Dino Nuggets
+ 70    10344   Yu                Emma           CC    30   20               50   MNCCS Dino Nuggets
+ 70     9913   Lou               Chelsea        CC    26   24               50   MNCCS Hamooda Habibi
+ 70    10115   Unnam             Shaurya        PB    30   20               50   The Strawmen
+ 70    10150   Bartkowiak        Hudson         NO    20   30               50   NOLA Knowledge Krewe
+ 70    10366   Hasan             Muhammad       AA    20   30               50   The Tangerines
+                                                                                              Page 9 of 18
+                               2026 AGLOA National Tournament
+                        Elementary Division Propaganda Standings as of 4/25/2026 9:35:35PM
+ 70   10299   Santana           Lionel         PB    28   22               50   The Propaganda Pros
+ 70   10237   Audia             Emma           LA    26   24               50   Zero Just Luck
+ 70   10158   Dickey            Kate           NO    28   22               50   Keep the Ball Rolling
+ 70   10507   Venkatesh         Raghav         NR    18   32               50   Northville Thunder Blades
+ 70    9899   Grider            Nora           SV    26   24               50   Steel City Strawperson Slayers
+ 70   10510   Kuthiala          Shiv           NR    28   22               50   Northville Out 4 Redemption
+ 70    9471   Iyer              Jay            PB    26   24               50   The Strawmen
+ 70   10149   Erhardt           Sarah          NO    20   30               50   Guardians of the Golden Thinker
+ 70   10486   Chowdhary         Avik           CM    30   20               50   CharMeck G.O.A.T
+ 84   10497   Asberry           Slyvester      UM    24   24               48   Tiger Ambush
+ 84   10363   Li                Brayden        AA    24   24               48   Haw Haw He
+ 84   10417   Anderson          Alyssa         DT    22   26               48   Bates The Avengers'
+ 84   10232   Sciaretta         Elliana        HI    24   24               48   Technique Thinkers
+ 84   10496   Parker            Jaiden         UM    28   20               48   Tiger Ambush
+ 84   10380   Voytko            Cordelia       BE    18   30               48   BC Prejudice Patrol
+ 84   10421   Polk              Windsor        DT    22   26               48   Bates The Avengers'
+ 84    9855   Schweikert        Mason          AM    22   26               48   BC Prejudice Patrol
+ 84    9715   Johnson           Greta          MN    28   20               48   Steel City Strawperson Slayers
+ 84   10453   Callahan          Austin         UE    26   22               48   U Can Run But U Can't Hide
+ 84    9438   Cao               Claire         CC    20   28               48   MNCCS Hamooda Habibi
+ 84   10161   Gauthier          Luciana        NO    30   18               48   Keep the Ball Rolling
+ 84   10410   Caballero         Grayson        SB    30   18               48   ╧Çrates
+ 97   10388   Duca              Eva            BX    22   24               46   BC Wishful Think Tanks
+ 97    9259   Gokulakrishnan    Adithan        CM    18   28               46   CharMeck G.O.A.T
+ 97    9951   Fu                Curtis         AA    22   24               46   His Accidency
+ 97   10428   Richards          Christian      DT    10   36               46   Detroit Goal Setters
+ 97   10499   Jones             Jackson        UM    20   26               46   Tiger Ambush
+ 97   10338   Xiao              Su             CC    22   24               46   MNCCS Meaws
+ 97   10419   Dixon             Simone         DT    20   26               46   Bates The Avengers'
+ 97    9938   Jackson           Lyric          DT    18   28               46   Det. Guardians of the Galaxy
+ 97    9926   O'Leary           Liam           BE    10   36               46   BC Prejudice Patrol
+ 97    9927   Goerdt            Lilliana       BE    18   28               46   BC Tabloid Titans
+ 97    9888   Schwartz          Reed           SV    14   32               46   Appeal to Yinzer
+108    9981   Gogna             Neil           NR    22   22               44   Northville Out 4 Redemption
+108    9742   Lortz             Brody          ML    20   24               44   Primanti Persuasion Patrol
+108   10420   Parks             Bailey         DT    12   32               44   Bates The Avengers'
+108   10341   Kou               Olivia         CC    24   20               44   MNCCS Cheese
+108   10249   Flowers           Rosalee        AV    16   28               44   Primanti Persuasion Patrol
+108   10209   Ogurchak          Levi           MN    26   18               44   Appeal to Yinzer
+108   10411   Acosta            Gracie         SB    32   12               44   ╧Çrates
+108   10296   Boyles            Brooks         MO    18   26               44   Winning out of Context
+108   10102   Foldes            Alexander (AJ) PB    22   22               44   The Strawmen
+108   10157   Davies            Trevor         NO    14   30               44   Guardians of the Golden Thinker
+108   10139   Patel             Tilak          NO    16   28               44   NOAGL Elementary All Stars
+108   10147   Heytens           Isaac          NO    26   18               44   NOLA Knowledge Krewe
+120    9983   Yendrapalli       Diya           NR     6   36               42   Northville Out 4 Redemption
+120   10324   Murphy            Nolan          FR    14   28               42   BC Rationalization Nation
+120   10039   Thomas            Kacy           DT    20   22               42   Det. Guardians of the Galaxy
+120   10167   Green             Kim            KC    18   24               42   Winning out of Context
+120   10272   Tunstall          Madison        SV    24   18               42   Persuasion Pierogies
+120    9944   Muthyala          Eli            AA    24   18               42   His Accidency
+120   10201   Verbois           Peter          GC    28   14               42   Zero Just Luck
+120   10212   Nyeholt           Ezra           BF    16   26               42   BC Metaphor Maniacs
+120   10153   Meinen            Dermot         NO    24   18               42   Guardians of the Golden Thinker
+120   10506   Bajaj             Veer           NR    16   26               42   Northville Thunder Blades
+120   10040   Williamson        Mila           DT    12   30               42   Det. Guardians of the Galaxy
+131    9747   Strauss           Fritz          ML    18   22               40   The Logic Stillers
+131    9831   Howat             Nathan         NO    20   20               40   Keep the Ball Rolling
+131    9891   Jacobs            Josh           SV    20   20               40   Technique Heinz 57
+131   10184   Krishna           Satvik         ML    16   24               40   The Logic Stillers
+131   10285   Lillis            Claire Marie NO      16   24               40   Keep the Ball Rolling
+131   10336   Lin               Christina      AA    16   24               40   Ronal-Do Not Disturb
+131    9828   Mahl              Andrew         NO    16   24               40   NOAGL Elementary All Stars
+131   10384   Mastrangelo       Penelope       BE    10   30               40   BC Emotional Terminators
+131   10041   Williamson        Mina           DT    24   16               40   Det. Guardians of the Galaxy
+131   10302   Tirumala          Reyansh        PB    16   24               40   The Propaganda Pros
+131   10390   Gebhart           Charlotte      RV    16   24               40   BC Rationalization Nation
+131   10368   Tsan              Isaac          AA    16   24               40   Ronal-Do Not Disturb
+143   10300   Tanen             Micah          PB    22   16               38   The Strawmen
+143   10489   Das               Sahas          CM     6   32               38   Proficient Proppers
+143   10274   Johns             Anna           SV    22   16               38   Steel City Strawperson Slayers
+143   10495   Horne             Lyric          UM    18   20               38   Tiger Ambush
+143    9960   Wu                Brayden        AA    16   22               38   1 Brain, 4 Problems
+143   10164   Scalise           Luke           NO    14   24               38   NOAGL Elementary All Stars
+143   10509   Prescott          William        NR     6   32               38   Northville Thunder Blades
+                                                                                             Page 10 of 18
+                              2026 AGLOA National Tournament
+                        Elementary Division Propaganda Standings as of 4/25/2026 9:35:35PM
+143    8645   Williams         Airam           HO    18   20               38   BC Tabloid Titans
+143    9914   Tang             Allen           CC    22   16               38   MNCCS Cheese
+152    9959   Lou              Adam            AA    10   26               36   His Accidency
+152   10381   Damesimo         Henry           BE     8   28               36   BC Ambiguity Ambassadors
+152    9755   Dunbar           William         ML     6   30               36   The Logic Stillers
+152    9115   Prather          Sarah           PH    14   22               36   Golden Gamers PROP
+156   10208   Kim              Kaitlin         MN    14   20               34   Persuasion Pierogies
+156    9925   Kudritz          Jonah           BE     6   28               34   BC Tabloid Titans
+156   10326   Carr             Alexa           FR    14   20               34   BC Ambiguity Ambassadors
+156   10405   Curtis           Lucas           BE     8   26               34   BC Rationalization Nation
+156   10377   Fetrow           Austin          BE    10   24               34   BC Metaphor Maniacs
+156   10389   Yu               Jasmine         AA    16   18               34   Haw Haw He
+156    9884   Estock           Hailey          SV    16   18               34   Technique Heinz 57
+156   10508   Reddy            Gautham         NR    10   24               34   Northville Thunder Blades
+156   10375   Eaton            Luke            BE     8   26               34   BC El Prop Individual
+165   10282   Brown            Liam            SV     8   25               33   Persuasion Pierogies
+166    9713   Zeiler           Vincent         MN    14   18               32   Appeal to Yinzer
+166   10342   Moerland         Henry           CC    10   22               32   MNCCS Dino Nuggets
+166   10457   Hill             Mia             UE    14   18               32   U Can Run But U Can't Hide
+166   10396   Corless          Graham          BL    10   22               32   BC Emotional Terminators
+166    9714   Clermont         Cosette         MN    26    6               32   Persuasion Pierogies
+166   10304   Vishnuvardhan    Dhruv           PB    12   20               32   The Propaganda Pros
+166   10362   Lee              Sunshin         AA    16   16               32   Haw Haw He
+166   10353   Felger           Hayden          NB    12   20               32   BC Tabloid Titans
+166   10347   Gonzalez         Eric            CC     8   24               32   MNCCS Dino Nuggets
+166   10511   Tiruveedhula     Aaravsai        NR    24    8               32   Northville Out 4 Redemption
+166    9299   Raatz            Connor          HI    14   18               32   Zero Just Luck
+177   10337   Pili├⌐           Iris            NO     0   30               30   Keep the Ball Rolling
+177    9924   Meyer            Jacoby          BE     2   28               30   BC Prejudice Patrol
+177   10382   Doughty          Jackson         BE    10   20               30   BC Prejudice Patrol
+177    9745   Prosser          Liam            ML     6   24               30   The Logic Stillers
+177   10424   Ross             Christina       DT     2   28               30   Bates The Avengers'
+177    9911   King             Kate            CC     6   24               30   MNCCS Meaws
+183   10386   Abraham          Reese           SV    10   18               28   Elem PROP WPAGL Individuals
+183   10298   Oudadsse         Lina            PB     4   24               28   Proficient Proppers
+183   10286   Ashley           Steven          NO    12   16               28   NOAGL Elementary All Stars
+183   10370   Jeong            Jiwook          AA     2   26               28   Ronal-Do Not Disturb
+183   10378   Swogger          Austin          BE     8   20               28   BC Metaphor Maniacs
+183   10393   Zewe             Evelyn          RV    10   18               28   BC Metaphor Maniacs
+183   10400   Rush             Micah           BE     8   20               28   BC OutΓÇæofΓÇæContext Quoters
+183   10295   Jones            Zachary         MO    12   16               28   Proficient Proppers
+183    9748   Tedesco          Dominic         ML    12   16               28   Primanti Persuasion Patrol
+183   10440   Ashaur           Affan           IL    12   16               28   Golden Gamers PROP
+193    9879   Sciaretta        Vincenzo        HI     8   18               26   Zero Just Luck
+193   10165   Walton           Jacob           NB     4   22               26   BC Emotional Terminators
+195   10246   Reed             Sacha           GV    10   14               24   Technique Thinkers
+195   10225   Gilbert          Taylor          AM     6   18               24   BC Ambiguity Ambassadors
+195   10280   Chittock         Adam            SV     4   20               24   Technique Heinz 57
+195   10456   Kesington        Skylar          UE    12   12               24   U Can Run But U Can't Hide
+195   10379   Vassallo         Chase           BE     8   16               24   BC Metaphor Maniacs
+195   10109   Orejarena        Christopher     PB     6   18               24   The Propaganda Pros
+195   10297   Hammad           Dean            PB    12   12               24   The Propaganda Pros
+195   10254   Kelly            Alfie           HO    16    8               24   BC Emotional Terminators
+195   10233   Morimando        Reagan          HI    10   14               24   Technique Thinkers
+195   10369   Zhu              Anna            AA    14   10               24   Ronal-Do Not Disturb
+195   10376   Martinez         Solomon         BE     4   20               24   BC Rationalization Nation
+206    9940   King             Carlos          DT     4   18               22   Detroit Goal Setters
+206    9740   Dutta            Aadit           ML     2   20               22   Primanti Persuasion Patrol
+206   10226   Hokenbrough      Tegan           AM     4   18               22   BC OutΓÇæofΓÇæContext Quoters
+206   10350   Reitz            Avery           NB     6   16               22   BC Emotional Terminators
+210   10454   Fulton           Carlei          UE     8   12               20   U Can Run But U Can't Hide
+210    9746   Stoner           Jack            ML     2   18               20   The Logic Stillers
+210   10343   Song             Brandon         CC    12    8               20   MNCCS Dino Nuggets
+213   10364   Boopathi         Prasanna        AA    -6   24               18   Haw Haw He
+213   10356   Hough            Nathan          NB     2   16               18   BC OutΓÇæofΓÇæContext Quoters
+213   10425   Walker           Victoria        DT     6   12               18   Det. Guardians of the Galaxy
+216    9506   Hackney          Tristan         PH     4   12               16   Golden Gamers PROP
+216   10521   Vinson           Devon           DT     0   16               16   Detroit Goal Setters
+218    9921   Grimm            Dyer            BE     4   10               14   BC OutΓÇæofΓÇæContext Quoters
+218   10431   Joyner           Royce           DT    -6   20               14   Detroit Goal Setters
+218   10458   Woods            Madison         UE     8    6               14   Golden Gamers PROP
+218   10349   Wistuk-Hirst     Alivia          NB     0   14               14   BC OutΓÇæofΓÇæContext Quoters
+222   10455   Buchanan         Sean            UE     0   12               12   U Can Run But U Can't Hide
+223   10430   Coleman          Chase           DT     2    8               10   Detroit Goal Setters
+223   10359   Zurn             Annabelle       PH     2    8               10   Golden Gamers PROP
+                                                                                             Page 11 of 18
+                          2026 AGLOA National Tournament
+                      Elementary Division Propaganda Standings as of 4/25/2026 9:35:35PM
+223    9833 Kaskalavich      Naomi           FR     2     8              10   BC Tabloid Titans
+223   10207 Dilla            Wiley           MN     2     8              10   Technique Heinz 57
+
+
+
+
+                                                                                           Page 12 of 18
+                       2026 AGLOA National Tournament
+                   Elementary Division Propaganda Standings as of 4/25/2026 9:35:35PM
+Section: A
+Rank     ID Team Name                                                 GEO  1   2          3      4 Total
+  1     417 The Propaganda Prophets                                   PB 160 132                     292
+  2     249 MinWageMaxRage                                            IU 152 132                     284
+  2      63 MNCCS Hamooda Habibi                                      CC 154 130                     284
+  4     381 The Tangerines                                            AA 128 152                     280
+  5     379 1 Brain, 4 Problems                                       AA 140 134                     274
+  6      61 NOLA Knowledge Krewe                                      NO 132 140                     272
+  7     270 BC Wishful Think Tanks                                    BE 126 144                     270
+  7     613 CharMeck G.O.A.T                                          CM 138 132                     270
+  9     251 Winning out of Context                                    IU 124 142                     266
+  9     485 ╧Çrates                                                   SB 152 114                     266
+ 11      65 MNCCS Cheese                                              CC 138 120                     258
+ 12      37 Steel City Strawperson Slayers                            WP 136 120                     256
+ 13      59 Guardians of the Golden Thinker                           NO 102 146                     248
+ 13     420 The Strawmen                                              PB 136 112                     248
+ 15      66 MNCCS Meaws                                               CC 106 138                     244
+ 16     380 His Accidency                                             AA 112 124                     236
+ 17     522 Tiger Ambush                                              UM 118 114                     232
+ 17      38 Appeal to Yinzer                                          WP 112 120                     232
+ 19     640 Northville Out 4 Redemption                               NR 104 118                     222
+ 20     641 Northville Thunder Blades                                 NR  80 140                     220
+ 21     530 Bates The Avengers'                                       DT  78 138                     216
+ 22     556 Proficient Proppers                                       ZZ  86 126                     212
+ 23      60 Keep the Ball Rolling                                     NO  94 114                     208
+ 24      62 NOAGL Elementary All Stars                                NO  82 122                     204
+ 24     250 Zero Just Luck                                            IU 112 92                      204
+ 26     308 BC Prejudice Patrol                                       BE  62 140                     202
+ 27     252 Technique Thinkers                                        IU  96 104                     200
+ 28     272 BC Rationalization Nation                                 BE  68 130                     198
+ 29      39 Persuasion Pierogies                                      WP  98 97                      195
+ 30      42 Primanti Persuasion Patrol                                WP  78 116                     194
+ 31     382 Ronal-Do Not Disturb                                      AA  74 114                     188
+ 31     543 Det. Guardians of the Galaxy                              DT  80 108                     188
+ 33      67 MNCCS Dino Nuggets                                        CC  88 98                      186
+ 33     392 Haw Haw He                                                AA  78 108                     186
+ 35     421 The Propaganda Pros                                       PB  74 96                      170
+ 36      43 The Logic Stillers                                        WP  48 118                     166
+ 37     275 BC Tabloid Titans                                         BE  56 104                     160
+ 37      40 Technique Heinz 57                                        WP  64 96                      160
+ 39     279 BC Metaphor Maniacs                                       BE  52 104                     156
+ 40     276 BC Ambiguity Ambassadors                                  BE  52 96                      148
+ 41     277 BC Emotional Terminators                                  BE  46 98                      144
+ 42     554 U Can Run But U Can't Hide                                UE  60 76                      136
+ 43     619 Detroit Goal Setters                                      DT  10 98                      108
+ 44     661 Golden Gamers PROP                                        ZZ  40 64                      104
+ 45     281 BC OutΓÇæofΓÇæContext Quoters                             BE  18 78                       96
+ 46     282 BC El Prop Individual                                     BE   8 26                       34
+                                                                                        Page 13 of 18
+                    2026 AGLOA National Tournament
+                Elementary Division Propaganda Standings as of 4/25/2026 9:35:35PM
+47   255 Elem PROP WPAGL Individuals                               WP      10    18                   28
+
+
+
+
+                                                                                      Page 14 of 18
+                                2026 AGLOA National Tournament
+                         Elementary Division Propaganda Standings as of 4/25/2026 9:35:35PM
+Rank     ID LAST                FIRST             GEO   1    2     3     4 Total Team
+  1    10303   Ved               Aarav          PB    36   30               66   The Strawmen
+  1     9948   Tan               Andy           AA    36   30               66   1 Brain, 4 Problems
+  1     9260   Goyal             Kabir          CM    30   36               66   CharMeck G.O.A.T
+  1    10276   Montgomery        Maddie         SV    36   30               66   Steel City Strawperson Slayers
+  1    10345   Ye                Ange           CC    30   36               66   MNCCS Cheese
+  1     9908   Chen              Bizhen         CC    36   30               66   MNCCS Hamooda Habibi
+  1     9910   Ji                Jason          CC    36   30               66   MNCCS Hamooda Habibi
+  8     9941   Berhanu           Joseph         AA    30   34               64   1 Brain, 4 Problems
+  8    10110   Pandit            Kavya          PB    34   30               64   The Propaganda Prophets
+  8    10333   Pflugh            Farah          CV    28   36               64   BC Wishful Think Tanks
+  8    10151   Wilensky          James          NO    28   36               64   NOLA Knowledge Krewe
+ 12    10235   Ligerakis         Adamantia      LA    26   36               62   Winning out of Context
+ 12    10365   Wijesekara        Yehas          AA    26   36               62   The Tangerines
+ 14    10146   Hasney            Juliette       NO    30   30               60   NOLA Knowledge Krewe
+ 14    10108   Nemzer            Joseph         PB    30   30               60   Proficient Proppers
+ 14     9839   Madsen            James          ME    36   24               60   MinWageMaxRage
+ 14    10301   Thompson          Arnas          PB    36   24               60   The Propaganda Prophets
+ 14    10107   Maram             Hasya Reddy    PB    30   30               60   The Propaganda Prophets
+ 14    10408   Gagnard           Luke           SB    36   24               60   ╧Çrates
+ 14    10200   Robinson          Jonah          GC    36   24               60   Winning out of Context
+ 14     9805   Moore             Simon          GC    36   24               60   MinWageMaxRage
+ 14    10409   Dali              Miriam         SB    30   30               60   ╧Çrates
+ 14    10156   Sparacello        Mary Vivian    NO    24   36               60   Guardians of the Golden Thinker
+ 24    10328   Mikulski          Lucas          WM    26   32               58   Winning out of Context
+ 24    10335   Ihalaranaweera    Sahas          AA    30   28               58   The Tangerines
+ 24     9818   Schriver          Dyllan         BF    26   32               58   BC Rationalization Nation
+ 24     9950   Chen              Austin         AA    30   28               58   The Tangerines
+ 24    10334   Wang              Ruiyi          AA    26   32               58   His Accidency
+ 24     9916   Zhou              Michelle       CC    28   30               58   MNCCS Meaws
+ 24    10104   Kamal             Fayyad         PB    34   24               58   Proficient Proppers
+ 31    10512   Patil             Nishika        NR    30   26               56   Northville Thunder Blades
+ 31     9840   Hazi              Henry          ME    26   30               56   MinWageMaxRage
+ 31    10371   Eom               Jeongwon       AA    26   30               56   Ronal-Do Not Disturb
+ 31    10340   You               Victoria       CC    32   24               56   MNCCS Cheese
+ 31    10339   Lu                Anna           CC    26   30               56   MNCCS Meaws
+ 31     9889   Roth              Jace           SV    30   26               56   Appeal to Yinzer
+ 31    10279   Taquabo           Kaleb          SV    28   28               56   Primanti Persuasion Patrol
+ 38    10152   Velander          Alice          NO    24   30               54   NOAGL Elementary All Stars
+ 38     9900   Vogan             Quinn          SV    28   26               54   Appeal to Yinzer
+ 38    10361   Yim               Roy            AA    28   26               54   Haw Haw He
+ 38     9917   Xia               Avery          CC    36   18               54   MNCCS Hamooda Habibi
+ 38     9995   Raval             Anshvi         CM    28   26               54   CharMeck G.O.A.T
+ 38    10112   Ramallo           Renzo          PB    30   24               54   The Propaganda Prophets
+ 38    10485   Deepak            Laksh          CM    32   22               54   CharMeck G.O.A.T
+ 38     9982   Yan               Ethan          NR    24   30               54   Northville Out 4 Redemption
+ 38    10383   Cunningham        Miles          BE    24   30               54   BC Ambiguity Ambassadors
+ 38    10035   Shreve            Dominick       SB    24   30               54   ╧Çrates
+ 38    10273   Moulton           Lizzie         SV    24   30               54   Steel City Strawperson Slayers
+ 38     9943   Pierne            Leo            AA    30   24               54   His Accidency
+ 38     9851   Roperti           Nina           CV    30   24               54   BC Wishful Think Tanks
+ 38     9909   Hu                Yunke (Lily)   CC    24   30               54   MNCCS Meaws
+ 38     9961   Zheng             Sabrina        AA    30   24               54   1 Brain, 4 Problems
+ 38    10099   Bartolini         Micah          PB    30   24               54   The Propaganda Prophets
+ 38    10291   Brocklehurst      Griffin        LV    36   18               54   Zero Just Luck
+ 38     9915   Xie               Joshua         CC    30   24               54   MNCCS Cheese
+ 38     9781   Johns             Ethan          WM    24   30               54   MinWageMaxRage
+ 38    10148   Balash            Jacob          NO    28   26               54   NOLA Knowledge Krewe
+ 38     9853   Saykin            Micah          CV    24   30               54   BC Wishful Think Tanks
+ 38     9883   Hewlett           Jack           SV    26   28               54   Persuasion Pierogies
+ 38    10231   Sutton            Oscar          GC    30   24               54   MinWageMaxRage
+ 61    10367   Jung              Claire         AA    22   30               52   The Tangerines
+ 61    10294   Bshero            David          MO    26   26               52   Technique Thinkers
+ 61    10245   Forman            Brady          CV    22   30               52   BC Wishful Think Tanks
+ 61    10281   Boopathi          Ruhan          SV    22   30               52   Technique Heinz 57
+ 61    10358   Arasakumar        Varan          AA    28   24               52   1 Brain, 4 Problems
+ 61    10498   Dorsey            Noah           UM    28   24               52   Tiger Ambush
+ 61    10155   Richard           Thomas         NO    20   32               52   Guardians of the Golden Thinker
+ 61    10236   Pauline           Brooklyn       LA    26   26               52   Technique Thinkers
+ 61    10346   Zhang             Baowen         CC    28   24               52   MNCCS Dino Nuggets
+ 70    10344   Yu                Emma           CC    30   20               50   MNCCS Dino Nuggets
+ 70     9913   Lou               Chelsea        CC    26   24               50   MNCCS Hamooda Habibi
+ 70    10115   Unnam             Shaurya        PB    30   20               50   The Strawmen
+ 70    10150   Bartkowiak        Hudson         NO    20   30               50   NOLA Knowledge Krewe
+ 70    10366   Hasan             Muhammad       AA    20   30               50   The Tangerines
+                                                                                              Page 15 of 18
+                               2026 AGLOA National Tournament
+                        Elementary Division Propaganda Standings as of 4/25/2026 9:35:35PM
+ 70   10299   Santana           Lionel         PB    28   22               50   The Propaganda Pros
+ 70   10237   Audia             Emma           LA    26   24               50   Zero Just Luck
+ 70   10158   Dickey            Kate           NO    28   22               50   Keep the Ball Rolling
+ 70   10507   Venkatesh         Raghav         NR    18   32               50   Northville Thunder Blades
+ 70    9899   Grider            Nora           SV    26   24               50   Steel City Strawperson Slayers
+ 70   10510   Kuthiala          Shiv           NR    28   22               50   Northville Out 4 Redemption
+ 70    9471   Iyer              Jay            PB    26   24               50   The Strawmen
+ 70   10149   Erhardt           Sarah          NO    20   30               50   Guardians of the Golden Thinker
+ 70   10486   Chowdhary         Avik           CM    30   20               50   CharMeck G.O.A.T
+ 84   10497   Asberry           Slyvester      UM    24   24               48   Tiger Ambush
+ 84   10363   Li                Brayden        AA    24   24               48   Haw Haw He
+ 84   10417   Anderson          Alyssa         DT    22   26               48   Bates The Avengers'
+ 84   10232   Sciaretta         Elliana        HI    24   24               48   Technique Thinkers
+ 84   10496   Parker            Jaiden         UM    28   20               48   Tiger Ambush
+ 84   10380   Voytko            Cordelia       BE    18   30               48   BC Prejudice Patrol
+ 84   10421   Polk              Windsor        DT    22   26               48   Bates The Avengers'
+ 84    9855   Schweikert        Mason          AM    22   26               48   BC Prejudice Patrol
+ 84    9715   Johnson           Greta          MN    28   20               48   Steel City Strawperson Slayers
+ 84   10453   Callahan          Austin         UE    26   22               48   U Can Run But U Can't Hide
+ 84    9438   Cao               Claire         CC    20   28               48   MNCCS Hamooda Habibi
+ 84   10161   Gauthier          Luciana        NO    30   18               48   Keep the Ball Rolling
+ 84   10410   Caballero         Grayson        SB    30   18               48   ╧Çrates
+ 97   10388   Duca              Eva            BX    22   24               46   BC Wishful Think Tanks
+ 97    9259   Gokulakrishnan    Adithan        CM    18   28               46   CharMeck G.O.A.T
+ 97    9951   Fu                Curtis         AA    22   24               46   His Accidency
+ 97   10428   Richards          Christian      DT    10   36               46   Detroit Goal Setters
+ 97   10499   Jones             Jackson        UM    20   26               46   Tiger Ambush
+ 97   10338   Xiao              Su             CC    22   24               46   MNCCS Meaws
+ 97   10419   Dixon             Simone         DT    20   26               46   Bates The Avengers'
+ 97    9938   Jackson           Lyric          DT    18   28               46   Det. Guardians of the Galaxy
+ 97    9926   O'Leary           Liam           BE    10   36               46   BC Prejudice Patrol
+ 97    9927   Goerdt            Lilliana       BE    18   28               46   BC Tabloid Titans
+ 97    9888   Schwartz          Reed           SV    14   32               46   Appeal to Yinzer
+108    9981   Gogna             Neil           NR    22   22               44   Northville Out 4 Redemption
+108    9742   Lortz             Brody          ML    20   24               44   Primanti Persuasion Patrol
+108   10420   Parks             Bailey         DT    12   32               44   Bates The Avengers'
+108   10341   Kou               Olivia         CC    24   20               44   MNCCS Cheese
+108   10249   Flowers           Rosalee        AV    16   28               44   Primanti Persuasion Patrol
+108   10209   Ogurchak          Levi           MN    26   18               44   Appeal to Yinzer
+108   10411   Acosta            Gracie         SB    32   12               44   ╧Çrates
+108   10296   Boyles            Brooks         MO    18   26               44   Winning out of Context
+108   10102   Foldes            Alexander (AJ) PB    22   22               44   The Strawmen
+108   10157   Davies            Trevor         NO    14   30               44   Guardians of the Golden Thinker
+108   10139   Patel             Tilak          NO    16   28               44   NOAGL Elementary All Stars
+108   10147   Heytens           Isaac          NO    26   18               44   NOLA Knowledge Krewe
+120    9983   Yendrapalli       Diya           NR     6   36               42   Northville Out 4 Redemption
+120   10324   Murphy            Nolan          FR    14   28               42   BC Rationalization Nation
+120   10039   Thomas            Kacy           DT    20   22               42   Det. Guardians of the Galaxy
+120   10167   Green             Kim            KC    18   24               42   Winning out of Context
+120   10272   Tunstall          Madison        SV    24   18               42   Persuasion Pierogies
+120    9944   Muthyala          Eli            AA    24   18               42   His Accidency
+120   10201   Verbois           Peter          GC    28   14               42   Zero Just Luck
+120   10212   Nyeholt           Ezra           BF    16   26               42   BC Metaphor Maniacs
+120   10153   Meinen            Dermot         NO    24   18               42   Guardians of the Golden Thinker
+120   10506   Bajaj             Veer           NR    16   26               42   Northville Thunder Blades
+120   10040   Williamson        Mila           DT    12   30               42   Det. Guardians of the Galaxy
+131    9747   Strauss           Fritz          ML    18   22               40   The Logic Stillers
+131    9831   Howat             Nathan         NO    20   20               40   Keep the Ball Rolling
+131    9891   Jacobs            Josh           SV    20   20               40   Technique Heinz 57
+131   10184   Krishna           Satvik         ML    16   24               40   The Logic Stillers
+131   10285   Lillis            Claire Marie NO      16   24               40   Keep the Ball Rolling
+131   10336   Lin               Christina      AA    16   24               40   Ronal-Do Not Disturb
+131    9828   Mahl              Andrew         NO    16   24               40   NOAGL Elementary All Stars
+131   10384   Mastrangelo       Penelope       BE    10   30               40   BC Emotional Terminators
+131   10041   Williamson        Mina           DT    24   16               40   Det. Guardians of the Galaxy
+131   10302   Tirumala          Reyansh        PB    16   24               40   The Propaganda Pros
+131   10390   Gebhart           Charlotte      RV    16   24               40   BC Rationalization Nation
+131   10368   Tsan              Isaac          AA    16   24               40   Ronal-Do Not Disturb
+143   10300   Tanen             Micah          PB    22   16               38   The Strawmen
+143   10489   Das               Sahas          CM     6   32               38   Proficient Proppers
+143   10274   Johns             Anna           SV    22   16               38   Steel City Strawperson Slayers
+143   10495   Horne             Lyric          UM    18   20               38   Tiger Ambush
+143    9960   Wu                Brayden        AA    16   22               38   1 Brain, 4 Problems
+143   10164   Scalise           Luke           NO    14   24               38   NOAGL Elementary All Stars
+143   10509   Prescott          William        NR     6   32               38   Northville Thunder Blades
+                                                                                             Page 16 of 18
+                              2026 AGLOA National Tournament
+                        Elementary Division Propaganda Standings as of 4/25/2026 9:35:35PM
+143    8645   Williams         Airam           HO    18   20               38   BC Tabloid Titans
+143    9914   Tang             Allen           CC    22   16               38   MNCCS Cheese
+152    9959   Lou              Adam            AA    10   26               36   His Accidency
+152   10381   Damesimo         Henry           BE     8   28               36   BC Ambiguity Ambassadors
+152    9755   Dunbar           William         ML     6   30               36   The Logic Stillers
+152    9115   Prather          Sarah           PH    14   22               36   Golden Gamers PROP
+156   10208   Kim              Kaitlin         MN    14   20               34   Persuasion Pierogies
+156    9925   Kudritz          Jonah           BE     6   28               34   BC Tabloid Titans
+156   10326   Carr             Alexa           FR    14   20               34   BC Ambiguity Ambassadors
+156   10405   Curtis           Lucas           BE     8   26               34   BC Rationalization Nation
+156   10377   Fetrow           Austin          BE    10   24               34   BC Metaphor Maniacs
+156   10389   Yu               Jasmine         AA    16   18               34   Haw Haw He
+156    9884   Estock           Hailey          SV    16   18               34   Technique Heinz 57
+156   10508   Reddy            Gautham         NR    10   24               34   Northville Thunder Blades
+156   10375   Eaton            Luke            BE     8   26               34   BC El Prop Individual
+165   10282   Brown            Liam            SV     8   25               33   Persuasion Pierogies
+166    9713   Zeiler           Vincent         MN    14   18               32   Appeal to Yinzer
+166   10342   Moerland         Henry           CC    10   22               32   MNCCS Dino Nuggets
+166   10457   Hill             Mia             UE    14   18               32   U Can Run But U Can't Hide
+166   10396   Corless          Graham          BL    10   22               32   BC Emotional Terminators
+166    9714   Clermont         Cosette         MN    26    6               32   Persuasion Pierogies
+166   10304   Vishnuvardhan    Dhruv           PB    12   20               32   The Propaganda Pros
+166   10362   Lee              Sunshin         AA    16   16               32   Haw Haw He
+166   10353   Felger           Hayden          NB    12   20               32   BC Tabloid Titans
+166   10347   Gonzalez         Eric            CC     8   24               32   MNCCS Dino Nuggets
+166   10511   Tiruveedhula     Aaravsai        NR    24    8               32   Northville Out 4 Redemption
+166    9299   Raatz            Connor          HI    14   18               32   Zero Just Luck
+177   10337   Pili├⌐           Iris            NO     0   30               30   Keep the Ball Rolling
+177    9924   Meyer            Jacoby          BE     2   28               30   BC Prejudice Patrol
+177   10382   Doughty          Jackson         BE    10   20               30   BC Prejudice Patrol
+177    9745   Prosser          Liam            ML     6   24               30   The Logic Stillers
+177   10424   Ross             Christina       DT     2   28               30   Bates The Avengers'
+177    9911   King             Kate            CC     6   24               30   MNCCS Meaws
+183   10386   Abraham          Reese           SV    10   18               28   Elem PROP WPAGL Individuals
+183   10298   Oudadsse         Lina            PB     4   24               28   Proficient Proppers
+183   10286   Ashley           Steven          NO    12   16               28   NOAGL Elementary All Stars
+183   10370   Jeong            Jiwook          AA     2   26               28   Ronal-Do Not Disturb
+183   10378   Swogger          Austin          BE     8   20               28   BC Metaphor Maniacs
+183   10393   Zewe             Evelyn          RV    10   18               28   BC Metaphor Maniacs
+183   10400   Rush             Micah           BE     8   20               28   BC OutΓÇæofΓÇæContext Quoters
+183   10295   Jones            Zachary         MO    12   16               28   Proficient Proppers
+183    9748   Tedesco          Dominic         ML    12   16               28   Primanti Persuasion Patrol
+183   10440   Ashaur           Affan           IL    12   16               28   Golden Gamers PROP
+193    9879   Sciaretta        Vincenzo        HI     8   18               26   Zero Just Luck
+193   10165   Walton           Jacob           NB     4   22               26   BC Emotional Terminators
+195   10246   Reed             Sacha           GV    10   14               24   Technique Thinkers
+195   10225   Gilbert          Taylor          AM     6   18               24   BC Ambiguity Ambassadors
+195   10280   Chittock         Adam            SV     4   20               24   Technique Heinz 57
+195   10456   Kesington        Skylar          UE    12   12               24   U Can Run But U Can't Hide
+195   10379   Vassallo         Chase           BE     8   16               24   BC Metaphor Maniacs
+195   10109   Orejarena        Christopher     PB     6   18               24   The Propaganda Pros
+195   10297   Hammad           Dean            PB    12   12               24   The Propaganda Pros
+195   10254   Kelly            Alfie           HO    16    8               24   BC Emotional Terminators
+195   10233   Morimando        Reagan          HI    10   14               24   Technique Thinkers
+195   10369   Zhu              Anna            AA    14   10               24   Ronal-Do Not Disturb
+195   10376   Martinez         Solomon         BE     4   20               24   BC Rationalization Nation
+206    9940   King             Carlos          DT     4   18               22   Detroit Goal Setters
+206    9740   Dutta            Aadit           ML     2   20               22   Primanti Persuasion Patrol
+206   10226   Hokenbrough      Tegan           AM     4   18               22   BC OutΓÇæofΓÇæContext Quoters
+206   10350   Reitz            Avery           NB     6   16               22   BC Emotional Terminators
+210   10454   Fulton           Carlei          UE     8   12               20   U Can Run But U Can't Hide
+210    9746   Stoner           Jack            ML     2   18               20   The Logic Stillers
+210   10343   Song             Brandon         CC    12    8               20   MNCCS Dino Nuggets
+213   10364   Boopathi         Prasanna        AA    -6   24               18   Haw Haw He
+213   10356   Hough            Nathan          NB     2   16               18   BC OutΓÇæofΓÇæContext Quoters
+213   10425   Walker           Victoria        DT     6   12               18   Det. Guardians of the Galaxy
+216    9506   Hackney          Tristan         PH     4   12               16   Golden Gamers PROP
+216   10521   Vinson           Devon           DT     0   16               16   Detroit Goal Setters
+218    9921   Grimm            Dyer            BE     4   10               14   BC OutΓÇæofΓÇæContext Quoters
+218   10431   Joyner           Royce           DT    -6   20               14   Detroit Goal Setters
+218   10458   Woods            Madison         UE     8    6               14   Golden Gamers PROP
+218   10349   Wistuk-Hirst     Alivia          NB     0   14               14   BC OutΓÇæofΓÇæContext Quoters
+222   10455   Buchanan         Sean            UE     0   12               12   U Can Run But U Can't Hide
+223   10430   Coleman          Chase           DT     2    8               10   Detroit Goal Setters
+223   10359   Zurn             Annabelle       PH     2    8               10   Golden Gamers PROP
+                                                                                             Page 17 of 18
+                          2026 AGLOA National Tournament
+                      Elementary Division Propaganda Standings as of 4/25/2026 9:35:35PM
+223    9833 Kaskalavich      Naomi           FR     2     8              10   BC Tabloid Titans
+223   10207 Dilla            Wiley           MN     2     8              10   Technique Heinz 57
+
+
+
+
+                                                                                           Page 18 of 18
+

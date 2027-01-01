@@ -1,0 +1,183 @@
+                          2023 AGLOA National Tournament
+                      Elementary Division LinguiSHTIK Standings as of 5/21/2023 4:32:30PM
+Section: A
+Rank     ID Team Name                                                       GEO       1      2     3       4 Total
+   1   2925 Nacho Average Team                                              AA       25     30    19      26   100
+   2   2981 Northville Legends                                              NR       24     21    28      26    99
+   3   2763 Ling Things                                                     PB       25     27    25      20    97
+   4   2815 Angelic Adverbs                                                 WP       23     21    22      24    90
+   5   2638 MNCCS Detroyers                                                 CC       19     22    17      24    82
+   6   2893 Me Kan't Spel                                                   IU       16     16    22      13    67
+   7   2816 Imaginative Interjections                                       WP       14     14    18      20    66
+   8   2726 BCAGL Interjectors                                              BV       15     17    11      17    60
+   9   2724 BCAGL Sentence Maker                                            BV       19     12    18      10    59
+
+Section: B
+Rank     ID Team Name                                                       GEO       1      2     3       4 Total
+   1   2923 Iconic                                                          AA       30     29    30      30   119
+   2   2637 MNCCS Academic Memers                                           CC       20     24    23      24    91
+   3   2764 ABCDEFenders                                                    PB       19     22    24      19    84
+   3   2810 Vivacious Verbs                                                 WP       26     22    20      16    84
+   5   2983 Northville Anonymous                                            NR       18     22    20      21    81
+   6   2894 What is IU For?                                                 IU       19     22    16      17    74
+   7   2817 3 WPAGL + 1 DT ELEM LING INDIVIDUALS                            WP       18     14    16      16    64
+   8   2722 BCAGL Ling Things                                               BV       16     12    15      20    63
+   9   2729 2 BCAGL + 3 Martin LingE                                        BV       12     11    14      15    52
+
+Section: C
+Rank     ID Team Name                                                       GEO       1      2     3       4 Total
+   1   2641 MNCCS Bing Chilling Lovers                                      CC       25     30    29      28   112
+   2   2809 SV-IO-DO                                                        WP       26     23    25      22    96
+   3   2970 Maxes and the Crew                                              JF       18     20    27      22    87
+   4   2887 Ling Thing                                                      IU       24     17    23      22    86
+   4   2892 We Love Math                                                    IU       24     23    19      20    86
+   6   2718 BCAGL Wizards and Witches                                       BV       16     21    21      20    78
+   7   2978 Detroit Bates Little Birdies                                    DT       22     21    14      18    75
+   8   2727 BCAGL Grammarians                                               BV       15     15    12      18    60
+
+
+
+
+                                                                                                 Page 1 of 3
+                                   2023 AGLOA National Tournament
+                               Elementary Division LinguiSHTIK Standings as of 5/21/2023 4:32:30PM
+Rank    ID LAST                  FIRST              GEO    1     2     3     4 Total Team
+   1   8437 Akbulut              Zeynep            PB      6    6     6    6      24   Ling Things
+   1   8925 Lee                  Jaeyoung          AA      6    6     6    6      24   Iconic
+   1   8772 browne               emily             SV      6    6     6    6      24   SV-IO-DO
+   1   8927 Sivaramakrishnan     Siddharth         AA      6    6     6    6      24   Iconic
+   1   8090 Wang                 Alice             CC      6    6     6    6      24   MNCCS Bing Chilling Lovers
+   1   8066 Mou                  Aiden             CC      6    6     6    6      24   MNCCS Bing Chilling Lovers
+   1   8421 Chen                 Varick            AA      6    6     6    6      24   Nacho Average Team
+   1   8928 Chowdhury            Priyam            AA      6    6     6    6      24   Iconic
+   1   8924 Wang                 Kate              AA      6    6     6    6      24   Iconic
+   1   8425 Iyer                 Arjun             AA      6    6     6    6      24   Nacho Average Team
+  11   8157 Ishar                Harman            NR      5    6     6    6      23   Northville Legends
+  11   8926 Sharma               Vihaan            AA      6    5     6    6      23   Iconic
+  11   8061 Wen                  Nathan            CC      5    6     6    6      23   MNCCS Bing Chilling Lovers
+  14   8943 Ramesh               Vedant            JF      6    4     6    6      22   Maxes and the Crew
+  14   8444 Patil                Arav              PB      6    6     6    4      22   Ling Things
+  16   8281 Esni                 Rahdin            SV      4    5     6    6      21   SV-IO-DO
+  16   8786 Liu                  Andrew            CC      6    4     5    6      21   MNCCS Detroyers
+  16   8788 Su                   Justin            CC      3    6     6    6      21   MNCCS Academic Memers
+  16   8135 Malhi                Kabir             HI      6    3     6    6      21   We Love Math
+  16   8065 Lee                  Alaina            CC      4    6     5    6      21   MNCCS Bing Chilling Lovers
+  16   8996 Luan                 Tim               NR      6    4     5    6      21   Northville Anonymous
+  16   8152 Jin                  Eric              NR      6    4     6    5      21   Northville Legends
+  23   8102 Hoovler              Karissa           LV      6    6     6    2      20   What is IU For?
+  23   8156 Mahngar              Navraj            NR      3    5     6    6      20   Northville Legends
+  23   8898 Perez                Jasmine           PB      3    6     5    6      20   ABCDEFenders
+  23   8058 Wu                   Amira             CC      4    6     6    4      20   MNCCS Bing Chilling Lovers
+  23   8779 Chen                 Daniel            CC      6    4     6    4      20   MNCCS Detroyers
+  23   8420 Wang                 Benjamin          AA      5    6     3    6      20   Nacho Average Team
+  23   8767 morley               eliza             SV      4    4     6    6      20   Angelic Adverbs
+  23   8083 Childers             Isaiah            ME      6    6     2    6      20   We Love Math
+  23   8770 jacisin              ella anne         SV      6    5     5    4      20   Angelic Adverbs
+  23   8641 Greleski             Colton            GC      6    6     6    2      20   Me Kan't Spel
+  23   8619 Hawk                 Kaitlynn          MN      6    5     5    4      20   Vivacious Verbs
+  34   9000 Babichev             Artem             NR      2    6     5    6      19   Northville Anonymous
+  34   8794 Xie                  Ella              CC      4    5     4    6      19   MNCCS Academic Memers
+  34   8771 padgelek             lila rebecca      SV      3    4     6    6      19   Imaginative Interjections
+  34   8751 Smith                Kase              MO      2    6     5    6      19   Ling Thing
+  34   8783 Li                   Arthur            CC      3    6     4    6      19   MNCCS Academic Memers
+  34   8449 Sundaram             Anishaa           PB      6    6     5    2      19   ABCDEFenders
+  40   8763 sloan                luke              SV      4    6     4    4      18   Angelic Adverbs
+  40   8892 Hallett              Kadence           PB      4    4     6    4      18   ABCDEFenders
+  40   8766 acosta               violet            SV      4    5     5    4      18   Vivacious Verbs
+  40   8765 kaye                 brennan           SV      6    5     5    2      18   Vivacious Verbs
+  40   8086 Fisher               Peyton            ME      4    5     4    5      18   What is IU For?
+  40   8809 Hauser               Trisha            LA      4    6     4    4      18   We Love Math
+  40   8975 Cao                  Ella              JF      4    4     4    6      18   Maxes and the Crew
+  40   8733 Mandani              Samruddhi         MA      6    4     3    5      18   Angelic Adverbs
+  40   8446 Rajesh               Ashwath           PB      6    6     4    2      18   Ling Things
+  40   8747 Paladino             Brayden           MO      6    2     6    4      18   Ling Thing
+  40   8681 Becki                Quinten           LV      6    2     4    6      18   Ling Thing
+  40   8761 meeder               alexander         SV      6    2     6    4      18   SV-IO-DO
+  40   8732 Lodha                Anay              MA      6    4     6    2      18   3 WPAGL + 1 DT ELEM LING INDIVIDUALS
+  40   8746 Stratton             Luke              MO      6    3     5    4      18   Ling Thing
+  40   8995 He                   Heidi             NR      6    2     6    4      18   Northville Legends
+  55   8787 Luo                  Katie             CC      3    6     2    6      17   MNCCS Detroyers
+  55   8858 Peabody              Mason             BE      4    2     5    6      17   BCAGL Ling Things
+  55   8890 Chan                 Katherine         PB      4    6     4    3      17   Ling Things
+  55   8795 Zhou                 Jolena            CC      4    5     4    4      17   MNCCS Academic Memers
+  55   8980 Brown                Jaiden            DT      5    6     2    4      17   Detroit Bates Little Birdies
+  55   8285 Kopchinsky           Eli               SV      6    4     3    4      17   SV-IO-DO
+  55   8945 Triplett             Max               JF      2    3     6    6      17   Maxes and the Crew
+  55   8424 Jayasundera          Nilshan           AA      6    6     2    3      17   Nacho Average Team
+  55   8899 Sambangi             Poojit            PB      4    4     4    5      17   ABCDEFenders
+  55   8155 Wu                   Tony              NR      4    4     4    5      17   Northville Legends
+  55   8310 Selepec              Jackson           BE      2    6     3    6      17   BCAGL Wizards and Witches
+  66   8762 platt                graham            SV      6    4     2    4      16   3 WPAGL + 1 DT ELEM LING INDIVIDUALS
+  66   8847 Rodgers              Henry             BE      4    6     4    2      16   BCAGL Wizards and Witches
+  66   8768 zimmerman            breanna           SV      4    6     4    2      16   SV-IO-DO
+  66   8870 Taylor               Luke              NB      6    4     4    2      16   BCAGL Wizards and Witches
+  66   8984 Parks                Raymond           DT      6    6     2    2      16   Detroit Bates Little Birdies
+  66   8891 Chen                 Zean              PB      3    3     5    5      16   Ling Things
+  66   8316 Boser                Amelia            BE      4    3     5    4      16   2 BCAGL + 3 Martin LingE
+  66   8944 Cardinale            Max               JF      4    4     6    2      16   Maxes and the Crew
+  66   8997 Liang                Andrew            NR      3    6     5    2      16   Northville Anonymous
+
+                                                                                                        Page 2 of 3
+                              2023 AGLOA National Tournament
+                          Elementary Division LinguiSHTIK Standings as of 5/21/2023 4:32:30PM
+ 66   8792 Wu               Eric              CC      2    6     2    6      16   MNCCS Detroyers
+ 76   8133 Neilson          Joe               MN      4    5     2    4      15   Vivacious Verbs
+ 76   8844 O'Neill          Emmett            BE      2    3     6    4      15   BCAGL Wizards and Witches
+ 76   8764 sbrolla          alexander         SV      2    2     5    6      15   3 WPAGL + 1 DT ELEM LING INDIVIDUALS
+ 76   9031 Horne            Michelle          DT      4    4     3    4      15   3 WPAGL + 1 DT ELEM LING INDIVIDUALS
+ 76   8777 Cao              Callie            CC      6    2     5    2      15   MNCCS Academic Memers
+ 76   8931 He               Andy              AA      2    6     2    5      15   Nacho Average Team
+ 76   8854 Kuntz            Micah             BE      4    3     2    6      15   BCAGL Ling Things
+ 83   8981 Glenn            Wesley            DT      5    3     2    4      14   Detroit Bates Little Birdies
+ 83   8979 Alva-Wies        Emmanuel          DT      4    2     4    4      14   Detroit Bates Little Birdies
+ 83   8838 Ahmad            Idris             DT      2    4     4    4      14   Detroit Bates Little Birdies
+ 83   8845 Bragg            Gabe              BE      6    2     4    2      14   BCAGL Sentence Maker
+ 83   8323 Sutter           Cooper            BE      4    2     6    2      14   BCAGL Sentence Maker
+ 83   8946 Troung           Lucas             JF      2    5     5    2      14   Maxes and the Crew
+ 83   8916 Maharajan        Moorthy           SV      3    2     4    5      14   Angelic Adverbs
+ 83   8046 Hatfield         Graham            GC      4    4     4    2      14   We Love Math
+ 83   8322 Anderson         Daniel            BE      2    2     4    6      14   BCAGL Wizards and Witches
+ 83   8315 Keber            Mikenna           BE      3    4     2    5      14   BCAGL Interjectors
+ 83   8309 Eastman          Molly             BE      2    4     3    5      14   BCAGL Interjectors
+ 94   8173 Harpine          Tyler             AV      2    4     3    4      13   Imaginative Interjections
+ 94   8769 takac            kathryn           SV      6    2     3    2      13   Vivacious Verbs
+ 94   8720 Giocondo         Blake             BU      2    4     5    2      13   Me Kan't Spel
+ 94   8642 Haag             Elli              GC      5    4     2    2      13   What is IU For?
+ 94   8750 Bshero           Molly             MO      4    4     3    2      13   Ling Thing
+ 94   8311 Fontaine         Michael           BE      5    4     2    2      13   BCAGL Grammarians
+ 94   8045 Donnelly         Abby              GC      4    4     3    2      13   We Love Math
+ 94   8853 Gutierrez        Marisol           BE      4    4     2    3      13   BCAGL Interjectors
+ 94   8617 DeCola           Charlotte         MN      4    2     3    4      13   Imaginative Interjections
+ 94   8999 Geng             Landen            NR      5    2     3    3      13   Northville Anonymous
+104   8848 McGraw           Jamie             BE      2    2     4    4      12   BCAGL Grammarians
+104   8842 Jurick           Charlotte         BE      2    4     2    4      12   BCAGL Grammarians
+104   8836 Childers         Lila              ME      4    2     4    2      12   Me Kan't Spel
+104   8314 Rader            Ryland            BE      4    2     2    4      12   BCAGL Grammarians
+104   8666 Tustin           Alexander         SR      2    4     2    4      12   What is IU For?
+104   8998 Patel            Vindhya           NR      2    4     2    4      12   Northville Anonymous
+110   8865 Schoenberger     Alexander         BE      2    2     4    3      11   BCAGL Ling Things
+110   8859 Ornelas          Carmelita         BE      4    2     3    2      11   BCAGL Sentence Maker
+110   8618 Conley           Allison           MN      3    2     4    2      11   Imaginative Interjections
+110   8826 Wible            Ryan              HI      2    2     4    3      11   Me Kan't Spel
+110   8852 Honey            Logan             BE      4    3     2    2      11   BCAGL Ling Things
+110   8825 Wible            Matthew           HI      2    3     2    4      11   What is IU For?
+110   8721 Floris           Easton            BU      2    2     3    4      11   Me Kan't Spel
+110   8846 Daskalakis       Gia               BE      2    4     3    2      11   BCAGL Sentence Maker
+110   8861 Hannah           Natalie           BE      2    3     2    4      11   BCAGL Grammarians
+110   8849 Farmer           Julian            BE      4    3     2    2      11   BCAGL Interjectors
+120   8862 O'Leary          Owen              BE      2    2     2    4      10   2 BCAGL + 3 Martin LingE
+120   8615 Jack             Denton            MN      2    2     2    4      10   Imaginative Interjections
+120   8897 Park             Mason             PB      2    2     4    2      10   ABCDEFenders
+123   8312 Berenbrok        Jack              BE      3    2     2    2       9   BCAGL Sentence Maker
+123   8169 Dupuis           Daphne            MR      2    2     3    2       9   2 BCAGL + 3 Martin LingE
+123   8812 Chauhan          Deven             MR      2    2     2    3       9   2 BCAGL + 3 Martin LingE
+123   8850 Kudritz          Lila              BE      2    2     2    3       9   BCAGL Ling Things
+127   8785 Li               Dandy             CC      2    2     2    2       8   MNCCS Detroyers
+127   8851 Bixler           Liliana           BE      2    2     2    2       8   BCAGL Interjectors
+127   8813 Barski           Lew               MR      2    2     2    2       8   2 BCAGL + 3 Martin LingE
+
+
+
+
+                                                                                                   Page 3 of 3
+

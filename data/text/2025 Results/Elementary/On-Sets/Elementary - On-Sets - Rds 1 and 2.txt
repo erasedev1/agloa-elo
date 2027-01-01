@@ -1,0 +1,481 @@
+                          2025 AGLOA National Tournament
+                        Elementary Division On-Sets Standings as of 4/25/2025 9:47:32PM
+Section: A
+Rank     ID Team Name                                                       GEO       1    2     3           4 Total
+   1   3853 Shift to Winning                                                IU       29   28                      57
+   1   3614 NOAGL Appeal to Victory                                         NO       28   29                      57
+   3   3969 MNCCS Overweight Donuts                                         CC       27   23                      50
+   4   3960 Chicken Sigma Masala                                            AA       16   19                      35
+   5   3775 Intersect the Union                                             WP       17   17                      34
+   5   3778 DC Required                                                     WP       17   17                      34
+   5   3770 Shift to Victory                                                WP       18   16                      34
+   8   4010 Bunche/Chrysler Lightning Bolts                                 DT       14   18                      32
+   9   4033 Lowkey Legends                                                  PH       12   11                      23
+
+Section: B
+Rank     ID Team Name                                                       GEO       1    2     3           4 Total
+   1   3955 The Albert Finesteins                                           AA       26   24                      50
+   2   3996 Northville Six Sevennn                                          NR       24   23                      47
+   3   3661 IΓÇÖll Think About It                                           NO       20   23                      43
+   4   3768 Universes Required                                              WP       20   21                      41
+   5   3855 Victory"                                                        IU       20   20                      40
+   6   4022 FLICS Sour Patch Kids                                           DT       20   19                      39
+   6   3958 Steam Supreme                                                   AA       16   23                      39
+   8   3772 Are we playing Operation?                                       WP       19   12                      31
+   9   4032 No Cap, All Rizz                                                PH       13   13                      26
+
+Section: C
+Rank     ID Team Name                                                       GEO       1    2     3           4 Total
+   1   3954 Butter Chicken Curie                                            AA       26   21                      47
+   2   3856 Onsyetssay                                                      IU       21   25                      46
+   2   3970 MNCCS Factorials                                                CC       23   23                      46
+   4   3976 Finding Cubes                                                   UM       19   25                      44
+   4   3616 Atomic Bombs                                                    NO       26   18                      44
+   6   3769 S and V Interchangeable                                         WP       21   21                      42
+   7   4002 Team Name                                                       SB       18   21                      39
+   8   3773 No Restriction Statements!                                      WP       13   14                      27
+   9   3779 PA EL On-Sets Combo                                             WP       13   12                      25
+
+Section: D
+Rank     ID Team Name                                                       GEO       1    2     3           4 Total
+   1   3968 MNCCS Kec Outs                                                  CC       30   30                      60
+   2   3997 Northville Sigma Alphas                                         NR       23   27                      50
+   3   3854 We Will Win"                                                    IU       28   21                      49
+   4   4013 Bunche/Chrysler The Mathematicians                              DT       23   19                      42
+   5   3957 Get Your Pi On                                                  AA       19   22                      41
+   6   4031 A Minor Vibe                                                    PH       17   23                      40
+   7   3777 We Dislike Null.                                                WP       14   15                      29
+   7   3771 Prime Compliment                                                WP       16   13                      29
+
+
+
+
+                                                                                               Page 1 of 8
+                             2025 AGLOA National Tournament
+                           Elementary Division On-Sets Standings as of 4/25/2025 9:47:32PM
+Rank   ID LAST             FIRST              GEO    1     2     3      4 Total Team
+   1 9981 Gogna            Neil              NR      6    6                 12   Northville Sigma Alphas
+   1 9875 Malenky          Evalina           HI      6    6                 12   We Will Win"
+   1 9817 Powers           Tanner            LV      6    6                 12   We Will Win"
+   1 9294 Saquet           Veronica          NO      6    6                 12   IΓÇÖll Think About It
+   1 9552 Do               Andy              SB      6    6                 12   Team Name
+   1 9287 Kirchem          Charles           NO      6    6                 12   NOAGL Appeal to Victory
+   1 9285 Jones            Langston          NO      6    6                 12   NOAGL Appeal to Victory
+   1 9300 Gibb             Henry             HI      6    6                 12   Shift to Winning
+   1 9956 Subbu Arumugam   Jyothsana         AA      6    6                 12   Butter Chicken Curie
+   1 9883 Hewlett          Jack              SV      6    6                 12   S and V Interchangeable
+   1 9962 Park             Ryan              AA      6    6                 12   The Albert Finesteins
+   1 10009 Wu              Elaine            AA      6    6                 12   The Albert Finesteins
+   1 9592 Ling             Beiyi             NR      6    6                 12   Northville Six Sevennn
+   1 9313 Liu              Emma              CC      6    6                 12   MNCCS Kec Outs
+   1 9315 Xu               Annie             CC      6    6                 12   MNCCS Kec Outs
+   1 9316 Xia              Leo               CC      6    6                 12   MNCCS Kec Outs
+   1 9319 Tu               Leo               CC      6    6                 12   MNCCS Kec Outs
+   1 9321 Shi              Gavin             CC      6    6                 12   MNCCS Kec Outs
+   1 9438 Cao              Claire            CC      6    6                 12   MNCCS Overweight Donuts
+   1 9298 Raatz            Owen              HI      6    6                 12   Shift to Winning
+   1 9959 Lou              Adam              AA      6    6                 12   Steam Supreme
+   1 9723 Rivenburgh       Marie             NO      6    6                 12   NOAGL Appeal to Victory
+   1 9943 Pierne           Leo               AA      6    6                 12   Get Your Pi On
+   1 9914 Tang             Allen             CC      6    6                 12   MNCCS Factorials
+  25 9349 Becki            Anderson          LV      6    5                 11   Victory"
+  25 10035 Shreve          Dominick          SB      6    5                 11   Team Name
+  25 9181 Evan             Garren            ML      5    6                 11   Universes Required
+  25 9952 Lu               Alexander         AA      6    5                 11   Butter Chicken Curie
+  25 9946 Dong             Shuyu             AA      5    6                 11   Get Your Pi On
+  25 9727 Bergman          Raymond           NO      5    6                 11   Atomic Bombs
+  25 9288 Morice           Nicolo            NO      5    6                 11   NOAGL Appeal to Victory
+  25 10004 Dixon           Letron            UM      5    6                 11   Finding Cubes
+  25 9915 Xie              Joshua            CC      5    6                 11   MNCCS Factorials
+  25 9869 Tanner           Haley             MO      6    5                 11   Onsyetssay
+  25 9299 Raatz            Connor            HI      6    5                 11   Shift to Winning
+  25 9885 Johns            Lily              SV      6    5                 11   Universes Required
+  25 9879 Sciaretta        Vincenzo          HI      6    5                 11   Shift to Winning
+  25 9881 Piccirilli       Reese             HI      5    6                 11   Victory"
+  25 9983 Yendrapalli      Diya              NR      6    5                 11   Northville Sigma Alphas
+  25 9876 Logue            Caleb             HI      5    6                 11   Shift to Winning
+  25 9913 Lou              Chelsea           CC      6    5                 11   MNCCS Overweight Donuts
+  42 9289 Stein            Elliot            NO      5    5                 10   NOAGL Appeal to Victory
+  42 9725 Neill            Claire            NO      5    5                 10   IΓÇÖll Think About It
+  42 9984 Chitti           Shriyan           NR      4    6                 10   Northville Sigma Alphas
+  42 10048 Pitt            Zendayah          DT      4    6                 10   FLICS Sour Patch Kids
+  42 9953 Chen             Alex              AA      6    4                 10   Butter Chicken Curie
+  42 9938 Jackson          Lyric             DT      5    5                 10   Bunche/Chrysler Lightning Bolts
+  42 9910 Ji               Jason             CC      5    5                 10   MNCCS Overweight Donuts
+  42 9908 Chen             Bizhen            CC      6    4                 10   MNCCS Factorials
+  42 9500 Chen             Chloe             PH      4    6                 10   A Minor Vibe
+  42 9588 Jakka            Risha             NR      6    4                 10   Northville Six Sevennn
+  42 9957 Zuo              Jamie             AA      6    4                 10   The Albert Finesteins
+  42 9840 Hazi             Henry             ME      4    6                 10   Onsyetssay
+  42 9828 Mahl             Andrew            NO      6    4                 10   Atomic Bombs
+  42 9838 Baldwin          Cadock            ME      4    6                 10   Victory"
+  42 10006 Galloway        Tristan           UM      4    6                 10   Finding Cubes
+  42 9625 Whitfield        Kayode            DT      6    4                 10   Bunche/Chrysler The Mathematicians
+  42 9829 Bartkowiak       Hudson            NO      6    4                 10   Atomic Bombs
+  42 9949 Chen             Easton            AA      4    6                 10   Chicken Sigma Masala
+  42 9886 Kandipuppa       Anaya             SV      5    5                 10   S and V Interchangeable
+  42 9839 Madsen           James             ME      6    4                 10   We Will Win"
+  42 9895 Hauck            Ella              SV      6    4                 10   Shift to Victory
+  63 9590 Yang             Grace             NR      5    4                  9   Northville Six Sevennn
+  63 9986 Kancharla        Yudhish           NR      5    4                  9   Northville Sigma Alphas
+  63 9912 Li               Aiden             CC      4    5                  9   MNCCS Overweight Donuts
+  63 9960 Wu               Brayden           AA      4    5                  9   Steam Supreme
+  63 10039 Thomas          Kacy              DT      6    3                  9   Bunche/Chrysler The Mathematicians
+  63 10051 Cooper          Shyne             DT      6    3                  9   FLICS Sour Patch Kids
+  63 9888 Schwartz         Reed              SV      4    5                  9   DC Required
+  63 9581 Saichandran      Sia               NR      4    5                  9   Northville Six Sevennn
+  63 9878 Collar           Xander            HI      3    6                  9   Onsyetssay
+  63 9904 Humphries        Addison           SV      3    6                  9   Universes Required
+  63 10003 Kesington       Sydney            UM      5    4                  9   Finding Cubes
+  63 9751 Woodruff         James             ML      5    4                  9   Intersect the Union
+                                                                                                  Page 2 of 8
+                          2025 AGLOA National Tournament
+                        Elementary Division On-Sets Standings as of 4/25/2025 9:47:32PM
+ 75 9621 Dinkins        Courtney          DT      4    4                  8   Bunche/Chrysler The Mathematicians
+ 75 9902 Donaldson      Landon            SV      4    4                  8   Shift to Victory
+ 75 9882 Budney         Max               SV      4    4                  8   S and V Interchangeable
+ 75 9917 Xia            Avery             CC      6    2                  8   MNCCS Overweight Donuts
+ 75 9831 Howat          Nathan            NO      6    2                  8   Atomic Bombs
+ 75 9911 King           Kate              CC      4    4                  8   Lowkey Legends
+ 75 9845 Schooley       Sloan             MO      6    2                  8   We Will Win"
+ 75 10053 Bell          Aubrie            DT      6    2                  8   FLICS Sour Patch Kids
+ 75 9897 Pattnaik       Adweta            SV      4    4                  8   Are we playing Operation?
+ 75 9985 Liu            Elaine            NR      2    6                  8   Northville Sigma Alphas
+ 75 10041 Williamson    Mina              DT      3    5                  8   Bunche/Chrysler The Mathematicians
+ 75 10007 Moss          Baleigh           UM      3    5                  8   Finding Cubes
+ 75 9724 Fort           Sophia            NO      2    6                  8   IΓÇÖll Think About It
+ 75 9950 Chen           Austin            AA      2    6                  8   Chicken Sigma Masala
+ 75 8825 Wible          Matthew           HI      4    4                  8   Onsyetssay
+ 75 9781 Johns          Ethan             WM      4    4                  8   Onsyetssay
+ 75 9980 Shi            Janie             AA      6    2                  8   The Albert Finesteins
+ 75 9041 Tonda          Mara              PH      4    4                  8   A Minor Vibe
+ 75 9901 Fleeher        Gavin             SV      4    4                  8   We Dislike Null.
+ 75 8826 Wible          Ryan              HI      5    3                  8   Victory"
+ 75 9749 Tokarczyk      Stas              ML      2    6                  8   No Restriction Statements!
+ 75 9963 Murali         Ardra             AA      2    6                  8   The Albert Finesteins
+ 75 9501 Glover         Kennedy           PH      2    6                  8   A Minor Vibe
+ 98 9046 Slinin         Ellie             PH      3    4                  7   A Minor Vibe
+ 98 9738 Ding           Alexander         ML      4    3                  7   Prime Compliment
+ 98 9768 Kramer         Diana             SR      4    3                  7   We Will Win"
+ 98 9291 Collord        Aidan             NO      3    4                  7   IΓÇÖll Think About It
+ 98 9770 Perri          Rosalie           HK      5    2                  7   DC Required
+ 98 9961 Zheng          Sabrina           AA      3    4                  7   Get Your Pi On
+ 98 9503 Skott          Nathan            PH      4    3                  7   A Minor Vibe
+ 98 9909 Hu             Yunke (Lily)      CC      2    5                  7   MNCCS Factorials
+ 98 9958 Ross           Thomas            AA      5    2                  7   Chicken Sigma Masala
+ 98 9982 Yan            Ethan             NR      3    4                  7   Northville Six Sevennn
+ 98 10042 Wilborn       Cayla             DT      3    4                  7   Bunche/Chrysler Lightning Bolts
+ 98 9899 Grider         Nora              SV      3    4                  7   DC Required
+ 98 9504 Reuter         Trey              PH      4    3                  7   No Cap, All Rizz
+ 98 9954 Yim            Olivia            AA      5    2                  7   Butter Chicken Curie
+ 98 10040 Williamson    Mila              DT      4    3                  7   Bunche/Chrysler The Mathematicians
+ 98 9887 Mossor         Alyssa            SV      5    2                  7   Are we playing Operation?
+ 98 9890 Duggal         Japas             SV      3    4                  7   Intersect the Union
+ 98 9955 Zhu            Shaun             AA      3    4                  7   Butter Chicken Curie
+ 98 9942 Sayles         Anna              AA      2    5                  7   Steam Supreme
+117 9903 Iesue          Lucas             SV      2    4                  6   S and V Interchangeable
+117 9753 Zhou           Jeffrey           ML      4    2                  6   Are we playing Operation?
+117 9816 Sadhu          Kristin           MZ      2    4                  6   PA EL On-Sets Combo
+117 9506 Hackney        Tristan           PH      4    2                  6   Lowkey Legends
+117 9892 Kirchhof       Lillian           SV      4    2                  6   Intersect the Union
+117 9884 Estock         Hailey            SV      4    2                  6   S and V Interchangeable
+117 9893 Guzzo          Nico              SV      4    2                  6   Shift to Victory
+117 9916 Zhou           Michelle          CC      4    2                  6   MNCCS Factorials
+117 9789 Santucci       Max               AV      2    4                  6   Prime Compliment
+117 9898 Kazmarek       Ashlynn           SV      2    4                  6   We Dislike Null.
+117 9941 Berhanu        Joseph            AA      2    4                  6   Steam Supreme
+117 9737 Airuvelil      Roshan            ML      4    2                  6   Universes Required
+117 9940 King           Carlos            DT      2    4                  6   Bunche/Chrysler Lightning Bolts
+117 9742 Lortz          Brody             ML      4    2                  6   PA EL On-Sets Combo
+117 9745 Prosser        Liam              ML      4    2                  6   Prime Compliment
+117 9746 Stoner         Jack              ML      4    2                  6   No Restriction Statements!
+117 9945 Jeong          Ian               AA      2    4                  6   Get Your Pi On
+117 9290 Davis          Henry             NO      4    2                  6   IΓÇÖll Think About It
+117 9769 Violet         Rudy              HK      4    2                  6   Prime Compliment
+117 9951 Fu             Curtis            AA      3    3                  6   Chicken Sigma Masala
+117 9148 Ewing          Teagan            HK      4    2                  6   We Dislike Null.
+117 10050 Muhammad      Samiyah           DT      2    4                  6   FLICS Sour Patch Kids
+117 10049 Hobson        Amaya             DT      2    4                  6   FLICS Sour Patch Kids
+117 9896 Pallikkattil   Akshaye           SV      3    3                  6   DC Required
+117 10034 Leggett       Michael           SB      2    4                  6   Team Name
+117 9043 Brantley       Morgan            PH      2    4                  6   No Cap, All Rizz
+117 10032 Capstick      Jonah             SB      2    4                  6   Team Name
+117 9180 Eshenbaugh     Dylan             ML      2    4                  6   Intersect the Union
+117 10005 Barden        Charles           UM      2    4                  6   Finding Cubes
+117 9891 Jacobs         Josh              SV      3    3                  6   Intersect the Union
+147 9939 Johnson        Ameera            DT      2    3                  5   Bunche/Chrysler Lightning Bolts
+147 9740 Dutta          Aadit             ML      2    3                  5   We Dislike Null.
+147 9747 Strauss        Fritz             ML      3    2                  5   PA EL On-Sets Combo
+                                                                                               Page 3 of 8
+                        2025 AGLOA National Tournament
+                      Elementary Division On-Sets Standings as of 4/25/2025 9:47:32PM
+147 9040 Barber       Clark             PH      2    3                  5   Lowkey Legends
+147 9748 Tedesco      Dominic           ML      2    3                  5   DC Required
+147 9726 Steger       Samantha          NO      3    2                  5   Atomic Bombs
+147 9741 Kadap        Jaden             ML      3    2                  5   Are we playing Operation?
+147 9755 Dunbar       William           ML      3    2                  5   Are we playing Operation?
+147 10025 Rao         Achyutha          AA      2    3                  5   Steam Supreme
+147 9894 Komlos       Phoebe            SV      2    3                  5   Shift to Victory
+147 9042 Tonda        Sara              PH      3    2                  5   No Cap, All Rizz
+147 9752 Workman      Henry             ML      3    2                  5   No Restriction Statements!
+147 9889 Roth         Jace              SV      2    3                  5   Shift to Victory
+147 9944 Muthyala     Eli               AA      3    2                  5   Get Your Pi On
+161 9739 Dobbins      Arthur            ML      2    2                  4   No Restriction Statements!
+161 9880 Alsinnawi    Qasem             HI      2    2                  4   PA EL On-Sets Combo
+161 9039 Prather      Jonethan          PH      2    2                  4   No Cap, All Rizz
+161 10033 Schilling   Theodore          SB      2    2                  4   Team Name
+161 9743 Milburn      Kyle              ML      2    2                  4   No Restriction Statements!
+161 9978 Mohieldin    Sayid             IL      2    2                  4   Lowkey Legends
+161 9624 McCall       Brendan           DT      2    2                  4   Bunche/Chrysler Lightning Bolts
+161 9115 Prather      Sarah             PH      2    2                  4   No Cap, All Rizz
+161 9774 Phillips     Austin            HK      2    2                  4   PA EL On-Sets Combo
+161 9948 Tan          Andy              AA      2    2                  4   Chicken Sigma Masala
+161 9750 Webler       Charles           ML      2    2                  4   Universes Required
+161 9900 Vogan        Quinn             SV      2    2                  4   We Dislike Null.
+161 9744 Parekh       Rohan             ML      2    2                  4   Prime Compliment
+
+
+
+
+                                                                                             Page 4 of 8
+                          2025 AGLOA National Tournament
+                        Elementary Division On-Sets Standings as of 4/25/2025 9:47:32PM
+Section: A
+Rank     ID Team Name                                                       GEO       1    2     3           4 Total
+   1   3853 Shift to Winning                                                IU       29   28                      57
+   1   3614 NOAGL Appeal to Victory                                         NO       28   29                      57
+   3   3969 MNCCS Overweight Donuts                                         CC       27   23                      50
+   4   3960 Chicken Sigma Masala                                            AA       16   19                      35
+   5   3775 Intersect the Union                                             WP       17   17                      34
+   5   3778 DC Required                                                     WP       17   17                      34
+   5   3770 Shift to Victory                                                WP       18   16                      34
+   8   4010 Bunche/Chrysler Lightning Bolts                                 DT       14   18                      32
+   9   4033 Lowkey Legends                                                  PH       12   11                      23
+
+Section: B
+Rank     ID Team Name                                                       GEO       1    2     3           4 Total
+   1   3955 The Albert Finesteins                                           AA       26   24                      50
+   2   3996 Northville Six Sevennn                                          NR       24   23                      47
+   3   3661 IΓÇÖll Think About It                                           NO       20   23                      43
+   4   3768 Universes Required                                              WP       20   21                      41
+   5   3855 Victory"                                                        IU       20   20                      40
+   6   4022 FLICS Sour Patch Kids                                           DT       20   19                      39
+   6   3958 Steam Supreme                                                   AA       16   23                      39
+   8   3772 Are we playing Operation?                                       WP       19   12                      31
+   9   4032 No Cap, All Rizz                                                PH       13   13                      26
+
+Section: C
+Rank     ID Team Name                                                       GEO       1    2     3           4 Total
+   1   3954 Butter Chicken Curie                                            AA       26   21                      47
+   2   3856 Onsyetssay                                                      IU       21   25                      46
+   2   3970 MNCCS Factorials                                                CC       23   23                      46
+   4   3976 Finding Cubes                                                   UM       19   25                      44
+   4   3616 Atomic Bombs                                                    NO       26   18                      44
+   6   3769 S and V Interchangeable                                         WP       21   21                      42
+   7   4002 Team Name                                                       SB       18   21                      39
+   8   3773 No Restriction Statements!                                      WP       13   14                      27
+   9   3779 PA EL On-Sets Combo                                             WP       13   12                      25
+
+Section: D
+Rank     ID Team Name                                                       GEO       1    2     3           4 Total
+   1   3968 MNCCS Kec Outs                                                  CC       30   30                      60
+   2   3997 Northville Sigma Alphas                                         NR       23   27                      50
+   3   3854 We Will Win"                                                    IU       28   21                      49
+   4   4013 Bunche/Chrysler The Mathematicians                              DT       23   19                      42
+   5   3957 Get Your Pi On                                                  AA       19   22                      41
+   6   4031 A Minor Vibe                                                    PH       17   23                      40
+   7   3777 We Dislike Null.                                                WP       14   15                      29
+   7   3771 Prime Compliment                                                WP       16   13                      29
+
+
+
+
+                                                                                               Page 5 of 8
+                             2025 AGLOA National Tournament
+                           Elementary Division On-Sets Standings as of 4/25/2025 9:47:32PM
+Rank   ID LAST             FIRST              GEO    1     2     3      4 Total Team
+   1 9981 Gogna            Neil              NR      6    6                 12   Northville Sigma Alphas
+   1 9875 Malenky          Evalina           HI      6    6                 12   We Will Win"
+   1 9817 Powers           Tanner            LV      6    6                 12   We Will Win"
+   1 9294 Saquet           Veronica          NO      6    6                 12   IΓÇÖll Think About It
+   1 9552 Do               Andy              SB      6    6                 12   Team Name
+   1 9287 Kirchem          Charles           NO      6    6                 12   NOAGL Appeal to Victory
+   1 9285 Jones            Langston          NO      6    6                 12   NOAGL Appeal to Victory
+   1 9300 Gibb             Henry             HI      6    6                 12   Shift to Winning
+   1 9956 Subbu Arumugam   Jyothsana         AA      6    6                 12   Butter Chicken Curie
+   1 9883 Hewlett          Jack              SV      6    6                 12   S and V Interchangeable
+   1 9962 Park             Ryan              AA      6    6                 12   The Albert Finesteins
+   1 10009 Wu              Elaine            AA      6    6                 12   The Albert Finesteins
+   1 9592 Ling             Beiyi             NR      6    6                 12   Northville Six Sevennn
+   1 9313 Liu              Emma              CC      6    6                 12   MNCCS Kec Outs
+   1 9315 Xu               Annie             CC      6    6                 12   MNCCS Kec Outs
+   1 9316 Xia              Leo               CC      6    6                 12   MNCCS Kec Outs
+   1 9319 Tu               Leo               CC      6    6                 12   MNCCS Kec Outs
+   1 9321 Shi              Gavin             CC      6    6                 12   MNCCS Kec Outs
+   1 9438 Cao              Claire            CC      6    6                 12   MNCCS Overweight Donuts
+   1 9298 Raatz            Owen              HI      6    6                 12   Shift to Winning
+   1 9959 Lou              Adam              AA      6    6                 12   Steam Supreme
+   1 9723 Rivenburgh       Marie             NO      6    6                 12   NOAGL Appeal to Victory
+   1 9943 Pierne           Leo               AA      6    6                 12   Get Your Pi On
+   1 9914 Tang             Allen             CC      6    6                 12   MNCCS Factorials
+  25 9349 Becki            Anderson          LV      6    5                 11   Victory"
+  25 10035 Shreve          Dominick          SB      6    5                 11   Team Name
+  25 9181 Evan             Garren            ML      5    6                 11   Universes Required
+  25 9952 Lu               Alexander         AA      6    5                 11   Butter Chicken Curie
+  25 9946 Dong             Shuyu             AA      5    6                 11   Get Your Pi On
+  25 9727 Bergman          Raymond           NO      5    6                 11   Atomic Bombs
+  25 9288 Morice           Nicolo            NO      5    6                 11   NOAGL Appeal to Victory
+  25 10004 Dixon           Letron            UM      5    6                 11   Finding Cubes
+  25 9915 Xie              Joshua            CC      5    6                 11   MNCCS Factorials
+  25 9869 Tanner           Haley             MO      6    5                 11   Onsyetssay
+  25 9299 Raatz            Connor            HI      6    5                 11   Shift to Winning
+  25 9885 Johns            Lily              SV      6    5                 11   Universes Required
+  25 9879 Sciaretta        Vincenzo          HI      6    5                 11   Shift to Winning
+  25 9881 Piccirilli       Reese             HI      5    6                 11   Victory"
+  25 9983 Yendrapalli      Diya              NR      6    5                 11   Northville Sigma Alphas
+  25 9876 Logue            Caleb             HI      5    6                 11   Shift to Winning
+  25 9913 Lou              Chelsea           CC      6    5                 11   MNCCS Overweight Donuts
+  42 9289 Stein            Elliot            NO      5    5                 10   NOAGL Appeal to Victory
+  42 9725 Neill            Claire            NO      5    5                 10   IΓÇÖll Think About It
+  42 9984 Chitti           Shriyan           NR      4    6                 10   Northville Sigma Alphas
+  42 10048 Pitt            Zendayah          DT      4    6                 10   FLICS Sour Patch Kids
+  42 9953 Chen             Alex              AA      6    4                 10   Butter Chicken Curie
+  42 9938 Jackson          Lyric             DT      5    5                 10   Bunche/Chrysler Lightning Bolts
+  42 9910 Ji               Jason             CC      5    5                 10   MNCCS Overweight Donuts
+  42 9908 Chen             Bizhen            CC      6    4                 10   MNCCS Factorials
+  42 9500 Chen             Chloe             PH      4    6                 10   A Minor Vibe
+  42 9588 Jakka            Risha             NR      6    4                 10   Northville Six Sevennn
+  42 9957 Zuo              Jamie             AA      6    4                 10   The Albert Finesteins
+  42 9840 Hazi             Henry             ME      4    6                 10   Onsyetssay
+  42 9828 Mahl             Andrew            NO      6    4                 10   Atomic Bombs
+  42 9838 Baldwin          Cadock            ME      4    6                 10   Victory"
+  42 10006 Galloway        Tristan           UM      4    6                 10   Finding Cubes
+  42 9625 Whitfield        Kayode            DT      6    4                 10   Bunche/Chrysler The Mathematicians
+  42 9829 Bartkowiak       Hudson            NO      6    4                 10   Atomic Bombs
+  42 9949 Chen             Easton            AA      4    6                 10   Chicken Sigma Masala
+  42 9886 Kandipuppa       Anaya             SV      5    5                 10   S and V Interchangeable
+  42 9839 Madsen           James             ME      6    4                 10   We Will Win"
+  42 9895 Hauck            Ella              SV      6    4                 10   Shift to Victory
+  63 9590 Yang             Grace             NR      5    4                  9   Northville Six Sevennn
+  63 9986 Kancharla        Yudhish           NR      5    4                  9   Northville Sigma Alphas
+  63 9912 Li               Aiden             CC      4    5                  9   MNCCS Overweight Donuts
+  63 9960 Wu               Brayden           AA      4    5                  9   Steam Supreme
+  63 10039 Thomas          Kacy              DT      6    3                  9   Bunche/Chrysler The Mathematicians
+  63 10051 Cooper          Shyne             DT      6    3                  9   FLICS Sour Patch Kids
+  63 9888 Schwartz         Reed              SV      4    5                  9   DC Required
+  63 9581 Saichandran      Sia               NR      4    5                  9   Northville Six Sevennn
+  63 9878 Collar           Xander            HI      3    6                  9   Onsyetssay
+  63 9904 Humphries        Addison           SV      3    6                  9   Universes Required
+  63 10003 Kesington       Sydney            UM      5    4                  9   Finding Cubes
+  63 9751 Woodruff         James             ML      5    4                  9   Intersect the Union
+                                                                                                  Page 6 of 8
+                          2025 AGLOA National Tournament
+                        Elementary Division On-Sets Standings as of 4/25/2025 9:47:32PM
+ 75 9621 Dinkins        Courtney          DT      4    4                  8   Bunche/Chrysler The Mathematicians
+ 75 9902 Donaldson      Landon            SV      4    4                  8   Shift to Victory
+ 75 9882 Budney         Max               SV      4    4                  8   S and V Interchangeable
+ 75 9917 Xia            Avery             CC      6    2                  8   MNCCS Overweight Donuts
+ 75 9831 Howat          Nathan            NO      6    2                  8   Atomic Bombs
+ 75 9911 King           Kate              CC      4    4                  8   Lowkey Legends
+ 75 9845 Schooley       Sloan             MO      6    2                  8   We Will Win"
+ 75 10053 Bell          Aubrie            DT      6    2                  8   FLICS Sour Patch Kids
+ 75 9897 Pattnaik       Adweta            SV      4    4                  8   Are we playing Operation?
+ 75 9985 Liu            Elaine            NR      2    6                  8   Northville Sigma Alphas
+ 75 10041 Williamson    Mina              DT      3    5                  8   Bunche/Chrysler The Mathematicians
+ 75 10007 Moss          Baleigh           UM      3    5                  8   Finding Cubes
+ 75 9724 Fort           Sophia            NO      2    6                  8   IΓÇÖll Think About It
+ 75 9950 Chen           Austin            AA      2    6                  8   Chicken Sigma Masala
+ 75 8825 Wible          Matthew           HI      4    4                  8   Onsyetssay
+ 75 9781 Johns          Ethan             WM      4    4                  8   Onsyetssay
+ 75 9980 Shi            Janie             AA      6    2                  8   The Albert Finesteins
+ 75 9041 Tonda          Mara              PH      4    4                  8   A Minor Vibe
+ 75 9901 Fleeher        Gavin             SV      4    4                  8   We Dislike Null.
+ 75 8826 Wible          Ryan              HI      5    3                  8   Victory"
+ 75 9749 Tokarczyk      Stas              ML      2    6                  8   No Restriction Statements!
+ 75 9963 Murali         Ardra             AA      2    6                  8   The Albert Finesteins
+ 75 9501 Glover         Kennedy           PH      2    6                  8   A Minor Vibe
+ 98 9046 Slinin         Ellie             PH      3    4                  7   A Minor Vibe
+ 98 9738 Ding           Alexander         ML      4    3                  7   Prime Compliment
+ 98 9768 Kramer         Diana             SR      4    3                  7   We Will Win"
+ 98 9291 Collord        Aidan             NO      3    4                  7   IΓÇÖll Think About It
+ 98 9770 Perri          Rosalie           HK      5    2                  7   DC Required
+ 98 9961 Zheng          Sabrina           AA      3    4                  7   Get Your Pi On
+ 98 9503 Skott          Nathan            PH      4    3                  7   A Minor Vibe
+ 98 9909 Hu             Yunke (Lily)      CC      2    5                  7   MNCCS Factorials
+ 98 9958 Ross           Thomas            AA      5    2                  7   Chicken Sigma Masala
+ 98 9982 Yan            Ethan             NR      3    4                  7   Northville Six Sevennn
+ 98 10042 Wilborn       Cayla             DT      3    4                  7   Bunche/Chrysler Lightning Bolts
+ 98 9899 Grider         Nora              SV      3    4                  7   DC Required
+ 98 9504 Reuter         Trey              PH      4    3                  7   No Cap, All Rizz
+ 98 9954 Yim            Olivia            AA      5    2                  7   Butter Chicken Curie
+ 98 10040 Williamson    Mila              DT      4    3                  7   Bunche/Chrysler The Mathematicians
+ 98 9887 Mossor         Alyssa            SV      5    2                  7   Are we playing Operation?
+ 98 9890 Duggal         Japas             SV      3    4                  7   Intersect the Union
+ 98 9955 Zhu            Shaun             AA      3    4                  7   Butter Chicken Curie
+ 98 9942 Sayles         Anna              AA      2    5                  7   Steam Supreme
+117 9903 Iesue          Lucas             SV      2    4                  6   S and V Interchangeable
+117 9753 Zhou           Jeffrey           ML      4    2                  6   Are we playing Operation?
+117 9816 Sadhu          Kristin           MZ      2    4                  6   PA EL On-Sets Combo
+117 9506 Hackney        Tristan           PH      4    2                  6   Lowkey Legends
+117 9892 Kirchhof       Lillian           SV      4    2                  6   Intersect the Union
+117 9884 Estock         Hailey            SV      4    2                  6   S and V Interchangeable
+117 9893 Guzzo          Nico              SV      4    2                  6   Shift to Victory
+117 9916 Zhou           Michelle          CC      4    2                  6   MNCCS Factorials
+117 9789 Santucci       Max               AV      2    4                  6   Prime Compliment
+117 9898 Kazmarek       Ashlynn           SV      2    4                  6   We Dislike Null.
+117 9941 Berhanu        Joseph            AA      2    4                  6   Steam Supreme
+117 9737 Airuvelil      Roshan            ML      4    2                  6   Universes Required
+117 9940 King           Carlos            DT      2    4                  6   Bunche/Chrysler Lightning Bolts
+117 9742 Lortz          Brody             ML      4    2                  6   PA EL On-Sets Combo
+117 9745 Prosser        Liam              ML      4    2                  6   Prime Compliment
+117 9746 Stoner         Jack              ML      4    2                  6   No Restriction Statements!
+117 9945 Jeong          Ian               AA      2    4                  6   Get Your Pi On
+117 9290 Davis          Henry             NO      4    2                  6   IΓÇÖll Think About It
+117 9769 Violet         Rudy              HK      4    2                  6   Prime Compliment
+117 9951 Fu             Curtis            AA      3    3                  6   Chicken Sigma Masala
+117 9148 Ewing          Teagan            HK      4    2                  6   We Dislike Null.
+117 10050 Muhammad      Samiyah           DT      2    4                  6   FLICS Sour Patch Kids
+117 10049 Hobson        Amaya             DT      2    4                  6   FLICS Sour Patch Kids
+117 9896 Pallikkattil   Akshaye           SV      3    3                  6   DC Required
+117 10034 Leggett       Michael           SB      2    4                  6   Team Name
+117 9043 Brantley       Morgan            PH      2    4                  6   No Cap, All Rizz
+117 10032 Capstick      Jonah             SB      2    4                  6   Team Name
+117 9180 Eshenbaugh     Dylan             ML      2    4                  6   Intersect the Union
+117 10005 Barden        Charles           UM      2    4                  6   Finding Cubes
+117 9891 Jacobs         Josh              SV      3    3                  6   Intersect the Union
+147 9939 Johnson        Ameera            DT      2    3                  5   Bunche/Chrysler Lightning Bolts
+147 9740 Dutta          Aadit             ML      2    3                  5   We Dislike Null.
+147 9747 Strauss        Fritz             ML      3    2                  5   PA EL On-Sets Combo
+                                                                                               Page 7 of 8
+                        2025 AGLOA National Tournament
+                      Elementary Division On-Sets Standings as of 4/25/2025 9:47:32PM
+147 9040 Barber       Clark             PH      2    3                  5   Lowkey Legends
+147 9748 Tedesco      Dominic           ML      2    3                  5   DC Required
+147 9726 Steger       Samantha          NO      3    2                  5   Atomic Bombs
+147 9741 Kadap        Jaden             ML      3    2                  5   Are we playing Operation?
+147 9755 Dunbar       William           ML      3    2                  5   Are we playing Operation?
+147 10025 Rao         Achyutha          AA      2    3                  5   Steam Supreme
+147 9894 Komlos       Phoebe            SV      2    3                  5   Shift to Victory
+147 9042 Tonda        Sara              PH      3    2                  5   No Cap, All Rizz
+147 9752 Workman      Henry             ML      3    2                  5   No Restriction Statements!
+147 9889 Roth         Jace              SV      2    3                  5   Shift to Victory
+147 9944 Muthyala     Eli               AA      3    2                  5   Get Your Pi On
+161 9739 Dobbins      Arthur            ML      2    2                  4   No Restriction Statements!
+161 9880 Alsinnawi    Qasem             HI      2    2                  4   PA EL On-Sets Combo
+161 9039 Prather      Jonethan          PH      2    2                  4   No Cap, All Rizz
+161 10033 Schilling   Theodore          SB      2    2                  4   Team Name
+161 9743 Milburn      Kyle              ML      2    2                  4   No Restriction Statements!
+161 9978 Mohieldin    Sayid             IL      2    2                  4   Lowkey Legends
+161 9624 McCall       Brendan           DT      2    2                  4   Bunche/Chrysler Lightning Bolts
+161 9115 Prather      Sarah             PH      2    2                  4   No Cap, All Rizz
+161 9774 Phillips     Austin            HK      2    2                  4   PA EL On-Sets Combo
+161 9948 Tan          Andy              AA      2    2                  4   Chicken Sigma Masala
+161 9750 Webler       Charles           ML      2    2                  4   Universes Required
+161 9900 Vogan        Quinn             SV      2    2                  4   We Dislike Null.
+161 9744 Parekh       Rohan             ML      2    2                  4   Prime Compliment
+
+
+
+
+                                                                                             Page 8 of 8
+

@@ -1,0 +1,416 @@
+                          2024 AGLOA National Tournament
+                       Middle Division Current Events Standings as of 4/21/2024 1:46:46PM
+Section: A
+Rank     ID Team Name                                                        GEO      1       2     3           4 Total
+   1   3347 The Spy Balloons                                                 PB     267     164                     431
+   2   3348 Conchessa Made the B Team                                        PB     234     174                     408
+   3   3535 DPSCD Mackenzie The Justice League                               DT     206     174                     380
+   4   3434 Space Race 2.0                                                   IU     200     145                     345
+   4   3150 The Political Partiers                                           WP     210     135                     345
+   6   3142 SA Curry-Munchers                                                CM     202      83                     285
+   7   3435 Goodenough to not go                                             IU     176     103                     279
+   8   3486 3 St. Pius X + 2 Mohawk Middle CE Combo                          NO     178      88                     266
+   9   3539 DPSCD Mackenzie Marvel Madness                                   DT     182      83                     265
+  10   3537 DPSCD Mackenzie Lords of the Galaxy                              DT     184      80                     264
+  11   3479 MNCCS The Who                                                    CC     140     117                     257
+  12   3157 Don't bother me, I'm on my phone                                 WP     164      87                     251
+  13   3280 BCAGL Eras Tour MID                                              BV     136      98                     234
+  14   3278 BCAGL Swifties MID                                               BV     156      71                     227
+  15   3518 DPSCD Bates T Rex                                                DT     174      46                     220
+  16   3484 UPSM Phantom Troupe                                              UM     152      66                     218
+  17   3283 BCAGL On Strike MID                                              BV     136      75                     211
+  18   3485 UPSM Marines                                                     UM     158      45                     203
+  19   3520 Bates Triceratop                                                 DT     154      47                     201
+  20   3532 DPSCD Clippert Southwest Gurus                                   DT     150      49                     199
+  21   3151 We read about it                                                 WP     164      33                     197
+  22   3480 MNCCS The Why                                                    CC     178      17                     195
+  23   3349 Wish.com/Barbie                                                  PB     112      82                     194
+  24   3155 It's in My Feed                                                  WP     152      39                     191
+  25   3521 DPSCD Bates Brontosaurus                                         DT     146      42                     188
+  26   3481 MNCCS The What                                                   CC     160      10                     170
+  27   3293 BCAGL Wildfires MID                                              BV     132      22                     154
+  28   3156 Does anyone have a charger?                                      WP     150       1                     151
+  29   3281 BCAGL Trainwrecks MID                                            BV     140      -5                     135
+  30   3541 DPSCD Munger That Better Team                                    DT     104      17                     121
+  31   3528 Bates Velociraptor                                               DT      84      -9                      75
+  32   3542 DPSCD Munger Lions                                               DT      26     -24                       2
+
+
+
+
+                                                                                                  Page 1 of 7
+                                   2024 AGLOA National Tournament
+                                Middle Division Current Events Standings as of 4/21/2024 1:46:46PM
+Rank    ID LAST                  FIRST              GEO     1     2     3      4 Total Team
+   1   8440 Delos Reyes          Conchessa         PB     50    61                111   Conchessa Made the B Team
+   2   8449 Sundaram             Anishaa           PB     56    48                104   The Spy Balloons
+   3   8078 Xie                  Ryan              CC     48    54                102   MNCCS The Who
+   4   9482 Mierzwa              Lucas             PB     54    46                100   Conchessa Made the B Team
+   5   9481 Hoffman              Cole              PB     54    42                 96   The Spy Balloons
+   6   9034 Levi                 Christian         DT     42    51                 93   DPSCD Mackenzie The Justice League
+   7   8331 Sundar               Neil              CM     50    42                 92   SA Curry-Munchers
+   7   8370 Smith                Graham            ML     48    44                 92   The Political Partiers
+   9   9478 Arra                 Anvith            PB     54    35                 89   The Spy Balloons
+  10   8893 Karthik              Riya              PB     46    42                 88   Conchessa Made the B Team
+  11   9030 Davis                Justice           DT     44    42                 86   DPSCD Mackenzie The Justice League
+  11   8180 Girish               Nithin            ML     44    42                 86   The Political Partiers
+  13   9035 Perry                Alyssa            DT     46    39                 85   DPSCD Mackenzie The Justice League
+  14   1737 Sukiennik-Carelle    Jacob             MS     54    30                 84   The Political Partiers
+  15   8906 Shandalingam         Yuvan             PB     50    33                 83   Conchessa Made the B Team
+  16   8044 Jackson              Caroline          GC     42    39                 81   Space Race 2.0
+  17   7402 DellaVecchia         Andrew            PB     47    33                 80   The Spy Balloons
+  18   8101 Kudiak               Cole              LV     44    34                 78   Goodenough to not go
+  19   7485 Shaw                 Julia             GC     54    23                 77   Space Race 2.0
+  20   8224 Hodgdon              Hannah            NO     36    40                 76   3 St. Pius X + 2 Mohawk Middle CE Combo
+  21   8799 Dasu                 Vani              CM     42    33                 75   SA Curry-Munchers
+  22   8636 Jenny                Miles             GC     22    51                 73   Space Race 2.0
+  22   9643 Smith                Khamari           DT     40    33                 73   DPSCD Mackenzie Lords of the Galaxy
+  24   9611 Lewis                KaCi'             DT     48    24                 72   Bates Triceratop
+  25   9480 Chen                 Catherine         PB     28    42                 70   Wish.com/Barbie
+  26   9647 Rucker               Jasmine           DT     42    27                 69   DPSCD Mackenzie The Justice League
+  26   9648 Brothern             Blake             DT     40    29                 69   DPSCD Mackenzie Marvel Madness
+  28   8844 O'Neill              Emmett            BE     36    32                 68   BCAGL Swifties MID
+  29   8046 Hatfield             Graham            GC     42    25                 67   Space Race 2.0
+  29   8090 Wang                 Alice             CC     34    33                 67   MNCCS The Who
+  31   9028 Brothern             Emonn             DT     42    24                 66   DPSCD Mackenzie Lords of the Galaxy
+  32   8441 Grave de Peralta     Eli               PB     44    21                 65   Wish.com/Barbie
+  33   9603 Clement              Heru              DT     44    20                 64   DPSCD Bates Brontosaurus
+  33   8173 Harpine              Tyler             AV     48    16                 64   We read about it
+  33   8124 Jack                 William           MN     34    30                 64   Don't bother me, I'm on my phone
+  36   9031 Horne                Michelle          DT     34    29                 63   DPSCD Bates T Rex
+  36   8922 Jones                Kaleb             UM     48    15                 63   UPSM Marines
+  38   8640 Cooke                Ethan             GC     38    24                 62   Goodenough to not go
+  38   9479 Bertrand             Berlens           PB     56     6                 62   The Spy Balloons
+  40   8705 Doerschner           Avery             CV     34    27                 61   BCAGL Swifties MID
+  40   8653 Nightingale          Andrew            BF     26    35                 61   BCAGL Eras Tour MID
+  42   9644 Neely                Anthony           DT     38    21                 59   DPSCD Mackenzie Marvel Madness
+  43   8821 Leckwart             Jacob             MO     40    18                 58   3 St. Pius X + 2 Mohawk Middle CE Combo
+  43   9403 Russell              Zoe               CV     36    22                 58   BCAGL Eras Tour MID
+  45   8703 Harcar               Lina              CV     30    27                 57   BCAGL On Strike MID
+  46   8253 Wever                James             NO     46    10                 56   3 St. Pius X + 2 Mohawk Middle CE Combo
+  46   9646 Jackson              Cameron           DT     32    24                 56   DPSCD Mackenzie Marvel Madness
+  48   8929 Dennis               Azuri             UM     26    29                 55   UPSM Phantom Troupe
+  48   9360 Blyzwick             Abby              MA     38    17                 55   Don't bother me, I'm on my phone
+  50   9608 Johnson              Peyton            DT     38    16                 54   DPSCD Bates Brontosaurus
+  50   9641 Tuggle               Jasmine           DT     36    18                 54   DPSCD Clippert Southwest Gurus
+  52   8621 Strickland           Jonah             MN     38    15                 53   Don't bother me, I'm on my phone
+  52   9029 Campbell             Ja'Mya            DT     38    15                 53   DPSCD Mackenzie Lords of the Galaxy
+  52   8747 Paladino             Brayden           MO     34    19                 53   Goodenough to not go
+  55   9645 Sanders              Jamon             DT     46     6                 52   DPSCD Mackenzie Marvel Madness
+  55   8702 Taylor               Ian               CV     46     6                 52   BCAGL Swifties MID
+  57   9179 Carney               James             ML     42     8                 50   It's in My Feed
+  57   9392 Shaffer              Jesse             BL     32    18                 50   BCAGL Eras Tour MID
+  57   8786 Liu                  Andrew            CC     46     4                 50   MNCCS The Why
+  57   8335 Nayyer               Taseen            CM     44     6                 50   SA Curry-Munchers
+  61   9594 Rawlings             Miles             UM     24    24                 48   UPSM Marines
+  61   9372 McKinney             Aiden             SR     28    20                 48   Goodenough to not go
+  63   8637 Plummer              Samantha          GC     40     7                 47   Space Race 2.0
+  63   9649 Parker               Aaliyah           DT     32    15                 47   DPSCD Mackenzie The Justice League
+  65   8920 Jemison              Nicole            UM     32    14                 46   UPSM Phantom Troupe
+  66   8779 Chen                 Daniel            CC     30    15                 45   MNCCS The What
+  66   8768 zimmerman            breanna           SV     32    13                 45   The Political Partiers
+  66   8133 Neilson              Joe               MN     32    13                 45   Don't bother me, I'm on my phone
+  69   8770 Jacisin              Ella              SV     34    10                 44   Does anyone have a charger?
+  69   8980 Brown                Jaiden            DT     42     2                 44   DPSCD Bates T Rex
+  71   9022 Martin               Sierra            DT     30    13                 43   DPSCD Clippert Southwest Gurus
+  71   8923 Johnson              Ja'Laya           UM     34     9                 43   UPSM Phantom Troupe
+  73   8094 Barnes               Chloe             SM     26    16                 42   BCAGL On Strike MID
+  73   8979 Alva-Wies            Emmanuel          DT     38     4                 42   DPSCD Bates T Rex
+                                                                                                         Page 2 of 7
+                                2024 AGLOA National Tournament
+                             Middle Division Current Events Standings as of 4/21/2024 1:46:46PM
+ 75   8984 Parks              Raymond           DT     28    13                 41   DPSCD Bates T Rex
+ 75   8055 Kalani             Tejas             CC     38     3                 41   MNCCS The Why
+ 75   9566 Hurst              Saxon             UM     26    15                 41   UPSM Phantom Troupe
+ 75   8246 Sparacello         Lucy              NO     30    11                 41   3 St. Pius X + 2 Mohawk Middle CE Combo
+ 75   9613 Mills              Logan             DT     34     7                 41   Bates Triceratop
+ 75   9494 Chen               Skyler            PB     20    21                 41   Wish.com/Barbie
+ 75   9567 Weje               Selena            UM     32     9                 41   UPSM Marines
+ 82   9419 Foster             Jack              BE     20    20                 40   BCAGL Eras Tour MID
+ 82   8807 Sridhar            Krish             CM     32     8                 40   SA Curry-Munchers
+ 82   8315 Keber              Mikenna           BE     30    10                 40   BCAGL Wildfires MID
+ 82   9211 Vasquez            Kellen            MS     34     6                 40   It's in My Feed
+ 82   8103 Linta              Zachary           NB     28    12                 40   BCAGL On Strike MID
+ 82   8014 Ahern              Michael           BF     28    12                 40   BCAGL On Strike MID
+ 88   9037 Vines              Sameer            DT     36     3                 39   DPSCD Mackenzie Lords of the Galaxy
+ 88   8278 Biertempfel        Kyla              SV     32     7                 39   It's in My Feed
+ 88   9178 Novosat-Clark      Liam              ML     38     1                 39   We read about it
+ 88   9306 Ly                 Suri              CC     50   -11                 39   MNCCS The What
+ 88   8058 Wu                 Amira             CC     28    11                 39   MNCCS The Why
+ 88   8065 Lee                Alaina            CC     38     1                 39   MNCCS The Why
+ 94   8258 Dhar               Praytush          MA     26    12                 38   We read about it
+ 94   8751 Smith              Kase              MO     32     6                 38   Goodenough to not go
+ 94   9169 Kodic              Jovan             SV     32     6                 38   The Political Partiers
+ 97   8990 McCoy              Michael           DT     24    13                 37   DPSCD Clippert Southwest Gurus
+ 98   9616 Taylor             Keyirrah          DT     26    10                 36   Bates Triceratop
+ 98   9307 Tran               Nathaniel         CC     32     4                 36   MNCCS The What
+ 98   8743 Cromwell           Preston           HK     36     0                 36   Does anyone have a charger?
+ 98   9233 Pangikas-Miller    Persephone        BF     26    10                 36   BCAGL Wildfires MID
+102   8309 Eastman            Molly             BE     20    15                 35   BCAGL Wildfires MID
+102   8746 Stratton           Luke              MO     26     9                 35   3 St. Pius X + 2 Mohawk Middle CE Combo
+102   9657 Castro             Anthony           DT     28     7                 35   DPSCD Munger That Better Team
+102   9441 Pate               Addison           NB     38    -3                 35   BCAGL Trainwrecks MID
+106   9605 Franklin           Niah              DT     20    14                 34   Bates Velociraptor
+106   8992 Montaivo           Angel             DT     32     2                 34   DPSCD Clippert Southwest Gurus
+106   8738 Mick               Ellis             LP     22    12                 34   Don't bother me, I'm on my phone
+109   9640 Williams           Lanay             DT     28     5                 33   DPSCD Mackenzie Lords of the Galaxy
+109   9564 Ward               Trenton           UM     34    -1                 33   UPSM Phantom Troupe
+109   8062 Hong               Andrew            CC     22    11                 33   MNCCS The Who
+112   9650 Alonzo             Alexis            DT     20    12                 32   DPSCD Munger That Better Team
+112   8041 Woods              Christian         BL     28     4                 32   BCAGL Trainwrecks MID
+112   9451 Kelleher           Madison           AM     24     8                 32   BCAGL On Strike MID
+112   8921 Guyton             A'rya             UM     28     4                 32   UPSM Marines
+116   8787 Luo                Katie             CC     24     7                 31   MNCCS The What
+116   8066 Mou                Aiden             CC     24     7                 31   MNCCS The Who
+116   8758 Maharajan          Maya              SV     26     5                 31   It's in My Feed
+116   9147 Drosdow            Alexandra         HK     18    13                 31   It's in My Feed
+116   9612 Miller             Marsaun           DT     22     9                 31   DPSCD Bates Brontosaurus
+116   8857 Enos               Kelton            BE     34    -3                 31   BCAGL Trainwrecks MID
+116   9634 Urbina             Matthew           DT     28     3                 31   DPSCD Clippert Southwest Gurus
+116   8691 Fancella           Caleb             AV     30     1                 31   Does anyone have a charger?
+116   8761 meeder             alexander         SV     22     9                 31   We read about it
+125   9618 Toussaint          Vivica            DT     32    -2                 30   DPSCD Bates T Rex
+126   9642 Porter             Keyshira          DT     26     3                 29   DPSCD Mackenzie Marvel Madness
+126   9659 Gutierrez          Dylan             DT     26     3                 29   DPSCD Munger That Better Team
+126   9365 Brien              Cooper            FR     24     5                 29   BCAGL Swifties MID
+126   9615 Singleton          Sha'Niyah         DT     28     1                 29   Bates Triceratop
+130   9268 Kulkarni           Anika             CM     34    -6                 28   SA Curry-Munchers
+131   9426 Jeffers            Cash              BE     26     1                 27   BCAGL Wildfires MID
+132   8059 Mui                Alisa             CC     28    -2                 26   MNCCS The Why
+132   8437 Akbulut            Zeynep            PB     34    -8                 26   Conchessa Made the B Team
+134   8860 Davison            Logan             BE     24     1                 25   BCAGL Trainwrecks MID
+134   8704 Wallace            Brookelyn         CV     22     3                 25   BCAGL Eras Tour MID
+134   9162 Newbrough          Emily             HK     30    -5                 25   We read about it
+137   8061 Wen                Nathan            CC     12    12                 24   MNCCS The Who
+138   9609 Leggs              Carly             DT     18     5                 23   Bates Triceratop
+139   9617 Tobe               Syncere           DT     20     2                 22   DPSCD Bates Brontosaurus
+140   8171 Mansour            Aleah             AV     32   -12                 20   Does anyone have a charger?
+140   8817 Weir               Lincoln           BL     18     2                 20   Does anyone have a charger?
+142   9570 Canty              Ryleigh           UM     26    -7                 19   UPSM Marines
+142   8785 Li                 Dandy             CC     24    -5                 19   MNCCS The What
+144   9483 Sudhagar           Jay               PB     20    -2                 18   Wish.com/Barbie
+145   8662 VanDeCar           Katelyn           FR     16     1                 17   BCAGL Swifties MID
+145   8981 Glenn              Wesley            DT     22    -5                 17   DPSCD Bates Brontosaurus
+147   8654 Rager              Brayden           BF     30   -14                 16   BCAGL Wildfires MID
+148   9614 Murphy             Kamryn            DT     16    -1                 15   Bates Velociraptor
+148   9652 Rodriguez          Sarai             DT     14     1                 15   DPSCD Munger That Better Team
+                                                                                                      Page 3 of 7
+                               2024 AGLOA National Tournament
+                            Middle Division Current Events Standings as of 4/21/2024 1:46:46PM
+ 150   9391 Scott            Caleb             BL     16    -4                 12    BCAGL Trainwrecks MID
+ 150   9607 Johnson          Anisa             DT     20    -8                 12    Bates Velociraptor
+ 152   8521 Alonzo-Chilel    Dulce             DT     16    -6                 10    DPSCD Munger That Better Team
+ 152   9604 Daniels          Shannon           DT     14    -4                 10    Bates Velociraptor
+ 154   9619 Williams         Kelsi             DT     14   -10                  4    Bates Velociraptor
+ 154   9658 Morris           Laveal            DT     20   -16                  4    DPSCD Munger Lions
+ 156   9655 Raygoza          Uzziel            DT      6    -8                 -2    DPSCD Munger Lions
+Section: A
+Rank     ID Team Name                                                               GEO     1      2     3           4 Total
+   1   3347 The Spy Balloons                                                        PB    267    164                     431
+   2   3348 Conchessa Made the B Team                                               PB    234    174                     408
+   3   3535 DPSCD Mackenzie The Justice League                                      DT    206    174                     380
+   4   3434 Space Race 2.0                                                          IU    200    145                     345
+   4   3150 The Political Partiers                                                  WP    210    135                     345
+   6   3142 SA Curry-Munchers                                                       CM    202     83                     285
+   7   3435 Goodenough to not go                                                    IU    176    103                     279
+   8   3486 3 St. Pius X + 2 Mohawk Middle CE Combo                                 NO    178     88                     266
+   9   3539 DPSCD Mackenzie Marvel Madness                                          DT    182     83                     265
+  10   3537 DPSCD Mackenzie Lords of the Galaxy                                     DT    184     80                     264
+  11   3479 MNCCS The Who                                                           CC    140    117                     257
+  12   3157 Don't bother me, I'm on my phone                                        WP    164     87                     251
+  13   3280 BCAGL Eras Tour MID                                                     BV    136     98                     234
+  14   3278 BCAGL Swifties MID                                                      BV    156     71                     227
+  15   3518 DPSCD Bates T Rex                                                       DT    174     46                     220
+  16   3484 UPSM Phantom Troupe                                                     UM    152     66                     218
+  17   3283 BCAGL On Strike MID                                                     BV    136     75                     211
+  18   3485 UPSM Marines                                                            UM    158     45                     203
+  19   3520 Bates Triceratop                                                        DT    154     47                     201
+  20   3532 DPSCD Clippert Southwest Gurus                                          DT    150     49                     199
+  21   3151 We read about it                                                        WP    164     33                     197
+  22   3480 MNCCS The Why                                                           CC    178     17                     195
+  23   3349 Wish.com/Barbie                                                         PB    112     82                     194
+  24   3155 It's in My Feed                                                         WP    152     39                     191
+  25   3521 DPSCD Bates Brontosaurus                                                DT    146     42                     188
+  26   3481 MNCCS The What                                                          CC    160     10                     170
+  27   3293 BCAGL Wildfires MID                                                     BV    132     22                     154
+  28   3156 Does anyone have a charger?                                             WP    150      1                     151
+  29   3281 BCAGL Trainwrecks MID                                                   BV    140     -5                     135
+  30   3541 DPSCD Munger That Better Team                                           DT    104     17                     121
+  31   3528 Bates Velociraptor                                                      DT     84     -9                      75
+  32   3542 DPSCD Munger Lions                                                      DT     26    -24                       2
+
+
+
+
+                                                                                                       Page 4 of 7
+                                   2024 AGLOA National Tournament
+                                Middle Division Current Events Standings as of 4/21/2024 1:46:46PM
+Rank    ID LAST                  FIRST              GEO     1     2     3      4 Total Team
+   1   8440 Delos Reyes          Conchessa         PB     50    61                111   Conchessa Made the B Team
+   2   8449 Sundaram             Anishaa           PB     56    48                104   The Spy Balloons
+   3   8078 Xie                  Ryan              CC     48    54                102   MNCCS The Who
+   4   9482 Mierzwa              Lucas             PB     54    46                100   Conchessa Made the B Team
+   5   9481 Hoffman              Cole              PB     54    42                 96   The Spy Balloons
+   6   9034 Levi                 Christian         DT     42    51                 93   DPSCD Mackenzie The Justice League
+   7   8331 Sundar               Neil              CM     50    42                 92   SA Curry-Munchers
+   7   8370 Smith                Graham            ML     48    44                 92   The Political Partiers
+   9   9478 Arra                 Anvith            PB     54    35                 89   The Spy Balloons
+  10   8893 Karthik              Riya              PB     46    42                 88   Conchessa Made the B Team
+  11   9030 Davis                Justice           DT     44    42                 86   DPSCD Mackenzie The Justice League
+  11   8180 Girish               Nithin            ML     44    42                 86   The Political Partiers
+  13   9035 Perry                Alyssa            DT     46    39                 85   DPSCD Mackenzie The Justice League
+  14   1737 Sukiennik-Carelle    Jacob             MS     54    30                 84   The Political Partiers
+  15   8906 Shandalingam         Yuvan             PB     50    33                 83   Conchessa Made the B Team
+  16   8044 Jackson              Caroline          GC     42    39                 81   Space Race 2.0
+  17   7402 DellaVecchia         Andrew            PB     47    33                 80   The Spy Balloons
+  18   8101 Kudiak               Cole              LV     44    34                 78   Goodenough to not go
+  19   7485 Shaw                 Julia             GC     54    23                 77   Space Race 2.0
+  20   8224 Hodgdon              Hannah            NO     36    40                 76   3 St. Pius X + 2 Mohawk Middle CE Combo
+  21   8799 Dasu                 Vani              CM     42    33                 75   SA Curry-Munchers
+  22   8636 Jenny                Miles             GC     22    51                 73   Space Race 2.0
+  22   9643 Smith                Khamari           DT     40    33                 73   DPSCD Mackenzie Lords of the Galaxy
+  24   9611 Lewis                KaCi'             DT     48    24                 72   Bates Triceratop
+  25   9480 Chen                 Catherine         PB     28    42                 70   Wish.com/Barbie
+  26   9647 Rucker               Jasmine           DT     42    27                 69   DPSCD Mackenzie The Justice League
+  26   9648 Brothern             Blake             DT     40    29                 69   DPSCD Mackenzie Marvel Madness
+  28   8844 O'Neill              Emmett            BE     36    32                 68   BCAGL Swifties MID
+  29   8046 Hatfield             Graham            GC     42    25                 67   Space Race 2.0
+  29   8090 Wang                 Alice             CC     34    33                 67   MNCCS The Who
+  31   9028 Brothern             Emonn             DT     42    24                 66   DPSCD Mackenzie Lords of the Galaxy
+  32   8441 Grave de Peralta     Eli               PB     44    21                 65   Wish.com/Barbie
+  33   9603 Clement              Heru              DT     44    20                 64   DPSCD Bates Brontosaurus
+  33   8173 Harpine              Tyler             AV     48    16                 64   We read about it
+  33   8124 Jack                 William           MN     34    30                 64   Don't bother me, I'm on my phone
+  36   9031 Horne                Michelle          DT     34    29                 63   DPSCD Bates T Rex
+  36   8922 Jones                Kaleb             UM     48    15                 63   UPSM Marines
+  38   8640 Cooke                Ethan             GC     38    24                 62   Goodenough to not go
+  38   9479 Bertrand             Berlens           PB     56     6                 62   The Spy Balloons
+  40   8705 Doerschner           Avery             CV     34    27                 61   BCAGL Swifties MID
+  40   8653 Nightingale          Andrew            BF     26    35                 61   BCAGL Eras Tour MID
+  42   9644 Neely                Anthony           DT     38    21                 59   DPSCD Mackenzie Marvel Madness
+  43   8821 Leckwart             Jacob             MO     40    18                 58   3 St. Pius X + 2 Mohawk Middle CE Combo
+  43   9403 Russell              Zoe               CV     36    22                 58   BCAGL Eras Tour MID
+  45   8703 Harcar               Lina              CV     30    27                 57   BCAGL On Strike MID
+  46   8253 Wever                James             NO     46    10                 56   3 St. Pius X + 2 Mohawk Middle CE Combo
+  46   9646 Jackson              Cameron           DT     32    24                 56   DPSCD Mackenzie Marvel Madness
+  48   8929 Dennis               Azuri             UM     26    29                 55   UPSM Phantom Troupe
+  48   9360 Blyzwick             Abby              MA     38    17                 55   Don't bother me, I'm on my phone
+  50   9608 Johnson              Peyton            DT     38    16                 54   DPSCD Bates Brontosaurus
+  50   9641 Tuggle               Jasmine           DT     36    18                 54   DPSCD Clippert Southwest Gurus
+  52   8621 Strickland           Jonah             MN     38    15                 53   Don't bother me, I'm on my phone
+  52   9029 Campbell             Ja'Mya            DT     38    15                 53   DPSCD Mackenzie Lords of the Galaxy
+  52   8747 Paladino             Brayden           MO     34    19                 53   Goodenough to not go
+  55   9645 Sanders              Jamon             DT     46     6                 52   DPSCD Mackenzie Marvel Madness
+  55   8702 Taylor               Ian               CV     46     6                 52   BCAGL Swifties MID
+  57   9179 Carney               James             ML     42     8                 50   It's in My Feed
+  57   9392 Shaffer              Jesse             BL     32    18                 50   BCAGL Eras Tour MID
+  57   8786 Liu                  Andrew            CC     46     4                 50   MNCCS The Why
+  57   8335 Nayyer               Taseen            CM     44     6                 50   SA Curry-Munchers
+  61   9594 Rawlings             Miles             UM     24    24                 48   UPSM Marines
+  61   9372 McKinney             Aiden             SR     28    20                 48   Goodenough to not go
+  63   8637 Plummer              Samantha          GC     40     7                 47   Space Race 2.0
+  63   9649 Parker               Aaliyah           DT     32    15                 47   DPSCD Mackenzie The Justice League
+  65   8920 Jemison              Nicole            UM     32    14                 46   UPSM Phantom Troupe
+  66   8779 Chen                 Daniel            CC     30    15                 45   MNCCS The What
+  66   8768 zimmerman            breanna           SV     32    13                 45   The Political Partiers
+  66   8133 Neilson              Joe               MN     32    13                 45   Don't bother me, I'm on my phone
+  69   8770 Jacisin              Ella              SV     34    10                 44   Does anyone have a charger?
+  69   8980 Brown                Jaiden            DT     42     2                 44   DPSCD Bates T Rex
+  71   9022 Martin               Sierra            DT     30    13                 43   DPSCD Clippert Southwest Gurus
+  71   8923 Johnson              Ja'Laya           UM     34     9                 43   UPSM Phantom Troupe
+  73   8094 Barnes               Chloe             SM     26    16                 42   BCAGL On Strike MID
+  73   8979 Alva-Wies            Emmanuel          DT     38     4                 42   DPSCD Bates T Rex
+                                                                                                         Page 5 of 7
+                                2024 AGLOA National Tournament
+                             Middle Division Current Events Standings as of 4/21/2024 1:46:46PM
+ 75   8984 Parks              Raymond           DT     28    13                 41   DPSCD Bates T Rex
+ 75   8055 Kalani             Tejas             CC     38     3                 41   MNCCS The Why
+ 75   9566 Hurst              Saxon             UM     26    15                 41   UPSM Phantom Troupe
+ 75   8246 Sparacello         Lucy              NO     30    11                 41   3 St. Pius X + 2 Mohawk Middle CE Combo
+ 75   9613 Mills              Logan             DT     34     7                 41   Bates Triceratop
+ 75   9494 Chen               Skyler            PB     20    21                 41   Wish.com/Barbie
+ 75   9567 Weje               Selena            UM     32     9                 41   UPSM Marines
+ 82   9419 Foster             Jack              BE     20    20                 40   BCAGL Eras Tour MID
+ 82   8807 Sridhar            Krish             CM     32     8                 40   SA Curry-Munchers
+ 82   8315 Keber              Mikenna           BE     30    10                 40   BCAGL Wildfires MID
+ 82   9211 Vasquez            Kellen            MS     34     6                 40   It's in My Feed
+ 82   8103 Linta              Zachary           NB     28    12                 40   BCAGL On Strike MID
+ 82   8014 Ahern              Michael           BF     28    12                 40   BCAGL On Strike MID
+ 88   9037 Vines              Sameer            DT     36     3                 39   DPSCD Mackenzie Lords of the Galaxy
+ 88   8278 Biertempfel        Kyla              SV     32     7                 39   It's in My Feed
+ 88   9178 Novosat-Clark      Liam              ML     38     1                 39   We read about it
+ 88   9306 Ly                 Suri              CC     50   -11                 39   MNCCS The What
+ 88   8058 Wu                 Amira             CC     28    11                 39   MNCCS The Why
+ 88   8065 Lee                Alaina            CC     38     1                 39   MNCCS The Why
+ 94   8258 Dhar               Praytush          MA     26    12                 38   We read about it
+ 94   8751 Smith              Kase              MO     32     6                 38   Goodenough to not go
+ 94   9169 Kodic              Jovan             SV     32     6                 38   The Political Partiers
+ 97   8990 McCoy              Michael           DT     24    13                 37   DPSCD Clippert Southwest Gurus
+ 98   9616 Taylor             Keyirrah          DT     26    10                 36   Bates Triceratop
+ 98   9307 Tran               Nathaniel         CC     32     4                 36   MNCCS The What
+ 98   8743 Cromwell           Preston           HK     36     0                 36   Does anyone have a charger?
+ 98   9233 Pangikas-Miller    Persephone        BF     26    10                 36   BCAGL Wildfires MID
+102   8309 Eastman            Molly             BE     20    15                 35   BCAGL Wildfires MID
+102   8746 Stratton           Luke              MO     26     9                 35   3 St. Pius X + 2 Mohawk Middle CE Combo
+102   9657 Castro             Anthony           DT     28     7                 35   DPSCD Munger That Better Team
+102   9441 Pate               Addison           NB     38    -3                 35   BCAGL Trainwrecks MID
+106   9605 Franklin           Niah              DT     20    14                 34   Bates Velociraptor
+106   8992 Montaivo           Angel             DT     32     2                 34   DPSCD Clippert Southwest Gurus
+106   8738 Mick               Ellis             LP     22    12                 34   Don't bother me, I'm on my phone
+109   9640 Williams           Lanay             DT     28     5                 33   DPSCD Mackenzie Lords of the Galaxy
+109   9564 Ward               Trenton           UM     34    -1                 33   UPSM Phantom Troupe
+109   8062 Hong               Andrew            CC     22    11                 33   MNCCS The Who
+112   9650 Alonzo             Alexis            DT     20    12                 32   DPSCD Munger That Better Team
+112   8041 Woods              Christian         BL     28     4                 32   BCAGL Trainwrecks MID
+112   9451 Kelleher           Madison           AM     24     8                 32   BCAGL On Strike MID
+112   8921 Guyton             A'rya             UM     28     4                 32   UPSM Marines
+116   8787 Luo                Katie             CC     24     7                 31   MNCCS The What
+116   8066 Mou                Aiden             CC     24     7                 31   MNCCS The Who
+116   8758 Maharajan          Maya              SV     26     5                 31   It's in My Feed
+116   9147 Drosdow            Alexandra         HK     18    13                 31   It's in My Feed
+116   9612 Miller             Marsaun           DT     22     9                 31   DPSCD Bates Brontosaurus
+116   8857 Enos               Kelton            BE     34    -3                 31   BCAGL Trainwrecks MID
+116   9634 Urbina             Matthew           DT     28     3                 31   DPSCD Clippert Southwest Gurus
+116   8691 Fancella           Caleb             AV     30     1                 31   Does anyone have a charger?
+116   8761 meeder             alexander         SV     22     9                 31   We read about it
+125   9618 Toussaint          Vivica            DT     32    -2                 30   DPSCD Bates T Rex
+126   9642 Porter             Keyshira          DT     26     3                 29   DPSCD Mackenzie Marvel Madness
+126   9659 Gutierrez          Dylan             DT     26     3                 29   DPSCD Munger That Better Team
+126   9365 Brien              Cooper            FR     24     5                 29   BCAGL Swifties MID
+126   9615 Singleton          Sha'Niyah         DT     28     1                 29   Bates Triceratop
+130   9268 Kulkarni           Anika             CM     34    -6                 28   SA Curry-Munchers
+131   9426 Jeffers            Cash              BE     26     1                 27   BCAGL Wildfires MID
+132   8059 Mui                Alisa             CC     28    -2                 26   MNCCS The Why
+132   8437 Akbulut            Zeynep            PB     34    -8                 26   Conchessa Made the B Team
+134   8860 Davison            Logan             BE     24     1                 25   BCAGL Trainwrecks MID
+134   8704 Wallace            Brookelyn         CV     22     3                 25   BCAGL Eras Tour MID
+134   9162 Newbrough          Emily             HK     30    -5                 25   We read about it
+137   8061 Wen                Nathan            CC     12    12                 24   MNCCS The Who
+138   9609 Leggs              Carly             DT     18     5                 23   Bates Triceratop
+139   9617 Tobe               Syncere           DT     20     2                 22   DPSCD Bates Brontosaurus
+140   8171 Mansour            Aleah             AV     32   -12                 20   Does anyone have a charger?
+140   8817 Weir               Lincoln           BL     18     2                 20   Does anyone have a charger?
+142   9570 Canty              Ryleigh           UM     26    -7                 19   UPSM Marines
+142   8785 Li                 Dandy             CC     24    -5                 19   MNCCS The What
+144   9483 Sudhagar           Jay               PB     20    -2                 18   Wish.com/Barbie
+145   8662 VanDeCar           Katelyn           FR     16     1                 17   BCAGL Swifties MID
+145   8981 Glenn              Wesley            DT     22    -5                 17   DPSCD Bates Brontosaurus
+147   8654 Rager              Brayden           BF     30   -14                 16   BCAGL Wildfires MID
+148   9614 Murphy             Kamryn            DT     16    -1                 15   Bates Velociraptor
+148   9652 Rodriguez          Sarai             DT     14     1                 15   DPSCD Munger That Better Team
+                                                                                                      Page 6 of 7
+                              2024 AGLOA National Tournament
+                           Middle Division Current Events Standings as of 4/21/2024 1:46:46PM
+150   9391 Scott            Caleb             BL     16    -4                 12   BCAGL Trainwrecks MID
+150   9607 Johnson          Anisa             DT     20    -8                 12   Bates Velociraptor
+152   8521 Alonzo-Chilel    Dulce             DT     16    -6                 10   DPSCD Munger That Better Team
+152   9604 Daniels          Shannon           DT     14    -4                 10   Bates Velociraptor
+154   9619 Williams         Kelsi             DT     14   -10                  4   Bates Velociraptor
+154   9658 Morris           Laveal            DT     20   -16                  4   DPSCD Munger Lions
+156   9655 Raygoza          Uzziel            DT      6    -8                 -2   DPSCD Munger Lions
+
+
+
+
+                                                                                                    Page 7 of 7
+

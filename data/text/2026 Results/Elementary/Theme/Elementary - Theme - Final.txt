@@ -1,0 +1,538 @@
+                       2026 AGLOA National Tournament
+                     Elementary Division Theme Standings as of 4/27/2026 12:48:40PM
+Section: A
+Rank     ID Team Name                                                 GEO  1   2        3       4 Total
+  1      66 MNCCS Meaws                                               CC 308 278                    586
+  2      67 MNCCS Dino Nuggets                                        CC 284 290                    574
+  2      53 The Thorible Towels                                       WP 268 306                    574
+  4      63 MNCCS Hamooda Habibi                                      CC 278 290                    568
+  5      65 MNCCS Cheese                                              CC 274 290                    564
+  6     640 Northville Out 4 Redemption                               NR 282 278                    560
+  7     430 Bustin' Myths                                             PB 266 288                    554
+  7     247 Asgard's Army                                             IU 268 286                    554
+  9     641 Northville Thunder Blades                                 NR 266 284                    550
+ 10      54 The Yggdrasil Yinzers                                     WP 254 256                    510
+ 11      55 The Hammer Time Heroes                                    WP 272 228                    500
+ 12     434 The Norse Riders                                          PB 242 220                    462
+ 13     309 BC The Norse Wall                                         BE 212 244                    456
+ 14     310 BC The Odin Guard                                         BE 216 218                    434
+ 15     612 CharMeck Nordic Nexus                                     CM 236 196                    432
+ 16     248 The Midgard Warriors                                      IU 204 202                    406
+ 17     619 Detroit Goal Setters                                      DT 186 186                    372
+ 18     543 Det. Guardians of the Galaxy                              DT 162 206                    368
+ 19      56 The Rangor-Oakland                                        WP 172 194                    366
+ 20     311 BC Valhalla Vanguard                                      BE 168 166                    334
+ 21     312 BC Purple Reign of Pain                                   BE 164 142                    306
+ 22      57 The Bifrost Bridge Crew                                   WP 142 162                    304
+ 23     522 Tiger Ambush                                              UM 156 140                    296
+ 24     530 Bates The Avengers'                                       DT 138 138                    276
+ 24     557 OreOud and Odin                                           ZZ 130 146                    276
+ 26      58 Elem Theme WPAGL Individuals                              ZZ 130 123                    253
+ 27     314 BC The Viking Veil                                        BE 122 100                    222
+
+
+
+
+                                                                                      Page 1 of 9
+                                2026 AGLOA National Tournament
+                           Elementary Division Theme Standings as of 4/27/2026 12:48:40PM
+Rank     ID LAST                FIRST             GEO   1    2     3    4 Total Team
+  1     9982   Yan               Ethan          NR    66   72              138   Northville Out 4 Redemption
+  2    10507   Venkatesh         Raghav         NR    66   72              138   Northville Thunder Blades
+  3    10339   Lu                Anna           CC    72   66              138   MNCCS Meaws
+  4    10340   You               Victoria       CC    66   66              132   MNCCS Cheese
+  5    10115   Unnam             Shaurya        PB    66   64              130   Bustin' Myths
+  6    10108   Nemzer            Joseph         PB    64   64              128   The Norse Riders
+  7    10510   Kuthiala          Shiv           NR    60   66              126   Northville Out 4 Redemption
+  7    10344   Yu                Emma           CC    56   70              126   MNCCS Dino Nuggets
+  7     9916   Zhou              Michelle       CC    60   66              126   MNCCS Meaws
+  7     9915   Xie               Joshua         CC    60   66              126   MNCCS Cheese
+  7     9913   Lou               Chelsea        CC    60   66              126   MNCCS Hamooda Habibi
+ 12     9715   Johnson           Greta          MN    60   64              124   The Thorible Towels
+ 12     9909   Hu                Yunke (Lily) CC      66   58              124   MNCCS Meaws
+ 12    10342   Moerland          Henry          CC    58   66              124   MNCCS Dino Nuggets
+ 15    10511   Tiruveedhula      Aaravsai       NR    66   56              122   Northville Out 4 Redemption
+ 15     9438   Cao               Claire         CC    62   60              122   MNCCS Hamooda Habibi
+ 15    10291   Brocklehurst      Griffin        LV    62   60              122   Asgard's Army
+ 15    10184   Krishna           Satvik         ML    66   56              122   The Hammer Time Heroes
+ 19    10346   Zhang             Baowen         CC    64   56              120   MNCCS Dino Nuggets
+ 19    10301   Thompson          Arnas          PB    60   60              120   Bustin' Myths
+ 19     9840   Hazi              Henry          ME    66   54              120   Asgard's Army
+ 19     9714   Clermont          Cosette        MN    54   66              120   The Yggdrasil Yinzers
+ 23     9981   Gogna             Neil           NR    62   56              118   Northville Out 4 Redemption
+ 23    10347   Gonzalez          Eric           CC    62   56              118   MNCCS Dino Nuggets
+ 23     9747   Strauss           Fritz          ML    56   62              118   The Thorible Towels
+ 26     9755   Dunbar            William        ML    56   58              114   The Hammer Time Heroes
+ 26    10276   Montgomery        Maddie         SV    56   58              114   The Thorible Towels
+ 26    10279   Taquabo           Kaleb          SV    60   54              114   The Yggdrasil Yinzers
+ 26    10232   Sciaretta         Elliana        HI    44   70              114   Asgard's Army
+ 26    10249   Flowers           Rosalee        AV    54   60              114   The Thorible Towels
+ 31     9917   Xia               Avery          CC    58   54              112   MNCCS Hamooda Habibi
+ 31    10273   Moulton           Lizzie         SV    60   52              112   The Hammer Time Heroes
+ 33     9910   Ji                Jason          CC    54   56              110   MNCCS Hamooda Habibi
+ 33    10506   Bajaj             Veer           NR    52   58              110   Northville Thunder Blades
+ 35     9781   Johns             Ethan          WM    50   58              108   Asgard's Army
+ 35    10390   Gebhart           Charlotte      RV    60   48              108   BC The Norse Wall
+ 35    10303   Ved               Aarav          PB    52   56              108   Bustin' Myths
+ 35    10302   Tirumala          Reyansh        PB    48   60              108   Bustin' Myths
+ 35    10345   Ye                Ange           CC    52   56              108   MNCCS Cheese
+ 40     9911   King              Kate           CC    50   56              106   MNCCS Meaws
+ 40     9889   Roth              Jace           SV    54   52              106   The Yggdrasil Yinzers
+ 40    10391   Love              Colette        RV    60   46              106   BC The Odin Guard
+ 40     9914   Tang              Allen          CC    48   58              106   MNCCS Cheese
+ 44     9900   Vogan             Quinn          SV    42   62              104   The Thorible Towels
+ 44    10353   Felger            Hayden         NB    52   52              104   BC The Norse Wall
+ 44     9746   Stoner            Jack           ML    50   54              104   The Yggdrasil Yinzers
+ 47     9742   Lortz             Brody          ML    46   56              102   The Rangor-Oakland
+ 47    10355   Guzo              Lachlan        NB    46   56              102   BC The Norse Wall
+ 47    10512   Patil             Nishika        NR    50   52              102   Northville Thunder Blades
+ 47    10509   Prescott          William        NR    46   56              102   Northville Thunder Blades
+ 51    10104   Kamal             Fayyad         PB    48   52              100   The Norse Riders
+ 51     9260   Goyal             Kabir          CM    56   44              100   CharMeck Nordic Nexus
+ 53     9908   Chen              Bizhen         CC    44   54               98   MNCCS Hamooda Habibi
+ 53    10508   Reddy             Gautham        NR    52   46               98   Northville Thunder Blades
+ 53     9713   Zeiler            Vincent        MN    46   52               98   The Bifrost Bridge Crew
+ 56    10201   Verbois           Peter          GC    54   40               94   The Midgard Warriors
+ 56     9762   Sepos             Jacqueline     GV    32   62               94   The Midgard Warriors
+ 56     9927   Goerdt            Lilliana       BE    48   46               94   BC The Viking Veil
+ 59    10341   Kou               Olivia         CC    48   44               92   MNCCS Cheese
+ 59    10338   Xiao              Su             CC    60   32               92   MNCCS Meaws
+ 59    10425   Walker            Victoria       DT    34   58               92   Det. Guardians of the Galaxy
+ 62    10487   Yeruva            Nathan         CM    42   48               90   CharMeck Nordic Nexus
+ 62    10211   Baughman          Gage           RO    44   46               90   BC The Odin Guard
+ 62    10486   Chowdhary         Avik           CM    62   28               90   CharMeck Nordic Nexus
+ 62    10167   Green             Kim            KC    46   44               90   Asgard's Army
+ 66    10099   Bartolini         Micah          PB    40   48               88   Bustin' Myths
+ 67    10102   Foldes            Alexander (AJ) PB    50   36               86   The Norse Riders
+ 67     9259   Gokulakrishnan    Adithan        CM    52   34               86   CharMeck Nordic Nexus
+ 67    10343   Song              Brandon        CC    44   42               86   MNCCS Dino Nuggets
+ 67    10521   Vinson            Devon          DT    40   46               86   Detroit Goal Setters
+ 71    10396   Corless           Graham         BL    36   48               84   BC The Odin Guard
+ 72    10324   Murphy            Nolan          FR    48   34               82   BC The Odin Guard
+ 72     9940   King              Carlos         DT    38   44               82   Detroit Goal Setters
+ 72     9899   Grider            Nora           SV    48   34               82   The Rangor-Oakland
+                                                                                              Page 2 of 9
+                              2026 AGLOA National Tournament
+                          Elementary Division Theme Standings as of 4/27/2026 12:48:40PM
+ 72    9833   Kaskalavich      Naomi           FR    40   42               82   BC Valhalla Vanguard
+ 76    9748   Tedesco          Dominic         ML    48   32               80   The Hammer Time Heroes
+ 76   10246   Reed             Sacha           GV    38   42               80   The Midgard Warriors
+ 76   10277   Morton           Eloise          SV    34   46               80   The Rangor-Oakland
+ 76   10282   Brown            Liam            SV    36   44               80   The Bifrost Bridge Crew
+ 80   10386   Abraham          Reese           SV    40   39               79   Elem Theme WPAGL Individuals
+ 81   10392   Maietta          Mason           RV    38   40               78   BC Purple Reign of Pain
+ 81   10202   Bestwick         Cameron         GC    50   28               78   The Midgard Warriors
+ 83   10297   Hammad           Dean            PB    40   36               76   The Norse Riders
+ 83    9819   Tate             Cameron         BF    44   32               76   OreOud and Odin
+ 85   10281   Boopathi         Ruhan           SV    40   34               74   Elem Theme WPAGL Individuals
+ 85   10499   Jones            Jackson         UM    34   40               74   Tiger Ambush
+ 85    9855   Schweikert       Mason           AM    34   40               74   BC Valhalla Vanguard
+ 88   10041   Williamson       Mina            DT    30   42               72   Det. Guardians of the Galaxy
+ 88   10326   Carr             Alexa           FR    30   42               72   BC The Norse Wall
+ 88   10428   Richards         Christian       DT    46   26               72   Detroit Goal Setters
+ 88   10388   Duca             Eva             BX    28   44               72   BC The Odin Guard
+ 88    9938   Jackson          Lyric           DT    36   36               72   Det. Guardians of the Galaxy
+ 88   10304   Vishnuvardhan    Dhruv           PB    40   32               72   The Norse Riders
+ 88   10421   Polk             Windsor         DT    24   48               72   Bates The Avengers'
+ 88    9740   Dutta            Aadit           ML    42   30               72   The Hammer Time Heroes
+ 96   10397   Davis            Logan           BL    24   46               70   BC The Norse Wall
+ 96   10229   Fabanich         Luca            AM    40   30               70   BC Purple Reign of Pain
+ 98   10417   Anderson         Alyssa          DT    44   24               68   Bates The Avengers'
+ 98   10234   Tabora           Ashley          SM    44   24               68   BC The Viking Veil
+100   10040   Williamson       Mila            DT    30   36               66   Det. Guardians of the Galaxy
+100   10039   Thomas           Kacy            DT    32   34               66   Det. Guardians of the Galaxy
+100   10431   Joyner           Royce           DT    40   26               66   Detroit Goal Setters
+100   10430   Coleman          Chase           DT    22   44               66   Detroit Goal Setters
+100   10275   Perry            Danika          SV    36   30               66   The Yggdrasil Yinzers
+100   10485   Deepak           Laksh           CM    24   42               66   CharMeck Nordic Nexus
+106   10333   Pflugh           Farah           CV    26   38               64   BC Valhalla Vanguard
+106   10207   Dilla            Wiley           MN    24   40               64   The Rangor-Oakland
+106   10495   Horne            Lyric           UM    36   28               64   Tiger Ambush
+109   10349   Wistuk-Hirst     Alivia          NB    32   30               62   BC Purple Reign of Pain
+110   10233   Morimando        Reagan          HI    30   30               60   The Midgard Warriors
+110   10377   Fetrow           Austin          BE    30   30               60   BC The Viking Veil
+110   10109   Orejarena        Christopher     PB    22   38               60   OreOud and Odin
+113   10215   Bryant Jr.       Jerome          BF    38   20               58   BC Valhalla Vanguard
+114    9983   Yendrapalli      Diya            NR    28   28               56   Northville Out 4 Redemption
+114   10424   Ross             Christina       DT    30   26               56   Bates The Avengers'
+114   10496   Parker           Jaiden          UM    26   30               56   Tiger Ambush
+114   10420   Parks            Bailey          DT    32   24               56   Bates The Avengers'
+114    9823   Baumgartel       Maddox          BF    30   26               56   BC Valhalla Vanguard
+119   10498   Dorsey           Noah            UM    32   20               52   Tiger Ambush
+119   10489   Das              Sahas           CM    26   26               52   Elem Theme WPAGL Individuals
+121   10497   Asberry          Slyvester       UM    28   22               50   Tiger Ambush
+121   10354   Hough            Joseph          NB    22   28               50   OreOud and Odin
+123   10227   Brodmerkel       Cameron         AM    32   16               48   BC Purple Reign of Pain
+123   10225   Gilbert          Taylor          AM    22   26               48   BC Purple Reign of Pain
+123   10208   Kim              Kaitlin         MN    24   24               48   Elem Theme WPAGL Individuals
+123    9884   Estock           Hailey          SV    20   28               48   The Bifrost Bridge Crew
+127   10298   Oudadsse         Lina            PB    20   26               46   OreOud and Odin
+128   10393   Zewe             Evelyn          RV    22   22               44   OreOud and Odin
+128   10209   Ogurchak         Levi            MN    26   18               44   The Bifrost Bridge Crew
+130   10280   Chittock         Adam            SV    20   18               38   The Rangor-Oakland
+131    9745   Prosser          Liam            ML    14   20               34   The Bifrost Bridge Crew
+132   10419   Dixon            Simone          DT     8   16               24   Bates The Avengers'
+
+
+
+
+                                                                                             Page 3 of 9
+                       2026 AGLOA National Tournament
+                     Elementary Division Theme Standings as of 4/27/2026 12:48:40PM
+Section: A
+Rank     ID Team Name                                                 GEO  1   2        3       4 Total
+  1      66 MNCCS Meaws                                               CC 308 278                    586
+  2      67 MNCCS Dino Nuggets                                        CC 284 290                    574
+  2      53 The Thorible Towels                                       WP 268 306                    574
+  4      63 MNCCS Hamooda Habibi                                      CC 278 290                    568
+  5      65 MNCCS Cheese                                              CC 274 290                    564
+  6     640 Northville Out 4 Redemption                               NR 282 278                    560
+  7     430 Bustin' Myths                                             PB 266 288                    554
+  7     247 Asgard's Army                                             IU 268 286                    554
+  9     641 Northville Thunder Blades                                 NR 266 284                    550
+ 10      54 The Yggdrasil Yinzers                                     WP 254 256                    510
+ 11      55 The Hammer Time Heroes                                    WP 272 228                    500
+ 12     434 The Norse Riders                                          PB 242 220                    462
+ 13     309 BC The Norse Wall                                         BE 212 244                    456
+ 14     310 BC The Odin Guard                                         BE 216 218                    434
+ 15     612 CharMeck Nordic Nexus                                     CM 236 196                    432
+ 16     248 The Midgard Warriors                                      IU 204 202                    406
+ 17     619 Detroit Goal Setters                                      DT 186 186                    372
+ 18     543 Det. Guardians of the Galaxy                              DT 162 206                    368
+ 19      56 The Rangor-Oakland                                        WP 172 194                    366
+ 20     311 BC Valhalla Vanguard                                      BE 168 166                    334
+ 21     312 BC Purple Reign of Pain                                   BE 164 142                    306
+ 22      57 The Bifrost Bridge Crew                                   WP 142 162                    304
+ 23     522 Tiger Ambush                                              UM 156 140                    296
+ 24     530 Bates The Avengers'                                       DT 138 138                    276
+ 24     557 OreOud and Odin                                           ZZ 130 146                    276
+ 26      58 Elem Theme WPAGL Individuals                              ZZ 130 123                    253
+ 27     314 BC The Viking Veil                                        BE 122 100                    222
+
+
+
+
+                                                                                      Page 4 of 9
+                                2026 AGLOA National Tournament
+                           Elementary Division Theme Standings as of 4/27/2026 12:48:40PM
+Rank     ID LAST                FIRST             GEO   1    2     3    4 Total Team
+  1     9982   Yan               Ethan          NR    66   72              138   Northville Out 4 Redemption
+  2    10507   Venkatesh         Raghav         NR    66   72              138   Northville Thunder Blades
+  3    10339   Lu                Anna           CC    72   66              138   MNCCS Meaws
+  4    10340   You               Victoria       CC    66   66              132   MNCCS Cheese
+  5    10115   Unnam             Shaurya        PB    66   64              130   Bustin' Myths
+  6    10108   Nemzer            Joseph         PB    64   64              128   The Norse Riders
+  7    10510   Kuthiala          Shiv           NR    60   66              126   Northville Out 4 Redemption
+  7    10344   Yu                Emma           CC    56   70              126   MNCCS Dino Nuggets
+  7     9916   Zhou              Michelle       CC    60   66              126   MNCCS Meaws
+  7     9915   Xie               Joshua         CC    60   66              126   MNCCS Cheese
+  7     9913   Lou               Chelsea        CC    60   66              126   MNCCS Hamooda Habibi
+ 12     9715   Johnson           Greta          MN    60   64              124   The Thorible Towels
+ 12     9909   Hu                Yunke (Lily) CC      66   58              124   MNCCS Meaws
+ 12    10342   Moerland          Henry          CC    58   66              124   MNCCS Dino Nuggets
+ 15    10511   Tiruveedhula      Aaravsai       NR    66   56              122   Northville Out 4 Redemption
+ 15     9438   Cao               Claire         CC    62   60              122   MNCCS Hamooda Habibi
+ 15    10291   Brocklehurst      Griffin        LV    62   60              122   Asgard's Army
+ 15    10184   Krishna           Satvik         ML    66   56              122   The Hammer Time Heroes
+ 19    10346   Zhang             Baowen         CC    64   56              120   MNCCS Dino Nuggets
+ 19    10301   Thompson          Arnas          PB    60   60              120   Bustin' Myths
+ 19     9840   Hazi              Henry          ME    66   54              120   Asgard's Army
+ 19     9714   Clermont          Cosette        MN    54   66              120   The Yggdrasil Yinzers
+ 23     9981   Gogna             Neil           NR    62   56              118   Northville Out 4 Redemption
+ 23    10347   Gonzalez          Eric           CC    62   56              118   MNCCS Dino Nuggets
+ 23     9747   Strauss           Fritz          ML    56   62              118   The Thorible Towels
+ 26     9755   Dunbar            William        ML    56   58              114   The Hammer Time Heroes
+ 26    10276   Montgomery        Maddie         SV    56   58              114   The Thorible Towels
+ 26    10279   Taquabo           Kaleb          SV    60   54              114   The Yggdrasil Yinzers
+ 26    10232   Sciaretta         Elliana        HI    44   70              114   Asgard's Army
+ 26    10249   Flowers           Rosalee        AV    54   60              114   The Thorible Towels
+ 31     9917   Xia               Avery          CC    58   54              112   MNCCS Hamooda Habibi
+ 31    10273   Moulton           Lizzie         SV    60   52              112   The Hammer Time Heroes
+ 33     9910   Ji                Jason          CC    54   56              110   MNCCS Hamooda Habibi
+ 33    10506   Bajaj             Veer           NR    52   58              110   Northville Thunder Blades
+ 35     9781   Johns             Ethan          WM    50   58              108   Asgard's Army
+ 35    10390   Gebhart           Charlotte      RV    60   48              108   BC The Norse Wall
+ 35    10303   Ved               Aarav          PB    52   56              108   Bustin' Myths
+ 35    10302   Tirumala          Reyansh        PB    48   60              108   Bustin' Myths
+ 35    10345   Ye                Ange           CC    52   56              108   MNCCS Cheese
+ 40     9911   King              Kate           CC    50   56              106   MNCCS Meaws
+ 40     9889   Roth              Jace           SV    54   52              106   The Yggdrasil Yinzers
+ 40    10391   Love              Colette        RV    60   46              106   BC The Odin Guard
+ 40     9914   Tang              Allen          CC    48   58              106   MNCCS Cheese
+ 44     9900   Vogan             Quinn          SV    42   62              104   The Thorible Towels
+ 44    10353   Felger            Hayden         NB    52   52              104   BC The Norse Wall
+ 44     9746   Stoner            Jack           ML    50   54              104   The Yggdrasil Yinzers
+ 47     9742   Lortz             Brody          ML    46   56              102   The Rangor-Oakland
+ 47    10355   Guzo              Lachlan        NB    46   56              102   BC The Norse Wall
+ 47    10512   Patil             Nishika        NR    50   52              102   Northville Thunder Blades
+ 47    10509   Prescott          William        NR    46   56              102   Northville Thunder Blades
+ 51    10104   Kamal             Fayyad         PB    48   52              100   The Norse Riders
+ 51     9260   Goyal             Kabir          CM    56   44              100   CharMeck Nordic Nexus
+ 53     9908   Chen              Bizhen         CC    44   54               98   MNCCS Hamooda Habibi
+ 53    10508   Reddy             Gautham        NR    52   46               98   Northville Thunder Blades
+ 53     9713   Zeiler            Vincent        MN    46   52               98   The Bifrost Bridge Crew
+ 56    10201   Verbois           Peter          GC    54   40               94   The Midgard Warriors
+ 56     9762   Sepos             Jacqueline     GV    32   62               94   The Midgard Warriors
+ 56     9927   Goerdt            Lilliana       BE    48   46               94   BC The Viking Veil
+ 59    10341   Kou               Olivia         CC    48   44               92   MNCCS Cheese
+ 59    10338   Xiao              Su             CC    60   32               92   MNCCS Meaws
+ 59    10425   Walker            Victoria       DT    34   58               92   Det. Guardians of the Galaxy
+ 62    10487   Yeruva            Nathan         CM    42   48               90   CharMeck Nordic Nexus
+ 62    10211   Baughman          Gage           RO    44   46               90   BC The Odin Guard
+ 62    10486   Chowdhary         Avik           CM    62   28               90   CharMeck Nordic Nexus
+ 62    10167   Green             Kim            KC    46   44               90   Asgard's Army
+ 66    10099   Bartolini         Micah          PB    40   48               88   Bustin' Myths
+ 67    10102   Foldes            Alexander (AJ) PB    50   36               86   The Norse Riders
+ 67     9259   Gokulakrishnan    Adithan        CM    52   34               86   CharMeck Nordic Nexus
+ 67    10343   Song              Brandon        CC    44   42               86   MNCCS Dino Nuggets
+ 67    10521   Vinson            Devon          DT    40   46               86   Detroit Goal Setters
+ 71    10396   Corless           Graham         BL    36   48               84   BC The Odin Guard
+ 72    10324   Murphy            Nolan          FR    48   34               82   BC The Odin Guard
+ 72     9940   King              Carlos         DT    38   44               82   Detroit Goal Setters
+ 72     9899   Grider            Nora           SV    48   34               82   The Rangor-Oakland
+                                                                                              Page 5 of 9
+                              2026 AGLOA National Tournament
+                          Elementary Division Theme Standings as of 4/27/2026 12:48:40PM
+ 72    9833   Kaskalavich      Naomi           FR    40   42               82   BC Valhalla Vanguard
+ 76    9748   Tedesco          Dominic         ML    48   32               80   The Hammer Time Heroes
+ 76   10246   Reed             Sacha           GV    38   42               80   The Midgard Warriors
+ 76   10277   Morton           Eloise          SV    34   46               80   The Rangor-Oakland
+ 76   10282   Brown            Liam            SV    36   44               80   The Bifrost Bridge Crew
+ 80   10386   Abraham          Reese           SV    40   39               79   Elem Theme WPAGL Individuals
+ 81   10392   Maietta          Mason           RV    38   40               78   BC Purple Reign of Pain
+ 81   10202   Bestwick         Cameron         GC    50   28               78   The Midgard Warriors
+ 83   10297   Hammad           Dean            PB    40   36               76   The Norse Riders
+ 83    9819   Tate             Cameron         BF    44   32               76   OreOud and Odin
+ 85   10281   Boopathi         Ruhan           SV    40   34               74   Elem Theme WPAGL Individuals
+ 85   10499   Jones            Jackson         UM    34   40               74   Tiger Ambush
+ 85    9855   Schweikert       Mason           AM    34   40               74   BC Valhalla Vanguard
+ 88   10041   Williamson       Mina            DT    30   42               72   Det. Guardians of the Galaxy
+ 88   10326   Carr             Alexa           FR    30   42               72   BC The Norse Wall
+ 88   10428   Richards         Christian       DT    46   26               72   Detroit Goal Setters
+ 88   10388   Duca             Eva             BX    28   44               72   BC The Odin Guard
+ 88    9938   Jackson          Lyric           DT    36   36               72   Det. Guardians of the Galaxy
+ 88   10304   Vishnuvardhan    Dhruv           PB    40   32               72   The Norse Riders
+ 88   10421   Polk             Windsor         DT    24   48               72   Bates The Avengers'
+ 88    9740   Dutta            Aadit           ML    42   30               72   The Hammer Time Heroes
+ 96   10397   Davis            Logan           BL    24   46               70   BC The Norse Wall
+ 96   10229   Fabanich         Luca            AM    40   30               70   BC Purple Reign of Pain
+ 98   10417   Anderson         Alyssa          DT    44   24               68   Bates The Avengers'
+ 98   10234   Tabora           Ashley          SM    44   24               68   BC The Viking Veil
+100   10040   Williamson       Mila            DT    30   36               66   Det. Guardians of the Galaxy
+100   10039   Thomas           Kacy            DT    32   34               66   Det. Guardians of the Galaxy
+100   10431   Joyner           Royce           DT    40   26               66   Detroit Goal Setters
+100   10430   Coleman          Chase           DT    22   44               66   Detroit Goal Setters
+100   10275   Perry            Danika          SV    36   30               66   The Yggdrasil Yinzers
+100   10485   Deepak           Laksh           CM    24   42               66   CharMeck Nordic Nexus
+106   10333   Pflugh           Farah           CV    26   38               64   BC Valhalla Vanguard
+106   10207   Dilla            Wiley           MN    24   40               64   The Rangor-Oakland
+106   10495   Horne            Lyric           UM    36   28               64   Tiger Ambush
+109   10349   Wistuk-Hirst     Alivia          NB    32   30               62   BC Purple Reign of Pain
+110   10233   Morimando        Reagan          HI    30   30               60   The Midgard Warriors
+110   10377   Fetrow           Austin          BE    30   30               60   BC The Viking Veil
+110   10109   Orejarena        Christopher     PB    22   38               60   OreOud and Odin
+113   10215   Bryant Jr.       Jerome          BF    38   20               58   BC Valhalla Vanguard
+114    9983   Yendrapalli      Diya            NR    28   28               56   Northville Out 4 Redemption
+114   10424   Ross             Christina       DT    30   26               56   Bates The Avengers'
+114   10496   Parker           Jaiden          UM    26   30               56   Tiger Ambush
+114   10420   Parks            Bailey          DT    32   24               56   Bates The Avengers'
+114    9823   Baumgartel       Maddox          BF    30   26               56   BC Valhalla Vanguard
+119   10498   Dorsey           Noah            UM    32   20               52   Tiger Ambush
+119   10489   Das              Sahas           CM    26   26               52   Elem Theme WPAGL Individuals
+121   10497   Asberry          Slyvester       UM    28   22               50   Tiger Ambush
+121   10354   Hough            Joseph          NB    22   28               50   OreOud and Odin
+123   10227   Brodmerkel       Cameron         AM    32   16               48   BC Purple Reign of Pain
+123   10225   Gilbert          Taylor          AM    22   26               48   BC Purple Reign of Pain
+123   10208   Kim              Kaitlin         MN    24   24               48   Elem Theme WPAGL Individuals
+123    9884   Estock           Hailey          SV    20   28               48   The Bifrost Bridge Crew
+127   10298   Oudadsse         Lina            PB    20   26               46   OreOud and Odin
+128   10393   Zewe             Evelyn          RV    22   22               44   OreOud and Odin
+128   10209   Ogurchak         Levi            MN    26   18               44   The Bifrost Bridge Crew
+130   10280   Chittock         Adam            SV    20   18               38   The Rangor-Oakland
+131    9745   Prosser          Liam            ML    14   20               34   The Bifrost Bridge Crew
+132   10419   Dixon            Simone          DT     8   16               24   Bates The Avengers'
+
+
+
+
+                                                                                             Page 6 of 9
+                       2026 AGLOA National Tournament
+                     Elementary Division Theme Standings as of 4/27/2026 12:48:40PM
+Section: A
+Rank     ID Team Name                                                 GEO  1   2        3       4 Total
+  1      66 MNCCS Meaws                                               CC 308 278                    586
+  2      67 MNCCS Dino Nuggets                                        CC 284 290                    574
+  2      53 The Thorible Towels                                       WP 268 306                    574
+  4      63 MNCCS Hamooda Habibi                                      CC 278 290                    568
+  5      65 MNCCS Cheese                                              CC 274 290                    564
+  6     640 Northville Out 4 Redemption                               NR 282 278                    560
+  7     430 Bustin' Myths                                             PB 266 288                    554
+  7     247 Asgard's Army                                             IU 268 286                    554
+  9     641 Northville Thunder Blades                                 NR 266 284                    550
+ 10      54 The Yggdrasil Yinzers                                     WP 254 256                    510
+ 11      55 The Hammer Time Heroes                                    WP 272 228                    500
+ 12     434 The Norse Riders                                          PB 242 220                    462
+ 13     309 BC The Norse Wall                                         BE 212 244                    456
+ 14     310 BC The Odin Guard                                         BE 216 218                    434
+ 15     612 CharMeck Nordic Nexus                                     CM 236 196                    432
+ 16     248 The Midgard Warriors                                      IU 204 202                    406
+ 17     619 Detroit Goal Setters                                      DT 186 186                    372
+ 18     543 Det. Guardians of the Galaxy                              DT 162 206                    368
+ 19      56 The Rangor-Oakland                                        WP 172 194                    366
+ 20     311 BC Valhalla Vanguard                                      BE 168 166                    334
+ 21     312 BC Purple Reign of Pain                                   BE 164 142                    306
+ 22      57 The Bifrost Bridge Crew                                   WP 142 162                    304
+ 23     522 Tiger Ambush                                              UM 156 140                    296
+ 24     530 Bates The Avengers'                                       DT 138 138                    276
+ 24     557 OreOud and Odin                                           ZZ 130 146                    276
+ 26      58 Elem Theme WPAGL Individuals                              ZZ 130 123                    253
+ 27     314 BC The Viking Veil                                        BE 122 100                    222
+
+
+
+
+                                                                                      Page 7 of 9
+                                2026 AGLOA National Tournament
+                           Elementary Division Theme Standings as of 4/27/2026 12:48:40PM
+Rank     ID LAST                FIRST             GEO   1    2     3    4 Total Team
+  1     9982   Yan               Ethan          NR    66   72              138   Northville Out 4 Redemption
+  2    10507   Venkatesh         Raghav         NR    66   72              138   Northville Thunder Blades
+  3    10339   Lu                Anna           CC    72   66              138   MNCCS Meaws
+  4    10340   You               Victoria       CC    66   66              132   MNCCS Cheese
+  5    10115   Unnam             Shaurya        PB    66   64              130   Bustin' Myths
+  6    10108   Nemzer            Joseph         PB    64   64              128   The Norse Riders
+  7    10510   Kuthiala          Shiv           NR    60   66              126   Northville Out 4 Redemption
+  7    10344   Yu                Emma           CC    56   70              126   MNCCS Dino Nuggets
+  7     9916   Zhou              Michelle       CC    60   66              126   MNCCS Meaws
+  7     9915   Xie               Joshua         CC    60   66              126   MNCCS Cheese
+  7     9913   Lou               Chelsea        CC    60   66              126   MNCCS Hamooda Habibi
+ 12     9715   Johnson           Greta          MN    60   64              124   The Thorible Towels
+ 12     9909   Hu                Yunke (Lily) CC      66   58              124   MNCCS Meaws
+ 12    10342   Moerland          Henry          CC    58   66              124   MNCCS Dino Nuggets
+ 15    10511   Tiruveedhula      Aaravsai       NR    66   56              122   Northville Out 4 Redemption
+ 15     9438   Cao               Claire         CC    62   60              122   MNCCS Hamooda Habibi
+ 15    10291   Brocklehurst      Griffin        LV    62   60              122   Asgard's Army
+ 15    10184   Krishna           Satvik         ML    66   56              122   The Hammer Time Heroes
+ 19    10346   Zhang             Baowen         CC    64   56              120   MNCCS Dino Nuggets
+ 19    10301   Thompson          Arnas          PB    60   60              120   Bustin' Myths
+ 19     9840   Hazi              Henry          ME    66   54              120   Asgard's Army
+ 19     9714   Clermont          Cosette        MN    54   66              120   The Yggdrasil Yinzers
+ 23     9981   Gogna             Neil           NR    62   56              118   Northville Out 4 Redemption
+ 23    10347   Gonzalez          Eric           CC    62   56              118   MNCCS Dino Nuggets
+ 23     9747   Strauss           Fritz          ML    56   62              118   The Thorible Towels
+ 26     9755   Dunbar            William        ML    56   58              114   The Hammer Time Heroes
+ 26    10276   Montgomery        Maddie         SV    56   58              114   The Thorible Towels
+ 26    10279   Taquabo           Kaleb          SV    60   54              114   The Yggdrasil Yinzers
+ 26    10232   Sciaretta         Elliana        HI    44   70              114   Asgard's Army
+ 26    10249   Flowers           Rosalee        AV    54   60              114   The Thorible Towels
+ 31     9917   Xia               Avery          CC    58   54              112   MNCCS Hamooda Habibi
+ 31    10273   Moulton           Lizzie         SV    60   52              112   The Hammer Time Heroes
+ 33     9910   Ji                Jason          CC    54   56              110   MNCCS Hamooda Habibi
+ 33    10506   Bajaj             Veer           NR    52   58              110   Northville Thunder Blades
+ 35     9781   Johns             Ethan          WM    50   58              108   Asgard's Army
+ 35    10390   Gebhart           Charlotte      RV    60   48              108   BC The Norse Wall
+ 35    10303   Ved               Aarav          PB    52   56              108   Bustin' Myths
+ 35    10302   Tirumala          Reyansh        PB    48   60              108   Bustin' Myths
+ 35    10345   Ye                Ange           CC    52   56              108   MNCCS Cheese
+ 40     9911   King              Kate           CC    50   56              106   MNCCS Meaws
+ 40     9889   Roth              Jace           SV    54   52              106   The Yggdrasil Yinzers
+ 40    10391   Love              Colette        RV    60   46              106   BC The Odin Guard
+ 40     9914   Tang              Allen          CC    48   58              106   MNCCS Cheese
+ 44     9900   Vogan             Quinn          SV    42   62              104   The Thorible Towels
+ 44    10353   Felger            Hayden         NB    52   52              104   BC The Norse Wall
+ 44     9746   Stoner            Jack           ML    50   54              104   The Yggdrasil Yinzers
+ 47     9742   Lortz             Brody          ML    46   56              102   The Rangor-Oakland
+ 47    10355   Guzo              Lachlan        NB    46   56              102   BC The Norse Wall
+ 47    10512   Patil             Nishika        NR    50   52              102   Northville Thunder Blades
+ 47    10509   Prescott          William        NR    46   56              102   Northville Thunder Blades
+ 51    10104   Kamal             Fayyad         PB    48   52              100   The Norse Riders
+ 51     9260   Goyal             Kabir          CM    56   44              100   CharMeck Nordic Nexus
+ 53     9908   Chen              Bizhen         CC    44   54               98   MNCCS Hamooda Habibi
+ 53    10508   Reddy             Gautham        NR    52   46               98   Northville Thunder Blades
+ 53     9713   Zeiler            Vincent        MN    46   52               98   The Bifrost Bridge Crew
+ 56    10201   Verbois           Peter          GC    54   40               94   The Midgard Warriors
+ 56     9762   Sepos             Jacqueline     GV    32   62               94   The Midgard Warriors
+ 56     9927   Goerdt            Lilliana       BE    48   46               94   BC The Viking Veil
+ 59    10341   Kou               Olivia         CC    48   44               92   MNCCS Cheese
+ 59    10338   Xiao              Su             CC    60   32               92   MNCCS Meaws
+ 59    10425   Walker            Victoria       DT    34   58               92   Det. Guardians of the Galaxy
+ 62    10487   Yeruva            Nathan         CM    42   48               90   CharMeck Nordic Nexus
+ 62    10211   Baughman          Gage           RO    44   46               90   BC The Odin Guard
+ 62    10486   Chowdhary         Avik           CM    62   28               90   CharMeck Nordic Nexus
+ 62    10167   Green             Kim            KC    46   44               90   Asgard's Army
+ 66    10099   Bartolini         Micah          PB    40   48               88   Bustin' Myths
+ 67    10102   Foldes            Alexander (AJ) PB    50   36               86   The Norse Riders
+ 67     9259   Gokulakrishnan    Adithan        CM    52   34               86   CharMeck Nordic Nexus
+ 67    10343   Song              Brandon        CC    44   42               86   MNCCS Dino Nuggets
+ 67    10521   Vinson            Devon          DT    40   46               86   Detroit Goal Setters
+ 71    10396   Corless           Graham         BL    36   48               84   BC The Odin Guard
+ 72    10324   Murphy            Nolan          FR    48   34               82   BC The Odin Guard
+ 72     9940   King              Carlos         DT    38   44               82   Detroit Goal Setters
+ 72     9899   Grider            Nora           SV    48   34               82   The Rangor-Oakland
+                                                                                              Page 8 of 9
+                              2026 AGLOA National Tournament
+                          Elementary Division Theme Standings as of 4/27/2026 12:48:40PM
+ 72    9833   Kaskalavich      Naomi           FR    40   42               82   BC Valhalla Vanguard
+ 76    9748   Tedesco          Dominic         ML    48   32               80   The Hammer Time Heroes
+ 76   10246   Reed             Sacha           GV    38   42               80   The Midgard Warriors
+ 76   10277   Morton           Eloise          SV    34   46               80   The Rangor-Oakland
+ 76   10282   Brown            Liam            SV    36   44               80   The Bifrost Bridge Crew
+ 80   10386   Abraham          Reese           SV    40   39               79   Elem Theme WPAGL Individuals
+ 81   10392   Maietta          Mason           RV    38   40               78   BC Purple Reign of Pain
+ 81   10202   Bestwick         Cameron         GC    50   28               78   The Midgard Warriors
+ 83   10297   Hammad           Dean            PB    40   36               76   The Norse Riders
+ 83    9819   Tate             Cameron         BF    44   32               76   OreOud and Odin
+ 85   10281   Boopathi         Ruhan           SV    40   34               74   Elem Theme WPAGL Individuals
+ 85   10499   Jones            Jackson         UM    34   40               74   Tiger Ambush
+ 85    9855   Schweikert       Mason           AM    34   40               74   BC Valhalla Vanguard
+ 88   10041   Williamson       Mina            DT    30   42               72   Det. Guardians of the Galaxy
+ 88   10326   Carr             Alexa           FR    30   42               72   BC The Norse Wall
+ 88   10428   Richards         Christian       DT    46   26               72   Detroit Goal Setters
+ 88   10388   Duca             Eva             BX    28   44               72   BC The Odin Guard
+ 88    9938   Jackson          Lyric           DT    36   36               72   Det. Guardians of the Galaxy
+ 88   10304   Vishnuvardhan    Dhruv           PB    40   32               72   The Norse Riders
+ 88   10421   Polk             Windsor         DT    24   48               72   Bates The Avengers'
+ 88    9740   Dutta            Aadit           ML    42   30               72   The Hammer Time Heroes
+ 96   10397   Davis            Logan           BL    24   46               70   BC The Norse Wall
+ 96   10229   Fabanich         Luca            AM    40   30               70   BC Purple Reign of Pain
+ 98   10417   Anderson         Alyssa          DT    44   24               68   Bates The Avengers'
+ 98   10234   Tabora           Ashley          SM    44   24               68   BC The Viking Veil
+100   10040   Williamson       Mila            DT    30   36               66   Det. Guardians of the Galaxy
+100   10039   Thomas           Kacy            DT    32   34               66   Det. Guardians of the Galaxy
+100   10431   Joyner           Royce           DT    40   26               66   Detroit Goal Setters
+100   10430   Coleman          Chase           DT    22   44               66   Detroit Goal Setters
+100   10275   Perry            Danika          SV    36   30               66   The Yggdrasil Yinzers
+100   10485   Deepak           Laksh           CM    24   42               66   CharMeck Nordic Nexus
+106   10333   Pflugh           Farah           CV    26   38               64   BC Valhalla Vanguard
+106   10207   Dilla            Wiley           MN    24   40               64   The Rangor-Oakland
+106   10495   Horne            Lyric           UM    36   28               64   Tiger Ambush
+109   10349   Wistuk-Hirst     Alivia          NB    32   30               62   BC Purple Reign of Pain
+110   10233   Morimando        Reagan          HI    30   30               60   The Midgard Warriors
+110   10377   Fetrow           Austin          BE    30   30               60   BC The Viking Veil
+110   10109   Orejarena        Christopher     PB    22   38               60   OreOud and Odin
+113   10215   Bryant Jr.       Jerome          BF    38   20               58   BC Valhalla Vanguard
+114    9983   Yendrapalli      Diya            NR    28   28               56   Northville Out 4 Redemption
+114   10424   Ross             Christina       DT    30   26               56   Bates The Avengers'
+114   10496   Parker           Jaiden          UM    26   30               56   Tiger Ambush
+114   10420   Parks            Bailey          DT    32   24               56   Bates The Avengers'
+114    9823   Baumgartel       Maddox          BF    30   26               56   BC Valhalla Vanguard
+119   10498   Dorsey           Noah            UM    32   20               52   Tiger Ambush
+119   10489   Das              Sahas           CM    26   26               52   Elem Theme WPAGL Individuals
+121   10497   Asberry          Slyvester       UM    28   22               50   Tiger Ambush
+121   10354   Hough            Joseph          NB    22   28               50   OreOud and Odin
+123   10227   Brodmerkel       Cameron         AM    32   16               48   BC Purple Reign of Pain
+123   10225   Gilbert          Taylor          AM    22   26               48   BC Purple Reign of Pain
+123   10208   Kim              Kaitlin         MN    24   24               48   Elem Theme WPAGL Individuals
+123    9884   Estock           Hailey          SV    20   28               48   The Bifrost Bridge Crew
+127   10298   Oudadsse         Lina            PB    20   26               46   OreOud and Odin
+128   10393   Zewe             Evelyn          RV    22   22               44   OreOud and Odin
+128   10209   Ogurchak         Levi            MN    26   18               44   The Bifrost Bridge Crew
+130   10280   Chittock         Adam            SV    20   18               38   The Rangor-Oakland
+131    9745   Prosser          Liam            ML    14   20               34   The Bifrost Bridge Crew
+132   10419   Dixon            Simone          DT     8   16               24   Bates The Avengers'
+
+
+
+
+                                                                                             Page 9 of 9
+

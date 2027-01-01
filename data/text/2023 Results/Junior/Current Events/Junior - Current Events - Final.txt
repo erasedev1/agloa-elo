@@ -1,0 +1,135 @@
+                          2023 AGLOA National Tournament
+                       Junior Division Current Events Standings as of 4/23/2023 12:37:16PM
+Section: A
+Rank     ID Team Name                                                        GEO       1       2     3           4 Total
+   1   2796 Putin A Title                                                    PB      264     231                     495
+   2   2837 What Year is it?                                                 IU      226     169                     395
+   3   3029 Dethrone King Richard                                            WP      206     184                     390
+   4   2719 BCAGL Viruses                                                    BV      188     200                     388
+   5   2869 Spare Not Heir                                                   WP      200     149                     349
+   6   2831 One Jennifer Short                                               AA      234      84                     318
+   7   3006 Detroit Renaissance The Next Chapter                             DT      180     115                     295
+   8   2721 BCAGL Hurricanes                                                 BV      202      78                     280
+   9   2826 We Came for the Food                                             IU      156     120                     276
+  10   2723 BCAGL Voters                                                     BV      186      80                     266
+  11   2663 MNCCS Elliptical Clause                                          CC      168      80                     248
+  12   3032 Parasite Lost                                                    WP      174      71                     245
+  13   3035 River Rouge Ramblers                                             RR      154      84                     238
+  14   2991 Detroit Cass Far From Home                                       DT      182      46                     228
+  15   3030 Turbulent 2022                                                   WP      120      98                     218
+  16   2990 Detroit Cass No Way Home                                         DT      138      77                     215
+  17   3031 Mumified Goatalopes                                              WP      134      36                     170
+  18   3034 River Rouge Royals                                               RR      120      44                     164
+  19   2725 4 BCAGL + 1 Moon JR CE IND                                       BV      124      34                     158
+  20   3067 1 NO Jr CE Individual                                            NO       46      12                      58
+
+
+
+
+                                                                                                   Page 1 of 3
+                                  2023 AGLOA National Tournament
+                               Junior Division Current Events Standings as of 4/23/2023 12:37:16PM
+Rank    ID LAST                 FIRST               GEO     1     2     3     4 Total Team
+   1   8467 Alondra             Jeremiah          PB     62    63                125    Putin A Title
+   2   7484 Haas                Sam               BF     68    37                105    BCAGL Hurricanes
+   3   1300 Vukovcan            Ryan              HW     50    54                104    BCAGL Viruses
+   4   7673 Long                Lucas             AA     52    45                 97    One Jennifer Short
+   4   8549 Chen                Ethan             BF     52    45                 97    BCAGL Viruses
+   6   8129 Kauffman            Jared             MO     48    48                 96    What Year is it?
+   7   7619 McKinney            Mark              MO     38    57                 95    What Year is it?
+   7   7912 Lippert             Eli               SV     50    45                 95    Dethrone King Richard
+   9   2675 Gao                 Kai               PB     58    36                 94    Putin A Title
+   9   7382 Robbert             Daniel            PB     46    48                 94    Putin A Title
+  11   2677 McDermott           Patrick           PB     48    45                 93    Putin A Title
+  12   8908 Spence              Ameera            PB     50    39                 89    Putin A Title
+  13   8503 Horne               Shaun             DT     48    39                 87    Detroit Renaissance The Next Chapter
+  14   8035 Howlett             Shayne            BL     32    54                 86    BCAGL Viruses
+  15   7508 Altenhof            Ryan              MN     42    43                 85    Dethrone King Richard
+  15   7719 Deng                Shenhao           CC     60    25                 85    MNCCS Elliptical Clause
+  15   7669 Geyer               Rogan             AA     58    27                 85    One Jennifer Short
+  18   7487 Shaw                Christopher       GC     40    42                 82    We Came for the Food
+  18   7919 Grupp               Maddox            SV     42    40                 82    Dethrone King Richard
+  20   7821 Rowles              Dominic           ML     42    39                 81    Turbulent 2022
+  21   8484 Grimes              Tatum             RW     38    42                 80    Spare Not Heir
+  22   8132 Yorns               Peyton            MO     60    19                 79    What Year is it?
+  23   7909 Esni                Arvand            SV     44    34                 78    Spare Not Heir
+  24   8635 Mertz               Mia               GC     36    35                 71    We Came for the Food
+  24   7448 Ledet               Cruz              NO     48    23                 71    Parasite Lost
+  24   8299 Iyengar             Sanyog            NR     40    31                 71    Parasite Lost
+  24   7626 Wood                Maxwell           HK     42    29                 71    Spare Not Heir
+  24   9014 Harris              Patricia          DT     26    45                 71    Detroit Cass No Way Home
+  29   8507 Piper               Darius            DT     40    30                 70    Detroit Renaissance The Next Chapter
+  30   6846 Good                Samuel            BE     48    21                 69    BCAGL Voters
+  31   7929 Gangone             Trey              MO     42    24                 66    What Year is it?
+  32   7908 Kravec              Michael           SV     34    31                 65    Dethrone King Richard
+  32   9012 Gonzales-Riviera    Brizait           DT     46    19                 65    Detroit Cass Far From Home
+  34   9105 Pitts               Jaylen            RR     36    27                 63    River Rouge Ramblers
+  34   8699 Sahoo               Shivank           MA     38    25                 63    Dethrone King Richard
+  36   8269 Ghaffar             Sarah             SV     38    22                 60    Spare Not Heir
+  36   8478 Brown               Rocco             RW     38    22                 60    Spare Not Heir
+  36   8528 McConico            Ava               DT     26    34                 60    Detroit Renaissance The Next Chapter
+  39   7923 Whippo              Joey              MO     38    21                 59    What Year is it?
+  40   9053 Rudloff             Jacob             NO     46    12                 58    1 NO Jr CE Individual
+  41   8664 Brandon             Noah              FR     38    19                 57    BCAGL Voters
+  42   7621 Bissett             Leanna            HK     38    18                 56    Turbulent 2022
+  43   7597 Sutter              Ava               BE     26    29                 55    BCAGL Viruses
+  44   8646 Zito                Kylie             HW     32    22                 54    BCAGL Hurricanes
+  44   7228 Xu                  Andy              AA     30    24                 54    One Jennifer Short
+  44   7518 Arora-Jain          Divye             MN     38    16                 54    Mumified Goatalopes
+  47   7527 Newman              Kamryn            RO     38    14                 52    BCAGL Voters
+  47   9019 Young               Morgan            DT     36    16                 52    Detroit Cass Far From Home
+  49   7516 Alarcon             Ethan             MN     46     4                 50    Mumified Goatalopes
+  49   8493 Caldwell            Jyon              RR     32    18                 50    River Rouge Ramblers
+  51   7489 Hemmerlin           Deckoda           GC     22    27                 49    We Came for the Food
+  52   7670 Wu                  Jessica           AA     48     0                 48    One Jennifer Short
+  52   2099 Gibson              Sam               BF     26    22                 48    BCAGL Voters
+  54   8494 Williams-Watson     Trevarus          RR     20    27                 47    River Rouge Ramblers
+  54   7716 Gong                Ada               CC     32    15                 47    MNCCS Elliptical Clause
+  54   8843 Rodgers             Cora              BE     26    21                 47    4 BCAGL + 1 Moon JR CE IND
+  57   9109 Reese               Parris            RR     46     0                 46    River Rouge Ramblers
+  57   1302 Honeywill           Allison           HW     28    18                 46    BCAGL Viruses
+  57   8663 Reynolds            Calla             FR     34    12                 46    BCAGL Hurricanes
+  57   7718 Ye                  Huawei            CC     28    18                 46    MNCCS Elliptical Clause
+  61   7425 jayaraman           Rohin             SV     24    21                 45    Turbulent 2022
+  61   8616 Sanchez             Adrian            MN     38     7                 45    Parasite Lost
+  63   9011 Gomez               Keiry             DT     34     8                 42    Detroit Cass Far From Home
+  63   7853 Cunningham          Abby              GC     36     6                 42    We Came for the Food
+  65   9018 Saeed               Zahid             DT     32     9                 41    Detroit Cass No Way Home
+  65   7720 Tian                Haochen           CC     24    17                 41    MNCCS Elliptical Clause
+  65   9112 Moore               Lamar             RR     18    23                 41    River Rouge Royals
+  68   8016 Spilsbury           Elizabeth         BF     36     4                 40    BCAGL Voters
+  69   9048 Thomas              Chasiti           DT     30     9                 39    Detroit Renaissance The Next Chapter
+  69   9107 Smith               Lamoni            RR     30     9                 39    River Rouge Royals
+  69   8511 Ukomadu             Jeniffer          DT     36     3                 39    Detroit Renaissance The Next Chapter
+  69   8125 Caldarelli          Dustin            MN     26    13                 39    Parasite Lost
+  69   8031 Yellock             Tia               RO     38     1                 39    BCAGL Hurricanes
+  74   9010 Dallas              Brandee           DT     32     6                 38    Detroit Cass No Way Home
+                                                                                                         Page 2 of 3
+                               2023 AGLOA National Tournament
+                            Junior Division Current Events Standings as of 4/23/2023 12:37:16PM
+74   8262 Schmitz            Nicholas          MA     30     8                  38   4 BCAGL + 1 Moon JR CE IND
+76   8504 Kimbrough          Nadia             DT     22    14                  36   Detroit Cass No Way Home
+76   8032 Bable              Patrick           RO     30     6                  36   BCAGL Hurricanes
+76   8994 Ali                Fahima            DT     34     2                  36   Detroit Cass Far From Home
+76   8736 Bischof            Jarod             HK     16    20                  36   Turbulent 2022
+80   8264 Kapoor             Shaurya           MA     32     3                  35   Mumified Goatalopes
+81   8426 Lee                Jayeun            AA     46   -12                  34   One Jennifer Short
+82   9015 Hunter             Celes             DT     32     1                  33   Detroit Cass Far From Home
+82   9111 Williams-Watson    Tabyius           RR     34    -1                  33   River Rouge Royals
+84   9114 Smith              Dhondre           RR     20    12                  32   River Rouge Ramblers
+84   9106 Pitts              Rayzaun           RR     24     8                  32   River Rouge Royals
+84   7851 Jackson            Amelia            GC     22    10                  32   We Came for the Food
+87   8267 Mandani            Samarth           MA     18    13                  31   Mumified Goatalopes
+88   6817 Weir               Brianna           BL     22     8                  30   4 BCAGL + 1 Moon JR CE IND
+89   7717 Zhang              Ella              CC     24     5                  29   MNCCS Elliptical Clause
+89   9016 Jacy               Onanna            DT     26     3                  29   Detroit Cass No Way Home
+91   7844 Thompkins          Sa'Miyah          BF     20     6                  26   4 BCAGL + 1 Moon JR CE IND
+92   9108 Harris             Alivia            RR     14     5                  19   River Rouge Royals
+92   7925 Freet              Taylor            MO     22    -3                  19   Parasite Lost
+94   8659 McCaughtry         Jazmyne           BF     26    -9                  17   4 BCAGL + 1 Moon JR CE IND
+
+
+
+
+                                                                                                      Page 3 of 3
+

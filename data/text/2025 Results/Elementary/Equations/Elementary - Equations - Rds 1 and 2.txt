@@ -1,0 +1,607 @@
+                          2025 AGLOA National Tournament
+                       Elementary Division Equations Standings as of 4/27/2025 3:59:34PM
+Section: A
+Rank     ID Team Name                                                       GEO       1     2     3        4 Total
+   1   3614 NOAGL Appeal to Victory                                         NO       23    29     0             52
+   2   3861 Pi-Tastic                                                       IU       23    24     0             47
+   2   3955 The Albert Finesteins                                           AA       20    27     0             47
+   4   3674 Inside-Out Cube                                                 WP       29    17     0             46
+   4   3970 MNCCS Factorials                                                CC       24    22     0             46
+   6   4064 Peppa's Family                                                  PB       20    15     0             35
+   7   3755 BCAGL Equation Nation                                           BV       14    18     0             32
+   8   4031 A Minor Vibe                                                    PH       15    15     0             30
+   9   3682 Remainders are for Kids!                                        WP       12    13     0             25
+
+Section: B
+Rank     ID Team Name                                                       GEO       1     2     3        4 Total
+   1   3857 6 + 7 = 67                                                      IU       29    29     0             58
+   2   3679 4-Digit Numbers?                                                WP       21    25     0             46
+   3   3957 Get Your Pi On                                                  AA       27    17     0             44
+   3   3969 MNCCS Overweight Donuts                                         CC       24    20     0             44
+   5   4065 1 + 1 = 11                                                      PB       16    22     0             38
+   6   3661 I'll Think About It                                             NO       18    16     0             34
+   7   3752 BCAGL The Pi-Oneers                                             BV       16    17     0             33
+   7   3685 PA Equations Combo                                              WP       13    20     0             33
+   9   3746 BCAGL X-Terminators                                             BV       16    14     0             30
+
+Section: C
+Rank     ID Team Name                                                       GEO       1     2     3        4 Total
+   1   3996 Northville Six Sevennn                                          NR       29    28                   57
+   2   3673 In the Upside-Down                                              WP       22    25                   47
+   3   3858 42                                                              IU       21    25                   46
+   4   4054 Tonight We Steal the Moon                                       PB       23    22                   45
+   5   3958 Steam Supreme                                                   AA       21    21                   42
+   6   3616 Atomic Bombs                                                    NO       21    18                   39
+   7   3743 BCAGL Individual EL Equ.                                        BV       15    16                   31
+   8   3680 I Heart 2-Digit Numbers!                                        WP       14    13                   27
+   9   3749 BCAGL The Radical Thinkers                                      BV       14    12                   26
+
+Section: D
+Rank     ID Team Name                                                       GEO       1     2     3        4 Total
+   1   3968 MNCCS Kec Outs                                                  CC       30    26                   56
+   2   4002 Team Name                                                       SB       30    22                   52
+   3   3960 Chicken Sigma Masala                                            AA       22    26                   48
+   4   3859 1 + 1 is 3                                                      IU       23    22                   45
+   5   4022 FLICS Sour Patch Kids                                           DT       19    19                   38
+   6   3678 What is Wild?                                                   WP       15    19                   34
+   7   3684 MOP and Broom                                                   WP       14    16                   30
+   8   4033 Lowkey Legends                                                  PH       14    13                   27
+   9   3756 BCAGL The Infinity Squad                                        BV       11    15                   26
+
+
+
+                                                                                                Page 1 of 10
+                          2025 AGLOA National Tournament
+                       Elementary Division Equations Standings as of 4/27/2025 3:59:34PM
+Section: E
+Rank     ID Team Name                                                       GEO       1     2     3        4 Total
+   1   3954 Butter Chicken Curie                                            AA       29    30                   59
+   2   3860 IU4:2 + 2 = Fish                                                IU       26    22                   48
+   3   3997 Northville Sigma Alphas                                         NR       24    22                   46
+   4   3677 Famous Factorials!                                              WP       19    24                   43
+   5   3758 BCAGL The Numerators                                            BV       20    21                   41
+   6   4001 Scholars GOAT                                                   CM       21    17                   38
+   7   4032 No Cap, All Rizz                                                PH       15    18                   33
+   8   3683 GFC or KFC?                                                     WP       16    16                   32
+
+
+
+
+                                                                                                Page 2 of 10
+                                   2025 AGLOA National Tournament
+                                Elementary Division Equations Standings as of 4/27/2025 3:59:34PM
+Rank     ID LAST                    FIRST              GEO     1     2     3     4 Total Team
+   1    9889   Roth                 Jace              SV      6     6                12    In the Upside-Down
+   1    8826   Wible                Ryan              HI      6     6                12    IU4:2 + 2 = Fish
+   1    9219   Guiney               Willa             GC      6     6                12    42
+   1    9475   Shandalingam         Diya              PB      6     6                12    Tonight We Steal the Moon
+   1    9298   Raatz                Owen              HI      6     6    0           12    6 + 7 = 67
+   1    9956   Subbu Arumugam       Jyothsana         AA      6     6                12    Butter Chicken Curie
+   1    9879   Sciaretta            Vincenzo          HI      6     6    0           12    6 + 7 = 67
+   1    9319   Tu                   Leo               CC      6     6                12    MNCCS Kec Outs
+   1    9313   Liu                  Emma              CC      6     6                12    MNCCS Kec Outs
+   1    9982   Yan                  Ethan             NR      6     6                12    Northville Six Sevennn
+   1    9877   Long                 Seraphina         HI      6     6    0           12    Pi-Tastic
+   1    9943   Pierne               Leo               AA      6     6    0           12    Get Your Pi On
+   1    9954   Yim                  Olivia            AA      6     6                12    Butter Chicken Curie
+   1    9953   Chen                 Alex              AA      6     6                12    Butter Chicken Curie
+   1    9952   Lu                   Alexander         AA      6     6                12    Butter Chicken Curie
+   1    9958   Ross                 Thomas            AA      6     6                12    Chicken Sigma Masala
+   1   10009   Wu                   Elaine            AA      6     6    0           12    The Albert Finesteins
+   1   10033   Schilling            Theodore          SB      6     6                12    Team Name
+   1   10034   Leggett              Michael           SB      6     6                12    Team Name
+   1    9884   Estock               Hailey            SV      6     6    0           12    Inside-Out Cube
+   1    9590   Yang                 Grace             NR      6     6                12    Northville Six Sevennn
+   1    9817   Powers               Tanner            LV      6     6                12    6 + 7 = 67
+   1    9908   Chen                 Bizhen            CC      6     6    0           12    MNCCS Factorials
+   1    9914   Tang                 Allen             CC      6     6    0           12    MNCCS Factorials
+   1    9289   Stein                Elliot            NO      6     6    0           12    NOAGL Appeal to Victory
+   1    9592   Ling                 Beiyi             NR      6     6                12    Northville Six Sevennn
+  27    9321   Shi                  Gavin             CC      6     5                11    MNCCS Kec Outs
+  27   10101   Deshpande            Abha              PB      5     6                11    1 + 1 = 11
+  27    9316   Xia                  Leo               CC      6     5                11    MNCCS Kec Outs
+  27    9899   Grider               Nora              SV      6     5                11    4-Digit Numbers?
+  27    9963   Murali               Ardra             AA      5     6    0           11    The Albert Finesteins
+  27    9891   Jacobs               Josh              SV      5     6                11    4-Digit Numbers?
+  27    9845   Schooley             Sloan             MO      6     5    0           11    Pi-Tastic
+  27    9955   Zhu                  Shaun             AA      5     6                11    Butter Chicken Curie
+  27    9588   Jakka                Risha             NR      5     6                11    Northville Six Sevennn
+  27    9902   Donaldson            Landon            SV      5     6                11    Famous Factorials!
+  27    9723   Rivenburgh           Marie             NO      5     6    0           11    NOAGL Appeal to Victory
+  27    9806   Wolfe                Sarah             GC      5     6                11    42
+  27    9788   Gassner              Wyatt             SH      5     6    0           11    Pi-Tastic
+  27    9552   Do                   Andy              SB      6     5                11    Team Name
+  27   10025   Rao                  Achyutha          AA      6     5                11    Steam Supreme
+  27    9288   Morice               Nicolo            NO      6     5    0           11    NOAGL Appeal to Victory
+  27    9299   Raatz                Connor            HI      5     6                11    6 + 7 = 67
+  27    9876   Logue                Caleb             HI      6     5                11    6 + 7 = 67
+  27    9815   Keeling              Jackson           GV      6     5                11    1 + 1 is 3
+  27   10108   Nemzer               Joseph            PB      5     6                11    Tonight We Steal the Moon
+  47    9949   Chen                 Easton            AA      4     6                10    Chicken Sigma Masala
+  47    9839   Madsen               James             ME      4     6                10    1 + 1 is 3
+  47    9951   Fu                   Curtis            AA      4     6                10    Chicken Sigma Masala
+  47    9726   Steger               Samantha          NO      6     4                10    Atomic Bombs
+  47   10110   Pandit               Kavya             PB      6     4    0           10    Peppa's Family
+  47   10103   Ginn                 Connor            PB      6     4                10    Tonight We Steal the Moon
+  47    9960   Wu                   Brayden           AA      4     6                10    Steam Supreme
+  47    9981   Gogna                Neil              NR      6     4                10    Northville Sigma Alphas
+  47    9181   Evan                 Garren            ML      4     6                10    In the Upside-Down
+  47    9984   Chitti               Shriyan           NR      6     4                10    Northville Sigma Alphas
+  47    9315   Xu                   Annie             CC      6     4                10    MNCCS Kec Outs
+  47    9986   Kancharla            Yudhish           NR      4     6                10    Northville Sigma Alphas
+  47    9429   Witterman            Phillip           BX      6     4                10    BCAGL The Numerators
+  47    9438   Cao                  Claire            CC      6     4                10    MNCCS Overweight Donuts
+  47    9285   Jones                Langston          NO      4     6    0           10    NOAGL Appeal to Victory
+  47    9869   Tanner               Haley             MO      4     6    0           10    PA Equations Combo
+  47    9230   Sims                 Charron           BF      4     6                10    BCAGL The Numerators
+  47    9581   Saichandran          Sia               NR      6     4                10    Northville Six Sevennn
+  47    9840   Hazi                 Henry             ME      6     4                10    IU4:2 + 2 = Fish
+  47    9910   Ji                   Jason             CC      6     4    0           10    MNCCS Overweight Donuts
+  47    9881   Piccirilli           Reese             HI      4     6                10    IU4:2 + 2 = Fish
+  47    9888   Schwartz             Reed              SV      5     5                10    4-Digit Numbers?
+  47    9904   Humphries            Addison           SV      4     6                10    Famous Factorials!
+  47    9901   Fleeher              Gavin             SV      6     4                10    In the Upside-Down
+  47    9928   Gedman               Teddy             BE      4     6                10    BCAGL X-Terminators
+  72    9430   Crefeld              Phillip           BX      5     4                 9    BCAGL The Numerators
+  72    9751   Woodruff             James             ML      3     6                 9    What is Wild?
+  72    9898   Kazmarek             Ashlynn           SV      6     3    0            9    Inside-Out Cube
+                                                                                                         Page 3 of 10
+                               2025 AGLOA National Tournament
+                            Elementary Division Equations Standings as of 4/27/2025 3:59:34PM
+ 72    9885   Johns             Lily              SV      4     5                  9   In the Upside-Down
+ 72    9349   Becki             Anderson          LV      6     3                  9   42
+ 72    9838   Baldwin           Cadock            ME      3     6                  9   1 + 1 is 3
+ 72    9828   Mahl              Andrew            NO      5     4                  9   Atomic Bombs
+ 72   10049   Hobson            Amaya             DT      3     6                  9   FLICS Sour Patch Kids
+ 72    9895   Hauck             Ella              SV      4     5                  9   Famous Factorials!
+ 72   10115   Unnam             Shaurya           PB      3     6    0             9   1 + 1 = 11
+ 72   10032   Capstick          Jonah             SB      6     3                  9   Team Name
+ 72    9265   Sharma            Ayanna            CM      5     4                  9   Scholars GOAT
+ 72    9944   Muthyala          Eli               AA      6     3    0             9   Get Your Pi On
+ 72    9291   Collord           Aidan             NO      4     5    0             9   I'll Think About It
+ 72   10048   Pitt              Zendayah          DT      6     3                  9   FLICS Sour Patch Kids
+ 72    9882   Budney            Max               SV      5     4    0             9   Inside-Out Cube
+ 88    9911   King              Kate              CC      4     4                  8   Lowkey Legends
+ 88    9396   Egley             Jordan            RO      2     6                  8   BCAGL Individual EL Equ.
+ 88    9909   Hu                Yunke (Lily)      CC      4     4    0             8   MNCCS Factorials
+ 88    8825   Wible             Matthew           HI      6     2                  8   IU4:2 + 2 = Fish
+ 88    9916   Zhou              Michelle          CC      4     4    0             8   MNCCS Factorials
+ 88    9883   Hewlett           Jack              SV      6     2    0             8   Inside-Out Cube
+ 88    9846   Conti             Lydia             MO      4     4    0             8   Pi-Tastic
+ 88    9046   Slinin            Ellie             PH      4     4    0             8   A Minor Vibe
+ 88    9761   Menold            Giovanni          GV      2     6                  8   42
+ 88    9294   Saquet            Veronica          NO      6     2                  8   I'll Think About It
+ 88    9917   Xia               Avery             CC      4     4                  8   MNCCS Overweight Donuts
+ 88    9287   Kirchem           Charles           NO      2     6    0             8   NOAGL Appeal to Victory
+ 88    9781   Johns             Ethan             WM      4     4                  8   IU4:2 + 2 = Fish
+ 88    9913   Lou               Chelsea           CC      2     6                  8   MNCCS Overweight Donuts
+ 88    9784   Tennant           Zachary           WM      6     2                  8   1 + 1 is 3
+ 88    9443   Kwidis            Eleni             NB      4     4    0             8   BCAGL Equation Nation
+ 88    9042   Tonda             Sara              PH      4     4                  8   No Cap, All Rizz
+ 88    9819   Tate              Cameron           BF      2     6    0             8   BCAGL Equation Nation
+ 88    9423   Jeffers           Grant             BE      2     6                  8   BCAGL The Infinity Squad
+ 88    9829   Bartkowiak        Hudson            NO      4     4                  8   Atomic Bombs
+ 88    9504   Reuter            Trey              PH      4     4                  8   No Cap, All Rizz
+ 88    9912   Li                Aiden             CC      6     2    0             8   MNCCS Overweight Donuts
+ 88    9260   Goyal             Kabir             CM      6     2                  8   Scholars GOAT
+ 88    9737   Airuvelil         Roshan            ML      2     6                  8   GFC or KFC?
+ 88    9950   Chen              Austin            AA      4     4                  8   Chicken Sigma Masala
+ 88    9886   Kandipuppa        Anaya             SV      3     5    0             8   4-Digit Numbers?
+ 88    9948   Tan               Andy              AA      4     4                  8   Chicken Sigma Masala
+ 88    9946   Dong              Shuyu             AA      4     4                  8   Get Your Pi On
+ 88    9727   Bergman           Raymond           NO      4     4                  8   Atomic Bombs
+ 88    9864   Nelson            Levi              BX      4     4    0             8   BCAGL The Pi-Oneers
+ 88    9903   Iesue             Lucas             SV      4     4                  8   MOP and Broom
+ 88   10053   Bell              Aubrie            DT      4     4                  8   FLICS Sour Patch Kids
+ 88    9945   Jeong             Ian               AA      6     2    0             8   Get Your Pi On
+ 88   10113   Shah              Aria              PB      4     4    0             8   1 + 1 = 11
+ 88    9740   Dutta             Aadit             ML      6     2                  8   GFC or KFC?
+ 88   10109   Orejarena         Christopher       PB      6     2    0             8   Peppa's Family
+ 88    9744   Parekh            Rohan             ML      2     6    0             8   PA Equations Combo
+ 88   10035   Shreve            Dominick          SB      6     2                  8   Team Name
+ 88    9985   Liu               Elaine            NR      2     6                  8   Northville Sigma Alphas
+ 88   10051   Cooper            Shyne             DT      4     4                  8   FLICS Sour Patch Kids
+ 88    9362   McGowan           Jameson           FR      3     5                  8   BCAGL The Numerators
+ 88    9892   Kirchhof          Lillian           SV      2     6                  8   What is Wild?
+ 88    9995   Raval             Anshvi            CM      4     4                  8   Scholars GOAT
+ 88    9983   Yendrapalli       Diya              NR      6     2                  8   Northville Sigma Alphas
+ 88    9887   Mossor            Alyssa            SV      6     2    0             8   Inside-Out Cube
+ 88    9957   Zuo               Jamie             AA      4     4    0             8   The Albert Finesteins
+ 88    9959   Lou               Adam              AA      2     6                  8   Steam Supreme
+ 88    9978   Mohieldin         Sayid             IL      4     4                  8   Lowkey Legends
+ 88    9962   Park              Ryan              AA      2     6    0             8   The Albert Finesteins
+ 88    9980   Shi               Janie             AA      3     5    0             8   The Albert Finesteins
+138    9942   Sayles            Anna              AA      5     2                  7   Steam Supreme
+138    9924   Meyer             Jacoby            BE      2     5                  7   BCAGL The Pi-Oneers
+138    9816   Sadhu             Kristin           MZ      4     3                  7   1 + 1 is 3
+138   10107   Maram             Hasya Reddy       PB      4     3    0             7   Peppa's Family
+138    9043   Brantley          Morgan            PH      3     4                  7   No Cap, All Rizz
+138    9714   Clermont          Cosette           MN      2     5                  7   Famous Factorials!
+138    9290   Davis             Henry             NO      4     3                  7   I'll Think About It
+138    9823   Baumgartel        Maddox            BF      5     2                  7   BCAGL Individual EL Equ.
+138    9266   Raval             Hetvi             CM      2     5                  7   Scholars GOAT
+138    9961   Zheng             Sabrina           AA      5     2                  7   Get Your Pi On
+138    9755   Dunbar            William           ML      2     5    0             7   Remainders are for Kids!
+138    9040   Barber            Clark             PH      4     3                  7   Lowkey Legends
+                                                                                                     Page 4 of 10
+                                2025 AGLOA National Tournament
+                             Elementary Division Equations Standings as of 4/27/2025 3:59:34PM
+138    8645   Williams           Airam             HO      5     2    0             7   BCAGL X-Terminators
+138    9738   Ding               Alexander         ML      3     4                  7   MOP and Broom
+138    9500   Chen               Chloe             PH      3     4    0             7   A Minor Vibe
+138    9501   Glover             Kennedy           PH      4     3    0             7   A Minor Vibe
+154    9841   Wilcox             Brentley          BL      2     4    0             6   BCAGL Equation Nation
+154    9866   Mayer              Luke              BX      4     2    0             6   BCAGL Equation Nation
+154    9716   Elgohari           Adam              MN      4     2    0             6   Remainders are for Kids!
+154    9745   Prosser            Liam              ML      2     4                  6   I Heart 2-Digit Numbers!
+154    9842   Geiser             John              BL      3     3                  6   BCAGL The Infinity Squad
+154    9767   Pipher             Landyn            SR      2     4    0             6   PA Equations Combo
+154    9750   Webler             Charles           ML      4     2                  6   What is Wild?
+154    9742   Lortz              Brody             ML      4     2                  6   GFC or KFC?
+154    9724   Fort               Sophia            NO      2     4                  6   I'll Think About It
+154    9741   Kadap              Jaden             ML      2     4                  6   GFC or KFC?
+154    9749   Tokarczyk          Stas              ML      4     2                  6   I Heart 2-Digit Numbers!
+154    9717   Utz                Isaiah            MN      4     2                  6   I Heart 2-Digit Numbers!
+154    9915   Xie                Joshua            CC      4     2    0             6   MNCCS Factorials
+154    9818   Schriver           Dyllan            BF      2     4                  6   BCAGL Individual EL Equ.
+154    9409   Courteau           Brooklynn         BE      2     4                  6   BCAGL The Radical Thinkers
+154   10104   Kamal              Fayyad            PB      2     4    0             6   Peppa's Family
+154    9996   Penmetsa           Myla              CM      4     2                  6   Scholars GOAT
+154   10111   Pasad              Vivaan            PB      2     4                  6   Tonight We Steal the Moon
+154   10112   Ramallo            Renzo             PB      2     4                  6   1 + 1 = 11
+154   10114   Siddiqui           Arham             PB      4     2                  6   Tonight We Steal the Moon
+154    9897   Pattnaik           Adweta            SV      2     4    0             6   4-Digit Numbers?
+154    9896   Pallikkattil       Akshaye           SV      2     4                  6   MOP and Broom
+154    9893   Guzzo              Nico              SV      2     4                  6   In the Upside-Down
+154    9397   Richard            Keziah            RO      4     2                  6   BCAGL Individual EL Equ.
+154    9410   Rietscha           Charisma          BE      4     2    0             6   BCAGL The Pi-Oneers
+154    9413   Cothen             Margie            BE      2     4                  6   BCAGL The Pi-Oneers
+154    9941   Berhanu            Joseph            AA      4     2                  6   Steam Supreme
+154    9929   Hendershot         Ethan             BE      4     2                  6   BCAGL The Radical Thinkers
+154    9752   Workman            Henry             ML      4     2                  6   What is Wild?
+154    9900   Vogan              Quinn             SV      4     2                  6   Famous Factorials!
+154    9921   Grimm              Dyer              BE      4     2                  6   BCAGL The Radical Thinkers
+154    9039   Prather            Jonethan          PH      2     4                  6   No Cap, All Rizz
+154    9878   Collar             Xander            HI      2     4                  6   42
+154    9927   Goerdt             Lilliana          BE      4     2                  6   BCAGL The Pi-Oneers
+188    9718   Dombrowksi         Connor            MN      2     3                  5   I Heart 2-Digit Numbers!
+188    9768   Kramer             Diana             SR      3     2                  5   PA Equations Combo
+188    9894   Komlos             Phoebe            SV      2     3                  5   What is Wild?
+188    9890   Duggal             Japas             SV      3     2                  5   MOP and Broom
+188    9880   Alsinnawi          Qasem             HI      2     3    0             5   Pi-Tastic
+188    9414   Hale               Xavier            BE      3     2                  5   BCAGL X-Terminators
+194    9920   Milko              Brody             BE      2     2                  4   BCAGL The Numerators
+194   10050   Muhammad           Samiyah           DT      2     2                  4   FLICS Sour Patch Kids
+194    9748   Tedesco            Dominic           ML      2     2    0             4   Remainders are for Kids!
+194    9747   Strauss            Fritz             ML      2     2                  4   PA Equations Combo
+194    9746   Stoner             Jack              ML      2     2                  4   MOP and Broom
+194   10099   Bartolini          Micah             PB      2     2    0             4   Peppa's Family
+194    9831   Howat              Nathan            NO      2     2                  4   Atomic Bombs
+194    9743   Milburn            Kyle              ML      2     2                  4   I Heart 2-Digit Numbers!
+194   10106   Lubeski            Soleil            PB      2     2                  4   1 + 1 = 11
+194    9180   Eshenbaugh         Dylan             ML      2     2    0             4   Remainders are for Kids!
+194    9739   Dobbins            Arthur            ML      2     2                  4   GFC or KFC?
+194    9923   Ziegler            Haylee            BE      2     2                  4   BCAGL Individual EL Equ.
+194    9919   Ramsey             Alex              BE      2     2    0             4   BCAGL X-Terminators
+194    9753   Zhou               Jeffrey           ML      2     2    0             4   Remainders are for Kids!
+194    9926   O'Leary            Liam              BE      2     2                  4   BCAGL The Radical Thinkers
+194    9725   Neill              Claire            NO      2     2    0             4   I'll Think About It
+194    9424   Rowse              Linden            BE      2     2                  4   BCAGL The Radical Thinkers
+194    9416   Bauman             Emmett            BE      2     2    0             4   BCAGL X-Terminators
+194    9041   Tonda              Mara              PH      2     2    0             4   A Minor Vibe
+194    9855   Schweikert         Mason             AM      2     2                  4   BCAGL The Infinity Squad
+194    9918   Baker              Addison           BX      2     2                  4   BCAGL The Infinity Squad
+194    9506   Hackney            Tristan           PH      2     2                  4   Lowkey Legends
+194    9906   Godfrey            Connor            NB      2     2                  4   BCAGL The Infinity Squad
+194    9925   Kudritz            Jonah             BE      2     2    0             4   BCAGL Equation Nation
+194    9115   Prather            Sarah             PH      2     2                  4   No Cap, All Rizz
+194    9503   Skott              Nathan            PH      2     2    0             4   A Minor Vibe
+
+
+
+
+                                                                                                      Page 5 of 10
+                          2025 AGLOA National Tournament
+                       Elementary Division Equations Standings as of 4/27/2025 3:59:34PM
+Section: A
+Rank     ID Team Name                                                       GEO       1     2     3        4 Total
+   1   3614 NOAGL Appeal to Victory                                         NO       23    29     0             52
+   2   3861 Pi-Tastic                                                       IU       23    24     0             47
+   2   3955 The Albert Finesteins                                           AA       20    27     0             47
+   4   3674 Inside-Out Cube                                                 WP       29    17     0             46
+   4   3970 MNCCS Factorials                                                CC       24    22     0             46
+   6   4064 Peppa's Family                                                  PB       20    15     0             35
+   7   3755 BCAGL Equation Nation                                           BV       14    18     0             32
+   8   4031 A Minor Vibe                                                    PH       15    15     0             30
+   9   3682 Remainders are for Kids!                                        WP       12    13     0             25
+
+Section: B
+Rank     ID Team Name                                                       GEO       1     2     3        4 Total
+   1   3857 6 + 7 = 67                                                      IU       29    29     0             58
+   2   3679 4-Digit Numbers?                                                WP       21    25     0             46
+   3   3957 Get Your Pi On                                                  AA       27    17     0             44
+   3   3969 MNCCS Overweight Donuts                                         CC       24    20     0             44
+   5   4065 1 + 1 = 11                                                      PB       16    22     0             38
+   6   3661 I'll Think About It                                             NO       18    16     0             34
+   7   3752 BCAGL The Pi-Oneers                                             BV       16    17     0             33
+   7   3685 PA Equations Combo                                              WP       13    20     0             33
+   9   3746 BCAGL X-Terminators                                             BV       16    14     0             30
+
+Section: C
+Rank     ID Team Name                                                       GEO       1     2     3        4 Total
+   1   3996 Northville Six Sevennn                                          NR       29    28                   57
+   2   3673 In the Upside-Down                                              WP       22    25                   47
+   3   3858 42                                                              IU       21    25                   46
+   4   4054 Tonight We Steal the Moon                                       PB       23    22                   45
+   5   3958 Steam Supreme                                                   AA       21    21                   42
+   6   3616 Atomic Bombs                                                    NO       21    18                   39
+   7   3743 BCAGL Individual EL Equ.                                        BV       15    16                   31
+   8   3680 I Heart 2-Digit Numbers!                                        WP       14    13                   27
+   9   3749 BCAGL The Radical Thinkers                                      BV       14    12                   26
+
+Section: D
+Rank     ID Team Name                                                       GEO       1     2     3        4 Total
+   1   3968 MNCCS Kec Outs                                                  CC       30    26                   56
+   2   4002 Team Name                                                       SB       30    22                   52
+   3   3960 Chicken Sigma Masala                                            AA       22    26                   48
+   4   3859 1 + 1 is 3                                                      IU       23    22                   45
+   5   4022 FLICS Sour Patch Kids                                           DT       19    19                   38
+   6   3678 What is Wild?                                                   WP       15    19                   34
+   7   3684 MOP and Broom                                                   WP       14    16                   30
+   8   4033 Lowkey Legends                                                  PH       14    13                   27
+   9   3756 BCAGL The Infinity Squad                                        BV       11    15                   26
+
+
+
+                                                                                                Page 6 of 10
+                          2025 AGLOA National Tournament
+                       Elementary Division Equations Standings as of 4/27/2025 3:59:34PM
+Section: E
+Rank     ID Team Name                                                       GEO       1     2     3        4 Total
+   1   3954 Butter Chicken Curie                                            AA       29    30                   59
+   2   3860 IU4:2 + 2 = Fish                                                IU       26    22                   48
+   3   3997 Northville Sigma Alphas                                         NR       24    22                   46
+   4   3677 Famous Factorials!                                              WP       19    24                   43
+   5   3758 BCAGL The Numerators                                            BV       20    21                   41
+   6   4001 Scholars GOAT                                                   CM       21    17                   38
+   7   4032 No Cap, All Rizz                                                PH       15    18                   33
+   8   3683 GFC or KFC?                                                     WP       16    16                   32
+
+
+
+
+                                                                                                Page 7 of 10
+                                   2025 AGLOA National Tournament
+                                Elementary Division Equations Standings as of 4/27/2025 3:59:34PM
+Rank     ID LAST                    FIRST              GEO     1     2     3     4 Total Team
+   1    9889   Roth                 Jace              SV      6     6                12    In the Upside-Down
+   1    8826   Wible                Ryan              HI      6     6                12    IU4:2 + 2 = Fish
+   1    9219   Guiney               Willa             GC      6     6                12    42
+   1    9475   Shandalingam         Diya              PB      6     6                12    Tonight We Steal the Moon
+   1    9298   Raatz                Owen              HI      6     6    0           12    6 + 7 = 67
+   1    9956   Subbu Arumugam       Jyothsana         AA      6     6                12    Butter Chicken Curie
+   1    9879   Sciaretta            Vincenzo          HI      6     6    0           12    6 + 7 = 67
+   1    9319   Tu                   Leo               CC      6     6                12    MNCCS Kec Outs
+   1    9313   Liu                  Emma              CC      6     6                12    MNCCS Kec Outs
+   1    9982   Yan                  Ethan             NR      6     6                12    Northville Six Sevennn
+   1    9877   Long                 Seraphina         HI      6     6    0           12    Pi-Tastic
+   1    9943   Pierne               Leo               AA      6     6    0           12    Get Your Pi On
+   1    9954   Yim                  Olivia            AA      6     6                12    Butter Chicken Curie
+   1    9953   Chen                 Alex              AA      6     6                12    Butter Chicken Curie
+   1    9952   Lu                   Alexander         AA      6     6                12    Butter Chicken Curie
+   1    9958   Ross                 Thomas            AA      6     6                12    Chicken Sigma Masala
+   1   10009   Wu                   Elaine            AA      6     6    0           12    The Albert Finesteins
+   1   10033   Schilling            Theodore          SB      6     6                12    Team Name
+   1   10034   Leggett              Michael           SB      6     6                12    Team Name
+   1    9884   Estock               Hailey            SV      6     6    0           12    Inside-Out Cube
+   1    9590   Yang                 Grace             NR      6     6                12    Northville Six Sevennn
+   1    9817   Powers               Tanner            LV      6     6                12    6 + 7 = 67
+   1    9908   Chen                 Bizhen            CC      6     6    0           12    MNCCS Factorials
+   1    9914   Tang                 Allen             CC      6     6    0           12    MNCCS Factorials
+   1    9289   Stein                Elliot            NO      6     6    0           12    NOAGL Appeal to Victory
+   1    9592   Ling                 Beiyi             NR      6     6                12    Northville Six Sevennn
+  27    9321   Shi                  Gavin             CC      6     5                11    MNCCS Kec Outs
+  27   10101   Deshpande            Abha              PB      5     6                11    1 + 1 = 11
+  27    9316   Xia                  Leo               CC      6     5                11    MNCCS Kec Outs
+  27    9899   Grider               Nora              SV      6     5                11    4-Digit Numbers?
+  27    9963   Murali               Ardra             AA      5     6    0           11    The Albert Finesteins
+  27    9891   Jacobs               Josh              SV      5     6                11    4-Digit Numbers?
+  27    9845   Schooley             Sloan             MO      6     5    0           11    Pi-Tastic
+  27    9955   Zhu                  Shaun             AA      5     6                11    Butter Chicken Curie
+  27    9588   Jakka                Risha             NR      5     6                11    Northville Six Sevennn
+  27    9902   Donaldson            Landon            SV      5     6                11    Famous Factorials!
+  27    9723   Rivenburgh           Marie             NO      5     6    0           11    NOAGL Appeal to Victory
+  27    9806   Wolfe                Sarah             GC      5     6                11    42
+  27    9788   Gassner              Wyatt             SH      5     6    0           11    Pi-Tastic
+  27    9552   Do                   Andy              SB      6     5                11    Team Name
+  27   10025   Rao                  Achyutha          AA      6     5                11    Steam Supreme
+  27    9288   Morice               Nicolo            NO      6     5    0           11    NOAGL Appeal to Victory
+  27    9299   Raatz                Connor            HI      5     6                11    6 + 7 = 67
+  27    9876   Logue                Caleb             HI      6     5                11    6 + 7 = 67
+  27    9815   Keeling              Jackson           GV      6     5                11    1 + 1 is 3
+  27   10108   Nemzer               Joseph            PB      5     6                11    Tonight We Steal the Moon
+  47    9949   Chen                 Easton            AA      4     6                10    Chicken Sigma Masala
+  47    9839   Madsen               James             ME      4     6                10    1 + 1 is 3
+  47    9951   Fu                   Curtis            AA      4     6                10    Chicken Sigma Masala
+  47    9726   Steger               Samantha          NO      6     4                10    Atomic Bombs
+  47   10110   Pandit               Kavya             PB      6     4    0           10    Peppa's Family
+  47   10103   Ginn                 Connor            PB      6     4                10    Tonight We Steal the Moon
+  47    9960   Wu                   Brayden           AA      4     6                10    Steam Supreme
+  47    9981   Gogna                Neil              NR      6     4                10    Northville Sigma Alphas
+  47    9181   Evan                 Garren            ML      4     6                10    In the Upside-Down
+  47    9984   Chitti               Shriyan           NR      6     4                10    Northville Sigma Alphas
+  47    9315   Xu                   Annie             CC      6     4                10    MNCCS Kec Outs
+  47    9986   Kancharla            Yudhish           NR      4     6                10    Northville Sigma Alphas
+  47    9429   Witterman            Phillip           BX      6     4                10    BCAGL The Numerators
+  47    9438   Cao                  Claire            CC      6     4                10    MNCCS Overweight Donuts
+  47    9285   Jones                Langston          NO      4     6    0           10    NOAGL Appeal to Victory
+  47    9869   Tanner               Haley             MO      4     6    0           10    PA Equations Combo
+  47    9230   Sims                 Charron           BF      4     6                10    BCAGL The Numerators
+  47    9581   Saichandran          Sia               NR      6     4                10    Northville Six Sevennn
+  47    9840   Hazi                 Henry             ME      6     4                10    IU4:2 + 2 = Fish
+  47    9910   Ji                   Jason             CC      6     4    0           10    MNCCS Overweight Donuts
+  47    9881   Piccirilli           Reese             HI      4     6                10    IU4:2 + 2 = Fish
+  47    9888   Schwartz             Reed              SV      5     5                10    4-Digit Numbers?
+  47    9904   Humphries            Addison           SV      4     6                10    Famous Factorials!
+  47    9901   Fleeher              Gavin             SV      6     4                10    In the Upside-Down
+  47    9928   Gedman               Teddy             BE      4     6                10    BCAGL X-Terminators
+  72    9430   Crefeld              Phillip           BX      5     4                 9    BCAGL The Numerators
+  72    9751   Woodruff             James             ML      3     6                 9    What is Wild?
+  72    9898   Kazmarek             Ashlynn           SV      6     3    0            9    Inside-Out Cube
+                                                                                                         Page 8 of 10
+                               2025 AGLOA National Tournament
+                            Elementary Division Equations Standings as of 4/27/2025 3:59:34PM
+ 72    9885   Johns             Lily              SV      4     5                  9   In the Upside-Down
+ 72    9349   Becki             Anderson          LV      6     3                  9   42
+ 72    9838   Baldwin           Cadock            ME      3     6                  9   1 + 1 is 3
+ 72    9828   Mahl              Andrew            NO      5     4                  9   Atomic Bombs
+ 72   10049   Hobson            Amaya             DT      3     6                  9   FLICS Sour Patch Kids
+ 72    9895   Hauck             Ella              SV      4     5                  9   Famous Factorials!
+ 72   10115   Unnam             Shaurya           PB      3     6    0             9   1 + 1 = 11
+ 72   10032   Capstick          Jonah             SB      6     3                  9   Team Name
+ 72    9265   Sharma            Ayanna            CM      5     4                  9   Scholars GOAT
+ 72    9944   Muthyala          Eli               AA      6     3    0             9   Get Your Pi On
+ 72    9291   Collord           Aidan             NO      4     5    0             9   I'll Think About It
+ 72   10048   Pitt              Zendayah          DT      6     3                  9   FLICS Sour Patch Kids
+ 72    9882   Budney            Max               SV      5     4    0             9   Inside-Out Cube
+ 88    9911   King              Kate              CC      4     4                  8   Lowkey Legends
+ 88    9396   Egley             Jordan            RO      2     6                  8   BCAGL Individual EL Equ.
+ 88    9909   Hu                Yunke (Lily)      CC      4     4    0             8   MNCCS Factorials
+ 88    8825   Wible             Matthew           HI      6     2                  8   IU4:2 + 2 = Fish
+ 88    9916   Zhou              Michelle          CC      4     4    0             8   MNCCS Factorials
+ 88    9883   Hewlett           Jack              SV      6     2    0             8   Inside-Out Cube
+ 88    9846   Conti             Lydia             MO      4     4    0             8   Pi-Tastic
+ 88    9046   Slinin            Ellie             PH      4     4    0             8   A Minor Vibe
+ 88    9761   Menold            Giovanni          GV      2     6                  8   42
+ 88    9294   Saquet            Veronica          NO      6     2                  8   I'll Think About It
+ 88    9917   Xia               Avery             CC      4     4                  8   MNCCS Overweight Donuts
+ 88    9287   Kirchem           Charles           NO      2     6    0             8   NOAGL Appeal to Victory
+ 88    9781   Johns             Ethan             WM      4     4                  8   IU4:2 + 2 = Fish
+ 88    9913   Lou               Chelsea           CC      2     6                  8   MNCCS Overweight Donuts
+ 88    9784   Tennant           Zachary           WM      6     2                  8   1 + 1 is 3
+ 88    9443   Kwidis            Eleni             NB      4     4    0             8   BCAGL Equation Nation
+ 88    9042   Tonda             Sara              PH      4     4                  8   No Cap, All Rizz
+ 88    9819   Tate              Cameron           BF      2     6    0             8   BCAGL Equation Nation
+ 88    9423   Jeffers           Grant             BE      2     6                  8   BCAGL The Infinity Squad
+ 88    9829   Bartkowiak        Hudson            NO      4     4                  8   Atomic Bombs
+ 88    9504   Reuter            Trey              PH      4     4                  8   No Cap, All Rizz
+ 88    9912   Li                Aiden             CC      6     2    0             8   MNCCS Overweight Donuts
+ 88    9260   Goyal             Kabir             CM      6     2                  8   Scholars GOAT
+ 88    9737   Airuvelil         Roshan            ML      2     6                  8   GFC or KFC?
+ 88    9950   Chen              Austin            AA      4     4                  8   Chicken Sigma Masala
+ 88    9886   Kandipuppa        Anaya             SV      3     5    0             8   4-Digit Numbers?
+ 88    9948   Tan               Andy              AA      4     4                  8   Chicken Sigma Masala
+ 88    9946   Dong              Shuyu             AA      4     4                  8   Get Your Pi On
+ 88    9727   Bergman           Raymond           NO      4     4                  8   Atomic Bombs
+ 88    9864   Nelson            Levi              BX      4     4    0             8   BCAGL The Pi-Oneers
+ 88    9903   Iesue             Lucas             SV      4     4                  8   MOP and Broom
+ 88   10053   Bell              Aubrie            DT      4     4                  8   FLICS Sour Patch Kids
+ 88    9945   Jeong             Ian               AA      6     2    0             8   Get Your Pi On
+ 88   10113   Shah              Aria              PB      4     4    0             8   1 + 1 = 11
+ 88    9740   Dutta             Aadit             ML      6     2                  8   GFC or KFC?
+ 88   10109   Orejarena         Christopher       PB      6     2    0             8   Peppa's Family
+ 88    9744   Parekh            Rohan             ML      2     6    0             8   PA Equations Combo
+ 88   10035   Shreve            Dominick          SB      6     2                  8   Team Name
+ 88    9985   Liu               Elaine            NR      2     6                  8   Northville Sigma Alphas
+ 88   10051   Cooper            Shyne             DT      4     4                  8   FLICS Sour Patch Kids
+ 88    9362   McGowan           Jameson           FR      3     5                  8   BCAGL The Numerators
+ 88    9892   Kirchhof          Lillian           SV      2     6                  8   What is Wild?
+ 88    9995   Raval             Anshvi            CM      4     4                  8   Scholars GOAT
+ 88    9983   Yendrapalli       Diya              NR      6     2                  8   Northville Sigma Alphas
+ 88    9887   Mossor            Alyssa            SV      6     2    0             8   Inside-Out Cube
+ 88    9957   Zuo               Jamie             AA      4     4    0             8   The Albert Finesteins
+ 88    9959   Lou               Adam              AA      2     6                  8   Steam Supreme
+ 88    9978   Mohieldin         Sayid             IL      4     4                  8   Lowkey Legends
+ 88    9962   Park              Ryan              AA      2     6    0             8   The Albert Finesteins
+ 88    9980   Shi               Janie             AA      3     5    0             8   The Albert Finesteins
+138    9942   Sayles            Anna              AA      5     2                  7   Steam Supreme
+138    9924   Meyer             Jacoby            BE      2     5                  7   BCAGL The Pi-Oneers
+138    9816   Sadhu             Kristin           MZ      4     3                  7   1 + 1 is 3
+138   10107   Maram             Hasya Reddy       PB      4     3    0             7   Peppa's Family
+138    9043   Brantley          Morgan            PH      3     4                  7   No Cap, All Rizz
+138    9714   Clermont          Cosette           MN      2     5                  7   Famous Factorials!
+138    9290   Davis             Henry             NO      4     3                  7   I'll Think About It
+138    9823   Baumgartel        Maddox            BF      5     2                  7   BCAGL Individual EL Equ.
+138    9266   Raval             Hetvi             CM      2     5                  7   Scholars GOAT
+138    9961   Zheng             Sabrina           AA      5     2                  7   Get Your Pi On
+138    9755   Dunbar            William           ML      2     5    0             7   Remainders are for Kids!
+138    9040   Barber            Clark             PH      4     3                  7   Lowkey Legends
+                                                                                                     Page 9 of 10
+                                2025 AGLOA National Tournament
+                             Elementary Division Equations Standings as of 4/27/2025 3:59:34PM
+138    8645   Williams           Airam             HO      5     2    0             7   BCAGL X-Terminators
+138    9738   Ding               Alexander         ML      3     4                  7   MOP and Broom
+138    9500   Chen               Chloe             PH      3     4    0             7   A Minor Vibe
+138    9501   Glover             Kennedy           PH      4     3    0             7   A Minor Vibe
+154    9841   Wilcox             Brentley          BL      2     4    0             6   BCAGL Equation Nation
+154    9866   Mayer              Luke              BX      4     2    0             6   BCAGL Equation Nation
+154    9716   Elgohari           Adam              MN      4     2    0             6   Remainders are for Kids!
+154    9745   Prosser            Liam              ML      2     4                  6   I Heart 2-Digit Numbers!
+154    9842   Geiser             John              BL      3     3                  6   BCAGL The Infinity Squad
+154    9767   Pipher             Landyn            SR      2     4    0             6   PA Equations Combo
+154    9750   Webler             Charles           ML      4     2                  6   What is Wild?
+154    9742   Lortz              Brody             ML      4     2                  6   GFC or KFC?
+154    9724   Fort               Sophia            NO      2     4                  6   I'll Think About It
+154    9741   Kadap              Jaden             ML      2     4                  6   GFC or KFC?
+154    9749   Tokarczyk          Stas              ML      4     2                  6   I Heart 2-Digit Numbers!
+154    9717   Utz                Isaiah            MN      4     2                  6   I Heart 2-Digit Numbers!
+154    9915   Xie                Joshua            CC      4     2    0             6   MNCCS Factorials
+154    9818   Schriver           Dyllan            BF      2     4                  6   BCAGL Individual EL Equ.
+154    9409   Courteau           Brooklynn         BE      2     4                  6   BCAGL The Radical Thinkers
+154   10104   Kamal              Fayyad            PB      2     4    0             6   Peppa's Family
+154    9996   Penmetsa           Myla              CM      4     2                  6   Scholars GOAT
+154   10111   Pasad              Vivaan            PB      2     4                  6   Tonight We Steal the Moon
+154   10112   Ramallo            Renzo             PB      2     4                  6   1 + 1 = 11
+154   10114   Siddiqui           Arham             PB      4     2                  6   Tonight We Steal the Moon
+154    9897   Pattnaik           Adweta            SV      2     4    0             6   4-Digit Numbers?
+154    9896   Pallikkattil       Akshaye           SV      2     4                  6   MOP and Broom
+154    9893   Guzzo              Nico              SV      2     4                  6   In the Upside-Down
+154    9397   Richard            Keziah            RO      4     2                  6   BCAGL Individual EL Equ.
+154    9410   Rietscha           Charisma          BE      4     2    0             6   BCAGL The Pi-Oneers
+154    9413   Cothen             Margie            BE      2     4                  6   BCAGL The Pi-Oneers
+154    9941   Berhanu            Joseph            AA      4     2                  6   Steam Supreme
+154    9929   Hendershot         Ethan             BE      4     2                  6   BCAGL The Radical Thinkers
+154    9752   Workman            Henry             ML      4     2                  6   What is Wild?
+154    9900   Vogan              Quinn             SV      4     2                  6   Famous Factorials!
+154    9921   Grimm              Dyer              BE      4     2                  6   BCAGL The Radical Thinkers
+154    9039   Prather            Jonethan          PH      2     4                  6   No Cap, All Rizz
+154    9878   Collar             Xander            HI      2     4                  6   42
+154    9927   Goerdt             Lilliana          BE      4     2                  6   BCAGL The Pi-Oneers
+188    9718   Dombrowksi         Connor            MN      2     3                  5   I Heart 2-Digit Numbers!
+188    9768   Kramer             Diana             SR      3     2                  5   PA Equations Combo
+188    9894   Komlos             Phoebe            SV      2     3                  5   What is Wild?
+188    9890   Duggal             Japas             SV      3     2                  5   MOP and Broom
+188    9880   Alsinnawi          Qasem             HI      2     3    0             5   Pi-Tastic
+188    9414   Hale               Xavier            BE      3     2                  5   BCAGL X-Terminators
+194    9920   Milko              Brody             BE      2     2                  4   BCAGL The Numerators
+194   10050   Muhammad           Samiyah           DT      2     2                  4   FLICS Sour Patch Kids
+194    9748   Tedesco            Dominic           ML      2     2    0             4   Remainders are for Kids!
+194    9747   Strauss            Fritz             ML      2     2                  4   PA Equations Combo
+194    9746   Stoner             Jack              ML      2     2                  4   MOP and Broom
+194   10099   Bartolini          Micah             PB      2     2    0             4   Peppa's Family
+194    9831   Howat              Nathan            NO      2     2                  4   Atomic Bombs
+194    9743   Milburn            Kyle              ML      2     2                  4   I Heart 2-Digit Numbers!
+194   10106   Lubeski            Soleil            PB      2     2                  4   1 + 1 = 11
+194    9180   Eshenbaugh         Dylan             ML      2     2    0             4   Remainders are for Kids!
+194    9739   Dobbins            Arthur            ML      2     2                  4   GFC or KFC?
+194    9923   Ziegler            Haylee            BE      2     2                  4   BCAGL Individual EL Equ.
+194    9919   Ramsey             Alex              BE      2     2    0             4   BCAGL X-Terminators
+194    9753   Zhou               Jeffrey           ML      2     2    0             4   Remainders are for Kids!
+194    9926   O'Leary            Liam              BE      2     2                  4   BCAGL The Radical Thinkers
+194    9725   Neill              Claire            NO      2     2    0             4   I'll Think About It
+194    9424   Rowse              Linden            BE      2     2                  4   BCAGL The Radical Thinkers
+194    9416   Bauman             Emmett            BE      2     2    0             4   BCAGL X-Terminators
+194    9041   Tonda              Mara              PH      2     2    0             4   A Minor Vibe
+194    9855   Schweikert         Mason             AM      2     2                  4   BCAGL The Infinity Squad
+194    9918   Baker              Addison           BX      2     2                  4   BCAGL The Infinity Squad
+194    9506   Hackney            Tristan           PH      2     2                  4   Lowkey Legends
+194    9906   Godfrey            Connor            NB      2     2                  4   BCAGL The Infinity Squad
+194    9925   Kudritz            Jonah             BE      2     2    0             4   BCAGL Equation Nation
+194    9115   Prather            Sarah             PH      2     2                  4   No Cap, All Rizz
+194    9503   Skott              Nathan            PH      2     2    0             4   A Minor Vibe
+
+
+
+
+                                                                                                      Page 10 of 10
+

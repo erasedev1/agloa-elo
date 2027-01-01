@@ -1,0 +1,197 @@
+                    2024 AGLOA National Tournament
+                   Junior Division Equations Standings as of 4/22/2024 10:35:12AM
+Section: A
+Rank  ID Team Name                                                  GEO       1      2    3       4 Total
+  1 3467 MNCCS No Nei Hou                                           CC       23     29   25      28   105
+  2 3237 NOAGL JR 1                                                 NO       23     25   22      24    94
+  3 3538 DPSCD Cass The Last of Us                                  DT       20     16   26      26    88
+  4 3454 Keep it FRESH-Men                                          JF       24     18   24      17    83
+  5 3494 Burak and Roll                                             AA       20     20   21      16    77
+  6 3126 Ice Cubed                                                  WP       19     21   14      22    76
+  7 3405 We Heart JEM                                               IU       22     18   17      18    75
+  8 3455 b.o.b                                                      JF       17     19   18      16    70
+  9 3255 BCAGL Mathematicians                                       BV       12     14   13      13    52
+
+Section: B
+Rank  ID Team Name                                                  GEO       1      2    3       4 Total
+  1 3456 MNCCS Almost Six Feet                                      CC       26     30   29      27   112
+  2 3492 Wu-Tang Clan                                               AA       27     27   28      25   107
+  3 3449 The Cracked Eggs                                           JF       27     26   24      24   101
+  4 3355 Base 5                                                     PB       21     26   24      22    93
+  5 3496 Jackson 5                                                  JA       20     21   18      24    83
+  6 3409 IU Equations Team 2                                        IU       22     18   22      18    80
+  7 3540 DPSCD Cass Fantastic 4                                     DT       24     17   15      21    77
+  7 3544 DPSCD Renaissance Cheerios                                 DT       16     19   19      23    77
+  9 3238 NOAGL JR 2                                                 NO       18     19   22      17    76
+ 10 3555 PA Jr EQ Combo                                             BV       16     15   15      11    57
+ 11 3127 Multiple Botched Operations                                WP       11     10   12      16    49
+
+Section: C
+Rank  ID Team Name                                                  GEO       1      2    3       4 Total
+  1 3508 Northville Loaf of Bread - EQ                              NR       26     26   24      26   102
+  2 3441 Holy Schilling                                             SB       24     25   26      24    99
+  3 3543 DPSCD Renaissance Fruity Pebbles                           DT       22     23   25      21    91
+  4 3453 Team B(orn to Win)                                         JF       18     25   18      28    89
+  5 3493 Born Tarun                                                 AA       28     15   25      17    85
+  6 3556 MI+PB Jr EQ Combo                                          ZZ       21     17   16      19    73
+  7 3410 We Sold                                                    IU       14     17   20      20    71
+  8 3529 DPSCD Cass The Walking Dead                                DT       15     18   14      13    60
+  9 3239 NOAGL JR 3 - EQ                                            NO        6      8    6       6    26
+
+
+
+
+                                                                                         Page 1 of 6
+                             2024 AGLOA National Tournament
+                            Junior Division Equations Standings as of 4/22/2024 10:35:12AM
+Rank    ID LAST               FIRST            GEO     1    2    3      4 Total Team
+  1    8982 Triplett         Will             JF     6     6    6    6     24   The Cracked Eggs
+  1    7717 Zhang            Ella             CC     6     6    6    6     24   MNCCS Almost Six Feet
+  1    8458 Iyer             Rishi            PB     6     6    6    6     24   Base 5
+  1    8052 Li               Yitong           CC     6     6    6    6     24   MNCCS No Nei Hou
+  1    7619 McKinney         Mark             MO     6     6    6    6     24   IU Equations Team 2
+  1    7720 Tian             Haochen          CC     6     6    6    6     24   MNCCS Almost Six Feet
+  7    8429 Chen             Angela           AA     6     6    6    5     23   Wu-Tang Clan
+  7    8218 Farnsworth       Jane             NO     6     6    5    6     23   NOAGL JR 1
+  7    8082 Yu               Andy             CC     6     5    6    6     23   MNCCS No Nei Hou
+  7    8186 Calderon         Gabriela         NR     6     5    6    6     23   Northville Loaf of Bread - EQ
+  7    8294 Prescott         Annelise         NR     6     5    6    6     23   Northville Loaf of Bread - EQ
+  7    7889 Roussell         Kevin            SB     6     6    5    6     23   Holy Schilling
+  7    7716 Gong             Ada              CC     6     6    6    5     23   MNCCS Almost Six Feet
+  7    9487 Huang            Scarlett         PB     6     6    6    5     23   Base 5
+ 15    7718 Ye               Huawei           CC     6     6    6    4     22   MNCCS Almost Six Feet
+ 15    7161 Russo            David            JF     4     6    6    6     22   The Cracked Eggs
+ 15    7670 Wu               Jessica          AA     6     6    6    4     22   Wu-Tang Clan
+ 15    8507 Piper            Darius           DT     6     6    6    4     22   DPSCD Renaissance Fruity Pebbles
+ 15    8426 Lee              Jayeun           AA     4     6    6    6     22   Wu-Tang Clan
+ 20    8430 Iyer             Tarun            AA     6     3    6    6     21   Born Tarun
+ 20    8527 Tang             Jennifer         AA     6     5    4    6     21   Wu-Tang Clan
+ 20    7449 Terk             Ezra             NO     6     5    4    6     21   NOAGL JR 1
+ 20    8053 Cao              Iris             CC     6     6    5    4     21   MNCCS No Nei Hou
+ 20    9018 Saeed            Zahid            DT     6     4    5    6     21   DPSCD Cass The Last of Us
+ 20    7701 Gandhi           Arav             JF     4     5    6    6     21   Team B(orn to Win)
+ 20    7890 Dewey            Connor           SB     4     5    6    6     21   Holy Schilling
+ 20    7887 Miller           Christian        SB     6     5    6    4     21   Holy Schilling
+ 28    9302 Grant            Moschillo        HI     4     6    4    6     20   We Sold
+ 28    9577 Wu               Vincent          JA     4     4    6    6     20   Jackson 5
+ 28    9016 Jacy             Onanna           DT     6     2    6    6     20   DPSCD Cass The Last of Us
+ 28    7448 Ledet            Cruz             NO     3     5    6    6     20   NOAGL JR 1
+ 28    8410 Chakravarty      Ujesh            JF     6     4    6    4     20   Keep it FRESH-Men
+ 28    8683 Johnson          Ethan            LV     6     4    6    4     20   IU Equations Team 2
+ 28    9610 Mathew           Hannah           AA     4     5    6    5     20   Burak and Roll
+ 28    7641 Budaraju         Ramya            NR     6     6    2    6     20   Northville Loaf of Bread - EQ
+ 28    9660 Clement          Olaoluwa         DT     6     3    6    5     20   DPSCD Renaissance Cheerios
+ 28    8063 Meng             Xuncheng         CC     2     6    6    6     20   MNCCS No Nei Hou
+ 28    8528 McConico         Ava              DT     4     4    6    6     20   DPSCD Renaissance Fruity Pebbles
+ 39    9629 Rafa             Jannathul        DT     5     5    3    6     19   DPSCD Cass Fantastic 4
+ 39    8406 Chen             Veronica         JF     6     6    2    5     19   b.o.b
+ 39    7669 Geyer            Rogan            AA     5     4    6    4     19   Wu-Tang Clan
+ 39    8267 Mandani          Samarth          MA     6     6    2    5     19   Ice Cubed
+ 39    9054 Matthews         Benjamin         NO     4     4    6    5     19   NOAGL JR 2
+ 39    8958 Jin              Philit           JF     6     4    5    4     19   Keep it FRESH-Men
+ 39    7349 Mohieldin        Amr              JF     6     2    5    6     19   The Cracked Eggs
+ 39    8431 Jovanovic        Luka             AA     4     5    6    4     19   Burak and Roll
+ 39    7719 Deng             Shenhao          CC     2     6    5    6     19   MNCCS Almost Six Feet
+ 39    7165 Lieu             Hanson           JF     4     5    4    6     19   Team B(orn to Win)
+ 39    8307 Reddy            Rohit            NR     4     6    5    4     19   Northville Loaf of Bread - EQ
+ 50    7895 Kaltenbaugh      Anderson         LV     4     2    6    6     18   We Sold
+ 50    8401 Tseng            Christine        JF     5     6    3    4     18   The Cracked Eggs
+ 50    7703 Reddy            Riya             JF     6     6    4    2     18   The Cracked Eggs
+ 50    7928 Kauffman         Seth             MO     4     6    4    4     18   We Heart JEM
+ 50    8114 Jamhour          Jenna            SB     6     3    5    4     18   Holy Schilling
+ 50    7673 Long             Lucas            AA     6     4    6    2     18   Born Tarun
+ 50    7698 Baig             Sumaiyya         JF     4     6    4    4     18   Team B(orn to Win)
+ 50    8264 Kapoor           Shaurya          MA     4     4    4    6     18   Ice Cubed
+ 50    8542 Lian             Winnie           JA     6     4    4    4     18   Jackson 5
+ 50    8503 Horne            Shaun            DT     6     4    4    4     18   DPSCD Renaissance Fruity Pebbles
+ 50    9019 Young            Morgan           DT     4     2    6    6     18   DPSCD Cass The Last of Us
+ 50    8937 Zheng            Sophia           AA     6     4    6    2     18   Born Tarun
+ 62    9576 Massey           Sarah            JA     4     5    2    6     17   Jackson 5
+ 62    8057 Bai              Yushi            CC     3     6    2    6     17   MNCCS No Nei Hou
+ 62    7927 Contreras        Connor           MO     6     2    5    4     17   We Heart JEM
+ 62    7385 Tadiaman         Jana             PB     2     6    6    3     17   Base 5
+ 62    8409 Cardinale        Luca             JF     2     4    6    5     17   Keep it FRESH-Men
+ 62    7728 Lee              Victoria         CC     6     2    4    5     17   MI+PB Jr EQ Combo
+ 62    8306 Chattopadhyay    Rehaan           NR     4     4    5    4     17   Northville Loaf of Bread - EQ
+ 69    9664 Roberts          Elise            DT     4     4    2    6     16   DPSCD Renaissance Cheerios
+ 69    8485 Baldwin          Carter           RW     4     4    2    6     16   Ice Cubed
+ 69    8649 Creason          Abigayle         SB     2     6    4    4     16   Holy Schilling
+ 69    8988 Vaughn           Londyn           DT     6     4    2    4     16   DPSCD Cass Fantastic 4
+ 69    9486 Ho               Olivia           PB     2     6    2    6     16   Base 5
+ 69    8299 Iyengar          Sanyog           NR     4     6    4    2     16   MI+PB Jr EQ Combo
+                                                                                                Page 2 of 6
+                           2024 AGLOA National Tournament
+                          Junior Division Equations Standings as of 4/22/2024 10:35:12AM
+ 69   9632 Roy               Nibdita        DT     3     4    4    5     16   DPSCD Cass Fantastic 4
+ 69   8318 Saulsberry        Niara          DT     4     3    6    3     16   DPSCD Renaissance Fruity Pebbles
+ 69   8394 Fallaha           Yousef         NO     4     6    4    2     16   NOAGL JR 3 - EQ
+ 69   8247 Stein             Amelia         NO     6     3    3    4     16   NOAGL JR 1
+ 69   8978 Wen               Hannah         JF     4     4    2    6     16   Team B(orn to Win)
+ 69   9661 Hudson            Sydney         DT     2     6    4    4     16   DPSCD Renaissance Cheerios
+ 81   7159 Lin               Jeremy         JF     2     5    2    6     15   Team B(orn to Win)
+ 81   7699 White             Caleb          JF     6     4    3    2     15   Keep it FRESH-Men
+ 81   9578 Roy               Jayden         JA     4     4    4    3     15   Jackson 5
+ 81   8511 Ukomadu           Jeniffer       DT     2     6    3    4     15   DPSCD Renaissance Fruity Pebbles
+ 81   9534 Li                Audriana       JF     2     3    6    4     15   b.o.b
+ 81   2528 Lee               Caleb          AA     6     2    2    5     15   Born Tarun
+ 81   8504 Kimbrough         Nadia          DT     2     4    5    4     15   DPSCD Cass The Last of Us
+ 81   8227 Jayawickramarajah Ayan           NO     4     4    4    3     15   NOAGL JR 2
+ 81   9602 Aricioglu         Burak          AA     4     6    3    2     15   Burak and Roll
+ 81   8243 Romero            Alyssa         NO     4     5    4    2     15   NOAGL JR 2
+ 81   8176 Maxim             Sam            ML     3     4    2    6     15   Multiple Botched Operations
+ 92   7250 Ramage            Victoria       MO     4     2    4    4     14   We Heart JEM
+ 92   8232 McCammon          Cate           NO     2     6    4    2     14   NOAGL JR 1
+ 92   7821 Rowles            Dominic        ML     2     2    6    4     14   Multiple Botched Operations
+ 92   9633 Sarkar            Mrittika       DT     6     2    2    4     14   DPSCD Cass Fantastic 4
+ 92   8132 Yorns             Peyton         MO     4     5    2    3     14   We Heart JEM
+ 92   9014 Harris            Patricia       DT     2     4    4    4     14   DPSCD Cass The Last of Us
+ 92   8904 Chen              Wenning        PB     4     3    3    4     14   MI+PB Jr EQ Combo
+ 92   9052 Nguyen            Truc           NO     4     2    4    4     14   NOAGL JR 2
+100   8905 Rawlik            Tessa          PB     3     4    2    4     13   MI+PB Jr EQ Combo
+100   9056 Taravella         Justin         NO     2     4    4    3     13   NOAGL JR 2
+100   8543 Walker            Aiyana         JA     2     4    2    5     13   Jackson 5
+100   9234 Wright            Aubri          BF     4     3    4    2     13   PA Jr EQ Combo
+100   8544 Gray              Tyshon         JA     4     2    3    4     13   MI+PB Jr EQ Combo
+100   7671 Gopal             Aakash         AA     4     2    5    2     13   Born Tarun
+100   8508 Powell            Christian      DT     2     4    4    3     13   DPSCD Renaissance Cheerios
+100   7923 Whippo            Joey           MO     2     5    2    4     13   We Sold
+100   8707 Cairns            Liam           CV     2     4    4    3     13   PA Jr EQ Combo
+100   8839 Akins             Chimere        DT     2     4    5    2     13   DPSCD Cass The Walking Dead
+100   9532 Williams          Brian          JF     3     6    2    2     13   b.o.b
+100   9327 Heath             Thomas         MO     4     2    4    3     13   IU Equations Team 2
+100   8453 Alam              Mabruk         PB     5     2    4    2     13   Base 5
+113   9631 Sanchez           Arath          DT     4     2    4    2     12   DPSCD Cass Fantastic 4
+113   7929 Gangone           Trey           MO     4     3    2    3     12   We Heart JEM
+113   8659 McCaughtry        Jazmyne        BF     2     4    2    4     12   BCAGL Mathematicians
+113   8634 Krenzer           Brayden        GC     2     4    4    2     12   IU Equations Team 2
+113   1298 Chen              Eileen         HO     4     4    2    2     12   PA Jr EQ Combo
+113   8404 He                Keren          JF     4     2    4    2     12   Keep it FRESH-Men
+113   9656 Garcia            Stella         AA     4     2    4    2     12   Burak and Roll
+113   9627 Glasker           Jaren          DT     4     2    2    4     12   DPSCD Cass The Walking Dead
+113   8481 Chen              Emily          RW     3     3    3    3     12   Ice Cubed
+113   7804 Metzger           Nick           FR     3     3    4    2     12   BCAGL Mathematicians
+113   9015 Hunter            Celes          DT     4     4    2    2     12   DPSCD Cass The Walking Dead
+113   8523 Gonzales-Riviera Brizait         DT     3     4    2    3     12   DPSCD Cass The Walking Dead
+113   9535 Guo               Kevin          JF     2     2    6    2     12   b.o.b
+113   9663 Parker            Kennady        DT     2     2    3    5     12   DPSCD Renaissance Cheerios
+127   8498 Akins             Karlton        DT     2     4    3    2     11   DPSCD Cass The Walking Dead
+127   9601 Pimental Walker John Paulo       AA     4     2    2    3     11   Burak and Roll
+127   7810 Chacon            Ethan          MN     2     4    3    2     11   Ice Cubed
+127   9339 Conti             Angelo         MO     4     2    2    3     11   IU Equations Team 2
+127   9533 Pham              Ryan           JF     4     2    2    3     11   b.o.b
+132   9425 Kretchmar         Bianca         BE     2     3    3    2     10   BCAGL Mathematicians
+132   9177 Byrne             Owen           ML     2     2    2    4     10   Multiple Botched Operations
+132   9196 Schweikert        Noah           LP     4     2    2    2     10   Multiple Botched Operations
+132   9225 Zier              Christian      BU     2     2    4    2     10   We Sold
+132   8739 Mick              Emmett         LP     4     2    2    2     10   PA Jr EQ Combo
+132   7489 Hemmerlin         Deckoda        GC     2     2    4    2     10   We Sold
+132   9267 Mercadel          Crissi         NO     2     2    2    4     10   NOAGL JR 3 - EQ
+139   7843 Schriver          Lynndee        BF     2     2    2    3      9   BCAGL Mathematicians
+139   8037 Shipley           Robert         BL     3     2    2    2      9   BCAGL Mathematicians
+139   9366 Blank             Colton         FR     2     2    3    2      9   PA Jr EQ Combo
+
+
+
+
+                                                                                              Page 3 of 6
+

@@ -1,0 +1,281 @@
+                          2023 AGLOA National Tournament
+                       Elementary Division Equations Standings as of 5/21/2023 4:29:14PM
+Section: A
+Rank     ID Team Name                                                       GEO       1     2     3       4 Total
+   1   2925 Nacho Average Team                                              AA       25    30    27      30   112
+   2   2639 MNCCS Victors                                                   CC       27    25    28      24   104
+   3   2759 1+1=square root of 9! x 0.034                                   PB       24    28    23      24    99
+   4   2885 Stonekeys                                                       IU       26    20    26      25    97
+   5   2970 Maxes and the Crew                                              JF       26    22    26      22    96
+   6   3020 Go BOLD or Go Home                                              NO       22    17    20      21    80
+   7   2652 SA Quadratic Nerds                                              CM       15    19    23      22    79
+   8   2908 Square Powers                                                   WP       16    18    14      17    65
+   9   2690 BCAGL Sea Creatures                                             BV       12    18    13      20    63
+  10   2692 BCAGL Death Eaters                                              BV       17    17    17      11    62
+  11   2998 Detroit Mackenzie It's All About The Foo                        DT       14    13    12      13    52
+  12   3052 3 PTC Superstars + 1 Hickory + 1 DT El E                        PH       16    13    11      11    51
+
+Section: B
+Rank     ID Team Name                                                       GEO       1     2     3       4 Total
+   1   2923 Iconic                                                          AA       26    28    28      28   110
+   2   2983 Northville Anonymous                                            NR       24    24    23      28    99
+   3   2651 SA Mathemagicians                                               CM       19    28    26      24    97
+   4   2638 MNCCS Detroyers                                                 CC       19    26    23      28    96
+   5   2911 Parentheses, please!                                            WP       24    22    21      28    95
+   6   2758 2 3 9 14 14 5 18                                                PB       26    20    24      24    94
+   7   2890 Divide and Conquer                                              IU       15    21    24      18    78
+   8   3019 St. Philip Neri - Hynes                                         NO       24    14    15      12    65
+   9   2689 BCAGL Magic                                                     BV       20    18    12      14    64
+  10   2695 BCAGL Muggles                                                   BV       15    14    18      16    63
+  11   3003 PTC First Class                                                 PH       16    13    16      12    57
+
+Section: C
+Rank     ID Team Name                                                       GEO       1     2     3       4 Total
+   1   2637 MNCCS Academic Memers                                           CC       26    26    28      30   110
+   2   2981 Northville Legends                                              NR       29    26    22      30   107
+   3   2910 Negative Positives                                              WP       20    29    26      20    95
+   4   2891 We Love Speling                                                 IU       24    22    23      20    89
+   5   3018 Christian Brothers                                              NO       19    24    18      16    77
+   6   2907 WPAGL + 2 Martin ELEM EQ INDIVIDUALS                            WP       18    16    18      22    74
+   7   2979 Detroit Bennett Eagles                                          DT       23    13    21      16    73
+   8   2697 BCAGL Back to the Future                                        BV       11    13    10      12    46
+
+
+
+
+                                                                                                Page 1 of 5
+                          2023 AGLOA National Tournament
+                       Elementary Division Equations Standings as of 5/21/2023 4:29:14PM
+Section: D
+Rank     ID Team Name                                                       GEO       1     2     3       4 Total
+   1   2641 MNCCS Bing Chilling Lovers                                      CC       30    27    27      28   112
+   2   2679 Piece of Pi                                                     SB       21    20    26      21    88
+   2   2640 MNCCS Little Keeds                                              CC       24    19    25      20    88
+   4   2760 4 + 1 = Winning C                                               PB       21    22    21      23    87
+   4   3017 SPXYZ Affairs                                                   NO       23    24    21      19    87
+   6   2886 We Have Jake?                                                   IU       18    22    16      20    76
+   7   2909 Dividing Multiples                                              WP       13    17    18      18    66
+   8   2978 Detroit Bates Little Birdies                                    DT       14    15    14      16    59
+   9   2686 BCAGL Potterheads                                               BV       16    14    12      15    57
+
+
+
+
+                                                                                                Page 2 of 5
+                                  2023 AGLOA National Tournament
+                               Elementary Division Equations Standings as of 5/21/2023 4:29:14PM
+Rank    ID LAST                 FIRST              GEO     1    2     3      4 Total Team
+   1   8090 Wang                Alice            CC       6    6     6     6     24   MNCCS Bing Chilling Lovers
+   1   8926 Sharma              Vihaan           AA       6    6     6     6     24   Iconic
+   1   8768 zimmerman           breanna          SV       6    6     6     6     24   Parentheses, please!
+   1   8795 Zhou                Jolena           CC       6    6     6     6     24   MNCCS Academic Memers
+   1   8793 Wu                  Jayden           CC       6    6     6     6     24   MNCCS Victors
+   1   8789 Tang                Sophie           CC       6    6     6     6     24   MNCCS Victors
+   1   8788 Su                  Justin           CC       6    6     6     6     24   MNCCS Academic Memers
+   1   8794 Xie                 Ella             CC       6    6     6     6     24   MNCCS Academic Memers
+   1   8157 Ishar               Harman           NR       6    6     6     6     24   Northville Legends
+   1   8066 Mou                 Aiden            CC       6    6     6     6     24   MNCCS Bing Chilling Lovers
+   1   8425 Iyer                Arjun            AA       6    6     6     6     24   Nacho Average Team
+   1   8446 Rajesh              Ashwath          PB       6    6     6     6     24   1+1=square root of 9! x 0.034
+   1   8421 Chen                Varick           AA       6    6     6     6     24   Nacho Average Team
+   1   8995 He                  Heidi            NR       6    6     6     6     24   Northville Legends
+   1   8928 Chowdhury           Priyam           AA       6    6     6     6     24   Iconic
+  16   8083 Childers            Isaiah           ME       6    6     6     5     23   Stonekeys
+  16   8792 Wu                  Eric             CC       6    6     5     6     23   MNCCS Detroyers
+  18   8783 Li                  Arthur           CC       6    6     4     6     22   MNCCS Academic Memers
+  18   8997 Liang               Andrew           NR       4    6     6     6     22   Northville Anonymous
+  18   8945 Triplett            Max              JF       6    4     6     6     22   Maxes and the Crew
+  18   8058 Wu                  Amira            CC       6    4     6     6     22   MNCCS Bing Chilling Lovers
+  18   8999 Geng                Landen           NR       6    6     6     4     22   Northville Anonymous
+  18   8786 Liu                 Andrew           CC       6    6     4     6     22   MNCCS Detroyers
+  18   8065 Lee                 Alaina           CC       6    6     6     4     22   MNCCS Bing Chilling Lovers
+  18   8790 Wang                Brian            CC       6    4     6     6     22   MNCCS Little Keeds
+  18   8925 Lee                 Jaeyoung         AA       6    4     6     6     22   Iconic
+  18   8766 acosta              violet           SV       6    4     6     6     22   Parentheses, please!
+  18   8836 Childers            Lila             ME       4    6     6     6     22   Divide and Conquer
+  18   8135 Malhi               Kabir            HI       6    6     6     4     22   We Have Jake?
+  18   8747 Paladino            Brayden          MO       6    6     4     6     22   Stonekeys
+  18   8420 Wang                Benjamin         AA       6    6     4     6     22   Nacho Average Team
+  32   8641 Greleski            Colton           GC       6    6     3     6     21   We Love Speling
+  32   8424 Jayasundera         Nilshan          AA       4    6     5     6     21   Nacho Average Team
+  32   8732 Lodha               Anay             MA       6    5     6     4     21   Negative Positives
+  32   8782 Kou                 Jessica          CC       6    6     5     4     21   MNCCS Victors
+  32   8899 Sambangi            Poojit           PB       5    4     6     6     21   2 3 9 14 14 5 18
+  32   8894 Menon               Roshan           PB       6    4     6     5     21   4 + 1 = Winning C
+  32   8331 Sundar              Neil             CM       5    6     6     4     21   SA Mathemagicians
+  32   8152 Jin                 Eric             NR       6    4     5     6     21   Northville Legends
+  32   8111 McMullin            Jack             SB       3    6     6     6     21   Piece of Pi
+  32   8931 He                  Andy             AA       3    6     6     6     21   Nacho Average Team
+  42   8693 Yungwirth           Jonathan         AV       4    6     4     6     20   Negative Positives
+  42   8156 Mahngar             Navraj           NR       6    6     2     6     20   Northville Legends
+  42   8338 Vemuganti           Srithan          CM       4    6     6     4     20   SA Mathemagicians
+  42   8916 Maharajan           Moorthy          SV       2    6     6     6     20   Negative Positives
+  42   8224 Hodgdon             Hannah           NO       6    4     5     5     20   SPXYZ Affairs
+  42   8112 Watson              Bryce            SB       6    4     6     4     20   Piece of Pi
+  42   8895 Mishra              Aadiv            PB       6    6     4     4     20   2 3 9 14 14 5 18
+  42   8893 Karthik             Riya             PB       4    6     4     6     20   1+1=square root of 9! x 0.034
+  42   8061 Wen                 Nathan           CC       6    5     3     6     20   MNCCS Bing Chilling Lovers
+  42   8667 Alphonso            Arabella         SB       4    4     6     6     20   Piece of Pi
+  42   8927 Sivaramakrishnan    Siddharth        AA       6    6     4     4     20   Iconic
+  42   8924 Wang                Kate             AA       2    6     6     6     20   Iconic
+  42   8975 Cao                 Ella             JF       4    6     6     4     20   Maxes and the Crew
+  55   8086 Fisher              Peyton           ME       6    4     6     3     19   We Love Speling
+  55   8449 Sundaram            Anishaa          PB       6    4     3     6     19   4 + 1 = Winning C
+  55   8437 Akbulut             Zeynep           PB       2    6     5     6     19   1+1=square root of 9! x 0.034
+  55   9062 Bertucci            Andrew           NO       4    6     4     5     19   SPXYZ Affairs
+  55   8336 Pradeep             Adhvik           CM       5    4     4     6     19   SA Mathemagicians
+  55   9000 Babichev            Artem            NR       5    4     4     6     19   Northville Anonymous
+  55   8944 Cardinale           Max              JF       6    4     6     3     19   Maxes and the Crew
+  55   8781 Jin                 Yiheng           CC       6    6     4     3     19   MNCCS Little Keeds
+  55   8802 Vimal               Ashwath          CM       2    6     5     6     19   SA Mathemagicians
+  55   8764 sbrolla             alexander        SV       4    6     3     6     19   Dividing Multiples
+  55   8779 Chen                Daniel           CC       3    6     4     6     19   MNCCS Detroyers
+  55   8943 Ramesh              Vedant           JF       4    6     4     5     19   Maxes and the Crew
+  67   8791 Wu                  Brian            CC       4    2     6     6     18   MNCCS Little Keeds
+  67   8253 Wever               James            NO       3    6     6     3     18   SPXYZ Affairs
+  67   8133 Neilson             Joe              MN       2    6     6     4     18   Negative Positives
+  67   8898 Perez               Jasmine          PB       6    4     4     4     18   2 3 9 14 14 5 18
+  67   8992 Montaivo            Angel            DT       6    4     4     4     18   Detroit Bennett Eagles
+  67   8136 Lowry               Kaleb            HI       2    6     4     6     18   We Have Jake?
+  67   8799 Dasu                Vani             CM       3    6     5     4     18   SA Mathemagicians
+  67   9072 Gubert              Cameron          NO       4    2     6     6     18   Go BOLD or Go Home
+
+                                                                                                       Page 3 of 5
+                           2023 AGLOA National Tournament
+                        Elementary Division Equations Standings as of 5/21/2023 4:29:14PM
+ 67   8801 Jaganathan    Aayush           CM       2    6     4     6     18   SA Quadratic Nerds
+ 67   8787 Luo           Katie            CC       2    4     6     6     18   MNCCS Detroyers
+ 67   8888 Begur         Neel             PB       6    4     4     4     18   2 3 9 14 14 5 18
+ 67   8996 Luan          Tim              NR       5    4     3     6     18   Northville Anonymous
+ 67   8666 Tustin        Alexander        SR       4    4     6     4     18   We Love Speling
+ 67   8845 Bragg         Gabe             BE       4    6     2     6     18   BCAGL Sea Creatures
+ 67   8998 Patel         Vindhya          NR       4    4     4     6     18   Northville Anonymous
+ 67   8807 Sridhar       Krish            CM       4    4     6     4     18   SA Quadratic Nerds
+ 67   8784 Ma            George           CC       3    3     6     6     18   MNCCS Victors
+ 67   8285 Kopchinsky    Eli              SV       3    6     3     6     18   Parentheses, please!
+ 67   8155 Wu            Tony             NR       5    4     3     6     18   Northville Legends
+ 67   8214 Delbert       Holden           NO       4    6     4     4     18   Christian Brothers
+ 67   8444 Patil         Arav             PB       6    4     6     2     18   1+1=square root of 9! x 0.034
+ 67   8746 Stratton      Luke             MO       6    4     4     4     18   Stonekeys
+ 67   8821 Leckwart      Jacob            MO       4    2     6     6     18   Stonekeys
+ 67   8891 Chen          Zean             PB       6    6     2     4     18   1+1=square root of 9! x 0.034
+ 91   8733 Mandani       Samruddhi        MA       3    4     4     6     17   Square Powers
+ 91   8897 Park          Mason            PB       3    2     6     6     17   2 3 9 14 14 5 18
+ 91   8339 Ma            Bryce            CM       3    4     6     4     17   SA Quadratic Nerds
+ 91   8761 meeder        alexander        SV       5    2     4     6     17   Parentheses, please!
+ 91   8812 Chauhan       Deven            MR       4    3     6     4     17   WPAGL + 2 Martin ELEM EQ INDIVIDUALS
+ 91   8811 Wang          Brian            MR       4    2     6     5     17   WPAGL + 2 Martin ELEM EQ INDIVIDUALS
+ 91   8763 sloan         luke             SV       4    5     2     6     17   WPAGL + 2 Martin ELEM EQ INDIVIDUALS
+ 91   8775 Bai           Chloe            CC       6    4     5     2     17   MNCCS Victors
+ 99   8334 Chowdhary     Rishi            CM       4    3     5     4     16   SA Quadratic Nerds
+ 99   8810 Kickasola     Micah            BX       6    2     2     6     16   BCAGL Potterheads
+ 99   9065 Bertucci      Lily             NO       6    4     4     2     16   St. Philip Neri - Hynes
+ 99   9068 Hinrichs      Rachel           NO       4    4     4     4     16   Go BOLD or Go Home
+ 99   9070 Spreen        Aubrey           NO       5    4     4     3     16   Go BOLD or Go Home
+ 99   9071 Wiggins       Trip             NO       3    5     2     6     16   Go BOLD or Go Home
+ 99   8896 Muvuti        Zane             PB       2    6     3     5     16   4 + 1 = Winning C
+ 99   9064 Balash        Jeffrey          NO       4    4     4     4     16   Christian Brothers
+ 99   8777 Cao           Callie           CC       2    2     6     6     16   MNCCS Academic Memers
+ 99   8946 Troung        Lucas            JF       6    2     4     4     16   Maxes and the Crew
+ 99   8751 Smith         Kase             MO       4    2     6     4     16   Stonekeys
+ 99   8772 browne        emily            SV       3    5     4     4     16   Dividing Multiples
+ 99   8720 Giocondo      Blake            BU       4    4     4     4     16   We Love Speling
+ 99   8246 Sparacello    Lucy             NO       6    2     4     4     16   SPXYZ Affairs
+ 99   8767 morley        eliza            SV       6    6     4           16   Negative Positives
+ 99   8762 platt         graham           SV       4    4     4     4     16   Square Powers
+ 99   8559 Gutierrez     Edgar            DT       4    3     6     3     16   Detroit Bennett Eagles
+ 99   8681 Becki         Quinten          LV       2    4     6     4     16   Divide and Conquer
+ 99   8892 Hallett       Kadence          PB       4    4     4     4     16   4 + 1 = Winning C
+118   8312 Berenbrok     Jack             BE       2    5     4     4     15   BCAGL Sea Creatures
+118   8778 Cao           Rosie            CC       4    3     5     3     15   MNCCS Little Keeds
+118   8322 Anderson      Daniel           BE       4    3     4     4     15
+118   8323 Sutter        Cooper           BE       3    4     4     4     15   BCAGL Magic
+118   8849 Farmer        Julian           BE       5    3     5     2     15   BCAGL Death Eaters
+118   8670 Sibal         Ian              SB       4    2     6     3     15   Piece of Pi
+118   8251 Truxillo      Jude             NO       5    4     4     2     15   Christian Brothers
+118   8825 Wible         Matthew          HI       6    4     2     3     15   We Have Jake?
+118   8990 McCoy         Michael          DT       3    2     5     5     15   Detroit Bennett Eagles
+118   8639 Douds         Aaron            GC       3    6     4     2     15   Divide and Conquer
+118   8311 Fontaine      Michael          BE       4    4     4     3     15   BCAGL Death Eaters
+118   8640 Cooke         Ethan            GC       4    4     4     3     15   We Love Speling
+118   9067 Radish        Felix            NO       5    4     2     4     15   St. Philip Neri - Hynes
+118   8069 Tennant       Patrick          WM       2    3     6     4     15   Divide and Conquer
+118   8220 Ferreras      Connor           NO       4    4     4     3     15   Christian Brothers
+118   8167 Kodare        Landon           MR       3    4     5     3     15   4 + 1 = Winning C
+118   8842 Jurick        Charlotte        BE       5    4     2     4     15   BCAGL Magic
+135   8850 Kudritz       Lila             BE       2    2     6     4     14   BCAGL Muggles
+135   8979 Alva-Wies     Emmanuel         DT       2    6     4     2     14   Detroit Bates Little Birdies
+135   8281 Esni          Rahdin           SV       4    4     2     4     14   Parentheses, please!
+135   8989 Angeles       Dayana           DT       6    2     4     2     14   Detroit Bennett Eagles
+135   8785 Li            Dandy            CC       2    4     4     4     14   MNCCS Detroyers
+135   8780 Gu            Jasper           CC       4    4     4     2     14   MNCCS Little Keeds
+135   9063 Denning       Mercie           NO       4    6     2     2     14   SPXYZ Affairs
+135   9046 Slinin        Ellie            PH       4    4     4     2     14   PTC First Class
+135   9069 Morice        Monticello       NO       6    2     4     2     14   Go BOLD or Go Home
+135   8315 Keber         Mikenna          BE       2    2     6     4     14   BCAGL Muggles
+135   8838 Ahmad         Idris            DT       4    2     2     6     14   Detroit Bates Little Birdies
+135   8309 Eastman       Molly            BE       6    4     2     2     14   BCAGL Magic
+147   8870 Taylor        Luke             NB       4    4     2     3     13   BCAGL Potterheads
+147   8852 Honey         Logan            BE       2    3     4     4     13   BCAGL Back to the Future
+147   8314 Rader         Ryland           BE       5    4     2     2     13   BCAGL Muggles
+147   8215 Dimm          Henry            NO       2    6     2     3     13   Christian Brothers
+                                                                                                Page 4 of 5
+                                2023 AGLOA National Tournament
+                             Elementary Division Equations Standings as of 5/21/2023 4:29:14PM
+147   8848 McGraw             Jamie            BE       3    4     2     4     13   BCAGL Back to the Future
+152   8874 Milburn            Brett            ML       5    3     2     2     12   Square Powers
+152   8669 Mitchell           Karter           SB       4    4     2     2     12   Piece of Pi
+152   8866 Corraini           Madilyn          SM       4    2     4     2     12   BCAGL Death Eaters
+152   9043 Brantley           Morgan           PH       2    2     4     4     12   PTC First Class
+152   9045 Craig              Jules            PH       4    4     2     2     12   3 PTC Superstars + 1 Hickory + 1 DT El E
+152   9044 White              Allie            PH       4    2     4     2     12   PTC First Class
+152   8858 Peabody            Mason            BE       2    6     2     2     12   BCAGL Death Eaters
+152   8662 VanDeCar           Katelyn          FR       2    4     2     4     12   BCAGL Muggles
+152   8240 Petrov             Evangelina       NO       6    2     2     2     12   St. Philip Neri - Hynes
+152   9031 Horne              Michelle         DT       2    4     4     2     12   Detroit Mackenzie It's All About The Foo
+152   8694 PaterGriggle       Tony             AV       4    2     2     4     12   WPAGL + 2 Martin ELEM EQ INDIVIDUALS
+163   8873 Prosser            Logan            ML       2    4     2     3     11   WPAGL + 2 Martin ELEM EQ INDIVIDUALS
+163   9029 Campbell           Ja'Mya           DT       5    2     2     2     11   Detroit Mackenzie It's All About The Foo
+163   8859 Ornelas            Carmelita        BE       2    2     3     4     11   BCAGL Sea Creatures
+163   8993 Fuerte Gonzalez    Sherlin          DT       3    3     3     2     11   3 PTC Superstars + 1 Hickory + 1 DT El E
+163   8206 Bartlett           Lucie            NO       2    2     5     2     11   St. Philip Neri - Hynes
+163   8981 Glenn              Wesley           DT       2    3     3     3     11   Detroit Bates Little Birdies
+163   9066 Piazza             Nicholas         NO       5    2     2     2     11   St. Philip Neri - Hynes
+163   8769 takac              kathryn          SV       2    2     5     2     11   Dividing Multiples
+163   9039 Prather            Jonethan         PH       4    3     2     2     11   PTC First Class
+163   8748 Davis              Macy             MO       2    4     2     3     11   We Have Jake?
+173   8861 Hannah             Natalie          BE       4    2     2     2     10   BCAGL Back to the Future
+173   8826 Wible              Ryan             HI       4    2     2     2     10   3 PTC Superstars + 1 Hickory + 1 DT El E
+173   8770 jacisin            ella anne        SV       2    2     4     2     10   Dividing Multiples
+173   8991 Ramirez-Mas        Darlene          DT       4    2     2     2     10   Detroit Bennett Eagles
+173   8980 Brown              Jaiden           DT       4    2     2     2     10   Detroit Bates Little Birdies
+173   8984 Parks              Raymond          DT       2    2     3     3     10   Detroit Bates Little Birdies
+173   8765 kaye               brennan          SV       2    4     2     2     10   Square Powers
+173   9030 Davis              Justice          DT       2    2     2     4     10   Detroit Mackenzie It's All About The Foo
+173   8750 Bshero             Molly            MO       2    2     2     4     10   We Have Jake?
+173   8865 Schoenberger       Alexander        BE       2    4     2     2     10   BCAGL Magic
+173   8721 Floris             Easton           BU       4    2     2     2     10   Divide and Conquer
+173   8771 padgelek           lila rebecca     SV       2    2     2     4     10   Dividing Multiples
+173   8847 Rodgers            Henry            BE       4    2     2     2     10   BCAGL Muggles
+173   8846 Daskalakis         Gia              BE       2    4     2     2     10   BCAGL Back to the Future
+173   8726 Adelee             Akin             BX       2    4     2     2     10   BCAGL Potterheads
+173   8316 Boser              Amelia           BE       2    2     2     4     10   BCAGL Sea Creatures
+173   8695 Innocent           Rania            AV       2    3     2     3     10   Square Powers
+173   8701 Yuhasz             Corbin           CV       4    2     2     2     10   BCAGL Magic
+173   8803 Vignesh            Kavin            CM       2    2     2     4     10   SA Quadratic Nerds
+173   9035 Perry              Alyssa           DT       3    3     2     2     10   Detroit Mackenzie It's All About The Foo
+193   9041 Tonda              Mara             PH       2    2     2     3      9   3 PTC Superstars + 1 Hickory + 1 DT El E
+193   8853 Gutierrez          Marisol          BE       2    3     2     2      9   BCAGL Sea Creatures
+193   8862 O'Leary            Owen             BE       2    2     3     2      9   BCAGL Potterheads
+193   8854 Kuntz              Micah            BE       2    2     3     2      9   BCAGL Potterheads
+193   9042 Tonda              Sara             PH       3    2     2     2      9   3 PTC Superstars + 1 Hickory + 1 DT El E
+193   9036 Tate               Ladell           DT       2    2     2     3      9   Detroit Mackenzie It's All About The Foo
+199   9040 Barber             Clark            PH       2    2     2     2      8   PTC First Class
+199   8851 Bixler             Liliana          BE       2    2     2     2      8   BCAGL Death Eaters
+201   8041 Woods              Christian        BL            6                  6
+
+
+
+
+                                                                                                     Page 5 of 5
+

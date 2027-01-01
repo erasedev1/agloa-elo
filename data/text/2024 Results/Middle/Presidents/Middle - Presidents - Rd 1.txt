@@ -1,0 +1,485 @@
+                         2024 AGLOA National Tournament
+                        Middle Division Presidents Standings as of 4/21/2024 3:13:18PM
+Section: A
+Rank     ID Team Name                                                       GEO      1   2     3           4 Total
+   1   3514 Northville Radioactive                                          NR     290                         290
+   2   3352 The Stalwart Faction                                            PB     260                         260
+   3   3489 The Gubble Buppies                                              AA     224                         224
+   4   3240 The V is Ours!                                                  NO     222                         222
+   5   3420 Big Steve                                                       IU     220                         220
+   6   3446 Victory by Penguins!                                            SB     210                         210
+   7   3450 For Layman                                                      JF     204                         204
+   8   3321 Master Minds                                                    NO     200                         200
+   9   3353 : - ) ( - :                                                     PB     192                         192
+  10   3319 Thinkin' Lincolns                                               NO     190                         190
+  11   3241 Brother Martin                                                  NO     169                         169
+  12   3422 The-Hoovervilles                                                IU     168                         168
+  12   3452 Cardinales                                                      JF     168                         168
+  14   3491 Shell Shocked                                                   AA     164                         164
+  15   3451 Abigail Massets Corrupt Cabinet                                 JF     158                         158
+  15   3513 Northville Orange Crushers                                      NR     158                         158
+  15   3421 Taft-Mac-and-Cheese                                             IU     158                         158
+  18   3170 Curse of the Kennedys                                           WP     156                         156
+  19   3490 Humpty Dumpties                                                 AA     152                         152
+  20   3287 BCAGL Bull Moose MID                                            BV     150                         150
+  21   3142 SA Curry-Munchers                                               CM     142                         142
+  22   3577 3 Beaver + 1 St. Bernard + 1 Jackson Mid                        ZZ     132                         132
+  23   3515 Northville Warheads                                             NR     124                         124
+  24   3171 We Claim Immunity                                               WP     118                         118
+  25   3354 Santos for President                                            PB     114                         114
+  25   3290 BCAGL Rough Riders MID                                          BV     114                         114
+  27   3173 Jimmy's Got This                                                WP     110                         110
+  28   3537 DPSCD Mackenzie Lords of the Galaxy                             DT     104                         104
+  29   3174 Everything's Zen; Bush                                          WP      98                          98
+  30   3532 DPSCD Clippert Southwest Gurus                                  DT      86                          86
+  31   3302 BCAGL Flying Shoes MID                                          BV      76                          76
+  32   3535 DPSCD Mackenzie The Justice League                              DT      71                          71
+  33   3172 The George Clintons                                             WP      70                          70
+  33   3298 BCAGL The Old Guys MID                                          BV      70                          70
+  35   3541 DPSCD Munger That Better Team                                   DT      68                          68
+  36   3539 DPSCD Mackenzie Marvel Madness                                  DT      52                          52
+  37   3542 DPSCD Munger Lions                                              DT      40                          40
+
+
+
+
+                                                                                             Page 1 of 8
+                                 2024 AGLOA National Tournament
+                                Middle Division Presidents Standings as of 4/21/2024 3:13:18PM
+Rank    ID LAST                FIRST              GEO      1    2     3      4 Total Team
+   1   9481 Hoffman            Cole              PB     66                       66   The Stalwart Faction
+   2   8152 Jin                Eric              NR     62                       62   Northville Radioactive
+   3   8157 Ishar              Harman            NR     60                       60   Northville Radioactive
+   3   8155 Wu                 Tony              NR     60                       60   Northville Radioactive
+   3   8420 Wang               Benjamin          AA     60                       60   The Gubble Buppies
+   3   8246 Sparacello         Lucy              NO     60                       60   The V is Ours!
+   7   8156 Mahngar            Navraj            NR     58                       58   Northville Radioactive
+   7   8440 Delos Reyes        Conchessa         PB     58                       58   : - ) ( - :
+   9   9543 Chavez             Elbin             SB     56                       56   Victory by Penguins!
+   9   8449 Sundaram           Anishaa           PB     56                       56   The Stalwart Faction
+  11   8101 Kudiak             Cole              LV     54                       54   Big Steve
+  11   8228 Johnston           Avery             NO     54                       54   Thinkin' Lincolns
+  13   8021 Weckerly           Dmitri            KC     52                       52   Big Steve
+  13   8224 Hodgdon            Hannah            NO     52                       52   Thinkin' Lincolns
+  15   8421 Chen               Varick            AA     50                       50   The Gubble Buppies
+  15   9179 Carney             James             ML     50                       50   We Claim Immunity
+  15   9067 Radish             Felix             NO     50                       50   Master Minds
+  15   8148 Akinyemi           Ayo               NR     50                       50   Northville Radioactive
+  15   8943 Ramesh             Vedant            JF     50                       50   For Layman
+  20   9478 Arra               Anvith            PB     48                       48   The Stalwart Faction
+  20   8112 Watson             Bryce             SB     48                       48   Victory by Penguins!
+  22   8173 Harpine            Tyler             AV     46                       46   Curse of the Kennedys
+  22   8229 Kennedy            Robert            NO     46                       46   Brother Martin
+  22   8225 Hymel              Camille           NO     46                       46   The V is Ours!
+  22   7402 DellaVecchia       Andrew            PB     46                       46   The Stalwart Faction
+  26   8422 Long               Andrew            AA     44                       44   The Gubble Buppies
+  26   8768 zimmerman          breanna           SV     44                       44   Jimmy's Got This
+  26   8226 Hymel              Therese           NO     44                       44   The V is Ours!
+  26   9271 Rivenburgh         Augustin          NO     44                       44   Brother Martin
+  26   8906 Shandalingam       Yuvan             PB     44                       44   The Stalwart Faction
+  26   9640 Williams           Lanay             DT     44                       44   DPSCD Mackenzie Lords of the Galaxy
+  26   8398 Henry              Jasmine           JF     44                       44   For Layman
+  33   8071 Krantz             Cooper            WM     42                       42   The-Hoovervilles
+  33   8024 Neal               Zachary           KC     42                       42   Big Steve
+  33   8386 Hossain            Sameen            JF     42                       42   For Layman
+  33   8012 Miller             Avery             BF     42                       42   BCAGL Bull Moose MID
+  33   9555 Gambhira           Srikar            NO     42                       42   Master Minds
+  33   8023 King               Cambryn           KC     42                       42   The-Hoovervilles
+  33   8393 Davis              Bryce             JF     42                       42   Abigail Massets Corrupt Cabinet
+  33    568 Parteen            Leeland           JF     42                       42   Cardinales
+  33   9280 Gorrondona         Kayla             NO     42                       42   Master Minds
+  42   9546 Jamhour            Jade              SB     40                       40   Victory by Penguins!
+  42   8397 Xie                Alyvia            JF     40                       40   Abigail Massets Corrupt Cabinet
+  42   9479 Bertrand           Berlens           PB     40                       40   : - ) ( - :
+  42   8893 Karthik            Riya              PB     40                       40   Santos for President
+  42   8019 Peterson           Ellie             KC     40                       40   Big Steve
+  42   9211 Vasquez            Kellen            MS     40                       40   Everything's Zen; Bush
+  48   9545 Higginbotham       Kenneth           SB     38                       38   Victory by Penguins!
+  48   8938 Hwang              Gyurin            AA     38                       38   Humpty Dumpties
+  48   8476 Choi               Isabella          AA     38                       38   Humpty Dumpties
+  48   8253 Wever              James             NO     38                       38   The V is Ours!
+  48   9223 Knechtel           Sarah             WE     38                       38   Taft-Mac-and-Cheese
+  48   8975 Cao                Ella              JF     38                       38   Cardinales
+  54   8637 Plummer            Samantha          GC     36                       36   Taft-Mac-and-Cheese
+  54   9281 Niemann            Zoe               NO     36                       36   Master Minds
+  54   8724 Nilsen             Joey              BX     36                       36   BCAGL Bull Moose MID
+  54   8547 Nguyen             Leo               JA     36                       36   3 Beaver + 1 St. Bernard + 1 Jackson Mid
+  54   8331 Sundar             Neil              CM     36                       36   SA Curry-Munchers
+  54   8172 PachecoMendez      Rodrigo           AV     36                       36   Curse of the Kennedys
+  54   7485 Shaw               Julia             GC     36                       36   Taft-Mac-and-Cheese
+  54   8963 Muhammad           Khan              JF     36                       36   For Layman
+  54   8425 Iyer               Arjun             AA     36                       36   The Gubble Buppies
+  54   9659 Gutierrez          Dylan             DT     36                       36   DPSCD Munger That Better Team
+  54   8441 Grave de Peralta   Eli               PB     36                       36   : - ) ( - :
+  54   8147 Pochhareddy        Anvesh            NR     36                       36   Northville Orange Crushers
+  54   8022 McFarland          Ty                KC     36                       36   The-Hoovervilles
+  67   8423 Jovanovic          Leo               AA     34                       34   Shell Shocked
+  67   8341 Emerson            Anabell           NO     34                       34   The V is Ours!
+  67   8335 Nayyer             Taseen            CM     34                       34   SA Curry-Munchers
+  67   9580 Saichandran        Vansh             NR     34                       34   Northville Warheads
+  67   9482 Mierzwa            Lucas             PB     34                       34   : - ) ( - :
+  67   9272 Sithisomwong       Panu              NO     34                       34   Thinkin' Lincolns
+  67   9274 Nguyen             David             NO     34                       34   Brother Martin
+  67   9573 Mudiyanselage      Senith            AA     34                       34   Shell Shocked
+                                                                                                       Page 2 of 8
+                                 2024 AGLOA National Tournament
+                               Middle Division Presidents Standings as of 4/21/2024 3:13:18PM
+ 67   9597 Murali              Kavin            AA     34                       34   Shell Shocked
+ 67   8931 He                  Andy             AA     34                       34   The Gubble Buppies
+ 67   8934 Sathe               Joell            AA     34                       34   Shell Shocked
+ 78   8149 Pavuluri            Tanmay           NR     32                       32   Northville Orange Crushers
+ 78   9222 Carroll             Lyndon           WE     32                       32   The-Hoovervilles
+ 78   9451 Kelleher            Madison          AM     32                       32   BCAGL The Old Guys MID
+ 78   8029 Crefeld             Henry            BX     32                       32   3 Beaver + 1 St. Bernard + 1 Jackson Mid
+ 78   8390 Tandon              Dev              JF     32                       32   For Layman
+ 78   8450 Varak               Aarush           PB     32                       32   Santos for President
+ 78   8945 Triplett            Max              JF     32                       32   Cardinales
+ 78   8020 Dittman             Brock            KC     32                       32   Big Steve
+ 78   8396 Manoj Kumar         Anjana           JF     32                       32   Abigail Massets Corrupt Cabinet
+ 78   8143 Yan                 Summer           NR     32                       32   Northville Orange Crushers
+ 88   9022 Martin              Sierra           DT     30                       30   DPSCD Clippert Southwest Gurus
+ 88   8370 Smith               Graham           ML     30                       30   Curse of the Kennedys
+ 88   9279 Elmer               Kathleen         NO     30                       30   Master Minds
+ 88   8799 Dasu                Vani             CM     30                       30   SA Curry-Munchers
+ 88   8146 Jiang               Sophia           NR     30                       30   Northville Orange Crushers
+ 88   9547 Meyers              Remy             SB     30                       30   3 Beaver + 1 St. Bernard + 1 Jackson Mid
+ 88   8653 Nightingale         Andrew           BF     30                       30   BCAGL Rough Riders MID
+ 95   8015 Chen                Ethan            AA     28                       28   Humpty Dumpties
+ 95   1737 Sukiennik-Carelle   Jacob            MS     28                       28   Curse of the Kennedys
+ 95   9537 Pattam              Maya             JF     28                       28   Cardinales
+ 95   8675 Cyrus               Adalyn           WE     28                       28   Taft-Mac-and-Cheese
+ 95   8654 Rager               Brayden          BF     28                       28   BCAGL Bull Moose MID
+ 95   9276 Moore               Brock            NO     28                       28   Thinkin' Lincolns
+ 95   8670 Sibal               Ian              SB     28                       28   Victory by Penguins!
+ 95   8145 Yan                 Mia              NR     28                       28   Northville Orange Crushers
+ 95   9575 Lai                 Sophie           AA     28                       28   Shell Shocked
+ 95   8391 Kim                 Chloe            AA     28                       28   Humpty Dumpties
+ 95   9538 Dong                Roy              JF     28                       28   Cardinales
+106   9426 Jeffers             Cash             BE     26                       26   BCAGL Flying Shoes MID
+106   8820 Gardner             Liam             BL     26                       26   BCAGL Rough Riders MID
+108   8041 Woods               Christian        BL     24                       24   BCAGL Bull Moose MID
+108   9403 Russell             Zoe              CV     24                       24   BCAGL Rough Riders MID
+108   9000 Babichev            Artem            NR     24                       24   Northville Warheads
+108   9485 Yu                  Emily            PB     24                       24   : - ) ( - :
+108   9233 Pangikas-Miller     Persephone       BF     24                       24   BCAGL Rough Riders MID
+108   9169 Kodic               Jovan            SV     24                       24   Jimmy's Got This
+108   8452 Wang                Micah            PB     24                       24   Santos for President
+108   8990 McCoy               Michael          DT     24                       24   DPSCD Clippert Southwest Gurus
+108   8103 Linta               Zachary          NB     24                       24   BCAGL The Old Guys MID
+108   8170 Halimic             Emir             AV     24                       24   We Claim Immunity
+108   8153 Pullalarevu         Hrudya           NR     24                       24   Northville Warheads
+108   8150 Sevugan             Rishi            NR     24                       24   Northville Warheads
+108   9658 Morris              Laveal           DT     24                       24   DPSCD Munger Lions
+108   9536 Duvoisin            Abigail          JF     24                       24   Abigail Massets Corrupt Cabinet
+122   9275 Matthews            Christian        NO     23                       23   Brother Martin
+123   8221 Goertz              Reid             NO     22                       22   Thinkin' Lincolns
+123   8171 Mansour             Aleah            AV     22                       22   The George Clintons
+123   8278 Biertempfel         Kyla             SV     22                       22   Jimmy's Got This
+123   8807 Sridhar             Krish            CM     22                       22   SA Curry-Munchers
+123   9061 Dobson              Lucas            NO     22                       22   Brother Martin
+128   9178 Novosat-Clark       Liam             ML     20                       20   Everything's Zen; Bush
+128   8044 Jackson             Caroline         GC     20                       20   Taft-Mac-and-Cheese
+128   8933 Lu                  Natalie          AA     20                       20   Humpty Dumpties
+128   9268 Kulkarni            Anika            CM     20                       20   SA Curry-Munchers
+128   9297 Krupp               Alexander        SM     20                       20   BCAGL Bull Moose MID
+128   8395 Alsaba              Asfia            JF     20                       20   Abigail Massets Corrupt Cabinet
+128   8732 Lodha               Anay             MA     20                       20   We Claim Immunity
+128   9035 Perry               Alyssa           DT     20                       20   DPSCD Mackenzie The Justice League
+128   8311 Fontaine            Michael          BE     20                       20   3 Beaver + 1 St. Bernard + 1 Jackson Mid
+128   8314 Rader               Ryland           BE     20                       20   BCAGL Flying Shoes MID
+138   9028 Brothern            Emonn            DT     18                       18   DPSCD Mackenzie Lords of the Galaxy
+138   8451 Varak               Tanush           PB     18                       18   Santos for President
+138   9037 Vines               Sameer           DT     18                       18   DPSCD Mackenzie Lords of the Galaxy
+138   9644 Neely               Anthony          DT     18                       18   DPSCD Mackenzie Marvel Madness
+138   9579 Yendrapalli         Dhruv            NR     18                       18   Northville Warheads
+138   9648 Brothern            Blake            DT     18                       18   DPSCD Mackenzie Marvel Madness
+138   9029 Campbell            Ja'Mya           DT     18                       18   DPSCD Mackenzie Lords of the Galaxy
+138   9162 Newbrough           Emily            HK     18                       18   We Claim Immunity
+138   9358 Schneider           Maeve            MA     18                       18   Everything's Zen; Bush
+138   8180 Girish              Nithin           ML     18                       18   Everything's Zen; Bush
+148   8770 Jacisin             Ella             SV     16                       16   Curse of the Kennedys
+148   8710 Smith               Sophia           KC     16                       16   The-Hoovervilles
+                                                                                                      Page 3 of 8
+                             2024 AGLOA National Tournament
+                           Middle Division Presidents Standings as of 4/21/2024 3:13:18PM
+148   8124 Jack            William          MN     16                       16   The George Clintons
+148   9655 Raygoza         Uzziel           DT     16                       16   DPSCD Munger Lions
+152   9034 Levi            Christian        DT     15                       15   DPSCD Mackenzie The Justice League
+153   8821 Leckwart        Jacob            MO     14                       14
+153   8992 Montaivo        Angel            DT     14                       14   DPSCD Clippert Southwest Gurus
+153   8621 Strickland      Jonah            MN     14                       14   The George Clintons
+153   8844 O'Neill         Emmett           BE     14                       14   BCAGL Flying Shoes MID
+153   9359 Lucci           Ainsley          MA     14                       14   The George Clintons
+153   8857 Enos            Kelton           BE     14                       14   3 Beaver + 1 St. Bernard + 1 Jackson Mid
+159   9649 Parker          Aaliyah          DT     12                       12   DPSCD Mackenzie The Justice League
+159   8309 Eastman         Molly            BE     12                       12   BCAGL Flying Shoes MID
+159   9030 Davis           Justice          DT     12                       12   DPSCD Mackenzie The Justice League
+159   9647 Rucker          Jasmine          DT     12                       12   DPSCD Mackenzie The Justice League
+159   9634 Urbina          Matthew          DT     12                       12   DPSCD Clippert Southwest Gurus
+164   9652 Rodriguez       Sarai            DT     10                       10   DPSCD Munger That Better Team
+164   8743 Cromwell        Preston          HK     10                       10   Jimmy's Got This
+164   8662 VanDeCar        Katelyn          FR     10                       10   BCAGL Rough Riders MID
+164   8259 Armstrong       Jacob            MA     10                       10   Jimmy's Got This
+168   9645 Sanders         Jamon            DT      8                        8   DPSCD Mackenzie Marvel Madness
+168   8014 Ahern           Michael          BF      8                        8   BCAGL The Old Guys MID
+168   9650 Alonzo          Alexis           DT      8                        8   DPSCD Munger That Better Team
+168   9642 Porter          Keyshira         DT      8                        8   DPSCD Mackenzie Marvel Madness
+168   9657 Castro          Anthony          DT      8                        8   DPSCD Munger That Better Team
+173   8758 Maharajan       Maya             SV      6                        6   We Claim Immunity
+173   9641 Tuggle          Jasmine          DT      6                        6   DPSCD Clippert Southwest Gurus
+173   9643 Smith           Khamari          DT      6                        6   DPSCD Mackenzie Lords of the Galaxy
+173   8521 Alonzo-Chilel   Dulce            DT      6                        6   DPSCD Munger That Better Team
+177   8094 Barnes          Chloe            SM      4                        4   BCAGL The Old Guys MID
+177   8860 Davison         Logan            BE      4                        4   BCAGL Flying Shoes MID
+177   8738 Mick            Ellis            LP      4                        4   The George Clintons
+180   9147 Drosdow         Alexandra        HK      2                        2   Everything's Zen; Bush
+180   8315 Keber           Mikenna          BE      2                        2   BCAGL The Old Guys MID
+182   9646 Jackson         Cameron          DT      0                        0   DPSCD Mackenzie Marvel Madness
+
+
+
+
+                                                                                                  Page 4 of 8
+                         2024 AGLOA National Tournament
+                        Middle Division Presidents Standings as of 4/21/2024 3:13:18PM
+Section: A
+Rank     ID Team Name                                                       GEO      1   2     3           4 Total
+   1   3514 Northville Radioactive                                          NR     290                         290
+   2   3352 The Stalwart Faction                                            PB     260                         260
+   3   3489 The Gubble Buppies                                              AA     224                         224
+   4   3240 The V is Ours!                                                  NO     222                         222
+   5   3420 Big Steve                                                       IU     220                         220
+   6   3446 Victory by Penguins!                                            SB     210                         210
+   7   3450 For Layman                                                      JF     204                         204
+   8   3321 Master Minds                                                    NO     200                         200
+   9   3353 : - ) ( - :                                                     PB     192                         192
+  10   3319 Thinkin' Lincolns                                               NO     190                         190
+  11   3241 Brother Martin                                                  NO     169                         169
+  12   3422 The-Hoovervilles                                                IU     168                         168
+  12   3452 Cardinales                                                      JF     168                         168
+  14   3491 Shell Shocked                                                   AA     164                         164
+  15   3451 Abigail Massets Corrupt Cabinet                                 JF     158                         158
+  15   3513 Northville Orange Crushers                                      NR     158                         158
+  15   3421 Taft-Mac-and-Cheese                                             IU     158                         158
+  18   3170 Curse of the Kennedys                                           WP     156                         156
+  19   3490 Humpty Dumpties                                                 AA     152                         152
+  20   3287 BCAGL Bull Moose MID                                            BV     150                         150
+  21   3142 SA Curry-Munchers                                               CM     142                         142
+  22   3577 3 Beaver + 1 St. Bernard + 1 Jackson Mid                        ZZ     132                         132
+  23   3515 Northville Warheads                                             NR     124                         124
+  24   3171 We Claim Immunity                                               WP     118                         118
+  25   3354 Santos for President                                            PB     114                         114
+  25   3290 BCAGL Rough Riders MID                                          BV     114                         114
+  27   3173 Jimmy's Got This                                                WP     110                         110
+  28   3537 DPSCD Mackenzie Lords of the Galaxy                             DT     104                         104
+  29   3174 Everything's Zen; Bush                                          WP      98                          98
+  30   3532 DPSCD Clippert Southwest Gurus                                  DT      86                          86
+  31   3302 BCAGL Flying Shoes MID                                          BV      76                          76
+  32   3535 DPSCD Mackenzie The Justice League                              DT      71                          71
+  33   3172 The George Clintons                                             WP      70                          70
+  33   3298 BCAGL The Old Guys MID                                          BV      70                          70
+  35   3541 DPSCD Munger That Better Team                                   DT      68                          68
+  36   3539 DPSCD Mackenzie Marvel Madness                                  DT      52                          52
+  37   3542 DPSCD Munger Lions                                              DT      40                          40
+
+
+
+
+                                                                                             Page 5 of 8
+                                 2024 AGLOA National Tournament
+                                Middle Division Presidents Standings as of 4/21/2024 3:13:18PM
+Rank    ID LAST                FIRST              GEO      1    2     3      4 Total Team
+   1   9481 Hoffman            Cole              PB     66                       66   The Stalwart Faction
+   2   8152 Jin                Eric              NR     62                       62   Northville Radioactive
+   3   8157 Ishar              Harman            NR     60                       60   Northville Radioactive
+   3   8155 Wu                 Tony              NR     60                       60   Northville Radioactive
+   3   8420 Wang               Benjamin          AA     60                       60   The Gubble Buppies
+   3   8246 Sparacello         Lucy              NO     60                       60   The V is Ours!
+   7   8156 Mahngar            Navraj            NR     58                       58   Northville Radioactive
+   7   8440 Delos Reyes        Conchessa         PB     58                       58   : - ) ( - :
+   9   9543 Chavez             Elbin             SB     56                       56   Victory by Penguins!
+   9   8449 Sundaram           Anishaa           PB     56                       56   The Stalwart Faction
+  11   8101 Kudiak             Cole              LV     54                       54   Big Steve
+  11   8228 Johnston           Avery             NO     54                       54   Thinkin' Lincolns
+  13   8021 Weckerly           Dmitri            KC     52                       52   Big Steve
+  13   8224 Hodgdon            Hannah            NO     52                       52   Thinkin' Lincolns
+  15   8421 Chen               Varick            AA     50                       50   The Gubble Buppies
+  15   9179 Carney             James             ML     50                       50   We Claim Immunity
+  15   9067 Radish             Felix             NO     50                       50   Master Minds
+  15   8148 Akinyemi           Ayo               NR     50                       50   Northville Radioactive
+  15   8943 Ramesh             Vedant            JF     50                       50   For Layman
+  20   9478 Arra               Anvith            PB     48                       48   The Stalwart Faction
+  20   8112 Watson             Bryce             SB     48                       48   Victory by Penguins!
+  22   8173 Harpine            Tyler             AV     46                       46   Curse of the Kennedys
+  22   8229 Kennedy            Robert            NO     46                       46   Brother Martin
+  22   8225 Hymel              Camille           NO     46                       46   The V is Ours!
+  22   7402 DellaVecchia       Andrew            PB     46                       46   The Stalwart Faction
+  26   8422 Long               Andrew            AA     44                       44   The Gubble Buppies
+  26   8768 zimmerman          breanna           SV     44                       44   Jimmy's Got This
+  26   8226 Hymel              Therese           NO     44                       44   The V is Ours!
+  26   9271 Rivenburgh         Augustin          NO     44                       44   Brother Martin
+  26   8906 Shandalingam       Yuvan             PB     44                       44   The Stalwart Faction
+  26   9640 Williams           Lanay             DT     44                       44   DPSCD Mackenzie Lords of the Galaxy
+  26   8398 Henry              Jasmine           JF     44                       44   For Layman
+  33   8071 Krantz             Cooper            WM     42                       42   The-Hoovervilles
+  33   8024 Neal               Zachary           KC     42                       42   Big Steve
+  33   8386 Hossain            Sameen            JF     42                       42   For Layman
+  33   8012 Miller             Avery             BF     42                       42   BCAGL Bull Moose MID
+  33   9555 Gambhira           Srikar            NO     42                       42   Master Minds
+  33   8023 King               Cambryn           KC     42                       42   The-Hoovervilles
+  33   8393 Davis              Bryce             JF     42                       42   Abigail Massets Corrupt Cabinet
+  33    568 Parteen            Leeland           JF     42                       42   Cardinales
+  33   9280 Gorrondona         Kayla             NO     42                       42   Master Minds
+  42   9546 Jamhour            Jade              SB     40                       40   Victory by Penguins!
+  42   8397 Xie                Alyvia            JF     40                       40   Abigail Massets Corrupt Cabinet
+  42   9479 Bertrand           Berlens           PB     40                       40   : - ) ( - :
+  42   8893 Karthik            Riya              PB     40                       40   Santos for President
+  42   8019 Peterson           Ellie             KC     40                       40   Big Steve
+  42   9211 Vasquez            Kellen            MS     40                       40   Everything's Zen; Bush
+  48   9545 Higginbotham       Kenneth           SB     38                       38   Victory by Penguins!
+  48   8938 Hwang              Gyurin            AA     38                       38   Humpty Dumpties
+  48   8476 Choi               Isabella          AA     38                       38   Humpty Dumpties
+  48   8253 Wever              James             NO     38                       38   The V is Ours!
+  48   9223 Knechtel           Sarah             WE     38                       38   Taft-Mac-and-Cheese
+  48   8975 Cao                Ella              JF     38                       38   Cardinales
+  54   8637 Plummer            Samantha          GC     36                       36   Taft-Mac-and-Cheese
+  54   9281 Niemann            Zoe               NO     36                       36   Master Minds
+  54   8724 Nilsen             Joey              BX     36                       36   BCAGL Bull Moose MID
+  54   8547 Nguyen             Leo               JA     36                       36   3 Beaver + 1 St. Bernard + 1 Jackson Mid
+  54   8331 Sundar             Neil              CM     36                       36   SA Curry-Munchers
+  54   8172 PachecoMendez      Rodrigo           AV     36                       36   Curse of the Kennedys
+  54   7485 Shaw               Julia             GC     36                       36   Taft-Mac-and-Cheese
+  54   8963 Muhammad           Khan              JF     36                       36   For Layman
+  54   8425 Iyer               Arjun             AA     36                       36   The Gubble Buppies
+  54   9659 Gutierrez          Dylan             DT     36                       36   DPSCD Munger That Better Team
+  54   8441 Grave de Peralta   Eli               PB     36                       36   : - ) ( - :
+  54   8147 Pochhareddy        Anvesh            NR     36                       36   Northville Orange Crushers
+  54   8022 McFarland          Ty                KC     36                       36   The-Hoovervilles
+  67   8423 Jovanovic          Leo               AA     34                       34   Shell Shocked
+  67   8341 Emerson            Anabell           NO     34                       34   The V is Ours!
+  67   8335 Nayyer             Taseen            CM     34                       34   SA Curry-Munchers
+  67   9580 Saichandran        Vansh             NR     34                       34   Northville Warheads
+  67   9482 Mierzwa            Lucas             PB     34                       34   : - ) ( - :
+  67   9272 Sithisomwong       Panu              NO     34                       34   Thinkin' Lincolns
+  67   9274 Nguyen             David             NO     34                       34   Brother Martin
+  67   9573 Mudiyanselage      Senith            AA     34                       34   Shell Shocked
+                                                                                                       Page 6 of 8
+                                 2024 AGLOA National Tournament
+                               Middle Division Presidents Standings as of 4/21/2024 3:13:18PM
+ 67   9597 Murali              Kavin            AA     34                       34   Shell Shocked
+ 67   8931 He                  Andy             AA     34                       34   The Gubble Buppies
+ 67   8934 Sathe               Joell            AA     34                       34   Shell Shocked
+ 78   8149 Pavuluri            Tanmay           NR     32                       32   Northville Orange Crushers
+ 78   9222 Carroll             Lyndon           WE     32                       32   The-Hoovervilles
+ 78   9451 Kelleher            Madison          AM     32                       32   BCAGL The Old Guys MID
+ 78   8029 Crefeld             Henry            BX     32                       32   3 Beaver + 1 St. Bernard + 1 Jackson Mid
+ 78   8390 Tandon              Dev              JF     32                       32   For Layman
+ 78   8450 Varak               Aarush           PB     32                       32   Santos for President
+ 78   8945 Triplett            Max              JF     32                       32   Cardinales
+ 78   8020 Dittman             Brock            KC     32                       32   Big Steve
+ 78   8396 Manoj Kumar         Anjana           JF     32                       32   Abigail Massets Corrupt Cabinet
+ 78   8143 Yan                 Summer           NR     32                       32   Northville Orange Crushers
+ 88   9022 Martin              Sierra           DT     30                       30   DPSCD Clippert Southwest Gurus
+ 88   8370 Smith               Graham           ML     30                       30   Curse of the Kennedys
+ 88   9279 Elmer               Kathleen         NO     30                       30   Master Minds
+ 88   8799 Dasu                Vani             CM     30                       30   SA Curry-Munchers
+ 88   8146 Jiang               Sophia           NR     30                       30   Northville Orange Crushers
+ 88   9547 Meyers              Remy             SB     30                       30   3 Beaver + 1 St. Bernard + 1 Jackson Mid
+ 88   8653 Nightingale         Andrew           BF     30                       30   BCAGL Rough Riders MID
+ 95   8015 Chen                Ethan            AA     28                       28   Humpty Dumpties
+ 95   1737 Sukiennik-Carelle   Jacob            MS     28                       28   Curse of the Kennedys
+ 95   9537 Pattam              Maya             JF     28                       28   Cardinales
+ 95   8675 Cyrus               Adalyn           WE     28                       28   Taft-Mac-and-Cheese
+ 95   8654 Rager               Brayden          BF     28                       28   BCAGL Bull Moose MID
+ 95   9276 Moore               Brock            NO     28                       28   Thinkin' Lincolns
+ 95   8670 Sibal               Ian              SB     28                       28   Victory by Penguins!
+ 95   8145 Yan                 Mia              NR     28                       28   Northville Orange Crushers
+ 95   9575 Lai                 Sophie           AA     28                       28   Shell Shocked
+ 95   8391 Kim                 Chloe            AA     28                       28   Humpty Dumpties
+ 95   9538 Dong                Roy              JF     28                       28   Cardinales
+106   9426 Jeffers             Cash             BE     26                       26   BCAGL Flying Shoes MID
+106   8820 Gardner             Liam             BL     26                       26   BCAGL Rough Riders MID
+108   8041 Woods               Christian        BL     24                       24   BCAGL Bull Moose MID
+108   9403 Russell             Zoe              CV     24                       24   BCAGL Rough Riders MID
+108   9000 Babichev            Artem            NR     24                       24   Northville Warheads
+108   9485 Yu                  Emily            PB     24                       24   : - ) ( - :
+108   9233 Pangikas-Miller     Persephone       BF     24                       24   BCAGL Rough Riders MID
+108   9169 Kodic               Jovan            SV     24                       24   Jimmy's Got This
+108   8452 Wang                Micah            PB     24                       24   Santos for President
+108   8990 McCoy               Michael          DT     24                       24   DPSCD Clippert Southwest Gurus
+108   8103 Linta               Zachary          NB     24                       24   BCAGL The Old Guys MID
+108   8170 Halimic             Emir             AV     24                       24   We Claim Immunity
+108   8153 Pullalarevu         Hrudya           NR     24                       24   Northville Warheads
+108   8150 Sevugan             Rishi            NR     24                       24   Northville Warheads
+108   9658 Morris              Laveal           DT     24                       24   DPSCD Munger Lions
+108   9536 Duvoisin            Abigail          JF     24                       24   Abigail Massets Corrupt Cabinet
+122   9275 Matthews            Christian        NO     23                       23   Brother Martin
+123   8221 Goertz              Reid             NO     22                       22   Thinkin' Lincolns
+123   8171 Mansour             Aleah            AV     22                       22   The George Clintons
+123   8278 Biertempfel         Kyla             SV     22                       22   Jimmy's Got This
+123   8807 Sridhar             Krish            CM     22                       22   SA Curry-Munchers
+123   9061 Dobson              Lucas            NO     22                       22   Brother Martin
+128   9178 Novosat-Clark       Liam             ML     20                       20   Everything's Zen; Bush
+128   8044 Jackson             Caroline         GC     20                       20   Taft-Mac-and-Cheese
+128   8933 Lu                  Natalie          AA     20                       20   Humpty Dumpties
+128   9268 Kulkarni            Anika            CM     20                       20   SA Curry-Munchers
+128   9297 Krupp               Alexander        SM     20                       20   BCAGL Bull Moose MID
+128   8395 Alsaba              Asfia            JF     20                       20   Abigail Massets Corrupt Cabinet
+128   8732 Lodha               Anay             MA     20                       20   We Claim Immunity
+128   9035 Perry               Alyssa           DT     20                       20   DPSCD Mackenzie The Justice League
+128   8311 Fontaine            Michael          BE     20                       20   3 Beaver + 1 St. Bernard + 1 Jackson Mid
+128   8314 Rader               Ryland           BE     20                       20   BCAGL Flying Shoes MID
+138   9028 Brothern            Emonn            DT     18                       18   DPSCD Mackenzie Lords of the Galaxy
+138   8451 Varak               Tanush           PB     18                       18   Santos for President
+138   9037 Vines               Sameer           DT     18                       18   DPSCD Mackenzie Lords of the Galaxy
+138   9644 Neely               Anthony          DT     18                       18   DPSCD Mackenzie Marvel Madness
+138   9579 Yendrapalli         Dhruv            NR     18                       18   Northville Warheads
+138   9648 Brothern            Blake            DT     18                       18   DPSCD Mackenzie Marvel Madness
+138   9029 Campbell            Ja'Mya           DT     18                       18   DPSCD Mackenzie Lords of the Galaxy
+138   9162 Newbrough           Emily            HK     18                       18   We Claim Immunity
+138   9358 Schneider           Maeve            MA     18                       18   Everything's Zen; Bush
+138   8180 Girish              Nithin           ML     18                       18   Everything's Zen; Bush
+148   8770 Jacisin             Ella             SV     16                       16   Curse of the Kennedys
+148   8710 Smith               Sophia           KC     16                       16   The-Hoovervilles
+                                                                                                      Page 7 of 8
+                             2024 AGLOA National Tournament
+                           Middle Division Presidents Standings as of 4/21/2024 3:13:18PM
+148   8124 Jack            William          MN     16                       16   The George Clintons
+148   9655 Raygoza         Uzziel           DT     16                       16   DPSCD Munger Lions
+152   9034 Levi            Christian        DT     15                       15   DPSCD Mackenzie The Justice League
+153   8821 Leckwart        Jacob            MO     14                       14
+153   8992 Montaivo        Angel            DT     14                       14   DPSCD Clippert Southwest Gurus
+153   8621 Strickland      Jonah            MN     14                       14   The George Clintons
+153   8844 O'Neill         Emmett           BE     14                       14   BCAGL Flying Shoes MID
+153   9359 Lucci           Ainsley          MA     14                       14   The George Clintons
+153   8857 Enos            Kelton           BE     14                       14   3 Beaver + 1 St. Bernard + 1 Jackson Mid
+159   9649 Parker          Aaliyah          DT     12                       12   DPSCD Mackenzie The Justice League
+159   8309 Eastman         Molly            BE     12                       12   BCAGL Flying Shoes MID
+159   9030 Davis           Justice          DT     12                       12   DPSCD Mackenzie The Justice League
+159   9647 Rucker          Jasmine          DT     12                       12   DPSCD Mackenzie The Justice League
+159   9634 Urbina          Matthew          DT     12                       12   DPSCD Clippert Southwest Gurus
+164   9652 Rodriguez       Sarai            DT     10                       10   DPSCD Munger That Better Team
+164   8743 Cromwell        Preston          HK     10                       10   Jimmy's Got This
+164   8662 VanDeCar        Katelyn          FR     10                       10   BCAGL Rough Riders MID
+164   8259 Armstrong       Jacob            MA     10                       10   Jimmy's Got This
+168   9645 Sanders         Jamon            DT      8                        8   DPSCD Mackenzie Marvel Madness
+168   8014 Ahern           Michael          BF      8                        8   BCAGL The Old Guys MID
+168   9650 Alonzo          Alexis           DT      8                        8   DPSCD Munger That Better Team
+168   9642 Porter          Keyshira         DT      8                        8   DPSCD Mackenzie Marvel Madness
+168   9657 Castro          Anthony          DT      8                        8   DPSCD Munger That Better Team
+173   8758 Maharajan       Maya             SV      6                        6   We Claim Immunity
+173   9641 Tuggle          Jasmine          DT      6                        6   DPSCD Clippert Southwest Gurus
+173   9643 Smith           Khamari          DT      6                        6   DPSCD Mackenzie Lords of the Galaxy
+173   8521 Alonzo-Chilel   Dulce            DT      6                        6   DPSCD Munger That Better Team
+177   8094 Barnes          Chloe            SM      4                        4   BCAGL The Old Guys MID
+177   8860 Davison         Logan            BE      4                        4   BCAGL Flying Shoes MID
+177   8738 Mick            Ellis            LP      4                        4   The George Clintons
+180   9147 Drosdow         Alexandra        HK      2                        2   Everything's Zen; Bush
+180   8315 Keber           Mikenna          BE      2                        2   BCAGL The Old Guys MID
+182   9646 Jackson         Cameron          DT      0                        0   DPSCD Mackenzie Marvel Madness
+
+
+
+
+                                                                                                  Page 8 of 8
+

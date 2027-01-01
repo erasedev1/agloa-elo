@@ -1,0 +1,323 @@
+                       2026 AGLOA National Tournament
+                     Senior Division LinguiSHTIK Standings as of 4/26/2026 12:41:24PM
+Section: A
+Rank     ID Team Name                                                  GEO      1        2    3       4 Total
+  1     362 Ginnickgagap                                               AA      28       26   25      27   106
+  2     391 Kablaow                                                    CC      21       26   24      23    94
+  3     644 Northville Odin Din Done                                   NR      23       19   29      21    92
+  4     618 High Cortisol                                              JA      20       20   20      21    81
+  5     438 Not Curious Anymore                                        SB      23       15   23      19    80
+  6     564 Must Contain Muffin                                        PB      22       21   16      18    77
+  7     553 EQ Tastes Better than Prop                                 JF      17       22   20      16    75
+  8      73 Lifetime Sentence                                          WP      14       19   13      18    64
+  9     330 BC SR LING Individual                                      ZZ      10       10    8      15    43
+
+Section: B
+Rank     ID Team Name                                                  GEO      1        2    3       4 Total
+  1     390 MNCCS Kaboom                                               CC      30       26   25      26   107
+  2     633 Ren Flokirkenuinely                                        DT      26       25   29      23   103
+  3     552 The AvenGers                                               JF      26       27   26      23   102
+  4     363 Tarun Tarun Tarun Sahur                                    AA      24       28   24      20    96
+  5     639 Northville Sonic No More Knuckles                          NR      24       24   26      17    91
+  6      74 Phantom's Revenge                                          WP      20       20   20      11    71
+
+
+
+
+                                                                                             Page 1 of 7
+                             2026 AGLOA National Tournament
+                          Senior Division LinguiSHTIK Standings as of 4/26/2026 12:41:24PM
+Rank     ID LAST                 FIRST            GEO    1    2    3     4 Total Team
+  1     7718   Ye                Huawei         CC     6     6    6    6     24   MNCCS Kaboom
+  1     8430   Iyer              Tarun          AA     6     6    6    6     24   Tarun Tarun Tarun Sahur
+  1     7670   Wu                Jessica        AA     6     6    6    6     24   Ginnickgagap
+  1     8507   Piper             Darius         DT     6     6    6    6     24   Ren Flokirkenuinely
+  1     9660   Clement           Olaoluwa       DT     6     6    6    6     24   Ren Flokirkenuinely
+  6     8300   Karanth           Puneet         NR     6     5    6    6     23   Northville Odin Din Done
+  7     8527   Tang              Jennifer       AA     6     6    4    6     22   Ginnickgagap
+  7    10482   Tseng             Christine      JF     6     6    6    4     22   The AvenGers
+  7     7669   Geyer             Rogan          AA     4     6    6    6     22   Ginnickgagap
+  7    10321   Barnwal           Arihan         PB     6     6    4    6     22   Must Contain Muffin
+  7     8426   Lee               Jayeun         AA     6     6    5    5     22   Ginnickgagap
+  7     7716   Gong              Ada            CC     6     6    4    6     22   MNCCS Kaboom
+  7     8982   Triplett          Will           JF     6     6    4    6     22   The AvenGers
+ 14     7717   Zhang             Ella           CC     6     6    4    5     21   MNCCS Kaboom
+ 14     7728   Lee               Victoria       CC     6     4    5    6     21   MNCCS Kaboom
+ 14    10414   Vu                Alvin          SB     6     4    5    6     21   Not Curious Anymore
+ 17     8063   Meng              Xuncheng       CC     4     6    6    4     20   Kablaow
+ 17    10471   Lieu              Hanson         JF     4     5    6    5     20   EQ Tastes Better than Prop
+ 17    10475   Mohieldin         Amr            JF     4     6    4    6     20   The AvenGers
+ 17     9577   Wu                Vincent        JA     6     4    4    6     20   High Cortisol
+ 17     8528   McConico          Ava            DT     4     5    5    6     20   Ren Flokirkenuinely
+ 17    10461   Chakravarty       Ujesh          JF     6     4    6    4     20   The AvenGers
+ 17     8052   Li                Yitong         CC     6     6    6    2     20   Kablaow
+ 24     8511   Ukomadu           Jeniffer       DT     6     4    6    3     19   Ren Flokirkenuinely
+ 24     7720   Tian              Haochen        CC     6     4    6    3     19   MNCCS Kaboom
+ 24     9580   Saichandran       Vansh          NR     6     4    6    3     19   Northville Sonic No More Knuckles
+ 24     8147   Pochhareddy       Anvesh         NR     6     6    4    3     19   Northville Sonic No More Knuckles
+ 24     2528   Lee               Caleb          AA     6     6    4    3     19   Tarun Tarun Tarun Sahur
+ 24     8057   Bai               Yushi          CC     5     6    2    6     19   Kablaow
+ 30     8151   Rayathatha        Ashni          NR     4     4    6    4     18   Northville Sonic No More Knuckles
+ 30    10169   Burket            Jenna          HK     6     6    2    4     18   Lifetime Sentence
+ 30     7641   Budaraju          Ramya          NR     2     4    6    6     18   Northville Odin Din Done
+ 30     9602   Aricioglu         Burak          AA     4     5    4    5     18   Tarun Tarun Tarun Sahur
+ 30    10479   Reddy             Riya           JF     4     5    6    3     18   The AvenGers
+ 30     9003   Jamadagni         Pradyumna      NR     4     6    4    4     18   Northville Sonic No More Knuckles
+ 30     8808   Zhao              Diane          CC     4     5    4    5     18   Kablaow
+ 30     8937   Zheng             Sophia         AA     4     5    6    3     18   Tarun Tarun Tarun Sahur
+ 30     8542   Lian              Winnie         JA     2     5    5    6     18   High Cortisol
+ 39     8148   Akinyemi          Ayo            NR     4     4    6    3     17   Northville Sonic No More Knuckles
+ 39    10011   Krosuru           Ishaan         JA     6     3    4    4     17   High Cortisol
+ 39     8431   Jovanovic         Luka           AA     4     6    4    3     17   Tarun Tarun Tarun Sahur
+ 39     8082   Yu                Andy           CC     2     3    6    6     17   Kablaow
+ 39     8306   Chattopadhyay     Rehaan         NR     4     2    6    5     17   Northville Odin Din Done
+ 39     8294   Prescott          Annelise       NR     6     4    5    2     17   Northville Odin Din Done
+ 39    10466   Gandhi            Arav           JF     3     4    6    4     17   EQ Tastes Better than Prop
+ 39     8186   Calderon          Gabriela       NR     5     4    6    2     17   Northville Odin Din Done
+ 47     9664   Roberts           Elise          DT     4     4    6    2     16   Ren Flokirkenuinely
+ 47     8905   Rawlik            Tessa          PB     4     4    4    4     16   Must Contain Muffin
+ 47     8114   Jamhour           Jenna          SB     4     2    6    4     16   Not Curious Anymore
+ 47     8930   Wang              Jeffrey        AA     6     2    4    4     16   Ginnickgagap
+ 51     7810   Chacon            Ethan          MN     2     6    5    2     15   Lifetime Sentence
+ 51    10132   Martin Verdecie   Dante          PB     6     5    2    2     15   Must Contain Muffin
+ 51     9192   Portoulas         Felicity       LP     4     4    4    3     15   Phantom's Revenge
+ 51     8547   Nguyen            Leo            JA     2     5    5    3     15   High Cortisol
+ 51     7887   Miller            Christian      SB     4     3    4    4     15   Not Curious Anymore
+ 56     7890   Dewey             Connor         SB     6     2    4    2     14   Not Curious Anymore
+ 56    10170   Bischof           Jarod          HK     4     4    4    2     14   Phantom's Revenge
+ 56    10174   Sikora            Andrew         HK     4     4    4    2     14   Phantom's Revenge
+ 56     7889   Roussell          Kevin          SB     3     4    4    3     14   Not Curious Anymore
+ 56    10173   Wagner            Zane           HK     4     4    4    2     14   Phantom's Revenge
+ 56    10172   Manteau           Clayton        HK     4     4    4    2     14   Phantom's Revenge
+ 56     7159   Lin               Jeremy         JF     2     6    4    2     14   EQ Tastes Better than Prop
+ 63     7699   White             Caleb          JF     4     4    2    3     13   EQ Tastes Better than Prop
+ 63     7385   Tadiaman          Jana           PB     4     4    2    3     13   Must Contain Muffin
+ 65     7853   Cunningham        Abby           GC     4     4    2    2     12   BC SR LING Individual
+ 65     8503   Horne             Shaun          DT     2     2    2    6     12   BC SR LING Individual
+ 65     7914   Lyon              Heath          SV     2     2    2    6     12   Lifetime Sentence
+ 68     8904   Liang Chen        Wenning        PB     2     2    4    3     11   Must Contain Muffin
+ 68     9578   Roy               Jayden         JA     4     3    2    2     11   High Cortisol
+ 68    10467   He                Keren          JF     4     3    2    2     11   EQ Tastes Better than Prop
+ 71     8707   Cairns            Liam           CV     2     2    2    4     10   BC SR LING Individual
+ 71    10175   Cooper            Josh           HK     2     2    2    4     10   Lifetime Sentence
+ 73    10171   Antol             Hunter         HK     2     3    2    2      9   Lifetime Sentence
+ 73    10252   Zito              Kylie          HO     2     2    2    3      9   BC SR LING Individual
+                                                                                               Page 2 of 7
+                       2026 AGLOA National Tournament
+                     Senior Division LinguiSHTIK Standings as of 4/26/2026 12:41:24PM
+Section: A
+Rank     ID Team Name                                                  GEO      1        2    3       4 Total
+  1     362 Ginnickgagap                                               AA      28       26   25      27   106
+  2     391 Kablaow                                                    CC      21       26   24      23    94
+  3     644 Northville Odin Din Done                                   NR      23       19   29      21    92
+  4     618 High Cortisol                                              JA      20       20   20      21    81
+  5     438 Not Curious Anymore                                        SB      23       15   23      19    80
+  6     564 Must Contain Muffin                                        PB      22       21   16      18    77
+  7     553 EQ Tastes Better than Prop                                 JF      17       22   20      16    75
+  8      73 Lifetime Sentence                                          WP      14       19   13      18    64
+  9     330 BC SR LING Individual                                      ZZ      10       10    8      15    43
+
+Section: B
+Rank     ID Team Name                                                  GEO      1        2    3       4 Total
+  1     390 MNCCS Kaboom                                               CC      30       26   25      26   107
+  2     633 Ren Flokirkenuinely                                        DT      26       25   29      23   103
+  3     552 The AvenGers                                               JF      26       27   26      23   102
+  4     363 Tarun Tarun Tarun Sahur                                    AA      24       28   24      20    96
+  5     639 Northville Sonic No More Knuckles                          NR      24       24   26      17    91
+  6      74 Phantom's Revenge                                          WP      20       20   20      11    71
+
+
+
+
+                                                                                             Page 3 of 7
+                             2026 AGLOA National Tournament
+                          Senior Division LinguiSHTIK Standings as of 4/26/2026 12:41:24PM
+Rank     ID LAST                 FIRST            GEO    1    2    3     4 Total Team
+  1     7718   Ye                Huawei         CC     6     6    6    6     24   MNCCS Kaboom
+  1     8430   Iyer              Tarun          AA     6     6    6    6     24   Tarun Tarun Tarun Sahur
+  1     7670   Wu                Jessica        AA     6     6    6    6     24   Ginnickgagap
+  1     8507   Piper             Darius         DT     6     6    6    6     24   Ren Flokirkenuinely
+  1     9660   Clement           Olaoluwa       DT     6     6    6    6     24   Ren Flokirkenuinely
+  6     8300   Karanth           Puneet         NR     6     5    6    6     23   Northville Odin Din Done
+  7     8527   Tang              Jennifer       AA     6     6    4    6     22   Ginnickgagap
+  7    10482   Tseng             Christine      JF     6     6    6    4     22   The AvenGers
+  7     7669   Geyer             Rogan          AA     4     6    6    6     22   Ginnickgagap
+  7    10321   Barnwal           Arihan         PB     6     6    4    6     22   Must Contain Muffin
+  7     8426   Lee               Jayeun         AA     6     6    5    5     22   Ginnickgagap
+  7     7716   Gong              Ada            CC     6     6    4    6     22   MNCCS Kaboom
+  7     8982   Triplett          Will           JF     6     6    4    6     22   The AvenGers
+ 14     7717   Zhang             Ella           CC     6     6    4    5     21   MNCCS Kaboom
+ 14     7728   Lee               Victoria       CC     6     4    5    6     21   MNCCS Kaboom
+ 14    10414   Vu                Alvin          SB     6     4    5    6     21   Not Curious Anymore
+ 17     8063   Meng              Xuncheng       CC     4     6    6    4     20   Kablaow
+ 17    10471   Lieu              Hanson         JF     4     5    6    5     20   EQ Tastes Better than Prop
+ 17    10475   Mohieldin         Amr            JF     4     6    4    6     20   The AvenGers
+ 17     9577   Wu                Vincent        JA     6     4    4    6     20   High Cortisol
+ 17     8528   McConico          Ava            DT     4     5    5    6     20   Ren Flokirkenuinely
+ 17    10461   Chakravarty       Ujesh          JF     6     4    6    4     20   The AvenGers
+ 17     8052   Li                Yitong         CC     6     6    6    2     20   Kablaow
+ 24     8511   Ukomadu           Jeniffer       DT     6     4    6    3     19   Ren Flokirkenuinely
+ 24     7720   Tian              Haochen        CC     6     4    6    3     19   MNCCS Kaboom
+ 24     9580   Saichandran       Vansh          NR     6     4    6    3     19   Northville Sonic No More Knuckles
+ 24     8147   Pochhareddy       Anvesh         NR     6     6    4    3     19   Northville Sonic No More Knuckles
+ 24     2528   Lee               Caleb          AA     6     6    4    3     19   Tarun Tarun Tarun Sahur
+ 24     8057   Bai               Yushi          CC     5     6    2    6     19   Kablaow
+ 30     8151   Rayathatha        Ashni          NR     4     4    6    4     18   Northville Sonic No More Knuckles
+ 30    10169   Burket            Jenna          HK     6     6    2    4     18   Lifetime Sentence
+ 30     7641   Budaraju          Ramya          NR     2     4    6    6     18   Northville Odin Din Done
+ 30     9602   Aricioglu         Burak          AA     4     5    4    5     18   Tarun Tarun Tarun Sahur
+ 30    10479   Reddy             Riya           JF     4     5    6    3     18   The AvenGers
+ 30     9003   Jamadagni         Pradyumna      NR     4     6    4    4     18   Northville Sonic No More Knuckles
+ 30     8808   Zhao              Diane          CC     4     5    4    5     18   Kablaow
+ 30     8937   Zheng             Sophia         AA     4     5    6    3     18   Tarun Tarun Tarun Sahur
+ 30     8542   Lian              Winnie         JA     2     5    5    6     18   High Cortisol
+ 39     8148   Akinyemi          Ayo            NR     4     4    6    3     17   Northville Sonic No More Knuckles
+ 39    10011   Krosuru           Ishaan         JA     6     3    4    4     17   High Cortisol
+ 39     8431   Jovanovic         Luka           AA     4     6    4    3     17   Tarun Tarun Tarun Sahur
+ 39     8082   Yu                Andy           CC     2     3    6    6     17   Kablaow
+ 39     8306   Chattopadhyay     Rehaan         NR     4     2    6    5     17   Northville Odin Din Done
+ 39     8294   Prescott          Annelise       NR     6     4    5    2     17   Northville Odin Din Done
+ 39    10466   Gandhi            Arav           JF     3     4    6    4     17   EQ Tastes Better than Prop
+ 39     8186   Calderon          Gabriela       NR     5     4    6    2     17   Northville Odin Din Done
+ 47     9664   Roberts           Elise          DT     4     4    6    2     16   Ren Flokirkenuinely
+ 47     8905   Rawlik            Tessa          PB     4     4    4    4     16   Must Contain Muffin
+ 47     8114   Jamhour           Jenna          SB     4     2    6    4     16   Not Curious Anymore
+ 47     8930   Wang              Jeffrey        AA     6     2    4    4     16   Ginnickgagap
+ 51     7810   Chacon            Ethan          MN     2     6    5    2     15   Lifetime Sentence
+ 51    10132   Martin Verdecie   Dante          PB     6     5    2    2     15   Must Contain Muffin
+ 51     9192   Portoulas         Felicity       LP     4     4    4    3     15   Phantom's Revenge
+ 51     8547   Nguyen            Leo            JA     2     5    5    3     15   High Cortisol
+ 51     7887   Miller            Christian      SB     4     3    4    4     15   Not Curious Anymore
+ 56     7890   Dewey             Connor         SB     6     2    4    2     14   Not Curious Anymore
+ 56    10170   Bischof           Jarod          HK     4     4    4    2     14   Phantom's Revenge
+ 56    10174   Sikora            Andrew         HK     4     4    4    2     14   Phantom's Revenge
+ 56     7889   Roussell          Kevin          SB     3     4    4    3     14   Not Curious Anymore
+ 56    10173   Wagner            Zane           HK     4     4    4    2     14   Phantom's Revenge
+ 56    10172   Manteau           Clayton        HK     4     4    4    2     14   Phantom's Revenge
+ 56     7159   Lin               Jeremy         JF     2     6    4    2     14   EQ Tastes Better than Prop
+ 63     7699   White             Caleb          JF     4     4    2    3     13   EQ Tastes Better than Prop
+ 63     7385   Tadiaman          Jana           PB     4     4    2    3     13   Must Contain Muffin
+ 65     7853   Cunningham        Abby           GC     4     4    2    2     12   BC SR LING Individual
+ 65     8503   Horne             Shaun          DT     2     2    2    6     12   BC SR LING Individual
+ 65     7914   Lyon              Heath          SV     2     2    2    6     12   Lifetime Sentence
+ 68     8904   Liang Chen        Wenning        PB     2     2    4    3     11   Must Contain Muffin
+ 68     9578   Roy               Jayden         JA     4     3    2    2     11   High Cortisol
+ 68    10467   He                Keren          JF     4     3    2    2     11   EQ Tastes Better than Prop
+ 71     8707   Cairns            Liam           CV     2     2    2    4     10   BC SR LING Individual
+ 71    10175   Cooper            Josh           HK     2     2    2    4     10   Lifetime Sentence
+ 73    10171   Antol             Hunter         HK     2     3    2    2      9   Lifetime Sentence
+ 73    10252   Zito              Kylie          HO     2     2    2    3      9   BC SR LING Individual
+                                                                                               Page 4 of 7
+                       2026 AGLOA National Tournament
+                     Senior Division LinguiSHTIK Standings as of 4/26/2026 12:41:24PM
+Section: A
+Rank     ID Team Name                                                  GEO      1        2    3       4 Total
+  1     362 Ginnickgagap                                               AA      28       26   25      27   106
+  2     391 Kablaow                                                    CC      21       26   24      23    94
+  3     644 Northville Odin Din Done                                   NR      23       19   29      21    92
+  4     618 High Cortisol                                              JA      20       20   20      21    81
+  5     438 Not Curious Anymore                                        SB      23       15   23      19    80
+  6     564 Must Contain Muffin                                        PB      22       21   16      18    77
+  7     553 EQ Tastes Better than Prop                                 JF      17       22   20      16    75
+  8      73 Lifetime Sentence                                          WP      14       19   13      18    64
+  9     330 BC SR LING Individual                                      ZZ      10       10    8      15    43
+
+Section: B
+Rank     ID Team Name                                                  GEO      1        2    3       4 Total
+  1     390 MNCCS Kaboom                                               CC      30       26   25      26   107
+  2     633 Ren Flokirkenuinely                                        DT      26       25   29      23   103
+  3     552 The AvenGers                                               JF      26       27   26      23   102
+  4     363 Tarun Tarun Tarun Sahur                                    AA      24       28   24      20    96
+  5     639 Northville Sonic No More Knuckles                          NR      24       24   26      17    91
+  6      74 Phantom's Revenge                                          WP      20       20   20      11    71
+
+
+
+
+                                                                                             Page 5 of 7
+                             2026 AGLOA National Tournament
+                          Senior Division LinguiSHTIK Standings as of 4/26/2026 12:41:24PM
+Rank     ID LAST                 FIRST            GEO    1    2    3     4 Total Team
+  1     7718   Ye                Huawei         CC     6     6    6    6     24   MNCCS Kaboom
+  1     8430   Iyer              Tarun          AA     6     6    6    6     24   Tarun Tarun Tarun Sahur
+  1     7670   Wu                Jessica        AA     6     6    6    6     24   Ginnickgagap
+  1     8507   Piper             Darius         DT     6     6    6    6     24   Ren Flokirkenuinely
+  1     9660   Clement           Olaoluwa       DT     6     6    6    6     24   Ren Flokirkenuinely
+  6     8300   Karanth           Puneet         NR     6     5    6    6     23   Northville Odin Din Done
+  7     8527   Tang              Jennifer       AA     6     6    4    6     22   Ginnickgagap
+  7    10482   Tseng             Christine      JF     6     6    6    4     22   The AvenGers
+  7     7669   Geyer             Rogan          AA     4     6    6    6     22   Ginnickgagap
+  7    10321   Barnwal           Arihan         PB     6     6    4    6     22   Must Contain Muffin
+  7     8426   Lee               Jayeun         AA     6     6    5    5     22   Ginnickgagap
+  7     7716   Gong              Ada            CC     6     6    4    6     22   MNCCS Kaboom
+  7     8982   Triplett          Will           JF     6     6    4    6     22   The AvenGers
+ 14     7717   Zhang             Ella           CC     6     6    4    5     21   MNCCS Kaboom
+ 14     7728   Lee               Victoria       CC     6     4    5    6     21   MNCCS Kaboom
+ 14    10414   Vu                Alvin          SB     6     4    5    6     21   Not Curious Anymore
+ 17     8063   Meng              Xuncheng       CC     4     6    6    4     20   Kablaow
+ 17    10471   Lieu              Hanson         JF     4     5    6    5     20   EQ Tastes Better than Prop
+ 17    10475   Mohieldin         Amr            JF     4     6    4    6     20   The AvenGers
+ 17     9577   Wu                Vincent        JA     6     4    4    6     20   High Cortisol
+ 17     8528   McConico          Ava            DT     4     5    5    6     20   Ren Flokirkenuinely
+ 17    10461   Chakravarty       Ujesh          JF     6     4    6    4     20   The AvenGers
+ 17     8052   Li                Yitong         CC     6     6    6    2     20   Kablaow
+ 24     8511   Ukomadu           Jeniffer       DT     6     4    6    3     19   Ren Flokirkenuinely
+ 24     7720   Tian              Haochen        CC     6     4    6    3     19   MNCCS Kaboom
+ 24     9580   Saichandran       Vansh          NR     6     4    6    3     19   Northville Sonic No More Knuckles
+ 24     8147   Pochhareddy       Anvesh         NR     6     6    4    3     19   Northville Sonic No More Knuckles
+ 24     2528   Lee               Caleb          AA     6     6    4    3     19   Tarun Tarun Tarun Sahur
+ 24     8057   Bai               Yushi          CC     5     6    2    6     19   Kablaow
+ 30     8151   Rayathatha        Ashni          NR     4     4    6    4     18   Northville Sonic No More Knuckles
+ 30    10169   Burket            Jenna          HK     6     6    2    4     18   Lifetime Sentence
+ 30     7641   Budaraju          Ramya          NR     2     4    6    6     18   Northville Odin Din Done
+ 30     9602   Aricioglu         Burak          AA     4     5    4    5     18   Tarun Tarun Tarun Sahur
+ 30    10479   Reddy             Riya           JF     4     5    6    3     18   The AvenGers
+ 30     9003   Jamadagni         Pradyumna      NR     4     6    4    4     18   Northville Sonic No More Knuckles
+ 30     8808   Zhao              Diane          CC     4     5    4    5     18   Kablaow
+ 30     8937   Zheng             Sophia         AA     4     5    6    3     18   Tarun Tarun Tarun Sahur
+ 30     8542   Lian              Winnie         JA     2     5    5    6     18   High Cortisol
+ 39     8148   Akinyemi          Ayo            NR     4     4    6    3     17   Northville Sonic No More Knuckles
+ 39    10011   Krosuru           Ishaan         JA     6     3    4    4     17   High Cortisol
+ 39     8431   Jovanovic         Luka           AA     4     6    4    3     17   Tarun Tarun Tarun Sahur
+ 39     8082   Yu                Andy           CC     2     3    6    6     17   Kablaow
+ 39     8306   Chattopadhyay     Rehaan         NR     4     2    6    5     17   Northville Odin Din Done
+ 39     8294   Prescott          Annelise       NR     6     4    5    2     17   Northville Odin Din Done
+ 39    10466   Gandhi            Arav           JF     3     4    6    4     17   EQ Tastes Better than Prop
+ 39     8186   Calderon          Gabriela       NR     5     4    6    2     17   Northville Odin Din Done
+ 47     9664   Roberts           Elise          DT     4     4    6    2     16   Ren Flokirkenuinely
+ 47     8905   Rawlik            Tessa          PB     4     4    4    4     16   Must Contain Muffin
+ 47     8114   Jamhour           Jenna          SB     4     2    6    4     16   Not Curious Anymore
+ 47     8930   Wang              Jeffrey        AA     6     2    4    4     16   Ginnickgagap
+ 51     7810   Chacon            Ethan          MN     2     6    5    2     15   Lifetime Sentence
+ 51    10132   Martin Verdecie   Dante          PB     6     5    2    2     15   Must Contain Muffin
+ 51     9192   Portoulas         Felicity       LP     4     4    4    3     15   Phantom's Revenge
+ 51     8547   Nguyen            Leo            JA     2     5    5    3     15   High Cortisol
+ 51     7887   Miller            Christian      SB     4     3    4    4     15   Not Curious Anymore
+ 56     7890   Dewey             Connor         SB     6     2    4    2     14   Not Curious Anymore
+ 56    10170   Bischof           Jarod          HK     4     4    4    2     14   Phantom's Revenge
+ 56    10174   Sikora            Andrew         HK     4     4    4    2     14   Phantom's Revenge
+ 56     7889   Roussell          Kevin          SB     3     4    4    3     14   Not Curious Anymore
+ 56    10173   Wagner            Zane           HK     4     4    4    2     14   Phantom's Revenge
+ 56    10172   Manteau           Clayton        HK     4     4    4    2     14   Phantom's Revenge
+ 56     7159   Lin               Jeremy         JF     2     6    4    2     14   EQ Tastes Better than Prop
+ 63     7699   White             Caleb          JF     4     4    2    3     13   EQ Tastes Better than Prop
+ 63     7385   Tadiaman          Jana           PB     4     4    2    3     13   Must Contain Muffin
+ 65     7853   Cunningham        Abby           GC     4     4    2    2     12   BC SR LING Individual
+ 65     8503   Horne             Shaun          DT     2     2    2    6     12   BC SR LING Individual
+ 65     7914   Lyon              Heath          SV     2     2    2    6     12   Lifetime Sentence
+ 68     8904   Liang Chen        Wenning        PB     2     2    4    3     11   Must Contain Muffin
+ 68     9578   Roy               Jayden         JA     4     3    2    2     11   High Cortisol
+ 68    10467   He                Keren          JF     4     3    2    2     11   EQ Tastes Better than Prop
+ 71     8707   Cairns            Liam           CV     2     2    2    4     10   BC SR LING Individual
+ 71    10175   Cooper            Josh           HK     2     2    2    4     10   Lifetime Sentence
+ 73    10171   Antol             Hunter         HK     2     3    2    2      9   Lifetime Sentence
+ 73    10252   Zito              Kylie          HO     2     2    2    3      9   BC SR LING Individual
+                                                                                               Page 6 of 7
+  2026 AGLOA National Tournament
+Senior Division LinguiSHTIK Standings as of 4/26/2026 12:41:24PM
+
+
+
+
+                                                                   Page 7 of 7
+

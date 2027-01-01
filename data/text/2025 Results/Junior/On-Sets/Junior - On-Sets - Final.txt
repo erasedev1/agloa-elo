@@ -1,0 +1,280 @@
+                    2025 AGLOA National Tournament
+                    Junior Division On-Sets Standings as of 4/26/2025 7:59:16PM
+Section: A
+Rank  ID Team Name                                                  GEO      1     2    3       4 Total
+  1 3985 LeBron James, Desmond Bane, Jared McCain                   JF      27    26   23      24   100
+  2 3993 Mandy's Candy                                              AA      18    21   25      26    90
+  2 3963 MNCCS We Played These Games Before                         CC      21    24   22      23    90
+  4 3606 Brother Martin #makenomistakes                             NO      24    23   18      22    87
+  5 3974 Northville Never Dies                                      NR      23    17   22      23    85
+  6 4017 Cass Tech Rush Hour                                        DT      21    20   18      18    77
+  7 4004 (Like Us)'                                                 SB      17    17   20      19    73
+  8 4007 LeBon - Bon's obedient servant                             JF      14    21   17      15    67
+  9 3904 Not a Null Moment                                          WP      15    11   15      10    51
+
+Section: B
+Rank  ID Team Name                                                  GEO      1     2    3       4 Total
+  1 3992 Did He Call Now?                                           AA      26    27   29      27   109
+  2 3973 Northville Lightning and the Queens                        NR      27    27   29      19   102
+  3 4038 Fortune Dont Lie - OS                                      JA      27    21   26      27   101
+  4 3607 Who Is George Washington?                                  NO      26    20   22      28    96
+  5 3986 "You lose"                                                 JF      18    27   21      22    88
+  6 3605 PROP Paper Scissors                                        NO      25    20   19      21    85
+  7 3884 It's Only Logical                                          IU      20    23   21      15    79
+  8 3984 JFK is a Baddie                                            JF      20    17   16      19    72
+  9 3905 Subsetters                                                 WP      12    18   17      17    64
+ 10 4026 Renaissance Now or Never                                   DT      19    12   14      18    63
+ 11 3906 State of the Unions                                        WP      10    18   16      17    61
+
+
+
+
+                                                                                       Page 1 of 5
+                            2025 AGLOA National Tournament
+                            Junior Division On-Sets Standings as of 4/26/2025 7:59:16PM
+Rank   ID LAST               FIRST            GEO    1     2    3     4 Total Team
+  1 9597 Murali             Kavin            AA     6    6    6    6     24   Mandy's Candy
+  2 8547 Nguyen             Leo              JA     6    6    6    6     24   Fortune Dont Lie - OS
+  3 8410 Chakravarty        Ujesh            JF     6    6    6    6     24   LeBron James, Desmond Bane, Jared McCain
+  3 8394 Fallaha            Yousef           NO     6    6    6    6     24   Who Is George Washington?
+  3 ##### Hendrix           Hannah           DT     6    6    6    6     24   Cass Tech Rush Hour
+  6 8430 Iyer               Tarun            AA     6    5    6    6     23   Did He Call Now?
+  6 2528 Lee                Caleb            AA     6    6    5    6     23   Did He Call Now?
+  8 8431 Jovanovic          Luka             AA     4    6    6    6     22   Did He Call Now?
+  8 8186 Calderon           Gabriela         NR     6    6    6    4     22   Northville Lightning and the Queens
+  8 8052 Li                 Yitong           CC     4    6    6    6     22   MNCCS We Played These Games Before
+ 11 9275 Matthews           Christian        NO     6    4    6    5     21   Who Is George Washington?
+ 11 8145 Yan                Mia              NR     6    4    6    5     21   Northville Lightning and the Queens
+ 11 9536 Duvoisin           Abigail          JF     6    6    3    6     21   "You lose"
+ 11 9580 Saichandran        Vansh            NR     6    5    6    4     21   Northville Never Dies
+ 11 8149 Pavuluri           Tanmay           NR     6    5    6    4     21   Northville Lightning and the Queens
+ 11 ##### Krosuru           Ishaan           JA     6    5    4    6     21   Fortune Dont Lie - OS
+ 11 9578 Roy                Jayden           JA     5    5    6    5     21   Fortune Dont Lie - OS
+ 11 8409 Cardinale          Luca             JF     4    5    6    6     21   LeBron James, Desmond Bane, Jared McCain
+ 11 8476 Choi               Isabella         AA     6    6    6    3     21   Did He Call Now?
+ 20 7890 Dewey              Connor           SB     6    5    6    3     20   (Like Us)'
+ 20 8395 Alsaba             Asfia            JF     2    6    6    6     20   "You lose"
+ 20 7448 Ledet              Cruz             NO     6    4    4    6     20   PROP Paper Scissors
+ 20 8294 Prescott           Annelise         NR     5    6    5    4     20   Northville Lightning and the Queens
+ 20 8937 Zheng              Sophia           AA     4    4    6    6     20   Did He Call Now?
+ 20 9054 Matthews           Benjamin         NO     6    6    2    6     20   Brother Martin #makenomistakes
+ 20 8386 Hossain            Sameen           JF     5    5    6    4     20   LeBron James, Desmond Bane, Jared McCain
+ 20 8221 Goertz             Reid             NO     4    6    4    6     20   Who Is George Washington?
+ 20 8114 Jamhour            Jenna            SB     5    4    5    6     20   (Like Us)'
+ 29 8967 Lieu               Thomas           JF     6    6    3    4     19   LeBron James, Desmond Bane, Jared McCain
+ 29 8148 Akinyemi           Ayo              NR     5    4    6    4     19   Northville Never Dies
+ 29 8057 Bai                Yushi            CC     2    5    6    6     19   MNCCS We Played These Games Before
+ 29 9813 Sklencar           Cassandra        BU     6    3    6    4     19   It's Only Logical
+ 29 8341 Emerson            Anabell          NO     4    5    6    4     19   PROP Paper Scissors
+ 34 8258 Dhar               Praytush         MA     6    2    6    4     18   Fortune Dont Lie - OS
+ 34 9602 Aricioglu          Burak            AA     4    2    6    6     18   Mandy's Candy
+ 34 8082 Yu                 Andy             CC     6    6    4    2     18   MNCCS We Played These Games Before
+ 34 9271 Rivenburgh         Augustin         NO     4    6    2    6     18   Brother Martin #makenomistakes
+ 34 8143 Yan                Summer           NR     4    6    6    2     18   Northville Lightning and the Queens
+ 34 8398 Henry              Jasmine          JF     4    6    4    4     18   "You lose"
+ 34 ##### Yim               Erin             AA     2    6    4    6     18   Mandy's Candy
+ 41 9627 Glasker            Jaren            DT     6    5    4    2     17   Cass Tech Rush Hour
+ 41 8229 Kennedy            Robert           NO     4    5    6    2     17   Brother Martin #makenomistakes
+ 41 8228 Johnston           Avery            NO     6    5    2    4     17   PROP Paper Scissors
+ 41 9733 Claypool, Peyton   NULL             KC     4    4    6    3     17   It's Only Logical
+ 41 9274 Nguyen             David            NO     4    2    5    6     17   Brother Martin #makenomistakes
+ 41 8808 Zhao               Diane            CC     5    3    4    5     17   MNCCS We Played These Games Before
+ 41 9339 Conti              Angelo           MO     4    6    3    4     17   It's Only Logical
+ 41 ##### Huynh             Truong           JA     4    3    4    6     17   Fortune Dont Lie - OS
+ 49 7699 White              Caleb            JF     6    4    2    4     16   LeBron James, Desmond Bane, Jared McCain
+ 49 9056 Taravella          Justin           NO     4    2    4    6     16   Who Is George Washington?
+ 49 8404 He                 Keren            JF     6    4    2    4     16   JFK is a Baddie
+ 49 8392 Bai                Allen            AA     2    4    5    5     16   Mandy's Candy
+ 49 8147 Pochhareddy        Anvesh           NR     2    4    4    6     16   Northville Never Dies
+ 49 ##### Massett           Abigail          JF     4    3    4    5     16   JFK is a Baddie
+ 49 9538 Dong               Roy              JF     4    4    6    2     16   JFK is a Baddie
+ 56 9808 Slaughter          Thatcher         NO     6    2    2    5     15   Who Is George Washington?
+ 56 9192 Portoulas          Felicity         LP     2    6    4    3     15   Subsetters
+ 56 8729 Vaseeharan         Viveshan         MA     4    6    3    2     15   Subsetters
+ 56 9564 Ward               Trenton          DT     4    4    4    3     15   Renaissance Now or Never
+ 56 8390 Tandon             Dev              JF     2    5    4    4     15   LeBon - Bon's obedient servant
+ 56 9272 Sithisomwong       Panu             NO     6    4    3    2     15   Brother Martin #makenomistakes
+ 56 9809 Felder             Jonah            LP     2    2    6    5     15   Subsetters
+ 56 568 Parteen             Leeland          JF     4    5    4    2     15   "You lose"
+ 56 8988 Vaughn             Londyn           DT     4    3    4    4     15   Cass Tech Rush Hour
+ 56 8151 Rayathatha         Ashni            NR     4    2    4    5     15   Northville Never Dies
+ 56 8253 Wever              James            NO     4    4    3    4     15   PROP Paper Scissors
+ 56 8393 Davis              Bryce            JF     2    6    2    5     15   LeBon - Bon's obedient servant
+ 68 8391 Kim                Chloe            AA     4    3    4    3     14   Mandy's Candy
+ 68 8094 Barnes             Chloe            LP     2    5    2    5     14   State of the Unions
+ 68 8318 Saulsberry         Niara            DT     4    2    4    4     14   Renaissance Now or Never
+ 68 8713 Kiser              Cody             KC     2    6    4    2     14   It's Only Logical
+ 68 9003 Jamadagni          Pradyumna        NR     6    2    2    4     14   Northville Never Dies
+ 68 8078 Xie                Ryan             CC     4    4    2    4     14   MNCCS We Played These Games Before
+ 68 8397 Xie                Alyvia           JF     2    4    4    4     14   "You lose"
+                                                                                              Page 2 of 5
+                           2025 AGLOA National Tournament
+                           Junior Division On-Sets Standings as of 4/26/2025 7:59:16PM
+  68 8227 Jayawickramarajah Ayan            NO     5    2    4    3     14    PROP Paper Scissors
+  76 9664 Roberts           Elise           DT     5    2    2    4     13    Renaissance Now or Never
+  76 ##### Ramsey           Hannah          SB     2    2    5    4     13    (Like Us)'
+  76 ##### Nguyen           Payton          JF     4    2    5    2     13    LeBon - Bon's obedient servant
+  76 8366 Watterson         Ben             ML     2    3    2    6     13    State of the Unions
+  80 9537 Pattam            Maya            JF     2    2    2    6     12    JFK is a Baddie
+  80 9757 Singh             Jai             MA     3    3    4    2     12    Not a Null Moment
+  80 8743 Cromwell          Preston         HK     6    2    2    2     12    Not a Null Moment
+  80 8396 Manoj Kumar       Anjana          JF     4    4    2    2     12    JFK is a Baddie
+  80 ##### Sharaf           Ibrahem         SB     2    4    2    4     12    (Like Us)'
+  80 ##### Chan             Matthew         JF     4    4    2    2     12    LeBon - Bon's obedient servant
+  80 7707 Bennett           Zee             JF     2    4    4    2     12    LeBon - Bon's obedient servant
+  80 9196 Schweikert        Noah            LP     2    4    4    2     12    State of the Unions
+  80 9179 Carney            Teddy           ML     2    4    4    2     12    State of the Unions
+  80 9786 Stewart           Hannah          SR     4    4    2    2     12    It's Only Logical
+  80 9631 Sanchez           Arath           DT     2    4    2    4     12    Cass Tech Rush Hour
+  91 9611 Lewis             KaCi'           DT     4    2    2    3     11    Renaissance Now or Never
+  91 8739 Mick              Emmett          LP     2    2    2    5     11    Subsetters
+  91 7883 Burket            Jenna           HK     2    2    5    2     11    Not a Null Moment
+  94 9607 Johnson           Anisa           DT     2    2    2    4     10    Renaissance Now or Never
+  94 8738 Mick              Ellis           LP     2    2    4    2     10    State of the Unions
+  96 9633 Sarkar            Mrittika        DT     3    2    2    2      9    Cass Tech Rush Hour
+  97 9775 Cooper            Joshua          HK     2    2    2    2      8    Subsetters
+  97 ##### Tran             Carter          SB     2    2    2    2      8    (Like Us)'
+  97 8691 Fancella          Caleb           AV     2    2    2    2      8    Not a Null Moment
+  97 8180 Girish            Nithin          ML     2    2    2    2      8    Not a Null Moment
+Section: A
+Rank   ID Team Name                                                          GEO    1     2     3      4 Total
+  1  3985 LeBron James, Desmond Bane, Jared McCain                           JF    27    26    23     24   100
+  2 3993 Mandy's Candy                                                       AA    18    21    25     26    90
+  2 3963 MNCCS We Played These Games Before                                  CC    21    24    22     23    90
+  4 3606 Brother Martin #makenomistakes                                      NO    24    23    18     22    87
+  5 3974 Northville Never Dies                                               NR    23    17    22     23    85
+  6 4017 Cass Tech Rush Hour                                                 DT    21    20    18     18    77
+  7 4004 (Like Us)'                                                          SB    17    17    20     19    73
+  8 4007 LeBon - Bon's obedient servant                                      JF    14    21    17     15    67
+  9 3904 Not a Null Moment                                                   WP    15    11    15     10    51
+
+Section: B
+Rank  ID Team Name                                                           GEO    1     2     3      4 Total
+  1 3992 Did He Call Now?                                                    AA    26    27    29     27   109
+  2 3973 Northville Lightning and the Queens                                 NR    27    27    29     19   102
+  3 4038 Fortune Dont Lie - OS                                               JA    27    21    26     27   101
+  4 3607 Who Is George Washington?                                           NO    26    20    22     28    96
+  5 3986 "You lose"                                                          JF    18    27    21     22    88
+  6 3605 PROP Paper Scissors                                                 NO    25    20    19     21    85
+  7 3884 It's Only Logical                                                   IU    20    23    21     15    79
+  8 3984 JFK is a Baddie                                                     JF    20    17    16     19    72
+  9 3905 Subsetters                                                          WP    12    18    17     17    64
+ 10 4026 Renaissance Now or Never                                            DT    19    12    14     18    63
+ 11 3906 State of the Unions                                                 WP    10    18    16     17    61
+
+
+
+
+                                                                                              Page 3 of 5
+                            2025 AGLOA National Tournament
+                            Junior Division On-Sets Standings as of 4/26/2025 7:59:16PM
+Rank   ID LAST               FIRST            GEO    1     2    3     4 Total Team
+  1 9597 Murali             Kavin            AA     6    6    6    6     24   Mandy's Candy
+  2 8547 Nguyen             Leo              JA     6    6    6    6     24   Fortune Dont Lie - OS
+  3 8410 Chakravarty        Ujesh            JF     6    6    6    6     24   LeBron James, Desmond Bane, Jared McCain
+  3 8394 Fallaha            Yousef           NO     6    6    6    6     24   Who Is George Washington?
+  3 ##### Hendrix           Hannah           DT     6    6    6    6     24   Cass Tech Rush Hour
+  6 8430 Iyer               Tarun            AA     6    5    6    6     23   Did He Call Now?
+  6 2528 Lee                Caleb            AA     6    6    5    6     23   Did He Call Now?
+  8 8431 Jovanovic          Luka             AA     4    6    6    6     22   Did He Call Now?
+  8 8186 Calderon           Gabriela         NR     6    6    6    4     22   Northville Lightning and the Queens
+  8 8052 Li                 Yitong           CC     4    6    6    6     22   MNCCS We Played These Games Before
+ 11 9275 Matthews           Christian        NO     6    4    6    5     21   Who Is George Washington?
+ 11 8145 Yan                Mia              NR     6    4    6    5     21   Northville Lightning and the Queens
+ 11 9536 Duvoisin           Abigail          JF     6    6    3    6     21   "You lose"
+ 11 9580 Saichandran        Vansh            NR     6    5    6    4     21   Northville Never Dies
+ 11 8149 Pavuluri           Tanmay           NR     6    5    6    4     21   Northville Lightning and the Queens
+ 11 ##### Krosuru           Ishaan           JA     6    5    4    6     21   Fortune Dont Lie - OS
+ 11 9578 Roy                Jayden           JA     5    5    6    5     21   Fortune Dont Lie - OS
+ 11 8409 Cardinale          Luca             JF     4    5    6    6     21   LeBron James, Desmond Bane, Jared McCain
+ 11 8476 Choi               Isabella         AA     6    6    6    3     21   Did He Call Now?
+ 20 7890 Dewey              Connor           SB     6    5    6    3     20   (Like Us)'
+ 20 8395 Alsaba             Asfia            JF     2    6    6    6     20   "You lose"
+ 20 7448 Ledet              Cruz             NO     6    4    4    6     20   PROP Paper Scissors
+ 20 8294 Prescott           Annelise         NR     5    6    5    4     20   Northville Lightning and the Queens
+ 20 8937 Zheng              Sophia           AA     4    4    6    6     20   Did He Call Now?
+ 20 9054 Matthews           Benjamin         NO     6    6    2    6     20   Brother Martin #makenomistakes
+ 20 8386 Hossain            Sameen           JF     5    5    6    4     20   LeBron James, Desmond Bane, Jared McCain
+ 20 8221 Goertz             Reid             NO     4    6    4    6     20   Who Is George Washington?
+ 20 8114 Jamhour            Jenna            SB     5    4    5    6     20   (Like Us)'
+ 29 8967 Lieu               Thomas           JF     6    6    3    4     19   LeBron James, Desmond Bane, Jared McCain
+ 29 8148 Akinyemi           Ayo              NR     5    4    6    4     19   Northville Never Dies
+ 29 8057 Bai                Yushi            CC     2    5    6    6     19   MNCCS We Played These Games Before
+ 29 9813 Sklencar           Cassandra        BU     6    3    6    4     19   It's Only Logical
+ 29 8341 Emerson            Anabell          NO     4    5    6    4     19   PROP Paper Scissors
+ 34 8258 Dhar               Praytush         MA     6    2    6    4     18   Fortune Dont Lie - OS
+ 34 9602 Aricioglu          Burak            AA     4    2    6    6     18   Mandy's Candy
+ 34 8082 Yu                 Andy             CC     6    6    4    2     18   MNCCS We Played These Games Before
+ 34 9271 Rivenburgh         Augustin         NO     4    6    2    6     18   Brother Martin #makenomistakes
+ 34 8143 Yan                Summer           NR     4    6    6    2     18   Northville Lightning and the Queens
+ 34 8398 Henry              Jasmine          JF     4    6    4    4     18   "You lose"
+ 34 ##### Yim               Erin             AA     2    6    4    6     18   Mandy's Candy
+ 41 9627 Glasker            Jaren            DT     6    5    4    2     17   Cass Tech Rush Hour
+ 41 8229 Kennedy            Robert           NO     4    5    6    2     17   Brother Martin #makenomistakes
+ 41 8228 Johnston           Avery            NO     6    5    2    4     17   PROP Paper Scissors
+ 41 9733 Claypool, Peyton   NULL             KC     4    4    6    3     17   It's Only Logical
+ 41 9274 Nguyen             David            NO     4    2    5    6     17   Brother Martin #makenomistakes
+ 41 8808 Zhao               Diane            CC     5    3    4    5     17   MNCCS We Played These Games Before
+ 41 9339 Conti              Angelo           MO     4    6    3    4     17   It's Only Logical
+ 41 ##### Huynh             Truong           JA     4    3    4    6     17   Fortune Dont Lie - OS
+ 49 7699 White              Caleb            JF     6    4    2    4     16   LeBron James, Desmond Bane, Jared McCain
+ 49 9056 Taravella          Justin           NO     4    2    4    6     16   Who Is George Washington?
+ 49 8404 He                 Keren            JF     6    4    2    4     16   JFK is a Baddie
+ 49 8392 Bai                Allen            AA     2    4    5    5     16   Mandy's Candy
+ 49 8147 Pochhareddy        Anvesh           NR     2    4    4    6     16   Northville Never Dies
+ 49 ##### Massett           Abigail          JF     4    3    4    5     16   JFK is a Baddie
+ 49 9538 Dong               Roy              JF     4    4    6    2     16   JFK is a Baddie
+ 56 9808 Slaughter          Thatcher         NO     6    2    2    5     15   Who Is George Washington?
+ 56 9192 Portoulas          Felicity         LP     2    6    4    3     15   Subsetters
+ 56 8729 Vaseeharan         Viveshan         MA     4    6    3    2     15   Subsetters
+ 56 9564 Ward               Trenton          DT     4    4    4    3     15   Renaissance Now or Never
+ 56 8390 Tandon             Dev              JF     2    5    4    4     15   LeBon - Bon's obedient servant
+ 56 9272 Sithisomwong       Panu             NO     6    4    3    2     15   Brother Martin #makenomistakes
+ 56 9809 Felder             Jonah            LP     2    2    6    5     15   Subsetters
+ 56 568 Parteen             Leeland          JF     4    5    4    2     15   "You lose"
+ 56 8988 Vaughn             Londyn           DT     4    3    4    4     15   Cass Tech Rush Hour
+ 56 8151 Rayathatha         Ashni            NR     4    2    4    5     15   Northville Never Dies
+ 56 8253 Wever              James            NO     4    4    3    4     15   PROP Paper Scissors
+ 56 8393 Davis              Bryce            JF     2    6    2    5     15   LeBon - Bon's obedient servant
+ 68 8391 Kim                Chloe            AA     4    3    4    3     14   Mandy's Candy
+ 68 8094 Barnes             Chloe            LP     2    5    2    5     14   State of the Unions
+ 68 8318 Saulsberry         Niara            DT     4    2    4    4     14   Renaissance Now or Never
+ 68 8713 Kiser              Cody             KC     2    6    4    2     14   It's Only Logical
+ 68 9003 Jamadagni          Pradyumna        NR     6    2    2    4     14   Northville Never Dies
+ 68 8078 Xie                Ryan             CC     4    4    2    4     14   MNCCS We Played These Games Before
+ 68 8397 Xie                Alyvia           JF     2    4    4    4     14   "You lose"
+                                                                                              Page 4 of 5
+                         2025 AGLOA National Tournament
+                         Junior Division On-Sets Standings as of 4/26/2025 7:59:16PM
+68 8227 Jayawickramarajah Ayan            NO     5    2    4    3     14   PROP Paper Scissors
+76 9664 Roberts           Elise           DT     5    2    2    4     13   Renaissance Now or Never
+76 ##### Ramsey           Hannah          SB     2    2    5    4     13   (Like Us)'
+76 ##### Nguyen           Payton          JF     4    2    5    2     13   LeBon - Bon's obedient servant
+76 8366 Watterson         Ben             ML     2    3    2    6     13   State of the Unions
+80 9537 Pattam            Maya            JF     2    2    2    6     12   JFK is a Baddie
+80 9757 Singh             Jai             MA     3    3    4    2     12   Not a Null Moment
+80 8743 Cromwell          Preston         HK     6    2    2    2     12   Not a Null Moment
+80 8396 Manoj Kumar       Anjana          JF     4    4    2    2     12   JFK is a Baddie
+80 ##### Sharaf           Ibrahem         SB     2    4    2    4     12   (Like Us)'
+80 ##### Chan             Matthew         JF     4    4    2    2     12   LeBon - Bon's obedient servant
+80 7707 Bennett           Zee             JF     2    4    4    2     12   LeBon - Bon's obedient servant
+80 9196 Schweikert        Noah            LP     2    4    4    2     12   State of the Unions
+80 9179 Carney            Teddy           ML     2    4    4    2     12   State of the Unions
+80 9786 Stewart           Hannah          SR     4    4    2    2     12   It's Only Logical
+80 9631 Sanchez           Arath           DT     2    4    2    4     12   Cass Tech Rush Hour
+91 9611 Lewis             KaCi'           DT     4    2    2    3     11   Renaissance Now or Never
+91 8739 Mick              Emmett          LP     2    2    2    5     11   Subsetters
+91 7883 Burket            Jenna           HK     2    2    5    2     11   Not a Null Moment
+94 9607 Johnson           Anisa           DT     2    2    2    4     10   Renaissance Now or Never
+94 8738 Mick              Ellis           LP     2    2    4    2     10   State of the Unions
+96 9633 Sarkar            Mrittika        DT     3    2    2    2      9   Cass Tech Rush Hour
+97 9775 Cooper            Joshua          HK     2    2    2    2      8   Subsetters
+97 ##### Tran             Carter          SB     2    2    2    2      8   (Like Us)'
+97 8691 Fancella          Caleb           AV     2    2    2    2      8   Not a Null Moment
+97 8180 Girish            Nithin          ML     2    2    2    2      8   Not a Null Moment
+
+
+
+
+                                                                                           Page 5 of 5
+

@@ -1,0 +1,381 @@
+                          2024 AGLOA National Tournament
+                        Middle Division LinguiSHTIK Standings as of 4/22/2024 1:34:04PM
+Section: A
+Rank     ID Team Name                                                       GEO       1    2     3       4 Total
+   1   3479 MNCCS The Who                                                   CC       28   25    30      27   110
+   2   3514 Northville Radioactive                                          NR       28   28    26      20   102
+   3   3450 For Layman                                                      JF       26   23    21      30   100
+   4   3491 Shell Shocked                                                   AA       16   19    24      20    79
+   5   3164 The No Z team                                                   WP       17   18    17      21    73
+   6   3303 BCAGL Vowel Obstruction Mid                                     BV       17   19    15      16    67
+   6   3346 It's Not Wordle                                                 PB       17   16    20      14    67
+   8   3521 DPSCD Bates Brontosaurus                                        DT       17   16    15      16    64
+
+Section: B
+Rank     ID Team Name                                                       GEO       1    2     3       4 Total
+   1   3489 The Gubble Buppies                                              AA       28   25    28      30   111
+   2   3345 Language Artists                                                PB       24   26    27      22    99
+   3   3480 MNCCS The Why                                                   CC       25   25    21      19    90
+   4   3162 Words in My Soup                                                WP       16   21    24      24    85
+   5   3515 Northville Warheads                                             NR       23   25    14      20    82
+   6   3429 Must Not Contain Mole Rats                                      IU       22   16    17      19    74
+   7   3451 Abigail Massets Corrupt Cabinet                                 JF       16   15    25      16    72
+   8   3520 Bates Triceratop                                                DT       12   13    14      18    57
+   9   3300 BCAGL Vowel Trouble Mid                                         BV       16   17     8      12    53
+
+Section: C
+Rank     ID Team Name                                                       GEO       1    2     3       4 Total
+   1   3513 Northville Orange Crushers                                      NR       24   30    30      25   109
+   2   3481 MNCCS The What                                                  CC       26   28    24      27   105
+   2   3490 Humpty Dumpties                                                 AA       28   22    30      25   105
+   4   3344 The Biblioklepts                                                PB       26   22    26      23    97
+   5   3163 Alphabetas                                                      WP       18   22    22      22    84
+   6   3518 DPSCD Bates T Rex                                               DT       15   25    19      22    81
+   7   3428 Mountain Dew                                                    IU       27   16    20      14    77
+   8   3452 Cardinales                                                      JF       14   19    14      20    67
+   9   3528 Bates Velociraptor                                              DT       14   13    17      20    64
+  10   3558 PA Middle Ling Combo                                            BV       17   14    16      12    59
+  11   3165 MID LING Individuals                                            WP        9    8     6      10    33
+
+
+
+
+                                                                                               Page 1 of 6
+                                 2024 AGLOA National Tournament
+                               Middle Division LinguiSHTIK Standings as of 4/22/2024 1:34:04PM
+Rank    ID LAST                FIRST              GEO     1    2     3      4 Total Team
+   1   8441 Grave de Peralta   Eli              PB       6    6     6     6     24   The Biblioklepts
+   2   8090 Wang               Alice            CC       6    6     6     6     24   MNCCS The Who
+   2   8452 Wang               Micah            PB       6    6     6     6     24   It's Not Wordle
+   4   8147 Pochhareddy        Anvesh           NR       6    6     6     6     24   Northville Orange Crushers
+   4   8062 Hong               Andrew           CC       6    6     6     6     24   MNCCS The Who
+   6   8420 Wang               Benjamin         AA       6    6     6     6     24   The Gubble Buppies
+   6   8787 Luo                Katie            CC       6    6     6     6     24   MNCCS The What
+   8   8933 Lu                 Natalie          AA       6    6     6     6     24   Humpty Dumpties
+   8   8732 Lodha              Anay             MA       6    6     6     6     24   Words in My Soup
+  10   8934 Sathe              Joell            AA       6    6     6     6     24   Shell Shocked
+  11   8059 Mui                Alisa            CC       6    5     6     6     23   MNCCS The Why
+  12   8425 Iyer               Arjun            AA       6    4     6     6     22   The Gubble Buppies
+  12   8145 Yan                Mia              NR       6    6     6     4     22   Northville Orange Crushers
+  12   8931 He                 Andy             AA       6    4     6     6     22   The Gubble Buppies
+  12   8061 Wen                Nathan           CC       6    4     6     6     22   MNCCS The Who
+  12   8148 Akinyemi           Ayo              NR       6    4     6     6     22   Northville Radioactive
+  12   8476 Choi               Isabella         AA       6    4     6     6     22   Humpty Dumpties
+  12   8146 Jiang              Sophia           NR       4    6     6     6     22   Northville Orange Crushers
+  12   8143 Yan                Summer           NR       4    6     6     6     22   Northville Orange Crushers
+  12   8152 Jin                Eric             NR       6    6     6     4     22   Northville Radioactive
+  12   8450 Varak              Aarush           PB       4    6     6     6     22   Language Artists
+  12   8779 Chen               Daniel           CC       6    6     4     6     22   MNCCS The What
+  12   8421 Chen               Varick           AA       6    5     5     6     22   The Gubble Buppies
+  12   8943 Ramesh             Vedant           JF       4    6     6     6     22   For Layman
+  12   8157 Ishar              Harman           NR       6    6     6     4     22   Northville Radioactive
+  26   9306 Ly                 Suri             CC       3    6     6     6     21   MNCCS The What
+  26   8963 Muhammad           Khan             JF       6    5     4     6     21   For Layman
+  26   8786 Liu                Andrew           CC       6    6     5     4     21   MNCCS The Why
+  26   8422 Long               Andrew           AA       4    6     5     6     21   The Gubble Buppies
+  26   7402 DellaVecchia       Andrew           PB       4    6     5     6     21   Language Artists
+  31   8386 Hossain            Sameen           JF       6    4     4     6     20   For Layman
+  31   8938 Hwang              Gyurin           AA       4    6     6     4     20   Humpty Dumpties
+  31   8078 Xie                Ryan             CC       4    4     6     6     20   MNCCS The Who
+  31   8390 Tandon             Dev              JF       6    4     4     6     20   For Layman
+  31   8015 Chen               Ethan            AA       6    2     6     6     20   Humpty Dumpties
+  31   8547 Nguyen             Leo              JA       6    6     2     6     20   MID LING Individuals
+  31   9580 Saichandran        Vansh            NR       6    6     2     6     20   Northville Warheads
+  31   8440 Delos Reyes        Conchessa        PB       6    4     4     6     20   The Biblioklepts
+  31   8066 Mou                Aiden            CC       6    5     6     3     20   MNCCS The Who
+  40   9480 Chen               Catherine        PB       6    4     6     3     19   Language Artists
+  40   8391 Kim                Chloe            AA       6    4     6     3     19   Humpty Dumpties
+  40   8259 Armstrong          Jacob            MA       5    6     6     2     19   Alphabetas
+  40   8156 Mahngar            Navraj           NR       4    6     6     3     19   Northville Radioactive
+  40   8150 Sevugan            Rishi            NR       6    5     4     4     19   Northville Warheads
+  40   8449 Sundaram           Anishaa          PB       4    6     6     3     19   The Biblioklepts
+  40   8451 Varak              Tanush           PB       6    6     4     3     19   Language Artists
+  40   9373 Geisner            Zach             SR       4    6     6     3     19   It's Not Wordle
+  40   8149 Pavuluri           Tanmay           NR       4    6     6     3     19   Northville Orange Crushers
+  40   8785 Li                 Dandy            CC       5    4     4     6     19   MNCCS The What
+  40   9307 Tran               Nathaniel        CC       6    6     4     3     19   MNCCS The What
+  51   8437 Akbulut            Zeynep           PB       6    2     4     6     18   The Biblioklepts
+  51   8133 Neilson            Joe              MN       6    4     4     4     18   The No Z team
+  51   8979 Alva-Wies          Emmanuel         DT       4    6     4     4     18   DPSCD Bates T Rex
+  51   8065 Lee                Alaina           CC       6    6     2     4     18   MNCCS The Why
+  51   9223 Knechtel           Sarah            WE       3    6     4     5     18   Must Not Contain Mole Rats
+  51   8770 Jacisin            Ella             SV       4    4     4     6     18   Words in My Soup
+  51   8733 Mandani            Samruddhi        MA       4    6     4     4     18   Alphabetas
+  51   9483 Sudhagar           Jay              PB       4    4     6     4     18   Language Artists
+  59   8138 Breit              Lincoln          HI       6    4     5     2     17   Must Not Contain Mole Rats
+  59   8747 Paladino           Brayden          MO       6    4     4     3     17   Mountain Dew
+  59   9618 Toussaint          Vivica           DT       3    6     4     4     17   DPSCD Bates T Rex
+  59   9334 Daubenspeck        Graham           MO       6    4     4     3     17   Mountain Dew
+  59   8155 Wu                 Tony             NR       6    6     2     3     17   Northville Radioactive
+  59   8398 Henry              Jasmine          JF       4    4     3     6     17   For Layman
+  59   8311 Fontaine           Michael          BE       6    6     3     2     17   BCAGL Vowel Obstruction Mid
+  59   9147 Drosdow            Alexandra        HK       3    4     6     4     17   Alphabetas
+  59   8153 Pullalarevu        Hrudya           NR       6    4     2     5     17   Northville Warheads
+  68   8821 Leckwart           Jacob            MO       6    4     4     2     16   PA Middle Ling Combo
+  68   8768 zimmerman          breanna          SV       2    3     5     6     16   Words in My Soup
+  68   8984 Parks              Raymond          DT       3    4     5     4     16   DPSCD Bates T Rex
+  68   9000 Babichev           Artem            NR       3    6     4     3     16   Northville Warheads
+  68   9162 Newbrough          Emily            HK       2    4     6     4     16   Words in My Soup
+  68   8396 Manoj Kumar        Anjana           JF       4    4     4     4     16   Abigail Massets Corrupt Cabinet
+  68   9296 Shewak             Vivian           SM       4    4     5     3     16   PA Middle Ling Combo
+                                                                                                      Page 2 of 6
+                             2024 AGLOA National Tournament
+                           Middle Division LinguiSHTIK Standings as of 4/22/2024 1:34:04PM
+ 68   9597 Murali          Kavin            AA       2    4     6     4     16   Shell Shocked
+ 68   8840 Caton           Samuel           SR       6    2     4     4     16   Must Not Contain Mole Rats
+ 68   8975 Cao             Ella             JF       4    4     2     6     16   Cardinales
+ 68   9169 Kodic           Jovan            SV       3    6     3     4     16   The No Z team
+ 68   9536 Duvoisin        Abigail          JF       4    2     6     4     16   Abigail Massets Corrupt Cabinet
+ 68   9358 Schneider       Maeve            MA       2    4     4     6     16   Alphabetas
+ 68   9494 Chen            Skyler           PB       4    4     6     2     16   The Biblioklepts
+ 68   9336 Domitrovich     Landon           MO       6    4     4     2     16   Mountain Dew
+ 83   9575 Lai             Sophie           AA       2    3     6     4     15   Shell Shocked
+ 83   8980 Brown           Jaiden           DT       2    5     4     4     15   DPSCD Bates T Rex
+ 83   9031 Horne           Michelle         DT       3    4     2     6     15   DPSCD Bates T Rex
+ 83   8726 Adelee          Akin             BX       4    5     2     4     15   BCAGL Vowel Trouble Mid
+ 87   8746 Stratton        Luke             MO       6    2     4     2     14   Mountain Dew
+ 87   9419 Foster          Jack             BE       2    4     4     4     14   BCAGL Vowel Obstruction Mid
+ 87   8393 Davis           Bryce            JF       2    4     5     3     14   Abigail Massets Corrupt Cabinet
+ 87   8055 Kalani          Tejas            CC       4    5     3     2     14   MNCCS The Why
+ 87   8761 meeder          alexander        SV       2    2     4     6     14   The No Z team
+ 87   9538 Dong            Roy              JF       2    2     4     6     14   Cardinales
+ 87   9573 Mudiyanselage   Senith           AA       3    4     4     3     14   Shell Shocked
+ 87   8397 Xie             Alyvia           JF       3    2     6     3     14   Abigail Massets Corrupt Cabinet
+ 87   8058 Wu              Amira            CC       3    3     5     3     14   MNCCS The Why
+ 87   9605 Franklin        Niah             DT       4    3     3     4     14   Bates Velociraptor
+ 87   9613 Mills           Logan            DT       2    4     4     4     14   Bates Triceratop
+ 87   9607 Johnson         Anisa            DT       2    2     6     4     14   Bates Velociraptor
+ 87   9612 Miller          Marsaun          DT       4    4     2     4     14   DPSCD Bates Brontosaurus
+ 87   8743 Cromwell        Preston          HK       4    4     3     3     14   The No Z team
+ 87   9614 Murphy          Kamryn           DT       4    4     4     2     14   Bates Velociraptor
+ 87   9603 Clement         Heru             DT       2    6     4     2     14   DPSCD Bates Brontosaurus
+ 87   9359 Lucci           Ainsley          MA       4    2     2     6     14   Alphabetas
+104   9332 Shannon         Jacob            MO       3    2     4     4     13   Mountain Dew
+104   9360 Blyzwick        Abby             MA       3    2     4     4     13   MID LING Individuals
+104   9372 McKinney        Aiden            SR       4    2     4     3     13   It's Not Wordle
+104   9616 Taylor          Keyirrah         DT       4    3     2     4     13   Bates Triceratop
+104   8675 Cyrus           Adalyn           WE       3    2     2     6     13   Must Not Contain Mole Rats
+104   8945 Triplett        Max              JF       3    6     2     2     13   Cardinales
+104   9617 Tobe            Syncere          DT       4    2     3     4     13   DPSCD Bates Brontosaurus
+104   8103 Linta           Zachary          NB       4    3     4     2     13   BCAGL Vowel Obstruction Mid
+112   8395 Alsaba          Asfia            JF       3    3     4     2     12   Abigail Massets Corrupt Cabinet
+112   9619 Williams        Kelsi            DT       2    2     2     6     12   Bates Velociraptor
+112   8860 Davison         Logan            BE       2    2     2     6     12   BCAGL Vowel Obstruction Mid
+112   8701 Yuhasz          Corbin           CV       2    6     2     2     12   BCAGL Vowel Trouble Mid
+112   9609 Leggs           Carly            DT       2    2     2     6     12   Bates Triceratop
+112   9537 Pattam          Maya             JF       3    3     2     4     12   Cardinales
+112    568 Parteen         Leeland          JF       2    4     4     2     12   Cardinales
+112   9608 Johnson         Peyton           DT       3    2     3     4     12   DPSCD Bates Brontosaurus
+120   9485 Yu              Emily            PB       3    2     4     2     11   It's Not Wordle
+120   8758 Maharajan       Maya             SV       2    2     3     4     11   The No Z team
+120   8098 Monasky         Sophia           SM       3    2     2     4     11   BCAGL Vowel Trouble Mid
+120   8981 Glenn           Wesley           DT       4    2     3     2     11   DPSCD Bates Brontosaurus
+120   8857 Enos            Kelton           BE       3    4     2     2     11   BCAGL Vowel Obstruction Mid
+120   8729 Vaseeharan      Viveshan         MA       2    4     3     2     11   Words in My Soup
+126   9579 Yendrapalli     Dhruv            NR       2    4     2     2     10   Northville Warheads
+126   9604 Daniels         Shannon          DT       2    2     2     4     10   Bates Velociraptor
+126   8314 Rader           Ryland           BE       3    2     3     2     10   PA Middle Ling Combo
+126   8423 Jovanovic       Leo              AA       3    2     2     3     10   Shell Shocked
+126   8071 Krantz          Cooper           WM       4    2     2     2     10   Must Not Contain Mole Rats
+126   9615 Singleton       Sha'Niyah        DT       2    2     4     2     10   Bates Triceratop
+132   9232 Bertolo         Abrianna         BF       2    2     2     3      9   PA Middle Ling Combo
+132   8703 Harcar          Lina             CV       3    2     2     2      9   BCAGL Vowel Trouble Mid
+134   9441 Pate            Addison          NB       2    2     2     2      8   PA Middle Ling Combo
+134   9611 Lewis           KaCi'            DT       2    2     2     2      8   Bates Triceratop
+136   8704 Wallace         Brookelyn        CV       4    2                  6   BCAGL Vowel Trouble Mid
+
+
+
+
+                                                                                                  Page 3 of 6
+                          2024 AGLOA National Tournament
+                        Middle Division LinguiSHTIK Standings as of 4/22/2024 1:34:04PM
+Section: A
+Rank     ID Team Name                                                       GEO       1    2     3       4 Total
+   1   3479 MNCCS The Who                                                   CC       28   25    30      27   110
+   2   3514 Northville Radioactive                                          NR       28   28    26      20   102
+   3   3450 For Layman                                                      JF       26   23    21      30   100
+   4   3491 Shell Shocked                                                   AA       16   19    24      20    79
+   5   3164 The No Z team                                                   WP       17   18    17      21    73
+   6   3303 BCAGL Vowel Obstruction Mid                                     BV       17   19    15      16    67
+   6   3346 It's Not Wordle                                                 PB       17   16    20      14    67
+   8   3521 DPSCD Bates Brontosaurus                                        DT       17   16    15      16    64
+
+Section: B
+Rank     ID Team Name                                                       GEO       1    2     3       4 Total
+   1   3489 The Gubble Buppies                                              AA       28   25    28      30   111
+   2   3345 Language Artists                                                PB       24   26    27      22    99
+   3   3480 MNCCS The Why                                                   CC       25   25    21      19    90
+   4   3162 Words in My Soup                                                WP       16   21    24      24    85
+   5   3515 Northville Warheads                                             NR       23   25    14      20    82
+   6   3429 Must Not Contain Mole Rats                                      IU       22   16    17      19    74
+   7   3451 Abigail Massets Corrupt Cabinet                                 JF       16   15    25      16    72
+   8   3520 Bates Triceratop                                                DT       12   13    14      18    57
+   9   3300 BCAGL Vowel Trouble Mid                                         BV       16   17     8      12    53
+
+Section: C
+Rank     ID Team Name                                                       GEO       1    2     3       4 Total
+   1   3513 Northville Orange Crushers                                      NR       24   30    30      25   109
+   2   3481 MNCCS The What                                                  CC       26   28    24      27   105
+   2   3490 Humpty Dumpties                                                 AA       28   22    30      25   105
+   4   3344 The Biblioklepts                                                PB       26   22    26      23    97
+   5   3163 Alphabetas                                                      WP       18   22    22      22    84
+   6   3518 DPSCD Bates T Rex                                               DT       15   25    19      22    81
+   7   3428 Mountain Dew                                                    IU       27   16    20      14    77
+   8   3452 Cardinales                                                      JF       14   19    14      20    67
+   9   3528 Bates Velociraptor                                              DT       14   13    17      20    64
+  10   3558 PA Middle Ling Combo                                            BV       17   14    16      12    59
+  11   3165 MID LING Individuals                                            WP        9    8     6      10    33
+
+
+
+
+                                                                                               Page 4 of 6
+                                 2024 AGLOA National Tournament
+                               Middle Division LinguiSHTIK Standings as of 4/22/2024 1:34:04PM
+Rank    ID LAST                FIRST              GEO     1    2     3      4 Total Team
+   1   8441 Grave de Peralta   Eli              PB       6    6     6     6     24   The Biblioklepts
+   2   8090 Wang               Alice            CC       6    6     6     6     24   MNCCS The Who
+   2   8452 Wang               Micah            PB       6    6     6     6     24   It's Not Wordle
+   4   8147 Pochhareddy        Anvesh           NR       6    6     6     6     24   Northville Orange Crushers
+   4   8062 Hong               Andrew           CC       6    6     6     6     24   MNCCS The Who
+   6   8420 Wang               Benjamin         AA       6    6     6     6     24   The Gubble Buppies
+   6   8787 Luo                Katie            CC       6    6     6     6     24   MNCCS The What
+   8   8933 Lu                 Natalie          AA       6    6     6     6     24   Humpty Dumpties
+   8   8732 Lodha              Anay             MA       6    6     6     6     24   Words in My Soup
+  10   8934 Sathe              Joell            AA       6    6     6     6     24   Shell Shocked
+  11   8059 Mui                Alisa            CC       6    5     6     6     23   MNCCS The Why
+  12   8425 Iyer               Arjun            AA       6    4     6     6     22   The Gubble Buppies
+  12   8145 Yan                Mia              NR       6    6     6     4     22   Northville Orange Crushers
+  12   8931 He                 Andy             AA       6    4     6     6     22   The Gubble Buppies
+  12   8061 Wen                Nathan           CC       6    4     6     6     22   MNCCS The Who
+  12   8148 Akinyemi           Ayo              NR       6    4     6     6     22   Northville Radioactive
+  12   8476 Choi               Isabella         AA       6    4     6     6     22   Humpty Dumpties
+  12   8146 Jiang              Sophia           NR       4    6     6     6     22   Northville Orange Crushers
+  12   8143 Yan                Summer           NR       4    6     6     6     22   Northville Orange Crushers
+  12   8152 Jin                Eric             NR       6    6     6     4     22   Northville Radioactive
+  12   8450 Varak              Aarush           PB       4    6     6     6     22   Language Artists
+  12   8779 Chen               Daniel           CC       6    6     4     6     22   MNCCS The What
+  12   8421 Chen               Varick           AA       6    5     5     6     22   The Gubble Buppies
+  12   8943 Ramesh             Vedant           JF       4    6     6     6     22   For Layman
+  12   8157 Ishar              Harman           NR       6    6     6     4     22   Northville Radioactive
+  26   9306 Ly                 Suri             CC       3    6     6     6     21   MNCCS The What
+  26   8963 Muhammad           Khan             JF       6    5     4     6     21   For Layman
+  26   8786 Liu                Andrew           CC       6    6     5     4     21   MNCCS The Why
+  26   8422 Long               Andrew           AA       4    6     5     6     21   The Gubble Buppies
+  26   7402 DellaVecchia       Andrew           PB       4    6     5     6     21   Language Artists
+  31   8386 Hossain            Sameen           JF       6    4     4     6     20   For Layman
+  31   8938 Hwang              Gyurin           AA       4    6     6     4     20   Humpty Dumpties
+  31   8078 Xie                Ryan             CC       4    4     6     6     20   MNCCS The Who
+  31   8390 Tandon             Dev              JF       6    4     4     6     20   For Layman
+  31   8015 Chen               Ethan            AA       6    2     6     6     20   Humpty Dumpties
+  31   8547 Nguyen             Leo              JA       6    6     2     6     20   MID LING Individuals
+  31   9580 Saichandran        Vansh            NR       6    6     2     6     20   Northville Warheads
+  31   8440 Delos Reyes        Conchessa        PB       6    4     4     6     20   The Biblioklepts
+  31   8066 Mou                Aiden            CC       6    5     6     3     20   MNCCS The Who
+  40   9480 Chen               Catherine        PB       6    4     6     3     19   Language Artists
+  40   8391 Kim                Chloe            AA       6    4     6     3     19   Humpty Dumpties
+  40   8259 Armstrong          Jacob            MA       5    6     6     2     19   Alphabetas
+  40   8156 Mahngar            Navraj           NR       4    6     6     3     19   Northville Radioactive
+  40   8150 Sevugan            Rishi            NR       6    5     4     4     19   Northville Warheads
+  40   8449 Sundaram           Anishaa          PB       4    6     6     3     19   The Biblioklepts
+  40   8451 Varak              Tanush           PB       6    6     4     3     19   Language Artists
+  40   9373 Geisner            Zach             SR       4    6     6     3     19   It's Not Wordle
+  40   8149 Pavuluri           Tanmay           NR       4    6     6     3     19   Northville Orange Crushers
+  40   8785 Li                 Dandy            CC       5    4     4     6     19   MNCCS The What
+  40   9307 Tran               Nathaniel        CC       6    6     4     3     19   MNCCS The What
+  51   8437 Akbulut            Zeynep           PB       6    2     4     6     18   The Biblioklepts
+  51   8133 Neilson            Joe              MN       6    4     4     4     18   The No Z team
+  51   8979 Alva-Wies          Emmanuel         DT       4    6     4     4     18   DPSCD Bates T Rex
+  51   8065 Lee                Alaina           CC       6    6     2     4     18   MNCCS The Why
+  51   9223 Knechtel           Sarah            WE       3    6     4     5     18   Must Not Contain Mole Rats
+  51   8770 Jacisin            Ella             SV       4    4     4     6     18   Words in My Soup
+  51   8733 Mandani            Samruddhi        MA       4    6     4     4     18   Alphabetas
+  51   9483 Sudhagar           Jay              PB       4    4     6     4     18   Language Artists
+  59   8138 Breit              Lincoln          HI       6    4     5     2     17   Must Not Contain Mole Rats
+  59   8747 Paladino           Brayden          MO       6    4     4     3     17   Mountain Dew
+  59   9618 Toussaint          Vivica           DT       3    6     4     4     17   DPSCD Bates T Rex
+  59   9334 Daubenspeck        Graham           MO       6    4     4     3     17   Mountain Dew
+  59   8155 Wu                 Tony             NR       6    6     2     3     17   Northville Radioactive
+  59   8398 Henry              Jasmine          JF       4    4     3     6     17   For Layman
+  59   8311 Fontaine           Michael          BE       6    6     3     2     17   BCAGL Vowel Obstruction Mid
+  59   9147 Drosdow            Alexandra        HK       3    4     6     4     17   Alphabetas
+  59   8153 Pullalarevu        Hrudya           NR       6    4     2     5     17   Northville Warheads
+  68   8821 Leckwart           Jacob            MO       6    4     4     2     16   PA Middle Ling Combo
+  68   8768 zimmerman          breanna          SV       2    3     5     6     16   Words in My Soup
+  68   8984 Parks              Raymond          DT       3    4     5     4     16   DPSCD Bates T Rex
+  68   9000 Babichev           Artem            NR       3    6     4     3     16   Northville Warheads
+  68   9162 Newbrough          Emily            HK       2    4     6     4     16   Words in My Soup
+  68   8396 Manoj Kumar        Anjana           JF       4    4     4     4     16   Abigail Massets Corrupt Cabinet
+  68   9296 Shewak             Vivian           SM       4    4     5     3     16   PA Middle Ling Combo
+                                                                                                      Page 5 of 6
+                             2024 AGLOA National Tournament
+                           Middle Division LinguiSHTIK Standings as of 4/22/2024 1:34:04PM
+ 68   9597 Murali          Kavin            AA       2    4     6     4     16   Shell Shocked
+ 68   8840 Caton           Samuel           SR       6    2     4     4     16   Must Not Contain Mole Rats
+ 68   8975 Cao             Ella             JF       4    4     2     6     16   Cardinales
+ 68   9169 Kodic           Jovan            SV       3    6     3     4     16   The No Z team
+ 68   9536 Duvoisin        Abigail          JF       4    2     6     4     16   Abigail Massets Corrupt Cabinet
+ 68   9358 Schneider       Maeve            MA       2    4     4     6     16   Alphabetas
+ 68   9494 Chen            Skyler           PB       4    4     6     2     16   The Biblioklepts
+ 68   9336 Domitrovich     Landon           MO       6    4     4     2     16   Mountain Dew
+ 83   9575 Lai             Sophie           AA       2    3     6     4     15   Shell Shocked
+ 83   8980 Brown           Jaiden           DT       2    5     4     4     15   DPSCD Bates T Rex
+ 83   9031 Horne           Michelle         DT       3    4     2     6     15   DPSCD Bates T Rex
+ 83   8726 Adelee          Akin             BX       4    5     2     4     15   BCAGL Vowel Trouble Mid
+ 87   8746 Stratton        Luke             MO       6    2     4     2     14   Mountain Dew
+ 87   9419 Foster          Jack             BE       2    4     4     4     14   BCAGL Vowel Obstruction Mid
+ 87   8393 Davis           Bryce            JF       2    4     5     3     14   Abigail Massets Corrupt Cabinet
+ 87   8055 Kalani          Tejas            CC       4    5     3     2     14   MNCCS The Why
+ 87   8761 meeder          alexander        SV       2    2     4     6     14   The No Z team
+ 87   9538 Dong            Roy              JF       2    2     4     6     14   Cardinales
+ 87   9573 Mudiyanselage   Senith           AA       3    4     4     3     14   Shell Shocked
+ 87   8397 Xie             Alyvia           JF       3    2     6     3     14   Abigail Massets Corrupt Cabinet
+ 87   8058 Wu              Amira            CC       3    3     5     3     14   MNCCS The Why
+ 87   9605 Franklin        Niah             DT       4    3     3     4     14   Bates Velociraptor
+ 87   9613 Mills           Logan            DT       2    4     4     4     14   Bates Triceratop
+ 87   9607 Johnson         Anisa            DT       2    2     6     4     14   Bates Velociraptor
+ 87   9612 Miller          Marsaun          DT       4    4     2     4     14   DPSCD Bates Brontosaurus
+ 87   8743 Cromwell        Preston          HK       4    4     3     3     14   The No Z team
+ 87   9614 Murphy          Kamryn           DT       4    4     4     2     14   Bates Velociraptor
+ 87   9603 Clement         Heru             DT       2    6     4     2     14   DPSCD Bates Brontosaurus
+ 87   9359 Lucci           Ainsley          MA       4    2     2     6     14   Alphabetas
+104   9332 Shannon         Jacob            MO       3    2     4     4     13   Mountain Dew
+104   9360 Blyzwick        Abby             MA       3    2     4     4     13   MID LING Individuals
+104   9372 McKinney        Aiden            SR       4    2     4     3     13   It's Not Wordle
+104   9616 Taylor          Keyirrah         DT       4    3     2     4     13   Bates Triceratop
+104   8675 Cyrus           Adalyn           WE       3    2     2     6     13   Must Not Contain Mole Rats
+104   8945 Triplett        Max              JF       3    6     2     2     13   Cardinales
+104   9617 Tobe            Syncere          DT       4    2     3     4     13   DPSCD Bates Brontosaurus
+104   8103 Linta           Zachary          NB       4    3     4     2     13   BCAGL Vowel Obstruction Mid
+112   8395 Alsaba          Asfia            JF       3    3     4     2     12   Abigail Massets Corrupt Cabinet
+112   9619 Williams        Kelsi            DT       2    2     2     6     12   Bates Velociraptor
+112   8860 Davison         Logan            BE       2    2     2     6     12   BCAGL Vowel Obstruction Mid
+112   8701 Yuhasz          Corbin           CV       2    6     2     2     12   BCAGL Vowel Trouble Mid
+112   9609 Leggs           Carly            DT       2    2     2     6     12   Bates Triceratop
+112   9537 Pattam          Maya             JF       3    3     2     4     12   Cardinales
+112    568 Parteen         Leeland          JF       2    4     4     2     12   Cardinales
+112   9608 Johnson         Peyton           DT       3    2     3     4     12   DPSCD Bates Brontosaurus
+120   9485 Yu              Emily            PB       3    2     4     2     11   It's Not Wordle
+120   8758 Maharajan       Maya             SV       2    2     3     4     11   The No Z team
+120   8098 Monasky         Sophia           SM       3    2     2     4     11   BCAGL Vowel Trouble Mid
+120   8981 Glenn           Wesley           DT       4    2     3     2     11   DPSCD Bates Brontosaurus
+120   8857 Enos            Kelton           BE       3    4     2     2     11   BCAGL Vowel Obstruction Mid
+120   8729 Vaseeharan      Viveshan         MA       2    4     3     2     11   Words in My Soup
+126   9579 Yendrapalli     Dhruv            NR       2    4     2     2     10   Northville Warheads
+126   9604 Daniels         Shannon          DT       2    2     2     4     10   Bates Velociraptor
+126   8314 Rader           Ryland           BE       3    2     3     2     10   PA Middle Ling Combo
+126   8423 Jovanovic       Leo              AA       3    2     2     3     10   Shell Shocked
+126   8071 Krantz          Cooper           WM       4    2     2     2     10   Must Not Contain Mole Rats
+126   9615 Singleton       Sha'Niyah        DT       2    2     4     2     10   Bates Triceratop
+132   9232 Bertolo         Abrianna         BF       2    2     2     3      9   PA Middle Ling Combo
+132   8703 Harcar          Lina             CV       3    2     2     2      9   BCAGL Vowel Trouble Mid
+134   9441 Pate            Addison          NB       2    2     2     2      8   PA Middle Ling Combo
+134   9611 Lewis           KaCi'            DT       2    2     2     2      8   Bates Triceratop
+136   8704 Wallace         Brookelyn        CV       4    2                  6   BCAGL Vowel Trouble Mid
+
+
+
+
+                                                                                                  Page 6 of 6
+

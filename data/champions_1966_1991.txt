@@ -1,0 +1,960 @@
+# Individual champions read by eye from the scanned award pages on agloa.org. Names as printed. Several names = shared title.
+# 1966 page lists team champions only. 1984 file has an award page for Junior only.
+@1966 Senior
+Team sweepstakes: Hialeah, FL
+@1966 Junior
+Team sweepstakes: Nova, FL
+@1967 Senior
+WFF 'N PROOF: Scott Kennedy
+Equations: Scott Kennedy, Ron Aheimer, Russ Ayres
+Propaganda: Beth Gladen
+Democracy: Michael Bloemer
+Team sweepstakes: Richland, PA
+@1967 Junior
+WFF 'N PROOF: Dave Pritchard
+Equations: Alan Reynolds
+Propaganda: Lynne Calvert
+Democracy: Dave Pritchard
+Team sweepstakes: Bethel Park, PA
+@1968 Senior
+WFF 'N PROOF: Russ Ayres
+Equations: Bayard Sellars
+On-Sets: Russ Ayres
+Propaganda: Georgeann Kovacosky
+Democracy: Carol Mechling
+Team sweepstakes: Fox Chapel, PA
+@1968 Junior
+WFF 'N PROOF: Barry Goodman
+Equations: Thomas Volek
+On-Sets: Dean Yee
+Propaganda: Cathy Fuller
+Democracy: Charles Shuster
+Team sweepstakes: Nova, FL
+@1968 Elementary
+WFF 'N PROOF: Alan Garber
+Equations: Donna Fircak
+On-Sets: James Azar
+Propaganda: Lynne Calvert
+Democracy: Kim Oberst
+Team sweepstakes: Oakland Park, FL
+@1969 Senior
+WFF 'N PROOF: Tom Volek
+Equations: Barbara Friend
+On-Sets: Carl Mason
+Propaganda: Jim McCafferty
+Ameri-Euro-Card: Anthony Rall
+Team sweepstakes: Kittanning, PA
+@1969 Junior
+WFF 'N PROOF: Dean Yee
+Equations: Paul Puchot
+On-Sets: Jay Lechnik
+Propaganda: Dave Leder
+Ameri-Euro-Card: William Hargest
+Team sweepstakes: Ann Arbor, MI
+@1969 Elementary
+WFF 'N PROOF: Joe Leftwich
+Equations: Ricky Nitzberg
+On-Sets: Bill Gadd
+Propaganda: Donna Markowski
+Ameri-Euro-Card: Ronnie Morrone
+Team sweepstakes: Allegheny Valley, PA
+@1970 Senior
+WFF 'N PROOF: David Sze
+Equations: Kathy Miller, Joyce Bordelon
+On-Sets: Carl Mason
+Propaganda: Andrew Purbrick
+Ameri-Euro-Card: Chuck Krich
+Team sweepstakes: Kittanning, PA
+@1970 Junior
+WFF 'N PROOF: Clark Carrington
+Equations: Clark Carrington
+On-Sets: Tim Shaffer
+Propaganda: Elizabeth Moore
+Ameri-Euro-Card: Marcia Brambough
+Team sweepstakes: Ann Arbor, MI
+@1971 Senior
+WFF 'N PROOF: Dean Yee
+Equations: Donnie Bagert
+On-Sets: Dean Yee
+Propaganda: Jim Ferrell
+Ameri-Euro-Card: Kathy King
+Mr. President: Ray Schmaus
+Team sweepstakes: Mt. Lebanon, PA
+@1971 Junior
+WFF 'N PROOF: Andy Yagle
+Equations: Karen Mercante
+On-Sets: Lynn Lowe
+Propaganda: Phillip Nelson
+Ameri-Euro-Card: Bill Hargest
+Mr. President: Tim Elliott
+Team sweepstakes: Bethel Park, PA
+@1971 Elementary
+Equations: Diane Walker
+Propaganda: Susan Jerin
+Ameri-Euro-Card: David Chamberlin
+Team sweepstakes: Saugus, CA
+@1972 Senior
+WFF 'N PROOF: Dean Yee
+Equations: Donnie Bagert
+On-Sets: Jim Ferrell
+Overall Math: Paul Puchot, Charles Major
+Propaganda: Tim Brown
+Strange Bedfellows: Brad Osgood
+Overall Language Arts: Tim Brown
+Ameri-Euro-Card: Jim Ferrell
+Mr. President: Chuck Carroll
+Overall Social Studies: Ed Boone
+Team sweepstakes: Mt. Lebanon, PA
+@1972 Junior
+WFF 'N PROOF: Jeff Kuhn
+Equations: Tom Scott, Fred Kuhn
+On-Sets: Barb Takach
+Overall Math: Joe Leftwich
+Propaganda: Paul Fletcher
+Strange Bedfellows: Vic Chandhok
+Overall Language Arts: Paul Fletcher
+Ameri-Euro-Card: Doug Reynolds
+Mr. President: Paul Fletcher
+Overall Social Studies: Paul Fletcher
+Team sweepstakes: Allegheny Valley, PA
+@1972 Elementary
+Equations: Bart Malencia
+On-Sets: Jon Rehmus
+Overall Math: Bart Malencia
+Propaganda: Shelley Price
+Strange Bedfellows: Frances Waggett
+Overall Language Arts: Sandy Gaydos
+Ameri-Euro-Card: Glenn Fetters
+Mr. President: Gregg Moll
+Overall Social Studies: Gregg Moll
+Team sweepstakes: Allegheny Valley, PA
+@1973 Senior
+WFF 'N PROOF: Rodger Toy
+Equations: Fred Kuhn, Donnie Bagert
+On-Sets: Donnie Bagert
+Overall Math: Donnie Bagert
+Propaganda: Lynn Calvert
+Strange Bedfellows: Debbie Erdley
+Overall Language Arts: Ed Boone
+Ameri-Euro-Card: Sue Valasek
+Mr. President: Doug Reynolds
+Overall Social Studies: Doug Reynolds
+Team sweepstakes: Pine Crest, FL
+@1973 Junior
+WFF 'N PROOF: Warren Dew
+Equations: Ray Baumann
+On-Sets: Carolyn Klamp
+Overall Math: Carolyn Klamp
+Propaganda: Vic Chandhok
+Strange Bedfellows: Linda Krusczk
+Overall Language Arts: Vic Chandhok
+Ameri-Euro-Card: Don Kellough
+Mr. President: Don Kellough
+Overall Social Studies: Don Kellough
+Team sweepstakes: Mt. Lebanon, PA
+@1973 Elementary
+Equations: Jon Carey
+On-Sets: Doug Constant
+Overall Math: Joe Grumski
+Propaganda: Ed Engelhardt
+Strange Bedfellows: Joe Grumski
+Overall Language Arts: Mike Morouse
+Ameri-Euro-Card: Mark Morouse
+Mr. President: Joe Grumski
+Overall Social Studies: Joe Grumski
+Team sweepstakes: Allegheny Valley, PA
+@1974 Senior
+WFF 'N PROOF: Bill Cousins
+Equations: Bruce Williams
+On-Sets: Ray Baumann
+Overall Math: Billy Deibel
+LinguiSHTIK: Robert Gross
+Propaganda: George Gallaher
+Overall Language Arts: George Gallaher
+Ameri-Euro-Card: Keith Aldous
+Mr. President: Fletcher, Qualman, Reynolds
+Overall Social Studies: Doug Reynolds
+Team sweepstakes: Pine Crest, FL
+@1974 Junior
+WFF 'N PROOF: Steve Hollister
+Equations: Ricardo Garcia
+On-Sets: Darlene Battaglia
+Overall Math: Brian Yokum
+LinguiSHTIK: Doug Tilton
+Propaganda: Don Kellough
+Overall Language Arts: Vic Chandhok
+Ameri-Euro-Card: Dave Battaglia
+Mr. President: Robert Connelly
+Overall Social Studies: Dave Battaglia
+Team sweepstakes: Jefferson, PA and S.W. Butler, PA
+@1974 Elementary
+Equations: Jim Quigley
+On-Sets: Carol Marmo
+Overall Math: Jim Quigley
+LinguiSHTIK: Shelley Yakopec
+Propaganda: Steve Biernesser
+Overall Language Arts: Steve Biernesser
+Ameri-Euro-Card: David Heyl
+Mr. President: Laurie Killian
+Overall Social Studies: Laurie Killian
+Team sweepstakes: Acmetonia, PA
+@1975 Senior
+WFF 'N PROOF: David Senior
+Equations: Bruce Williams
+On-Sets: Alan Harris
+Overall Math: Eric Campos
+LinguiSHTIK: P. Fletcher, D. Gomez
+Propaganda: Vic Chandhok
+Overall Language Arts: Vic Chandhok
+Ameri-Euro-Card: V. Chandhok, Doug Reynolds
+Mr. President: P. Fletcher, J. Spera
+Overall Social Studies: Jim Spera
+Team sweepstakes: Pine Crest, FL
+@1975 Junior
+Equations: M. Koorie, B. Yokum
+On-Sets: Brian Yokum
+Overall Math: Julie Yager
+LinguiSHTIK: Doug Rushing
+Propaganda: Teddi Hoertz
+Overall Language Arts: Doug Tilton
+Ameri-Euro-Card: Clarissa Clifton
+Mr. President: David Bornside
+Overall Social Studies: David Bornside
+Team sweepstakes: S.W. Butler, PA
+@1975 Elementary
+Equations: Jeff Warwick
+On-Sets: Linda Sumansky
+Overall Math: Cindy Kun
+LinguiSHTIK: Dean Driebe
+Propaganda: Vince Grbach
+Overall Language Arts: Vince Grbach
+Ameri-Euro-Card: Nadine Low
+Mr. President: Karen Feigel
+Overall Social Studies: Karen Feigel
+Team sweepstakes: Allegheny Valley, PA
+@1976 Senior
+WFF 'N PROOF: Dave Senior
+Equations: Dave Guirintano
+On-Sets: Jack Enfield
+Overall Math: Nancy St. John
+LinguiSHTIK: Robert Gross
+Propaganda: Janet Nace
+Overall Language Arts: Carl Mendlow, Gerald Tassin
+Ameri-Euro-Card: Martin Shaw
+Mr. President: Dave Bornside
+Overall Social Studies: Dave Bornside
+Team sweepstakes: Mt. Lebanon, PA
+@1976 Junior
+Equations: John Guthrie
+On-Sets: Greg Hulbert
+Overall Math: Shiela Deskins, Roger Gonzalez
+LinguiSHTIK: Marie Breaux
+Propaganda: Nick Skezas
+Overall Language Arts: Mike Steigerwald
+Ameri-Euro-Card: Marie Breaux, Kathy Kersul, Bruce Scott, George Shaffer
+Mr. President: Kathy Faley
+Overall Social Studies: Marie Breaux
+Team sweepstakes: East River Raiders, LA
+@1976 Elementary
+Equations: Jim Price
+On-Sets: Jim Price
+Overall Math: Carolyn Gee
+LinguiSHTIK: Dawn Carlucci
+Propaganda: Kenny Huber, Danny Thompson, Ellen Mendlow
+Overall Language Arts: Carolyn Gee
+Ameri-Euro-Card: Dawn Carlucci, Carolyn Gee
+Mr. President: Bill Row
+Overall Social Studies: Dawn Carlucci
+Team sweepstakes: Allegheny Valley, PA
+@1977 Senior
+WFF 'N PROOF: David Senior
+Equations: Hunter Cadzow
+On-Sets: Alan Harris
+Overall Math: Hunter Cadzow
+LinguiSHTIK: Eric Golin
+Propaganda: Dan Crutchfield
+Overall Language Arts: Vic Chandhok, Adam Gaslowitz
+Ameri-Euro-Card: Steve Roth
+Mr. President: Joe LaCour
+Overall Social Studies: Vic Chandhok
+Team sweepstakes: Mt. Lebanon C, PA
+@1977 Junior
+WFF 'N PROOF: David Voisin, Peter Moran
+Equations: David Voisin
+On-Sets: Pat Ryan
+Overall Math: Adrian Rocksay
+LinguiSHTIK: Mark Beebe
+Propaganda: Phil Weinstock
+Overall Language Arts: Liz Hammant
+Ameri-Euro-Card: Debbie Norkin
+Mr. President: Paul McGinn
+Overall Social Studies: Kemala Karmen
+Team sweepstakes: DeLaSalle A, LA
+@1977 Elementary
+Equations: Janet Cook
+On-Sets: Jackie Kruszek
+Overall Math: Barb Pollock, Janet Cook
+LinguiSHTIK: Shawn Timko
+Propaganda: Kristen Campbell
+Overall Language Arts: Jackie Kruszek, Shawn Timko
+Ameri-Euro-Card: Jackie Kruszek
+Mr. President: Julian Grant
+Overall Social Studies: Jackie Kruszek
+Team sweepstakes: Allegheny Valley A and C, PA
+@1978 Senior
+WFF 'N PROOF: David Senior
+Equations: Sammy Rosamond
+On-Sets: Paul LeBeuf
+Overall Math: Paul LeBeuf
+LinguiSHTIK: Tim Mitchell
+Propaganda: Monica Madaus, Paul Oh
+Overall Language Arts: Monica Madaus, Tim Mitchell, Mike Steigerwald
+Ameri-Euro-Card: Tom Sputo, Jon Platt
+Mr. President: Pete Ruddock, Brian Warwick
+Overall Social Studies: Jon Platt
+Team sweepstakes: DeLaSalle High
+@1978 Junior
+WFF 'N PROOF: Daniel Carroll
+Equations: Peter Moran
+On-Sets: Peter Moran
+Overall Math: Peter Moran
+LinguiSHTIK: Alex Sheffield
+Propaganda: Sue Boone, Debbie Norkin
+Overall Language Arts: Jason Bourgeois
+Ameri-Euro-Card: Liz Goodstein, Debbie Norkin
+Mr. President: Steve Biernesser
+Overall Social Studies: Debbie Norkin
+Team sweepstakes: Seneca Valley
+@1978 Middle
+WFF 'N PROOF: Susan Foltin
+Equations: Mark Blyther
+On-Sets: Jeff Feikins
+Overall Math: Jeff Feikins
+LinguiSHTIK: Joe Matczak
+Propaganda: Mike Lesinski
+Overall Language Arts: Mike Lesinski
+Ameri-Euro-Card: Joe Matczak
+Mr. President: Ellen Mendlow
+Overall Social Studies: Jackie Kruszek
+Team sweepstakes: Allegheny Valley A
+@1978 Elementary
+Equations: Tom Cramer
+On-Sets: Tom Cramer
+Overall Math: Tom Cramer
+LinguiSHTIK: Jodi Deurbrock
+Propaganda: Will Provost, Jennifer Saulmon
+Overall Language Arts: Jennifer Saulmon
+Ameri-Euro-Card: Chris Cooper
+Mr. President: Carol Biernesser
+Overall Social Studies: Chris Cooper
+Team sweepstakes: Allegheny Valley A
+@1979 Senior
+WFF 'N PROOF: Monika Jain
+Equations: Adrian Rocksay
+On-Sets: Tam Nguyen
+Overall Math: Pat Ryan, Brian Warwick
+LinguiSHTIK: Paula Zak
+Propaganda: Jonathon Platt, Sarah Golin
+Overall Language Arts: Gus Michel
+Ameri-Euro-Card: Jon O'Neal
+Mr. President: Mike Hoffman
+Overall Social Studies: David Voisin
+Team sweepstakes: De La Salle, LA
+@1979 Junior
+WFF 'N PROOF: Charles Lasley
+Equations: Charles Lasley
+On-Sets: Charles Lasley
+Overall Math: Charles Lasley
+LinguiSHTIK: Pam Garandy
+Propaganda: Nesbitt Hagood, John Mihuc
+Overall Language Arts: Nadine Low
+Ameri-Euro-Card: David Pisor
+Mr. President: Ellen Mendlow
+Overall Social Studies: Ellen Mendlow
+Team sweepstakes: Jammin' Juniors, LA
+@1979 Middle
+WFF 'N PROOF: Thomas Andrews
+Equations: Thomas Andrews
+On-Sets: Anshu Jain
+Overall Math: Anshu Jain
+LinguiSHTIK: Martha Young
+Propaganda: Jackie Kruszek
+Overall Language Arts: Jackie Kruszek
+Ameri-Euro-Card: Carolyn Stennett
+Mr. President: Reggie Vance
+Overall Social Studies: Carolyn Stennett
+Team sweepstakes: Grand Blanc, MI
+@1979 Elementary
+Equations: Bennie Adams
+On-Sets: Greg Hunter
+Overall Math: Steve Sambrano
+LinguiSHTIK: John Oyler
+Propaganda: Eric Haas
+Overall Language Arts: Eric Haas
+Ameri-Euro-Card: Tom Spowart
+Mr. President: Janine Venturella
+Overall Social Studies: Janine Venturella
+Team sweepstakes: Acme Aces, PA
+@1980 Senior
+WFF 'N PROOF: Tam Nguyen
+Equations: Brett Prendergast
+On-Sets: Kevin Piediscalzi
+Overall Math: Kevin Piediscalzi
+LinguiSHTIK: Alex Sheffield
+Propaganda: Peter Moran
+Overall Language Arts: Alex Sheffield
+Ameri-Euro-Card: Sue Moon
+Mr. President: Steve Biernesser
+Overall Social Studies: Steve Biernesser
+Team sweepstakes: De La Salle, LA
+@1980 Junior
+WFF 'N PROOF: Elizabeth Johnson
+Equations: William Tanks
+On-Sets: Mike Herzig
+Overall Math: William Tanks, Mike Herzig
+LinguiSHTIK: Anshu Jain
+Propaganda: Barb Larson
+Overall Language Arts: Mike Herzig
+Ameri-Euro-Card: Ellen Mendlow
+Mr. President: Ellen Mendlow
+Overall Social Studies: Ellen Mendlow
+Team sweepstakes: Brother Martin, LA
+@1980 Middle
+WFF 'N PROOF: Colleen Buggs
+Equations: Colleen Buggs
+On-Sets: Scott St. Germain
+Overall Math: Colleen Buggs
+LinguiSHTIK: Lanny Lim
+Propaganda: Shui Che Lim
+Overall Language Arts: Jeanette Johnson
+Ameri-Euro-Card: Kirsten Merriman
+Mr. President: Carolyn Stennet
+Overall Social Studies: Carolyn Stennet
+Team sweepstakes: Perry Troopers, MI
+@1980 Elementary
+WFF 'N PROOF: Connie Riley
+Equations: Kevin Metz
+On-Sets: Paul Tsatsos
+Overall Math: Zoe Kircos
+LinguiSHTIK: Jeff Talaske
+Propaganda: Dana Gross
+Overall Language Arts: Laura Dalbow
+Ameri-Euro-Card: Allison Cripps
+Mr. President: Erica Hansen
+Overall Social Studies: Jim Venturella
+Team sweepstakes: Allegheny Valley, PA
+@1981 Senior
+WFF 'N PROOF: Charles Lasley
+Equations: Sivena Williams
+On-Sets: Charles Lasley
+Overall Math: Sivena Williams
+LinguiSHTIK: Duane Webster
+Propaganda: James Saporito
+Overall Language Arts: Leslie Carroll, David Marcovitz
+Ameri-Euro-Card: Mike Kelly
+Mr. President: Brian McKee
+Overall Social Studies: Mike Kelly
+Team sweepstakes: Brother Martin, LA
+@1981 Junior
+WFF 'N PROOF: S. Kliman, A. Christian, Mark Hansen
+Equations: S. Kliman, Ernesto Cabello
+On-Sets: Mark Hansen
+Overall Math: Andy Christian
+LinguiSHTIK: Scott Wilson
+Propaganda: Rob Anderson
+Overall Language Arts: Rob Anderson
+Ameri-Euro-Card: Sue Simanaitis
+Mr. President: Ray Kreuger
+Overall Social Studies: Larry Rowland
+Team sweepstakes: Anshu & the Pi-Rats, MI
+@1981 Middle
+WFF 'N PROOF: Latrelle Leonard
+Equations: Sean Brown
+On-Sets: Tom Majerov
+Overall Math: Sean Brown
+LinguiSHTIK: Bertha Kao
+Propaganda: Tom Spowart
+Overall Language Arts: Nancy Neitz
+Ameri-Euro-Card: Terry Steyer
+Mr. President: Allison Ellis
+Overall Social Studies: Subrata Sircar
+Team sweepstakes: Clague Big Deal and Joe Mamas, MI
+@1981 Elementary
+WFF 'N PROOF: Stephen Rareshide
+Equations: Mike Serou
+On-Sets: Heidi Schultz
+Overall Math: Cecilia Cabello
+LinguiSHTIK: Lamar Gentry
+Propaganda: Christy Costello
+Overall Language Arts: Vicki Fowler
+Ameri-Euro-Card: Lamar Gentry
+Mr. President: Tristian Greene
+Overall Social Studies: Lamar Gentry
+Team sweepstakes: Allegheny Valley Aces, PA
+@1982 Senior
+WFF 'N PROOF: Anshu Jain
+Equations: Larry Rowland
+On-Sets: Andy Christian
+Overall Math: Sushma Narula
+LinguiSHTIK: Terri Stanford, Rob Anderson, Steve Wright
+Propaganda: Barbara Waelde
+Overall Language Arts: Barbara Waelde
+Ameri-Euro-Card: James Petivan
+Mr. President: Mike Kuremsky
+Overall Social Studies: Mike Kuremsky
+Team sweepstakes: 4 Raiders + Lost Mark, MI
+@1982 Junior
+WFF 'N PROOF: Stewart Smith
+Equations: Ernest Horn
+On-Sets: Scott St. Germain
+Overall Math: Scott St. Germain
+LinguiSHTIK: Ernesto Cabello
+Propaganda: Jeff Tochner
+Overall Language Arts: Sues Simanaitis, Rakesh Patel
+Ameri-Euro-Card: Steve Schonberger
+Mr. President: Angie Phillips
+Overall Social Studies: Janet Clayton
+Team sweepstakes: Detroit Renaissance
+@1982 Middle
+WFF 'N PROOF: Ray Klann
+Equations: Anna Adams
+On-Sets: Ray Klann
+Overall Math: Chris Kelly
+LinguiSHTIK: Jamie Herzog, Keith Kilgore, Barry Fischer
+Propaganda: Michael Ulm
+Overall Language Arts: Bob Plievelich
+Ameri-Euro-Card: Sean Bannon
+Mr. President: Sean Bannon, Sal Tortorich
+Overall Social Studies: Sean Bannon
+Team sweepstakes: South Lyon Empty Sets
+@1982 Elementary
+WFF 'N PROOF: Jerona Green, Deanna Hill, Christa Shaw, David Otrompke, Donna Sternicki
+Equations: Jocelyn Brantley
+On-Sets: Christa Shaw
+Overall Math: Christa Shaw
+LinguiSHTIK: Marcella Campbell
+Propaganda: Julie LeBlanc
+Overall Language Arts: Julie LeBlanc
+Ameri-Euro-Card: Brad Dilger
+Mr. President: Julie LeBlanc
+Overall Social Studies: Michael Salzgebar
+Team sweepstakes: Jefferson All-Stars
+@1983 Senior
+WFF 'N PROOF: Karen Hunt
+Equations: Steve Wright
+On-Sets: Stewart Smith
+Overall Math: Anthony Tolbert
+LinguiSHTIK: Leanne Godlesky, Steve Kliman
+Propaganda: Janet Clayton
+Overall Language Arts: Janet Clayton, Scott Wilson
+Ameri-Euro-Card: Janet Clayton
+Overall Social Studies: Janet Clayton
+Team sweepstakes: Pi-Rats II, MI
+@1983 Junior
+WFF 'N PROOF: Robert Curtiss, Jeff Horn
+Equations: Latrelle Leonard, Todd Yocum
+On-Sets: Michael Carey
+Overall Math: Michael Carey
+LinguiSHTIK: Subrata Sircar
+Propaganda: Wilmer Jacobs
+Overall Language Arts: Rod Scagline, Bob Plivelich
+Ameri-Euro-Card: Bob Plivelich
+Mr. President: Coleman Prewitt
+Overall Social Studies: Coleman Prewitt
+Team sweepstakes: South Lyon Empty Sets
+@1983 Middle
+WFF 'N PROOF: Alexis McClenney
+Equations: Leron Lee
+On-Sets: Paul Book
+Overall Math: Campy Campbell
+LinguiSHTIK: Donnabell Starosa
+Propaganda: Mark Thiele
+Overall Language Arts: Marty McElligot
+Ameri-Euro-Card: Noelle Mesa
+Mr. President: Scott Silverstein, Sal Tortorich
+Overall Social Studies: Noelle Mesa
+Team sweepstakes: Clague We Be Doggin'
+@1983 Elementary
+WFF 'N PROOF: Steven Sternicki
+Equations: Derrick Garcia, Shane Pak
+On-Sets: Derrick Garcia, Claire Hopson
+Overall Math: Derrick Garcia
+LinguiSHTIK: Ryan Kollmer, Joey Wiendl
+Propaganda: Derrick Garcia
+Overall Language Arts: Brian Lienemann
+Ameri-Euro-Card: Brad Dilger
+Mr. President: Ron Robertson
+Overall Social Studies: Brad Dilger
+Team sweepstakes: Jefferson A
+@1984 Junior
+WFF 'N PROOF: Jeff Hoorn
+Equations: Paul Book
+On-Sets: David Martin, Mark Moreci, Tony Ranatza
+Overall Math: Mark Moreci
+LinguiSHTIK: Keith Kilgore
+Propaganda: Jeff Harrington
+Overall Language Arts: Laurie Vota
+Ameri-Euro-Card: Steve Lombardo
+Mr. President: Joel Payabyab
+Overall Social Studies: Steven Lombardo
+Team sweepstakes: Brother Martin A and South Lyon Empty Set
+@1985 Senior
+WFF 'N PROOF: Robert Curtis
+Equations: Peter Hudy
+On-Sets: David Martin
+Overall Math: Peter Hudy
+LinguiSHTIK: Allison Ellis
+Propaganda: Joe McDonald
+Overall Language Arts: Joe McDonald, Allison Ellis
+Ameri-Euro-Card: Joel Payabyab
+Mr. President: Subrata Sircar
+Overall Social Studies: Coleman Prewitt
+Team sweepstakes: South Lyon High School, MI
+@1985 Junior
+WFF 'N PROOF: Paul Stephens
+Equations: Paul Book
+On-Sets: Paul Book, Todd Gonzales, Robbie Rovira, Manuel Dennis
+Overall Math: Paul Book
+LinguiSHTIK: Jennifer Langford
+Propaganda: Jim Martin
+Overall Language Arts: Bradd Weinberg, Chad Hood
+Ameri-Euro-Card: Bradd Weinberg
+Mr. President: Bradd Weinberg
+Overall Social Studies: Bradd Weinberg
+Team sweepstakes: Archbishop Rummel High, LA
+@1985 Middle
+WFF 'N PROOF: Cedric Small
+Equations: Tom Hayes
+On-Sets: Hari Brown
+Overall Math: Toby Rhodes
+LinguiSHTIK: Tom Hayes
+Propaganda: Andrea Memmen
+Overall Language Arts: Andrea Memmen
+Ameri-Euro-Card: Jay Eng
+Mr. President: Bernie Costello
+Overall Social Studies: Larry Anguish
+Team sweepstakes: South Florida Psychedelics
+@1985 Elementary
+WFF 'N PROOF: Roderick Beard, Dorian Smith, Sarah Trombley
+Equations: Dorian Smith, Abimbola Afariogun, Dyann Chao, Todd Bruno
+On-Sets: Thomas Pak
+Overall Math: Dorian Smith
+LinguiSHTIK: Dyann Chao, Damon Stephens
+Propaganda: Lee Carson
+Overall Language Arts: Aaron Burchfield
+Ameri-Euro-Card: Erick Miggenburg
+Mr. President: Erick Miggenburg
+Overall Social Studies: Erick Miggenburg
+Team sweepstakes: Bates Academy, MI
+@1986 Senior
+WFF 'N PROOF: Jeff Hoorn, Ray Klann
+Equations: Chuck Simmons, Todd Yocum
+On-Sets: Andre Sharon
+Overall Math: Rob Curtis
+LinguiSHTIK: Robert Curtis
+Propaganda: Rob Vines, Becky Ross, Micah Corbin
+Overall Language Arts: Jeff Jacobs
+Worldcard: Jim Baldwin
+Mr. President: Fred Tombar
+Overall Social Studies: Bradd Weinberg
+Individual sweepstakes: Rob Curtis
+Team sweepstakes: South Lyon High School, MI
+@1986 Junior
+WFF 'N PROOF: Dante Crockett
+Equations: Ian Buchanan
+On-Sets: Ro Gutierrez
+Overall Math: Ian Buchanan
+LinguiSHTIK: Dante Crockett
+Propaganda: Rebecca Erwin
+Overall Language Arts: Ryan Kollmer
+Worldcard: Neerav Shah
+Mr. President: Julie Wong
+Overall Social Studies: Charles Musgrove
+Individual sweepstakes: Kevin Crawford
+Team sweepstakes: Archbishop Rummel High, LA
+@1986 Middle
+WFF 'N PROOF: Jimmie Curtis, Mark Durkee
+Equations: Ben Blount
+On-Sets: Clarence Terrell
+Overall Math: Rod Beard
+LinguiSHTIK: Abimbola Afariogun
+Propaganda: Chris Campbell, Bill Musgrove
+Overall Language Arts: Bill Musgrove
+Worldcard: William Lee, Erick Miggenburg
+Mr. President: William Lee
+Overall Social Studies: William Lee
+Individual sweepstakes: Mark Durfee
+Team sweepstakes: Bates Rejects Return, MI
+@1986 Elementary
+WFF 'N PROOF: Chris Trosclair, W. Scott, Ron Davis, R. Adhikari, E. Winter
+Equations: Amy Lewin
+On-Sets: Amy Lewin
+Overall Math: Amy Lewin
+LinguiSHTIK: Lesa Aymami
+Propaganda: Raju Adhikari, Lesa Aymami
+Overall Language Arts: Raju Adhikari, Lesa Aymami
+Worldcard: Daniel Roihl
+Mr. President: Lesa Aymami, William Scott
+Overall Social Studies: Lesa Aymami
+Individual sweepstakes: Raju Adhikari
+Team sweepstakes: Clancy's Jefferson Starship, LA
+@1987 Senior
+WFF 'N PROOF: Alexis McClenney
+Equations: Donnabel Sta Rosa, Paul Book
+On-Sets: Chuck Simmons, Paul Book, Robbie Rovira
+Overall Math: Paul Book, Chuck Simmons
+LinguiSHTIK: Jennifer Jacobs, Chad Hood
+Propaganda: Paul Book, Bill Saussaye
+Overall Language Arts: Eric Cox, Jennifer Jacobs
+Worldcard: Bradd Weinberg
+Mr. President: Tim Tuinstra
+Overall Social Studies: Chad Hood
+Individual sweepstakes: Genevieve Ashcom
+Team sweepstakes: Archbishop Rummel High, LA
+@1987 Junior
+WFF 'N PROOF: Roy Klann
+Equations: Ian Buchanan
+On-Sets: Mark Cobb
+Overall Math: Mark Cobb
+LinguiSHTIK: Dante Crockett
+Propaganda: Paul Guirovich
+Overall Language Arts: Joe Villi
+Worldcard: Ran Whittle
+Mr. President: Alana Brahler
+Overall Social Studies: Alana Brahler
+Individual sweepstakes: Mark Cobb, Cedric Small
+Team sweepstakes: Renaissance High, MI
+@1987 Middle
+WFF 'N PROOF: Roderick Beard
+Equations: Rod Beard, Dorian Smith, A. Stettner, S. Trombley
+On-Sets: Todd Bruno
+Overall Math: Dorian Smith
+LinguiSHTIK: Latonya Holtz
+Propaganda: Christian Trosclair
+Overall Language Arts: William Scott
+Worldcard: Pepe Sosa
+Mr. President: William Lee
+Overall Social Studies: Pepe Sosa
+Individual sweepstakes: Dorian Smith, Andy Stettner, Sara Trombley
+Team sweepstakes: Bates Rejects Return Again, MI
+@1987 Elementary
+WFF 'N PROOF: Christian Abernathy, Shawn Jordan
+Equations: Bobby Moore
+On-Sets: Bobbie Roberts
+Overall Math: Amy Lewin
+LinguiSHTIK: Kerri James
+Propaganda: Shawn Jordan
+Overall Language Arts: Shawn Jordan
+Worldcard: Michael Menniger
+Mr. President: Michael Menniger, Tom Thompson
+Overall Social Studies: Michael Menniger
+Individual sweepstakes: Andrew Veprek
+Team sweepstakes: KF WFF, LA
+@1988 Senior
+WFF 'N PROOF: Mark Cobb, Dante Crockett
+Equations: Dante Crockett
+On-Sets: Dante Crockett
+Overall Math: Dante Crockett
+LinguiSHTIK: Dante Crockett
+Propaganda: John Bollinger
+Overall Language Arts: Chad Hood
+Ameri-Euro-Card: Phil Nichols
+Mr. President: Tim Tuinstra
+Overall Social Studies: Phil Nichols
+Individual sweepstakes: Dante Crockett
+Team sweepstakes: Void Where Prohibited, FL
+@1988 Junior
+WFF 'N PROOF: Roy Klan
+Equations: Aimee Crago, Todd Bruno
+On-Sets: Todd Bruno
+Overall Math: Todd Bruno
+LinguiSHTIK: Lee Vacarro
+Propaganda: Steve Grave de Peralta, Jerry Maples
+Overall Language Arts: Thomas Nguyen
+Ameri-Euro-Card: Pepe Sosa
+Mr. President: Clifford Wang
+Overall Social Studies: William Lee
+Individual sweepstakes: Sarah Trombley
+Team sweepstakes: Carnival Round-Ups, LA
+@1988 Middle
+WFF 'N PROOF: Tyra Burrows
+Equations: Christine Jones
+On-Sets: Ingrid Ekbar, Bobby Moore
+Overall Math: Ali Wheeler, Kathryn Messner
+LinguiSHTIK: Dan Roihl
+Propaganda: Kerri James
+Overall Language Arts: Kerri James
+Ameri-Euro-Card: Andrew Veprek
+Mr. President: Andrew Veprek
+Overall Social Studies: Andrew Veprek
+Individual sweepstakes: Andrew Veprek
+Team sweepstakes: Bates Hamburger B, MI
+@1988 Elementary
+WFF 'N PROOF: Mason Smith
+Equations: Rebecca Bruno, Rocky Daniels
+On-Sets: Christian Abernathy
+Overall Math: Christian Abernathy
+LinguiSHTIK: Shemita Shah
+Propaganda: Richard Potter, Robert Hodyss, Michael Verderame
+Overall Language Arts: Christian Abernathy
+Ameri-Euro-Card: Michael Menniger
+Mr. President: Michael Menniger
+Overall Social Studies: Michael Menniger
+Individual sweepstakes: Brian Veprek
+Team sweepstakes: KF WFF Take II, LA
+@1989 Senior
+WFF 'N PROOF: Dante Crockett, Mark Cobb
+Equations: Mark Cobb, Terrance Barr
+On-Sets: Dante Crockett
+Overall Math: Ian Buchanan
+LinguiSHTIK: John Bollinger
+Propaganda: Lora Barker, Chris Launey
+Overall Language Arts: John Bollinger
+Ameri-Euro-Card: Paul Arango
+Mr. President: John Parker
+Overall Social Studies: John Parker
+Individual sweepstakes: Cedric Small
+Team sweepstakes: Brother Martin, LA and Mr. Steve's Neighborhood, MI
+@1989 Junior
+WFF 'N PROOF: Ali Wheeler
+Equations: Joey Olivier, Todd Bruno
+On-Sets: Todd Bruno
+Overall Math: Todd Bruno, Joey Olivier
+LinguiSHTIK: Dorian Smith, Julie Becker
+Propaganda: Robin Valenza
+Overall Language Arts: Robin Valenza
+Ameri-Euro-Card: Steve Grave de Peralta
+Mr. President: Sarah Trombley
+Overall Social Studies: Sean Wang
+Individual sweepstakes: Sarah Trombley
+Team sweepstakes: Renaissance Runnin' Rebels, MI
+@1989 Middle
+WFF 'N PROOF: Doug Domke
+Equations: Kathryn Messner
+On-Sets: Kathryn Messner
+Overall Math: Kathryn Messner
+LinguiSHTIK: Leenet Campbell
+Propaganda: Jeremy Simmons
+Overall Language Arts: Michelle Mierzwa
+Ameri-Euro-Card: Hani Barhoush
+Mr. President: Cathy Coury
+Overall Social Studies: Hani Barhoush
+Individual sweepstakes: Doug Domke
+Team sweepstakes: Hoagland's Heroes, MI
+@1989 Elementary
+WFF 'N PROOF: Mason Smith, Siwatu Moore
+Equations: Teddy Hwa
+On-Sets: Rajiv Saigal
+Overall Math: Mason Smith, William Copeland, Siwatu Moore
+LinguiSHTIK: Mason Smith
+Propaganda: Brett Borders
+Overall Language Arts: Rochelle Pereira
+Ameri-Euro-Card: Rick Ellington
+Mr. President: Josh Robbins
+Overall Social Studies: Josh Robbins
+Individual sweepstakes: Mason Smith
+Team sweepstakes: Lottosauruses, FL
+@1990 Senior
+WFF 'N PROOF: Dorian Smith
+Equations: Jerry Maples, Joey Olivier, Dorian Smith, Todd Bruno, Roderick Beard, Chad Dutcher, Giovanni Estrada
+On-Sets: Aimee Crago
+Overall Math: Dorian Smith, Jerry Maples
+LinguiSHTIK: Antony Haines
+Propaganda: Richard Smolen
+Overall Language Arts: Richard Smolen
+Worldcard: Tom Ayala
+Mr. President: Danny Parker
+Overall Social Studies: Tom Ayala
+Individual sweepstakes: Dorian Smith
+Team sweepstakes: Brother Martin, LA
+@1990 Junior
+WFF 'N PROOF: Ali Wheeler, Tyra Burrows, Julie Becker, Kathryn Messner
+Equations: David Pate
+On-Sets: Kathryn Messner, Ali Wheeler
+Overall Math: Nino Bonura, Stephen Enseleit, Kathryn Messner, Ali Wheeler
+LinguiSHTIK: Julie Becker
+Propaganda: Hani Barhoush
+Overall Language Arts: Robin Valenza
+Worldcard: Christian Carranza
+Mr. President: Nikhil Iyengar
+Overall Social Studies: Christian Carranza
+Individual sweepstakes: Julie Becker
+Team sweepstakes: Nut N' Honey, MI
+@1990 Middle
+WFF 'N PROOF: Mason Smith, Rocky Daniels
+Equations: Adrienne Welburn, Siwatu Moore, Rocky Daniels, Mason Smith, Roderick Hardamon
+On-Sets: Jill Traylor
+Overall Math: Rocky Daniels, Siwatu Moore, David Penn, Toinu Reeves
+LinguiSHTIK: Mason Smith
+Propaganda: Malcolm Haynes
+Overall Language Arts: Malcolm Haynes
+Worldcard: Niki Cook
+Mr. President: Jason Bumiller, Anurag Kaplish
+Overall Social Studies: Anurag Kaplish
+Individual sweepstakes: Mason Smith
+Team sweepstakes: Bob Recycles, How About You?, FL
+@1990 Elementary
+WFF 'N PROOF: Chandra Cozart
+Equations: Edward Miller
+On-Sets: Jimmy Strauss
+Overall Math: Carlton Browning
+LinguiSHTIK: Melody Wyche
+Propaganda: Brian Lebo
+Overall Language Arts: Karin Gregory
+Worldcard: Sebastian Arango
+Mr. President: Rick Ellington
+Overall Social Studies: Rick Ellington
+Individual sweepstakes: Brad Meshell
+Team sweepstakes: Iron Eagles, LA
+@1991 Senior
+WFF 'N PROOF: Roderick Beard, Dorian Smith, Ali Wheeler, Gary Binford
+Equations: Joey Olivier
+On-Sets: Dorian Smith, Roderick Beard
+Overall Math: Roderick Beard, Dorian Smith
+LinguiSHTIK: Roderick Beard, Julie Becker, Tyrone Porter, Dorian Smith, Ali Wheeler
+Propaganda: Kirk Peters
+Overall Language Arts: Kirk Peters
+Worldcard: Russ Nelson, Richard Weaver
+Mr. President: Nikhil Iyengar
+Overall Social Studies: Nikhil Iyengar
+Individual sweepstakes: Dorian Smith
+Team sweepstakes: Grand Poobahs, MI
+@1991 Junior
+WFF 'N PROOF: Rod Hardamon
+Equations: Kathryn Messner
+On-Sets: Jessica Knolton
+Overall Math: Kathryn Messner
+LinguiSHTIK: Rod Hardamon, Bobby Moore, Jenel Steele
+Propaganda: Beth Mazur
+Overall Language Arts: Rob Webster
+Worldcard: Christian Carranza
+Mr. President: Christian Carranza
+Overall Social Studies: Christian Carranza
+Individual sweepstakes: Kiran Srinivas
+Team sweepstakes: Les Miserables World Tour, PA
+@1991 Middle
+WFF 'N PROOF: Dominique Jacques
+Equations: Eric Reed
+On-Sets: Janelle Jenkins
+Overall Math: Janelle Jenkins, Charmaine Maxwell, Dartrell Williams
+LinguiSHTIK: Mason Smith
+Propaganda: Avi Geiger
+Overall Language Arts: Avi Geiger
+Worldcard: Nikki Cook
+Mr. President: Mason Smith, Jason Bumiller
+Overall Social Studies: Jason Bumiller
+Individual sweepstakes: Mason Smith
+Team sweepstakes: Bates! Any Questions?, MI
+@1991 Elementary
+WFF 'N PROOF: Benjamin Coleman
+Equations: Chris Trapani, Kevin Murray, Ryan Holguin, Louis Harrison, Joe Cox, Jeremy Reneau, Jeff Green, Geoffrey Folse, Brett Lindenfeld, Nicholas McClure, Ebony McDuffie, Timothy Reece, Syeda Henry
+On-Sets: Melody Wyche, Brandon Nelson, Kevin Murray, Levant Kenney, Louis Harrison, Joe Cox, Mandy Bayles, Katina Fleming
+Overall Math: Joe Cox, Louis Harrison, Kevin Murray
+LinguiSHTIK: Josephine Dru, Abby Zang, Daina Wilson, Chris Trapani, Vi Phan, Brandon Nelson, Kevin Murray, Joe Cox, David Carter, Mandy Bayles, Andrew Gilmour, Christian Sparling
+Propaganda: Josephine Dru, Melody Wyche
+Overall Language Arts: Josephine Dru
+Worldcard: Jason Smith
+Mr. President: Tameika Jackson
+Overall Social Studies: Tatiana Petrone
+Individual sweepstakes: Chris Trapani
+Team sweepstakes: The Midas Touch, LA

@@ -1,0 +1,571 @@
+                       2026 AGLOA National Tournament
+                    Elementary Division Presidents Standings as of 4/25/2026 1:00:56PM
+Section: A
+Rank     ID Team Name                                                  GEO  1            2     3       4 Total
+  1      59 Guardians of the Golden Thinker                            NO 312                              312
+  2     245 The Polk-A-Dots                                            IU 280                              280
+  3      61 NOLA Knowledge Krewe                                       NO 276                              276
+  4     443 Presidential GOATZ                                         PB 262                              262
+  4     441 President Chat GPT                                         PB 262                              262
+  6     379 1 Brain, 4 Problems                                        AA 248                              248
+  7     613 CharMeck G.O.A.T                                           CM 244                              244
+  8     485 ╧Çrates                                                    SB 236                              236
+  9     380 His Accidency                                              AA 228                              228
+ 10      60 Keep the Ball Rolling                                      NO 226                              226
+ 11     246 The Founding Fathers                                       IU 218                              218
+ 12     392 Haw Haw He                                                 AA 190                              190
+ 13      31 The Dahntahn Democrats                                     WP 182                              182
+ 14      32 The Polk-A-Maniacs                                         WP 180                              180
+ 15     381 The Tangerines                                             AA 178                              178
+ 16     472 BC The Adams Family                                        BE 172                              172
+ 17     664 Pres All Stars                                             ZZ 162                              162
+ 18     286 BC Van Buren VibinΓÇÖ                                      BE 144                              144
+ 19     382 Ronal-Do Not Disturb                                       AA 136                              136
+ 20     471 BC Washington's W Crew                                     BE 128                              128
+ 21     271 BC Jefferson Lowkey Legends                                BE 120                              120
+ 22      34 Fill-More Pierogies                                        WP 118                              118
+ 23     274 BC Madison W Mindset                                       BE 112                              112
+ 24     280 BC Jackson StackinΓÇÖ WΓÇÖs                                BE 110                              110
+ 24     444 George Washing Machine                                     PB 110                              110
+ 26     660 Golden Gamers PRES                                         ZZ  74                               74
+ 27     473 BC Tyler Talkin' Big Ws                                    BE  68                               68
+ 28     291 BC EL PRES Individual                                      ZZ  64                               64
+ 29      35 Elem Pres WPAGL Individuals                                ZZ  54                               54
+
+
+
+
+                                                                                             Page 1 of 9
+                                2026 AGLOA National Tournament
+                         Elementary Division Presidents Standings as of 4/25/2026 1:00:56PM
+Rank     ID LAST                FIRST            GEO     1    2    3      4 Total Team
+  1     9805   Moore             Simon          GC    72                     72   The Polk-A-Dots
+  2    10157   Davies            Trevor         NO    70                     70   Guardians of the Golden Thinker
+  3    10410   Caballero         Grayson        SB    66                     66   ╧Çrates
+  3    10107   Maram             Hasya Reddy    PB    66                     66   Presidential GOATZ
+  5     9941   Berhanu           Joseph         AA    64                     64   1 Brain, 4 Problems
+  5    10102   Foldes            Alexander (AJ) PB    64                     64   President Chat GPT
+  5    10291   Brocklehurst      Griffin        LV    64                     64   The Polk-A-Dots
+  5    10153   Meinen            Dermot         NO    64                     64   Guardians of the Golden Thinker
+  9    10365   Wijesekara        Yehas          AA    62                     62   The Tangerines
+ 10    10148   Balash            Jacob          NO    60                     60   NOLA Knowledge Krewe
+ 10     9260   Goyal             Kabir          CM    60                     60   CharMeck G.O.A.T
+ 10    10115   Unnam             Shaurya        PB    60                     60   President Chat GPT
+ 10    10155   Richard           Thomas         NO    60                     60   Guardians of the Golden Thinker
+ 10    10158   Dickey            Kate           NO    60                     60   Keep the Ball Rolling
+ 10    10149   Erhardt           Sarah          NO    60                     60   Guardians of the Golden Thinker
+ 16    10167   Green             Kim            KC    58                     58   The Founding Fathers
+ 16    10151   Wilensky          James          NO    58                     58   NOLA Knowledge Krewe
+ 16    10285   Lillis            Claire Marie NO      58                     58   Keep the Ball Rolling
+ 16    10156   Sparacello        Mary Vivian    NO    58                     58   Guardians of the Golden Thinker
+ 16    10408   Gagnard           Luke           SB    58                     58   ╧Çrates
+ 16    10302   Tirumala          Reyansh        PB    58                     58   Presidential GOATZ
+ 16    10485   Deepak            Laksh          CM    58                     58   CharMeck G.O.A.T
+ 23    10146   Hasney            Juliette       NO    56                     56   NOLA Knowledge Krewe
+ 24    10273   Moulton           Lizzie         SV    54                     54   The Dahntahn Democrats
+ 24    10301   Thompson          Arnas          PB    54                     54   Presidential GOATZ
+ 24    10334   Wang              Ruiyi          AA    54                     54   His Accidency
+ 24     9761   Menold            Giovanni       GV    54                     54   The Polk-A-Dots
+ 24    10035   Shreve            Dominick       SB    54                     54   ╧Çrates
+ 24     9948   Tan               Andy           AA    54                     54   1 Brain, 4 Problems
+ 24     9951   Fu                Curtis         AA    54                     54   His Accidency
+ 24    10110   Pandit            Kavya          PB    54                     54   President Chat GPT
+ 24    10147   Heytens           Isaac          NO    54                     54   NOLA Knowledge Krewe
+ 33    10362   Lee               Sunshin        AA    52                     52   Haw Haw He
+ 33     9960   Wu                Brayden        AA    52                     52   1 Brain, 4 Problems
+ 33    10161   Gauthier          Luciana        NO    52                     52   Keep the Ball Rolling
+ 33    10358   Arasakumar        Varan          AA    52                     52   1 Brain, 4 Problems
+ 37     9927   Goerdt            Lilliana       BE    50                     50   BC The Adams Family
+ 38     9781   Johns             Ethan          WM    48                     48   The Founding Fathers
+ 38    10275   Perry             Danika         SV    48                     48
+ 38    10150   Bartkowiak        Hudson         NO    48                     48   NOLA Knowledge Krewe
+ 38    10112   Ramallo           Renzo          PB    48                     48   President Chat GPT
+ 38    10202   Bestwick          Cameron        GC    48                     48   The Polk-A-Dots
+ 38    10279   Taquabo           Kaleb          SV    48                     48   The Dahntahn Democrats
+ 44     9944   Muthyala          Eli            AA    46                     46   His Accidency
+ 44     9713   Zeiler            Vincent        MN    46                     46   The Polk-A-Maniacs
+ 44     9853   Saykin            Micah          CV    46                     46   BC Washington's W Crew
+ 44    10392   Maietta           Mason          RV    46                     46   BC The Adams Family
+ 48    10376   Martinez          Solomon        BE    44                     44   BC Van Buren VibinΓÇÖ
+ 48     9300   Gibb              Henry          HI    44                     44   The Founding Fathers
+ 48    10363   Li                Brayden        AA    44                     44   Haw Haw He
+ 48    10361   Yim               Roy            AA    44                     44   Haw Haw He
+ 48     9995   Raval             Anshvi         CM    44                     44   CharMeck G.O.A.T
+ 48    10164   Scalise           Luke           NO    44                     44   Pres All Stars
+ 54    10300   Tanen             Micah          PB    42                     42   Presidential GOATZ
+ 54     9259   Gokulakrishnan    Adithan        CM    42                     42   CharMeck G.O.A.T
+ 54     9943   Pierne            Leo            AA    42                     42   His Accidency
+ 54     9762   Sepos             Jacqueline     GV    42                     42   The Polk-A-Dots
+ 54    10104   Kamal             Fayyad         PB    42                     42   Presidential GOATZ
+ 54     9900   Vogan             Quinn          SV    42                     42   The Polk-A-Maniacs
+ 54    10201   Verbois           Peter          GC    42                     42   The Founding Fathers
+ 61    10486   Chowdhary         Avik           CM    40                     40   CharMeck G.O.A.T
+ 61    10152   Velander          Alice          NO    40                     40   Pres All Stars
+ 63     9748   Tedesco           Dominic        ML    38                     38   The Polk-A-Maniacs
+ 63    10353   Felger            Hayden         NB    38                     38   BC Van Buren VibinΓÇÖ
+ 65     9950   Chen              Austin         AA    36                     36   The Tangerines
+ 65    10211   Baughman          Gage           RO    36                     36   BC Jefferson Lowkey Legends
+ 65    10335   Ihalaranaweera    Sahas          AA    36                     36   The Tangerines
+ 65    10099   Bartolini         Micah          PB    36                     36   President Chat GPT
+ 65    10371   Eom               Jeongwon       AA    36                     36   Ronal-Do Not Disturb
+ 70    10368   Tsan              Isaac          AA    34                     34   Ronal-Do Not Disturb
+ 71    10229   Fabanich          Luca           AM    32                     32   BC Madison W Mindset
+ 71     9831   Howat             Nathan         NO    32                     32   Keep the Ball Rolling
+ 71    10286   Ashley            Steven         NO    32                     32   Pres All Stars
+ 71    10366   Hasan             Muhammad       AA    32                     32   The Tangerines
+                                                                                               Page 2 of 9
+                              2026 AGLOA National Tournament
+                        Elementary Division Presidents Standings as of 4/25/2026 1:00:56PM
+ 71    9742   Lortz            Brody           ML    32                     32   The Polk-A-Maniacs
+ 71   10245   Forman           Brady           CV    32                     32   BC Washington's W Crew
+ 71   10349   Wistuk-Hirst     Alivia          NB    32                     32   BC Van Buren VibinΓÇÖ
+ 71    9959   Lou              Adam            AA    32                     32   His Accidency
+ 71    9746   Stoner           Jack            ML    32                     32   Fill-More Pierogies
+ 71   10225   Gilbert          Taylor          AM    32                     32   BC Jackson StackinΓÇÖ WΓÇÖs
+ 81    9921   Grimm            Dyer            BE    30                     30   BC Van Buren VibinΓÇÖ
+ 81   10411   Acosta           Gracie          SB    30                     30   ╧Çrates
+ 81   10184   Krishna          Satvik          ML    30                     30   Elem Pres WPAGL Individuals
+ 81    9828   Mahl             Andrew          NO    30                     30   Pres All Stars
+ 81    9740   Dutta            Aadit           ML    30                     30   The Dahntahn Democrats
+ 86   10109   Orejarena        Christopher     PB    28                     28   George Washing Machine
+ 86    9851   Roperti          Nina            CV    28                     28   BC Jefferson Lowkey Legends
+ 86   10227   Brodmerkel       Cameron         AM    28                     28   BC Madison W Mindset
+ 86   10409   Dali             Miriam          SB    28                     28   ╧Çrates
+ 86   10242   Brobeck          Braxtyn         CV    28                     28   BC The Adams Family
+ 91    9961   Zheng            Sabrina         AA    26                     26   1 Brain, 4 Problems
+ 91   10379   Vassallo         Chase           BE    26                     26   BC The Adams Family
+ 91    9747   Strauss          Fritz           ML    26                     26   Fill-More Pierogies
+ 91   10287   Courtney         Liam            ME    26                     26   The Founding Fathers
+ 91   10369   Zhu              Anna            AA    26                     26   Ronal-Do Not Disturb
+ 91    9925   Kudritz          Jonah           BE    26                     26   BC Jackson StackinΓÇÖ WΓÇÖs
+ 91    9715   Johnson          Greta           MN    26                     26   The Dahntahn Democrats
+ 91   10299   Santana          Lionel          PB    26                     26   George Washing Machine
+ 91   10389   Yu               Jasmine         AA    26                     26   Haw Haw He
+100   10337   Pili├⌐           Iris            NO    24                     24   Keep the Ball Rolling
+100    9745   Prosser          Liam            ML    24                     24   Elem Pres WPAGL Individuals
+100   10213   Gurney           Patrick         BF    24                     24   BC EL PRES Individual
+100   10384   Mastrangelo      Penelope        BE    24                     24   BC Tyler Talkin' Big Ws
+100   10336   Lin              Christina       AA    24                     24   Ronal-Do Not Disturb
+100   10364   Boopathi         Prasanna        AA    24                     24   Haw Haw He
+100   10209   Ogurchak         Levi            MN    24                     24   The Dahntahn Democrats
+107    9888   Schwartz         Reed            SV    22                     22   Fill-More Pierogies
+107   10378   Swogger          Austin          BE    22                     22   BC The Adams Family
+107   10208   Kim              Kaitlin         MN    22                     22   The Polk-A-Maniacs
+107   10325   Weyandt          Mason           FR    22                     22   BC Jefferson Lowkey Legends
+111   10207   Dilla            Wiley           MN    20                     20   Fill-More Pierogies
+111   10303   Ved              Aarav           PB    20                     20   George Washing Machine
+111    9115   Prather          Sarah           PH    20                     20   Golden Gamers PRES
+111   10380   Voytko           Cordelia        BE    20                     20   BC Jackson StackinΓÇÖ WΓÇÖs
+111   10212   Nyeholt          Ezra            BF    20                     20   BC Washington's W Crew
+111   10382   Doughty          Jackson         BE    20                     20   BC Washington's W Crew
+111   10246   Reed             Sacha           GV    20                     20   Golden Gamers PRES
+111   10383   Cunningham       Miles           BE    20                     20   BC Jefferson Lowkey Legends
+111    9926   O'Leary          Liam            BE    20                     20   BC Tyler Talkin' Big Ws
+120    9755   Dunbar           William         ML    18                     18   Fill-More Pierogies
+120   10297   Hammad           Dean            PB    18                     18   George Washing Machine
+120   10304   Vishnuvardhan    Dhruv           PB    18                     18   George Washing Machine
+120   10393   Zewe             Evelyn          RV    18                     18   BC Madison W Mindset
+120    9823   Baumgartel       Maddox          BF    18                     18   BC EL PRES Individual
+120    9924   Meyer            Jacoby          BE    18                     18   BC Madison W Mindset
+120    9506   Hackney          Tristan         PH    18                     18   Golden Gamers PRES
+127   10440   Ashaur           Affan           IL    16                     16   Pres All Stars
+127    8645   Williams         Airam           HO    16                     16   BC Jackson StackinΓÇÖ WΓÇÖs
+127   10381   Damesimo         Henry           BE    16                     16   BC Jackson StackinΓÇÖ WΓÇÖs
+127   10370   Jeong            Jiwook          AA    16                     16   Ronal-Do Not Disturb
+127   10234   Tabora           Ashley          SM    16                     16   BC Madison W Mindset
+132   10226   Hokenbrough      Tegan           AM    14                     14   BC Jefferson Lowkey Legends
+132   10350   Reitz            Avery           NB    14                     14   BC Tyler Talkin' Big Ws
+134   10489   Das              Sahas           CM    12                     12   BC EL PRES Individual
+134   10367   Jung             Claire          AA    12                     12   The Tangerines
+134   10298   Oudadsse         Lina            PB    12                     12   Golden Gamers PRES
+137   10405   Curtis           Lucas           BE    10                     10   BC EL PRES Individual
+137   10375   Eaton            Luke            BE    10                     10   BC Tyler Talkin' Big Ws
+137   10254   Kelly            Alfie           HO    10                     10   BC Washington's W Crew
+140   10359   Zurn             Annabelle       PH     4                      4   Golden Gamers PRES
+141   10214   Wolf             Ryker           BF     0                      0   BC EL PRES Individual
+
+
+
+
+                                                                                              Page 3 of 9
+                       2026 AGLOA National Tournament
+                    Elementary Division Presidents Standings as of 4/25/2026 1:00:56PM
+Section: A
+Rank     ID Team Name                                                  GEO  1            2     3       4 Total
+  1      59 Guardians of the Golden Thinker                            NO 312                              312
+  2     245 The Polk-A-Dots                                            IU 280                              280
+  3      61 NOLA Knowledge Krewe                                       NO 276                              276
+  4     443 Presidential GOATZ                                         PB 262                              262
+  4     441 President Chat GPT                                         PB 262                              262
+  6     379 1 Brain, 4 Problems                                        AA 248                              248
+  7     613 CharMeck G.O.A.T                                           CM 244                              244
+  8     485 ╧Çrates                                                    SB 236                              236
+  9     380 His Accidency                                              AA 228                              228
+ 10      60 Keep the Ball Rolling                                      NO 226                              226
+ 11     246 The Founding Fathers                                       IU 218                              218
+ 12     392 Haw Haw He                                                 AA 190                              190
+ 13      31 The Dahntahn Democrats                                     WP 182                              182
+ 14      32 The Polk-A-Maniacs                                         WP 180                              180
+ 15     381 The Tangerines                                             AA 178                              178
+ 16     472 BC The Adams Family                                        BE 172                              172
+ 17     664 Pres All Stars                                             ZZ 162                              162
+ 18     286 BC Van Buren VibinΓÇÖ                                      BE 144                              144
+ 19     382 Ronal-Do Not Disturb                                       AA 136                              136
+ 20     471 BC Washington's W Crew                                     BE 128                              128
+ 21     271 BC Jefferson Lowkey Legends                                BE 120                              120
+ 22      34 Fill-More Pierogies                                        WP 118                              118
+ 23     274 BC Madison W Mindset                                       BE 112                              112
+ 24     280 BC Jackson StackinΓÇÖ WΓÇÖs                                BE 110                              110
+ 24     444 George Washing Machine                                     PB 110                              110
+ 26     660 Golden Gamers PRES                                         ZZ  74                               74
+ 27     473 BC Tyler Talkin' Big Ws                                    BE  68                               68
+ 28     291 BC EL PRES Individual                                      ZZ  64                               64
+ 29      35 Elem Pres WPAGL Individuals                                ZZ  54                               54
+
+
+
+
+                                                                                             Page 4 of 9
+                                2026 AGLOA National Tournament
+                         Elementary Division Presidents Standings as of 4/25/2026 1:00:56PM
+Rank     ID LAST                FIRST            GEO     1    2    3      4 Total Team
+  1     9805   Moore             Simon          GC    72                     72   The Polk-A-Dots
+  2    10157   Davies            Trevor         NO    70                     70   Guardians of the Golden Thinker
+  3    10410   Caballero         Grayson        SB    66                     66   ╧Çrates
+  3    10107   Maram             Hasya Reddy    PB    66                     66   Presidential GOATZ
+  5     9941   Berhanu           Joseph         AA    64                     64   1 Brain, 4 Problems
+  5    10102   Foldes            Alexander (AJ) PB    64                     64   President Chat GPT
+  5    10291   Brocklehurst      Griffin        LV    64                     64   The Polk-A-Dots
+  5    10153   Meinen            Dermot         NO    64                     64   Guardians of the Golden Thinker
+  9    10365   Wijesekara        Yehas          AA    62                     62   The Tangerines
+ 10    10148   Balash            Jacob          NO    60                     60   NOLA Knowledge Krewe
+ 10     9260   Goyal             Kabir          CM    60                     60   CharMeck G.O.A.T
+ 10    10115   Unnam             Shaurya        PB    60                     60   President Chat GPT
+ 10    10155   Richard           Thomas         NO    60                     60   Guardians of the Golden Thinker
+ 10    10158   Dickey            Kate           NO    60                     60   Keep the Ball Rolling
+ 10    10149   Erhardt           Sarah          NO    60                     60   Guardians of the Golden Thinker
+ 16    10167   Green             Kim            KC    58                     58   The Founding Fathers
+ 16    10151   Wilensky          James          NO    58                     58   NOLA Knowledge Krewe
+ 16    10285   Lillis            Claire Marie NO      58                     58   Keep the Ball Rolling
+ 16    10156   Sparacello        Mary Vivian    NO    58                     58   Guardians of the Golden Thinker
+ 16    10408   Gagnard           Luke           SB    58                     58   ╧Çrates
+ 16    10302   Tirumala          Reyansh        PB    58                     58   Presidential GOATZ
+ 16    10485   Deepak            Laksh          CM    58                     58   CharMeck G.O.A.T
+ 23    10146   Hasney            Juliette       NO    56                     56   NOLA Knowledge Krewe
+ 24    10273   Moulton           Lizzie         SV    54                     54   The Dahntahn Democrats
+ 24    10301   Thompson          Arnas          PB    54                     54   Presidential GOATZ
+ 24    10334   Wang              Ruiyi          AA    54                     54   His Accidency
+ 24     9761   Menold            Giovanni       GV    54                     54   The Polk-A-Dots
+ 24    10035   Shreve            Dominick       SB    54                     54   ╧Çrates
+ 24     9948   Tan               Andy           AA    54                     54   1 Brain, 4 Problems
+ 24     9951   Fu                Curtis         AA    54                     54   His Accidency
+ 24    10110   Pandit            Kavya          PB    54                     54   President Chat GPT
+ 24    10147   Heytens           Isaac          NO    54                     54   NOLA Knowledge Krewe
+ 33    10362   Lee               Sunshin        AA    52                     52   Haw Haw He
+ 33     9960   Wu                Brayden        AA    52                     52   1 Brain, 4 Problems
+ 33    10161   Gauthier          Luciana        NO    52                     52   Keep the Ball Rolling
+ 33    10358   Arasakumar        Varan          AA    52                     52   1 Brain, 4 Problems
+ 37     9927   Goerdt            Lilliana       BE    50                     50   BC The Adams Family
+ 38     9781   Johns             Ethan          WM    48                     48   The Founding Fathers
+ 38    10275   Perry             Danika         SV    48                     48
+ 38    10150   Bartkowiak        Hudson         NO    48                     48   NOLA Knowledge Krewe
+ 38    10112   Ramallo           Renzo          PB    48                     48   President Chat GPT
+ 38    10202   Bestwick          Cameron        GC    48                     48   The Polk-A-Dots
+ 38    10279   Taquabo           Kaleb          SV    48                     48   The Dahntahn Democrats
+ 44     9944   Muthyala          Eli            AA    46                     46   His Accidency
+ 44     9713   Zeiler            Vincent        MN    46                     46   The Polk-A-Maniacs
+ 44     9853   Saykin            Micah          CV    46                     46   BC Washington's W Crew
+ 44    10392   Maietta           Mason          RV    46                     46   BC The Adams Family
+ 48    10376   Martinez          Solomon        BE    44                     44   BC Van Buren VibinΓÇÖ
+ 48     9300   Gibb              Henry          HI    44                     44   The Founding Fathers
+ 48    10363   Li                Brayden        AA    44                     44   Haw Haw He
+ 48    10361   Yim               Roy            AA    44                     44   Haw Haw He
+ 48     9995   Raval             Anshvi         CM    44                     44   CharMeck G.O.A.T
+ 48    10164   Scalise           Luke           NO    44                     44   Pres All Stars
+ 54    10300   Tanen             Micah          PB    42                     42   Presidential GOATZ
+ 54     9259   Gokulakrishnan    Adithan        CM    42                     42   CharMeck G.O.A.T
+ 54     9943   Pierne            Leo            AA    42                     42   His Accidency
+ 54     9762   Sepos             Jacqueline     GV    42                     42   The Polk-A-Dots
+ 54    10104   Kamal             Fayyad         PB    42                     42   Presidential GOATZ
+ 54     9900   Vogan             Quinn          SV    42                     42   The Polk-A-Maniacs
+ 54    10201   Verbois           Peter          GC    42                     42   The Founding Fathers
+ 61    10486   Chowdhary         Avik           CM    40                     40   CharMeck G.O.A.T
+ 61    10152   Velander          Alice          NO    40                     40   Pres All Stars
+ 63     9748   Tedesco           Dominic        ML    38                     38   The Polk-A-Maniacs
+ 63    10353   Felger            Hayden         NB    38                     38   BC Van Buren VibinΓÇÖ
+ 65     9950   Chen              Austin         AA    36                     36   The Tangerines
+ 65    10211   Baughman          Gage           RO    36                     36   BC Jefferson Lowkey Legends
+ 65    10335   Ihalaranaweera    Sahas          AA    36                     36   The Tangerines
+ 65    10099   Bartolini         Micah          PB    36                     36   President Chat GPT
+ 65    10371   Eom               Jeongwon       AA    36                     36   Ronal-Do Not Disturb
+ 70    10368   Tsan              Isaac          AA    34                     34   Ronal-Do Not Disturb
+ 71    10229   Fabanich          Luca           AM    32                     32   BC Madison W Mindset
+ 71     9831   Howat             Nathan         NO    32                     32   Keep the Ball Rolling
+ 71    10286   Ashley            Steven         NO    32                     32   Pres All Stars
+ 71    10366   Hasan             Muhammad       AA    32                     32   The Tangerines
+                                                                                               Page 5 of 9
+                              2026 AGLOA National Tournament
+                        Elementary Division Presidents Standings as of 4/25/2026 1:00:56PM
+ 71    9742   Lortz            Brody           ML    32                     32   The Polk-A-Maniacs
+ 71   10245   Forman           Brady           CV    32                     32   BC Washington's W Crew
+ 71   10349   Wistuk-Hirst     Alivia          NB    32                     32   BC Van Buren VibinΓÇÖ
+ 71    9959   Lou              Adam            AA    32                     32   His Accidency
+ 71    9746   Stoner           Jack            ML    32                     32   Fill-More Pierogies
+ 71   10225   Gilbert          Taylor          AM    32                     32   BC Jackson StackinΓÇÖ WΓÇÖs
+ 81    9921   Grimm            Dyer            BE    30                     30   BC Van Buren VibinΓÇÖ
+ 81   10411   Acosta           Gracie          SB    30                     30   ╧Çrates
+ 81   10184   Krishna          Satvik          ML    30                     30   Elem Pres WPAGL Individuals
+ 81    9828   Mahl             Andrew          NO    30                     30   Pres All Stars
+ 81    9740   Dutta            Aadit           ML    30                     30   The Dahntahn Democrats
+ 86   10109   Orejarena        Christopher     PB    28                     28   George Washing Machine
+ 86    9851   Roperti          Nina            CV    28                     28   BC Jefferson Lowkey Legends
+ 86   10227   Brodmerkel       Cameron         AM    28                     28   BC Madison W Mindset
+ 86   10409   Dali             Miriam          SB    28                     28   ╧Çrates
+ 86   10242   Brobeck          Braxtyn         CV    28                     28   BC The Adams Family
+ 91    9961   Zheng            Sabrina         AA    26                     26   1 Brain, 4 Problems
+ 91   10379   Vassallo         Chase           BE    26                     26   BC The Adams Family
+ 91    9747   Strauss          Fritz           ML    26                     26   Fill-More Pierogies
+ 91   10287   Courtney         Liam            ME    26                     26   The Founding Fathers
+ 91   10369   Zhu              Anna            AA    26                     26   Ronal-Do Not Disturb
+ 91    9925   Kudritz          Jonah           BE    26                     26   BC Jackson StackinΓÇÖ WΓÇÖs
+ 91    9715   Johnson          Greta           MN    26                     26   The Dahntahn Democrats
+ 91   10299   Santana          Lionel          PB    26                     26   George Washing Machine
+ 91   10389   Yu               Jasmine         AA    26                     26   Haw Haw He
+100   10337   Pili├⌐           Iris            NO    24                     24   Keep the Ball Rolling
+100    9745   Prosser          Liam            ML    24                     24   Elem Pres WPAGL Individuals
+100   10213   Gurney           Patrick         BF    24                     24   BC EL PRES Individual
+100   10384   Mastrangelo      Penelope        BE    24                     24   BC Tyler Talkin' Big Ws
+100   10336   Lin              Christina       AA    24                     24   Ronal-Do Not Disturb
+100   10364   Boopathi         Prasanna        AA    24                     24   Haw Haw He
+100   10209   Ogurchak         Levi            MN    24                     24   The Dahntahn Democrats
+107    9888   Schwartz         Reed            SV    22                     22   Fill-More Pierogies
+107   10378   Swogger          Austin          BE    22                     22   BC The Adams Family
+107   10208   Kim              Kaitlin         MN    22                     22   The Polk-A-Maniacs
+107   10325   Weyandt          Mason           FR    22                     22   BC Jefferson Lowkey Legends
+111   10207   Dilla            Wiley           MN    20                     20   Fill-More Pierogies
+111   10303   Ved              Aarav           PB    20                     20   George Washing Machine
+111    9115   Prather          Sarah           PH    20                     20   Golden Gamers PRES
+111   10380   Voytko           Cordelia        BE    20                     20   BC Jackson StackinΓÇÖ WΓÇÖs
+111   10212   Nyeholt          Ezra            BF    20                     20   BC Washington's W Crew
+111   10382   Doughty          Jackson         BE    20                     20   BC Washington's W Crew
+111   10246   Reed             Sacha           GV    20                     20   Golden Gamers PRES
+111   10383   Cunningham       Miles           BE    20                     20   BC Jefferson Lowkey Legends
+111    9926   O'Leary          Liam            BE    20                     20   BC Tyler Talkin' Big Ws
+120    9755   Dunbar           William         ML    18                     18   Fill-More Pierogies
+120   10297   Hammad           Dean            PB    18                     18   George Washing Machine
+120   10304   Vishnuvardhan    Dhruv           PB    18                     18   George Washing Machine
+120   10393   Zewe             Evelyn          RV    18                     18   BC Madison W Mindset
+120    9823   Baumgartel       Maddox          BF    18                     18   BC EL PRES Individual
+120    9924   Meyer            Jacoby          BE    18                     18   BC Madison W Mindset
+120    9506   Hackney          Tristan         PH    18                     18   Golden Gamers PRES
+127   10440   Ashaur           Affan           IL    16                     16   Pres All Stars
+127    8645   Williams         Airam           HO    16                     16   BC Jackson StackinΓÇÖ WΓÇÖs
+127   10381   Damesimo         Henry           BE    16                     16   BC Jackson StackinΓÇÖ WΓÇÖs
+127   10370   Jeong            Jiwook          AA    16                     16   Ronal-Do Not Disturb
+127   10234   Tabora           Ashley          SM    16                     16   BC Madison W Mindset
+132   10226   Hokenbrough      Tegan           AM    14                     14   BC Jefferson Lowkey Legends
+132   10350   Reitz            Avery           NB    14                     14   BC Tyler Talkin' Big Ws
+134   10489   Das              Sahas           CM    12                     12   BC EL PRES Individual
+134   10367   Jung             Claire          AA    12                     12   The Tangerines
+134   10298   Oudadsse         Lina            PB    12                     12   Golden Gamers PRES
+137   10405   Curtis           Lucas           BE    10                     10   BC EL PRES Individual
+137   10375   Eaton            Luke            BE    10                     10   BC Tyler Talkin' Big Ws
+137   10254   Kelly            Alfie           HO    10                     10   BC Washington's W Crew
+140   10359   Zurn             Annabelle       PH     4                      4   Golden Gamers PRES
+141   10214   Wolf             Ryker           BF     0                      0   BC EL PRES Individual
+
+
+
+
+                                                                                              Page 6 of 9
+                       2026 AGLOA National Tournament
+                    Elementary Division Presidents Standings as of 4/25/2026 1:00:56PM
+Section: A
+Rank     ID Team Name                                                  GEO  1            2     3       4 Total
+  1      59 Guardians of the Golden Thinker                            NO 312                              312
+  2     245 The Polk-A-Dots                                            IU 280                              280
+  3      61 NOLA Knowledge Krewe                                       NO 276                              276
+  4     443 Presidential GOATZ                                         PB 262                              262
+  4     441 President Chat GPT                                         PB 262                              262
+  6     379 1 Brain, 4 Problems                                        AA 248                              248
+  7     613 CharMeck G.O.A.T                                           CM 244                              244
+  8     485 ╧Çrates                                                    SB 236                              236
+  9     380 His Accidency                                              AA 228                              228
+ 10      60 Keep the Ball Rolling                                      NO 226                              226
+ 11     246 The Founding Fathers                                       IU 218                              218
+ 12     392 Haw Haw He                                                 AA 190                              190
+ 13      31 The Dahntahn Democrats                                     WP 182                              182
+ 14      32 The Polk-A-Maniacs                                         WP 180                              180
+ 15     381 The Tangerines                                             AA 178                              178
+ 16     472 BC The Adams Family                                        BE 172                              172
+ 17     664 Pres All Stars                                             ZZ 162                              162
+ 18     286 BC Van Buren VibinΓÇÖ                                      BE 144                              144
+ 19     382 Ronal-Do Not Disturb                                       AA 136                              136
+ 20     471 BC Washington's W Crew                                     BE 128                              128
+ 21     271 BC Jefferson Lowkey Legends                                BE 120                              120
+ 22      34 Fill-More Pierogies                                        WP 118                              118
+ 23     274 BC Madison W Mindset                                       BE 112                              112
+ 24     280 BC Jackson StackinΓÇÖ WΓÇÖs                                BE 110                              110
+ 24     444 George Washing Machine                                     PB 110                              110
+ 26     660 Golden Gamers PRES                                         ZZ  74                               74
+ 27     473 BC Tyler Talkin' Big Ws                                    BE  68                               68
+ 28     291 BC EL PRES Individual                                      ZZ  64                               64
+ 29      35 Elem Pres WPAGL Individuals                                ZZ  54                               54
+
+
+
+
+                                                                                             Page 7 of 9
+                                2026 AGLOA National Tournament
+                         Elementary Division Presidents Standings as of 4/25/2026 1:00:56PM
+Rank     ID LAST                FIRST            GEO     1    2    3      4 Total Team
+  1     9805   Moore             Simon          GC    72                     72   The Polk-A-Dots
+  2    10157   Davies            Trevor         NO    70                     70   Guardians of the Golden Thinker
+  3    10410   Caballero         Grayson        SB    66                     66   ╧Çrates
+  3    10107   Maram             Hasya Reddy    PB    66                     66   Presidential GOATZ
+  5     9941   Berhanu           Joseph         AA    64                     64   1 Brain, 4 Problems
+  5    10102   Foldes            Alexander (AJ) PB    64                     64   President Chat GPT
+  5    10291   Brocklehurst      Griffin        LV    64                     64   The Polk-A-Dots
+  5    10153   Meinen            Dermot         NO    64                     64   Guardians of the Golden Thinker
+  9    10365   Wijesekara        Yehas          AA    62                     62   The Tangerines
+ 10    10148   Balash            Jacob          NO    60                     60   NOLA Knowledge Krewe
+ 10     9260   Goyal             Kabir          CM    60                     60   CharMeck G.O.A.T
+ 10    10115   Unnam             Shaurya        PB    60                     60   President Chat GPT
+ 10    10155   Richard           Thomas         NO    60                     60   Guardians of the Golden Thinker
+ 10    10158   Dickey            Kate           NO    60                     60   Keep the Ball Rolling
+ 10    10149   Erhardt           Sarah          NO    60                     60   Guardians of the Golden Thinker
+ 16    10167   Green             Kim            KC    58                     58   The Founding Fathers
+ 16    10151   Wilensky          James          NO    58                     58   NOLA Knowledge Krewe
+ 16    10285   Lillis            Claire Marie NO      58                     58   Keep the Ball Rolling
+ 16    10156   Sparacello        Mary Vivian    NO    58                     58   Guardians of the Golden Thinker
+ 16    10408   Gagnard           Luke           SB    58                     58   ╧Çrates
+ 16    10302   Tirumala          Reyansh        PB    58                     58   Presidential GOATZ
+ 16    10485   Deepak            Laksh          CM    58                     58   CharMeck G.O.A.T
+ 23    10146   Hasney            Juliette       NO    56                     56   NOLA Knowledge Krewe
+ 24    10273   Moulton           Lizzie         SV    54                     54   The Dahntahn Democrats
+ 24    10301   Thompson          Arnas          PB    54                     54   Presidential GOATZ
+ 24    10334   Wang              Ruiyi          AA    54                     54   His Accidency
+ 24     9761   Menold            Giovanni       GV    54                     54   The Polk-A-Dots
+ 24    10035   Shreve            Dominick       SB    54                     54   ╧Çrates
+ 24     9948   Tan               Andy           AA    54                     54   1 Brain, 4 Problems
+ 24     9951   Fu                Curtis         AA    54                     54   His Accidency
+ 24    10110   Pandit            Kavya          PB    54                     54   President Chat GPT
+ 24    10147   Heytens           Isaac          NO    54                     54   NOLA Knowledge Krewe
+ 33    10362   Lee               Sunshin        AA    52                     52   Haw Haw He
+ 33     9960   Wu                Brayden        AA    52                     52   1 Brain, 4 Problems
+ 33    10161   Gauthier          Luciana        NO    52                     52   Keep the Ball Rolling
+ 33    10358   Arasakumar        Varan          AA    52                     52   1 Brain, 4 Problems
+ 37     9927   Goerdt            Lilliana       BE    50                     50   BC The Adams Family
+ 38     9781   Johns             Ethan          WM    48                     48   The Founding Fathers
+ 38    10275   Perry             Danika         SV    48                     48
+ 38    10150   Bartkowiak        Hudson         NO    48                     48   NOLA Knowledge Krewe
+ 38    10112   Ramallo           Renzo          PB    48                     48   President Chat GPT
+ 38    10202   Bestwick          Cameron        GC    48                     48   The Polk-A-Dots
+ 38    10279   Taquabo           Kaleb          SV    48                     48   The Dahntahn Democrats
+ 44     9944   Muthyala          Eli            AA    46                     46   His Accidency
+ 44     9713   Zeiler            Vincent        MN    46                     46   The Polk-A-Maniacs
+ 44     9853   Saykin            Micah          CV    46                     46   BC Washington's W Crew
+ 44    10392   Maietta           Mason          RV    46                     46   BC The Adams Family
+ 48    10376   Martinez          Solomon        BE    44                     44   BC Van Buren VibinΓÇÖ
+ 48     9300   Gibb              Henry          HI    44                     44   The Founding Fathers
+ 48    10363   Li                Brayden        AA    44                     44   Haw Haw He
+ 48    10361   Yim               Roy            AA    44                     44   Haw Haw He
+ 48     9995   Raval             Anshvi         CM    44                     44   CharMeck G.O.A.T
+ 48    10164   Scalise           Luke           NO    44                     44   Pres All Stars
+ 54    10300   Tanen             Micah          PB    42                     42   Presidential GOATZ
+ 54     9259   Gokulakrishnan    Adithan        CM    42                     42   CharMeck G.O.A.T
+ 54     9943   Pierne            Leo            AA    42                     42   His Accidency
+ 54     9762   Sepos             Jacqueline     GV    42                     42   The Polk-A-Dots
+ 54    10104   Kamal             Fayyad         PB    42                     42   Presidential GOATZ
+ 54     9900   Vogan             Quinn          SV    42                     42   The Polk-A-Maniacs
+ 54    10201   Verbois           Peter          GC    42                     42   The Founding Fathers
+ 61    10486   Chowdhary         Avik           CM    40                     40   CharMeck G.O.A.T
+ 61    10152   Velander          Alice          NO    40                     40   Pres All Stars
+ 63     9748   Tedesco           Dominic        ML    38                     38   The Polk-A-Maniacs
+ 63    10353   Felger            Hayden         NB    38                     38   BC Van Buren VibinΓÇÖ
+ 65     9950   Chen              Austin         AA    36                     36   The Tangerines
+ 65    10211   Baughman          Gage           RO    36                     36   BC Jefferson Lowkey Legends
+ 65    10335   Ihalaranaweera    Sahas          AA    36                     36   The Tangerines
+ 65    10099   Bartolini         Micah          PB    36                     36   President Chat GPT
+ 65    10371   Eom               Jeongwon       AA    36                     36   Ronal-Do Not Disturb
+ 70    10368   Tsan              Isaac          AA    34                     34   Ronal-Do Not Disturb
+ 71    10229   Fabanich          Luca           AM    32                     32   BC Madison W Mindset
+ 71     9831   Howat             Nathan         NO    32                     32   Keep the Ball Rolling
+ 71    10286   Ashley            Steven         NO    32                     32   Pres All Stars
+ 71    10366   Hasan             Muhammad       AA    32                     32   The Tangerines
+                                                                                               Page 8 of 9
+                              2026 AGLOA National Tournament
+                        Elementary Division Presidents Standings as of 4/25/2026 1:00:56PM
+ 71    9742   Lortz            Brody           ML    32                     32   The Polk-A-Maniacs
+ 71   10245   Forman           Brady           CV    32                     32   BC Washington's W Crew
+ 71   10349   Wistuk-Hirst     Alivia          NB    32                     32   BC Van Buren VibinΓÇÖ
+ 71    9959   Lou              Adam            AA    32                     32   His Accidency
+ 71    9746   Stoner           Jack            ML    32                     32   Fill-More Pierogies
+ 71   10225   Gilbert          Taylor          AM    32                     32   BC Jackson StackinΓÇÖ WΓÇÖs
+ 81    9921   Grimm            Dyer            BE    30                     30   BC Van Buren VibinΓÇÖ
+ 81   10411   Acosta           Gracie          SB    30                     30   ╧Çrates
+ 81   10184   Krishna          Satvik          ML    30                     30   Elem Pres WPAGL Individuals
+ 81    9828   Mahl             Andrew          NO    30                     30   Pres All Stars
+ 81    9740   Dutta            Aadit           ML    30                     30   The Dahntahn Democrats
+ 86   10109   Orejarena        Christopher     PB    28                     28   George Washing Machine
+ 86    9851   Roperti          Nina            CV    28                     28   BC Jefferson Lowkey Legends
+ 86   10227   Brodmerkel       Cameron         AM    28                     28   BC Madison W Mindset
+ 86   10409   Dali             Miriam          SB    28                     28   ╧Çrates
+ 86   10242   Brobeck          Braxtyn         CV    28                     28   BC The Adams Family
+ 91    9961   Zheng            Sabrina         AA    26                     26   1 Brain, 4 Problems
+ 91   10379   Vassallo         Chase           BE    26                     26   BC The Adams Family
+ 91    9747   Strauss          Fritz           ML    26                     26   Fill-More Pierogies
+ 91   10287   Courtney         Liam            ME    26                     26   The Founding Fathers
+ 91   10369   Zhu              Anna            AA    26                     26   Ronal-Do Not Disturb
+ 91    9925   Kudritz          Jonah           BE    26                     26   BC Jackson StackinΓÇÖ WΓÇÖs
+ 91    9715   Johnson          Greta           MN    26                     26   The Dahntahn Democrats
+ 91   10299   Santana          Lionel          PB    26                     26   George Washing Machine
+ 91   10389   Yu               Jasmine         AA    26                     26   Haw Haw He
+100   10337   Pili├⌐           Iris            NO    24                     24   Keep the Ball Rolling
+100    9745   Prosser          Liam            ML    24                     24   Elem Pres WPAGL Individuals
+100   10213   Gurney           Patrick         BF    24                     24   BC EL PRES Individual
+100   10384   Mastrangelo      Penelope        BE    24                     24   BC Tyler Talkin' Big Ws
+100   10336   Lin              Christina       AA    24                     24   Ronal-Do Not Disturb
+100   10364   Boopathi         Prasanna        AA    24                     24   Haw Haw He
+100   10209   Ogurchak         Levi            MN    24                     24   The Dahntahn Democrats
+107    9888   Schwartz         Reed            SV    22                     22   Fill-More Pierogies
+107   10378   Swogger          Austin          BE    22                     22   BC The Adams Family
+107   10208   Kim              Kaitlin         MN    22                     22   The Polk-A-Maniacs
+107   10325   Weyandt          Mason           FR    22                     22   BC Jefferson Lowkey Legends
+111   10207   Dilla            Wiley           MN    20                     20   Fill-More Pierogies
+111   10303   Ved              Aarav           PB    20                     20   George Washing Machine
+111    9115   Prather          Sarah           PH    20                     20   Golden Gamers PRES
+111   10380   Voytko           Cordelia        BE    20                     20   BC Jackson StackinΓÇÖ WΓÇÖs
+111   10212   Nyeholt          Ezra            BF    20                     20   BC Washington's W Crew
+111   10382   Doughty          Jackson         BE    20                     20   BC Washington's W Crew
+111   10246   Reed             Sacha           GV    20                     20   Golden Gamers PRES
+111   10383   Cunningham       Miles           BE    20                     20   BC Jefferson Lowkey Legends
+111    9926   O'Leary          Liam            BE    20                     20   BC Tyler Talkin' Big Ws
+120    9755   Dunbar           William         ML    18                     18   Fill-More Pierogies
+120   10297   Hammad           Dean            PB    18                     18   George Washing Machine
+120   10304   Vishnuvardhan    Dhruv           PB    18                     18   George Washing Machine
+120   10393   Zewe             Evelyn          RV    18                     18   BC Madison W Mindset
+120    9823   Baumgartel       Maddox          BF    18                     18   BC EL PRES Individual
+120    9924   Meyer            Jacoby          BE    18                     18   BC Madison W Mindset
+120    9506   Hackney          Tristan         PH    18                     18   Golden Gamers PRES
+127   10440   Ashaur           Affan           IL    16                     16   Pres All Stars
+127    8645   Williams         Airam           HO    16                     16   BC Jackson StackinΓÇÖ WΓÇÖs
+127   10381   Damesimo         Henry           BE    16                     16   BC Jackson StackinΓÇÖ WΓÇÖs
+127   10370   Jeong            Jiwook          AA    16                     16   Ronal-Do Not Disturb
+127   10234   Tabora           Ashley          SM    16                     16   BC Madison W Mindset
+132   10226   Hokenbrough      Tegan           AM    14                     14   BC Jefferson Lowkey Legends
+132   10350   Reitz            Avery           NB    14                     14   BC Tyler Talkin' Big Ws
+134   10489   Das              Sahas           CM    12                     12   BC EL PRES Individual
+134   10367   Jung             Claire          AA    12                     12   The Tangerines
+134   10298   Oudadsse         Lina            PB    12                     12   Golden Gamers PRES
+137   10405   Curtis           Lucas           BE    10                     10   BC EL PRES Individual
+137   10375   Eaton            Luke            BE    10                     10   BC Tyler Talkin' Big Ws
+137   10254   Kelly            Alfie           HO    10                     10   BC Washington's W Crew
+140   10359   Zurn             Annabelle       PH     4                      4   Golden Gamers PRES
+141   10214   Wolf             Ryker           BF     0                      0   BC EL PRES Individual
+
+
+
+
+                                                                                              Page 9 of 9
+

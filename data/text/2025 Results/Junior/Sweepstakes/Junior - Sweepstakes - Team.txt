@@ -1,0 +1,39 @@
+                                              Academic Games National Championships
+              Junior DIVISION SWEEPTAKES RESULTS
+#Teams Playing Each game: E(22) O(20) L(18) P(28) M(20) A(19) W(0) C(21)
+
+Place ID     GEO   Team Name(s)                           Math (Score)    LA (Score)   SS (Score)   4th (Score)   Total
+    1 3963   (CC) MNCCS We Played These Games Before
+                                                  E(1)                    L(2)         A(2.5)       P(3)           8.5
+                   Yitong Li
+                   Yushi Bai
+                   Ryan Xie
+                   Andy Yu
+                   Diane Zhao
+    2 3992   (AA) Did He Call Now?                        O(1)            L(1)         M(5)         E(2)           9.0
+                   Caleb Lee
+                   Tarun Iyer
+                   Luka Jovanovic
+                   Isabella Choi
+                   Sophia Zheng
+    3 3973   (NR) Northville Lightning and the Queens
+                                                  E(3)                    L(3)         A(4)         O(3)          13.0
+                   Summer Yan
+                   Mia Yan
+                   Tanmay Pavuluri
+                   Gabriela Calderon
+                   Annelise Prescott
+    4 3605   (NO) PROP Paper Scissors                     E(8)            P(1)         M(2)         O(10.5)       21.5
+    5 3606   (NO) Brother Martin #makenomistakes          E(7)            P(4)         M(4)         O(9)          24.0
+    6 3986   (JF) "You lose"                              O(8)            L(5)         M(6.5)       P(9)          28.5
+    7 3993   (AA) Mandy's Candy                           E(5)            L(6)         A(12)        O(6.5)        29.5
+    8 3974   (NR) Northville Never Dies                   E(4)            L(9)         A(7)         O(10.5)       30.5
+    9 3985   (JF) LeBron James, Desmond Bane, Jared
+                                                  O(2)
+                                                    McCain                L(14.5)      M(13)        E(6)          35.5
+   10 3984   (JF) JFK is a Baddie                         O(15)           P(8)         A(6)         L(11)         40.0
+   11 4007   (JF) LeBon - Bon's obedient servant          E(15.5)         L(7)         M(9)         C(10)         41.5
+   12 3607   (NO) Who Is George Washington?               O(5)            P(18)        M(11)        E(17)         51.0
+   13 4004   (SB) (Like Us)'                              O(14)           L(13)        M(18)        P(15)         60.0
+   14 4026   (DT) Renaissance Now or Never                E(14)           L(14.5)      A(18)        O(18)         64.5
+

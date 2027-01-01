@@ -1,0 +1,35 @@
+                                              Academic Games National Championships
+              Senior DIVISION SWEEPTAKES RESULTS
+#Teams Playing Each game: E(18) O(16) L(13) P(24) M(17) A(15) W(0) C(16)
+
+Place ID     GEO   Team Name(s)                           Math (Score)    LA (Score)   SS (Score)   4th (Score)   Total
+    1 2828   (AA) We Devour                               E(1)            L(1)         A(1)         O(2)           5.0
+                   Simon Shavit
+                   Tony Varkey
+                   Alfredo Meza
+                   David Lee
+                   Jennifer Tang
+    2 2973   (JF) Red (Thinkers Version)                  O(1)            L(3)         M(5)         E(3)          12.0
+                   Snehalata Mondal
+                   Farzeen Nafees
+                   Drima Patel
+                   Unmesh Chakravarty
+                   Jack West
+    3 2829   (AA) We Stay Hungry                          E(4)            L(2)         A(5)         O(4)          15.0
+                   David Chen
+                   Aakash Gopal
+                   Ryan Chen
+                   Bruno Garcia
+                   Mason Holst
+    4 2657   (SB) Drawing the Line                        E(2)            P(6)         M(1)         O(6.5)        15.5
+    5 3008   (NO) Challenge? Vetoed.                      E(6)            P(3)         M(2)         O(6.5)        17.5
+    6 3007   (NO) Nancy Reagan's Fan Club                 O(3)            P(8)         M(6)         C(4)          21.0
+    7 2820   (IU) Sparky and the Rat Pack                 E(8)            L(5.5)       A(2)         P(10)         25.5
+    8 3002   (DT) Detroit Renaissance The Lost Chapter
+                                                  O(5)                    L(7)         A(12)        C(8)          32.0
+    9 3010   (NO) Brother Martin                          O(9)            P(11)        M(8)         E(12)         40.0
+   10 2658   (SB) Not Drawing the Line                    O(10)           P(14)        M(10)        E(10.5)       44.5
+   11 2989   (DT) Detroit Cass Endgame                    O(11)           L(10)        A(14)        C(11)         46.0
+   12 3004   (DT) Detroit Renaissance The X FactorE(14)                   L(12)        A(15)        C(13)         54.0
+   13 3009   (NO) Jefferstein Bears                       O(8)            P(18.5)      M(13)        E(15)         54.5
+

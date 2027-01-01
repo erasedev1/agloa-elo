@@ -1,0 +1,218 @@
+                         2024 AGLOA National Tournament
+                         Senior Division On-Sets Standings as of 4/19/2024 8:51:58PM
+Section: A
+Rank     ID Team Name                                                      GEO          1    2     3           4 Total
+   1   3495 We Don't Talk About Bruno                                      AA          28   27                      55
+   2   3234 NOAGL SR 1                                                     NO          24   26                      50
+   3   3401 Insert Team Name Here                                          IU          26   23                      49
+   4   3439 Don't Ask Don't Tell Our Scores                                SB          23   22                      45
+   5   3536 DPSCD Cass Code Red                                            DT          15   19                      34
+   6   3236 4 NOAGL SR OS Individuals                                      NO          16   17                      33
+   7   3476 RR Boys to Men                                                 RR          16   15                      31
+   7   3114 S.O.S.                                                         WP          15   16                      31
+   9   3478 RR Impressions                                                 RR          13   11                      24
+
+Section: B
+Rank     ID Team Name                                                      GEO          1    2     3           4 Total
+   1   3516 Northville Last Clause                                         NR          28   28                      56
+   1   3444 Haynes SeniorA                                                 JF          30   26                      56
+   3   3235 The Silly Geese (TM)                                           NO          26   28                      54
+   4   3113 I like this better in ELEM                                     WP          24   28                      52
+   5   3545 DPSCD Renaissance Lucky Charms                                 DT          22   20                      42
+   5   3477 RR Commodores                                                  RR          22   20                      42
+
+
+
+
+                                                                                                 Page 1 of 5
+                                2024 AGLOA National Tournament
+                               Senior Division On-Sets Standings as of 4/19/2024 8:51:58PM
+Rank    ID LAST               FIRST             GEO     1     2     3     4 Total Team
+   1   8245 Siegel            Samuel           NO      6     6                12    The Silly Geese (TM)
+   1   7882 Manteau           Andrew           HK      6     6                12    I like this better in ELEM
+   1   2491 Verma             Mahek            NR      6     6                12    Northville Last Clause
+   1   8971 Bhakta            Anurup           JF      6     6                12    Haynes SeniorA
+   1   7562 Kim               Timothy          JF      6     6                12    Haynes SeniorA
+   1   6880 Sridhar           Akshita          NO      6     6                12    NOAGL SR 1
+   1   7626 Wood              Maxwell          HK      6     6                12    I like this better in ELEM
+   1   8239 Patel             Dylan            NO      6     6                12    4 NOAGL SR OS Individuals
+   1   6876 Bartlett          Max              NO      6     6                12    The Silly Geese (TM)
+   1   2490 Song              Isaac            NR      6     6                12    Northville Last Clause
+   1   7048 Chakravarty       Unmesh           JF      6     6                12    Haynes SeniorA
+   1   2594 Smith             Christian        NO      6     6                12    The Silly Geese (TM)
+   1   7078 Ramage            Daniel           MO      6     6                12    Insert Team Name Here
+   1   8434 Chen              Ryan             AA      6     6                12    We Don't Talk About Bruno
+   1   8435 Garcia            Bruno            AA      6     6                12    We Don't Talk About Bruno
+   1   7087 Tascioglu         Emir             NR      6     6                12    Northville Last Clause
+  17   8673 Quach             Kenny            SB      5     6                11    Don't Ask Don't Tell Our Scores
+  17   7228 Xu                Andy             AA      6     5                11    We Don't Talk About Bruno
+  17   1813 Truxillo          CC               NO      6     5                11    NOAGL SR 1
+  20   9109 Reese             Parris           RR      6     4                10    RR Commodores
+  20   2617 Anderson          Isabelle         NO      6     4                10    NOAGL SR 1
+  20   7474 Seaman            Eli              ML      4     6                10    I like this better in ELEM
+  20   8249 Taulli            Peter            NO      4     6                10    4 NOAGL SR OS Individuals
+  20   9340 Shay              Reagan           MO      4     6                10    Insert Team Name Here
+  20   7225 Chen              David            AA      6     4                10    We Don't Talk About Bruno
+  20   8291 Schwer            Leila            HK      4     6                10    I like this better in ELEM
+  20   7685 Rayathatha        Ayush            NR      6     4                10    Northville Last Clause
+  20   2102 Grim              Joshua           LV      6     4                10    Insert Team Name Here
+  20   7558 Cheema            Musa             JF      6     4                10    Haynes SeniorA
+  20   8414 Tandon            Neal             JF      6     4                10    Haynes SeniorA
+  20   2380 Brie              Anda             NR      4     6                10    Northville Last Clause
+  20   7120 SMALL             AMARA            DT      6     4                10    DPSCD Renaissance Lucky Charms
+  20   9050 Dermody           Alexander        NO      4     6                10    The Silly Geese (TM)
+  20   8436 Holst             Mason            AA      4     6                10    We Don't Talk About Bruno
+  35   2055 Ash               Adam             ML      6     3                 9    S.O.S.
+  35   2244 White             Tania            SB      6     3                 9    Don't Ask Don't Tell Our Scores
+  35   8204 Alig              Parker           NO      4     5                 9    NOAGL SR 1
+  35   2245 Li                Selina           SB      4     5                 9    Don't Ask Don't Tell Our Scores
+  35   7925 Freet             Taylor           MO      6     3                 9    Insert Team Name Here
+  35   7482 Girish            Keerthi          ML      3     6                 9    S.O.S.
+  41   6988 Mack              Katie            SV      4     4                 8    I like this better in ELEM
+  41   8537 McKinney          Donovan          RR      4     4                 8    RR Commodores
+  41   7579 Meyers            Trey             SB      2     6                 8    Don't Ask Don't Tell Our Scores
+  41   7129 Holman            Byron            DT      4     4                 8    DPSCD Renaissance Lucky Charms
+  41    351 Williams          Brandon          RR      4     4                 8    RR Commodores
+  41   7580 Quintanilla       Kimberly         SB      6     2                 8    Don't Ask Don't Tell Our Scores
+  41   9560 Trotter           Thomas           RR      4     4                 8    RR Commodores
+  41   8380 Akinyemi          Iyi              NR      5     3                 8    DPSCD Cass Code Red
+  41   8248 Taulli            Andrew           NO      4     4                 8    The Silly Geese (TM)
+  41   8207 Becker            Mason            NO      2     6                 8    NOAGL SR 1
+  41   9665 Whitney           Nadia            DT      4     4                 8    DPSCD Renaissance Lucky Charms
+  41   9114 Smith             Dhondre          RR      4     4                 8    RR Commodores
+  41   9662 Meadows           Toluwaleyi       DT      4     4                 8    DPSCD Renaissance Lucky Charms
+  41   9011 Gomez             Keiry            DT      2     6                 8    DPSCD Cass Code Red
+  41   8129 Kauffman          Jared            MO      4     4                 8    Insert Team Name Here
+  41   9517 DeLoach           Christopher      RR      4     4                 8    RR Boys to Men
+  41   2467 Lacey-Lindsey     Antonio          DT      4     4                 8    DPSCD Renaissance Lucky Charms
+  58   9010 Dallas            Brandee          DT      3     4                 7    DPSCD Cass Code Red
+  58   9112 Moore             Lamar            RR      4     3                 7    RR Boys to Men
+  58   1985 Bailey            Karlie           HK      4     3                 7    S.O.S.
+  61   9626 Asomugha          Charlene         DT      3     3                 6    DPSCD Cass Code Red
+  61   9113 Baker             Tess             NO      4     2                 6    4 NOAGL SR OS Individuals
+  61   9111 Williams-Watson   Tabyius          RR      4     2                 6    RR Impressions
+  61   8292 Hatfield          Alexander        HK      2     4                 6    S.O.S.
+  61   9110 Dickerson         Carnell          RR      3     3                 6    RR Boys to Men
+  61   8494 Williams-Watson   Trevarus         RR      3     3                 6    RR Boys to Men
+  67   9523 Radford           Kyndal           RR      3     2                 5    RR Impressions
+  67   9105 Pitts             Jaylen           RR      2     3                 5    RR Impressions
+  67   9630 Richardson        Audrey           DT      2     3                 5    DPSCD Cass Code Red
+  67   8233 McGuire           Maddie           NO      2     3                 5    4 NOAGL SR OS Individuals
+  71   8493 Caldwell          Jyon             RR      2     2                 4    RR Boys to Men
+  71   9561 Johnson           Keviana          RR      2     2                 4    RR Impressions
+  71   9562 Jackson           NaTasha          RR      2     2                 4    RR Impressions
+
+                                                                                                     Page 2 of 5
+                         2024 AGLOA National Tournament
+                         Senior Division On-Sets Standings as of 4/19/2024 8:51:58PM
+Section: A
+Rank     ID Team Name                                                      GEO          1    2     3           4 Total
+   1   3495 We Don't Talk About Bruno                                      AA          28   27                      55
+   2   3234 NOAGL SR 1                                                     NO          24   26                      50
+   3   3401 Insert Team Name Here                                          IU          26   23                      49
+   4   3439 Don't Ask Don't Tell Our Scores                                SB          23   22                      45
+   5   3536 DPSCD Cass Code Red                                            DT          15   19                      34
+   6   3236 4 NOAGL SR OS Individuals                                      NO          16   17                      33
+   7   3476 RR Boys to Men                                                 RR          16   15                      31
+   7   3114 S.O.S.                                                         WP          15   16                      31
+   9   3478 RR Impressions                                                 RR          13   11                      24
+
+Section: B
+Rank     ID Team Name                                                      GEO          1    2     3           4 Total
+   1   3516 Northville Last Clause                                         NR          28   28                      56
+   1   3444 Haynes SeniorA                                                 JF          30   26                      56
+   3   3235 The Silly Geese (TM)                                           NO          26   28                      54
+   4   3113 I like this better in ELEM                                     WP          24   28                      52
+   5   3545 DPSCD Renaissance Lucky Charms                                 DT          22   20                      42
+   5   3477 RR Commodores                                                  RR          22   20                      42
+
+
+
+
+                                                                                                 Page 3 of 5
+                                2024 AGLOA National Tournament
+                               Senior Division On-Sets Standings as of 4/19/2024 8:51:58PM
+Rank    ID LAST               FIRST             GEO     1     2     3     4 Total Team
+   1   8245 Siegel            Samuel           NO      6     6                12    The Silly Geese (TM)
+   1   7882 Manteau           Andrew           HK      6     6                12    I like this better in ELEM
+   1   2491 Verma             Mahek            NR      6     6                12    Northville Last Clause
+   1   8971 Bhakta            Anurup           JF      6     6                12    Haynes SeniorA
+   1   7562 Kim               Timothy          JF      6     6                12    Haynes SeniorA
+   1   6880 Sridhar           Akshita          NO      6     6                12    NOAGL SR 1
+   1   7626 Wood              Maxwell          HK      6     6                12    I like this better in ELEM
+   1   8239 Patel             Dylan            NO      6     6                12    4 NOAGL SR OS Individuals
+   1   6876 Bartlett          Max              NO      6     6                12    The Silly Geese (TM)
+   1   2490 Song              Isaac            NR      6     6                12    Northville Last Clause
+   1   7048 Chakravarty       Unmesh           JF      6     6                12    Haynes SeniorA
+   1   2594 Smith             Christian        NO      6     6                12    The Silly Geese (TM)
+   1   7078 Ramage            Daniel           MO      6     6                12    Insert Team Name Here
+   1   8434 Chen              Ryan             AA      6     6                12    We Don't Talk About Bruno
+   1   8435 Garcia            Bruno            AA      6     6                12    We Don't Talk About Bruno
+   1   7087 Tascioglu         Emir             NR      6     6                12    Northville Last Clause
+  17   8673 Quach             Kenny            SB      5     6                11    Don't Ask Don't Tell Our Scores
+  17   7228 Xu                Andy             AA      6     5                11    We Don't Talk About Bruno
+  17   1813 Truxillo          CC               NO      6     5                11    NOAGL SR 1
+  20   9109 Reese             Parris           RR      6     4                10    RR Commodores
+  20   2617 Anderson          Isabelle         NO      6     4                10    NOAGL SR 1
+  20   7474 Seaman            Eli              ML      4     6                10    I like this better in ELEM
+  20   8249 Taulli            Peter            NO      4     6                10    4 NOAGL SR OS Individuals
+  20   9340 Shay              Reagan           MO      4     6                10    Insert Team Name Here
+  20   7225 Chen              David            AA      6     4                10    We Don't Talk About Bruno
+  20   8291 Schwer            Leila            HK      4     6                10    I like this better in ELEM
+  20   7685 Rayathatha        Ayush            NR      6     4                10    Northville Last Clause
+  20   2102 Grim              Joshua           LV      6     4                10    Insert Team Name Here
+  20   7558 Cheema            Musa             JF      6     4                10    Haynes SeniorA
+  20   8414 Tandon            Neal             JF      6     4                10    Haynes SeniorA
+  20   2380 Brie              Anda             NR      4     6                10    Northville Last Clause
+  20   7120 SMALL             AMARA            DT      6     4                10    DPSCD Renaissance Lucky Charms
+  20   9050 Dermody           Alexander        NO      4     6                10    The Silly Geese (TM)
+  20   8436 Holst             Mason            AA      4     6                10    We Don't Talk About Bruno
+  35   2055 Ash               Adam             ML      6     3                 9    S.O.S.
+  35   2244 White             Tania            SB      6     3                 9    Don't Ask Don't Tell Our Scores
+  35   8204 Alig              Parker           NO      4     5                 9    NOAGL SR 1
+  35   2245 Li                Selina           SB      4     5                 9    Don't Ask Don't Tell Our Scores
+  35   7925 Freet             Taylor           MO      6     3                 9    Insert Team Name Here
+  35   7482 Girish            Keerthi          ML      3     6                 9    S.O.S.
+  41   6988 Mack              Katie            SV      4     4                 8    I like this better in ELEM
+  41   8537 McKinney          Donovan          RR      4     4                 8    RR Commodores
+  41   7579 Meyers            Trey             SB      2     6                 8    Don't Ask Don't Tell Our Scores
+  41   7129 Holman            Byron            DT      4     4                 8    DPSCD Renaissance Lucky Charms
+  41    351 Williams          Brandon          RR      4     4                 8    RR Commodores
+  41   7580 Quintanilla       Kimberly         SB      6     2                 8    Don't Ask Don't Tell Our Scores
+  41   9560 Trotter           Thomas           RR      4     4                 8    RR Commodores
+  41   8380 Akinyemi          Iyi              NR      5     3                 8    DPSCD Cass Code Red
+  41   8248 Taulli            Andrew           NO      4     4                 8    The Silly Geese (TM)
+  41   8207 Becker            Mason            NO      2     6                 8    NOAGL SR 1
+  41   9665 Whitney           Nadia            DT      4     4                 8    DPSCD Renaissance Lucky Charms
+  41   9114 Smith             Dhondre          RR      4     4                 8    RR Commodores
+  41   9662 Meadows           Toluwaleyi       DT      4     4                 8    DPSCD Renaissance Lucky Charms
+  41   9011 Gomez             Keiry            DT      2     6                 8    DPSCD Cass Code Red
+  41   8129 Kauffman          Jared            MO      4     4                 8    Insert Team Name Here
+  41   9517 DeLoach           Christopher      RR      4     4                 8    RR Boys to Men
+  41   2467 Lacey-Lindsey     Antonio          DT      4     4                 8    DPSCD Renaissance Lucky Charms
+  58   9010 Dallas            Brandee          DT      3     4                 7    DPSCD Cass Code Red
+  58   9112 Moore             Lamar            RR      4     3                 7    RR Boys to Men
+  58   1985 Bailey            Karlie           HK      4     3                 7    S.O.S.
+  61   9626 Asomugha          Charlene         DT      3     3                 6    DPSCD Cass Code Red
+  61   9113 Baker             Tess             NO      4     2                 6    4 NOAGL SR OS Individuals
+  61   9111 Williams-Watson   Tabyius          RR      4     2                 6    RR Impressions
+  61   8292 Hatfield          Alexander        HK      2     4                 6    S.O.S.
+  61   9110 Dickerson         Carnell          RR      3     3                 6    RR Boys to Men
+  61   8494 Williams-Watson   Trevarus         RR      3     3                 6    RR Boys to Men
+  67   9523 Radford           Kyndal           RR      3     2                 5    RR Impressions
+  67   9105 Pitts             Jaylen           RR      2     3                 5    RR Impressions
+  67   9630 Richardson        Audrey           DT      2     3                 5    DPSCD Cass Code Red
+  67   8233 McGuire           Maddie           NO      2     3                 5    4 NOAGL SR OS Individuals
+  71   8493 Caldwell          Jyon             RR      2     2                 4    RR Boys to Men
+  71   9561 Johnson           Keviana          RR      2     2                 4    RR Impressions
+  71   9562 Jackson           NaTasha          RR      2     2                 4    RR Impressions
+
+                                                                                                     Page 4 of 5
+2024 AGLOA National Tournament
+Senior Division On-Sets Standings as of 4/19/2024 8:51:58PM
+
+
+
+
+                                                              Page 5 of 5
+

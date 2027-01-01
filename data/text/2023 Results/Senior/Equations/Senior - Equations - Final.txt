@@ -1,0 +1,129 @@
+                    2023 AGLOA National Tournament
+                   Senior Division Equations Standings as of 4/24/2023 5:07:27PM
+Section: A
+Rank  ID Team Name                                                  GEO      1      2    3       4 Total
+  1 2828 We Devour                                                  AA      28     28   26      25   107
+  2 2657 Drawing the Line                                           SB      26     23   26      26   101
+  3 2799 Base M & M                                                 PB      22     29   26      18    95
+  4 3007 Nancy Reagan's Fan Club                                    NO      20     24   22      23    89
+  5 2712 4 BCAGL + 1 Lakeview SrE                                   BV      14     16   20      22    72
+  6 2989 Detroit Cass Endgame                                       DT      17     14   17      18    66
+  7 3004 Detroit Renaissance The X Factor                           DT      16     14   17      18    65
+  8 3009 Jefferstein Bears                                          NO      17     18   12      14    61
+  9 3024 Mission Implausible                                        UP      18     12   12      14    56
+
+Section: B
+Rank  ID Team Name                                                  GEO      1      2    3       4 Total
+  1 2973 Red (Thinkers Version)                                     JF      26     26   26      26   104
+  2 2829 We Stay Hungry                                             AA      23     23   27      23    96
+  3 3008 Challenge? Vetoed.                                         NO      23     25   24      21    93
+  4 2820 Sparky and the Rat Pack                                    IU      26     18   20      24    88
+  5 3002 Detroit Renaissance The Lost Chapter                       DT      20     26   21      18    85
+  6 2658 Not Drawing the Line                                       SB      18     17   17      20    72
+  7 3010 Brother Martin                                             NO      18     18   15      18    69
+  8 2800 Wait a Secant                                              PB      10     13   14      13    50
+  9 3025 Silent Knights                                             UP      12     10   10      11    43
+
+
+
+
+                                                                                        Page 1 of 3
+                               2023 AGLOA National Tournament
+                           Senior Division Equations Standings as of 4/24/2023 5:07:27PM
+Rank    ID LAST             FIRST             GEO    1     2    3     4 Total Team
+  1     705 Shavit             Simon         AA     6    6    6    6     24   We Devour
+  2    2102 Grim               Joshua        LV     6    6    6    6     24   4 BCAGL + 1 Lakeview SrE
+  3    2526 Meza               Alfredo       AA     6    6    6    6     24   We Devour
+  4    8878 West               Jack          JF     6    6    6    6     24   Red (Thinkers Version)
+  4    1813 Truxillo           CC            NO     6    6    6    6     24   Challenge? Vetoed.
+  4    1791 Varkey             Tony          AA     6    6    6    6     24   We Devour
+  7    1811 McAvoy             Jack          NO     6    6    6    5     23   Challenge? Vetoed.
+  7    2245 Li                 Selina        SB     6    5    6    6     23   Drawing the Line
+  7    8434 Chen               Ryan          AA     6    6    5    6     23   We Stay Hungry
+ 10    8435 Garcia             Bruno         AA     4    6    6    6     22   We Stay Hungry
+ 10    7048 Chakravarty        Unmesh        JF     4    6    6    6     22   Red (Thinkers Version)
+ 10    8202 Dieng              Mafary        DT     4    6    6    6     22   Detroit Renaissance The Lost Chapter
+ 10    1807 Rogers             Wade          NO     4    6    6    6     22   Nancy Reagan's Fan Club
+ 10    8468 Browning           Jaden         PB     5    5    6    6     22   Base M & M
+ 15    1106 Wu                 Victor        JF     6    5    4    6     21   Wait a Secant
+ 15    2176 Patel              Drima         JF     6    6    5    4     21   Red (Thinkers Version)
+ 17    2673 Grave de Peralta   Ava           PB     6    6    6    2     20   Base M & M
+ 17    7225 Chen               David         AA     6    2    6    6     20   We Stay Hungry
+ 17    7210 Lee                David         AA     5    6    6    3     20   We Devour
+ 17    1114 Hohmann            Molly         GC     4    4    6    6     20   Sparky and the Rat Pack
+ 17    8909 Casal              Alex          PB     4    6    4    6     20   Base M & M
+ 17    1217 Volante            Ava           SB     6    4    4    6     20   Drawing the Line
+ 17    1215 Barrow             Coby          SB     6    6    6    2     20   Drawing the Line
+ 24    1865 Amon               Carly         LV     4    4    5    6     19   Sparky and the Rat Pack
+ 24    2244 White              Tania         SB     5    4    4    6     19   Drawing the Line
+ 24    8673 Quach              Kenny         SB     3    4    6    6     19   Drawing the Line
+ 24     790 Nafees             Farzeen       JF     4    5    6    4     19   Red (Thinkers Version)
+ 24    6901 Gonzalez           Elmi          SB     4    6    5    4     19   Not Drawing the Line
+ 29    6881 Xi                 William       NO     6    4    6    2     18   Challenge? Vetoed.
+ 29     232 Brown              Justy         GC     6    4    4    4     18   Sparky and the Rat Pack
+ 29    7134 LEWIS              ISAIAH        DT     6    6    2    4     18   Detroit Renaissance The Lost Chapter
+ 29     782 Mondal             Snehalata     JF     6    3    3    6     18   Red (Thinkers Version)
+ 29    7179 Gregory            Antonio       DT     6    6    3    3     18   Detroit Renaissance The Lost Chapter
+ 29    7129 Holman             Byron         DT     6    2    6    4     18   Detroit Renaissance The X Factor
+ 29    8516 Wakil              Mohammad      DT     4    4    6    4     18   Detroit Cass Endgame
+ 29    8239 Patel              Dylan         NO     5    6    3    4     18   Jefferstein Bears
+ 29    2594 Smith              Christian     NO     2    4    6    6     18   Nancy Reagan's Fan Club
+ 38    8469 Levy               Nate          PB     5    6    4    2     17   Base M & M
+ 38    8204 Alig               Parker        NO     4    4    3    6     17   Nancy Reagan's Fan Club
+ 38    9047 Lindsey-Lacey      Antonio       DT     5    4    4    4     17   Detroit Renaissance The X Factor
+ 38    6876 Bartlett           Max           NO     4    6    4    3     17   Nancy Reagan's Fan Club
+ 38    8245 Siegel             Samuel        NO     4    6    2    5     17   Brother Martin
+ 43    7671 Gopal              Aakash        AA     4    6    4    2     16   We Stay Hungry
+ 43    9038 Allen              Jayden        DT     3    6    3    4     16   Detroit Renaissance The X Factor
+ 43    8520 Butler-Dawson      Azar          DT     4    4    4    4     16   Detroit Cass Endgame
+ 43    2242 Wei                Andrew        NO     6    4    3    3     16   Brother Martin
+ 43    8051 Morrison           Kade          OC     6    4    2    4     16   Sparky and the Rat Pack
+ 43    8910 Dorcelus-Cetoute   Samuel        PB     2    6    6    2     16   Base M & M
+ 49    8200 Harrison           Marlin        DT     2    4    6    3     15   Detroit Renaissance The Lost Chapter
+ 49    1883 Powell             Erin          NO     3    4    2    6     15   Challenge? Vetoed.
+ 49    8914 Senzon             Makena        PB     2    4    4    5     15   Wait a Secant
+ 49    7043 Motter             Carlito       FK     6    2    3    4     15   Sparky and the Rat Pack
+ 49    8207 Becker             Mason         NO     6    4    3    2     15   Nancy Reagan's Fan Club
+ 49    8527 Tang               Jennifer      AA     5    4    2    4     15   We Devour
+ 49    8515 Walker             Arielle       DT     4    2    3    6     15   Detroit Cass Endgame
+ 49    7583 Espiritu           Reia          SB     4    2    4    5     15   Not Drawing the Line
+ 49    8436 Holst              Mason         AA     3    3    6    3     15   We Stay Hungry
+ 58    1099 Wang               Louise        JF     2    4    6    2     14   Wait a Secant
+ 58    8201 Gordon             Tayshawn      DT     2    2    4    6     14   Detroit Renaissance The X Factor
+ 58    7892 Kahla              Najeeha       SB     4    2    2    6     14   Not Drawing the Line
+ 58    9087 Woodall-Brown      Kaedynce      UH     4    3    3    4     14   Mission Implausible
+ 58    1810 Wilkes             Roy           NO     6    4    2    2     14   Jefferstein Bears
+ 63    2256 Peterson           Goehring      CV     2    3    4    4     13   4 BCAGL + 1 Lakeview SrE
+ 63    2253 McCracken          Cassidy       CV     2    3    4    4     13   4 BCAGL + 1 Lakeview SrE
+ 63    2617 Anderson           Isabelle      NO     2    5    4    2     13   Challenge? Vetoed.
+ 63    8248 Taulli             Andrew        NO     3    4    2    4     13   Brother Martin
+ 67    6899 Maghirang          Mikylla       SB     3    2    4    3     12   Not Drawing the Line
+ 67    9088 Myrick             Mya           UH     3    3    2    4     12   Mission Implausible
+ 67    8645 Pletcher           Ethan         HW     2    2    4    4     12   4 BCAGL + 1 Lakeview SrE
+ 67    7659 DAWSON-HORN        KIAHNA        DT     2    4    4    2     12   Detroit Renaissance The Lost Chapter
+ 67    8249 Taulli             Peter         NO     3    2    4    3     12   Brother Martin
+ 67    8674 Dalmado            Haley         SB     3    5    2    2     12   Not Drawing the Line
+ 73    9085 Hines              Jeniya        UH     4    2    3    2     11   Mission Implausible
+ 73    9089 Anderson           Caris         UH     5    2    2    2     11   Mission Implausible
+                                                                                              Page 2 of 3
+                      2023 AGLOA National Tournament
+                     Senior Division Equations Standings as of 4/24/2023 5:07:27PM
+73   9113 Baker       Tess             NO     2    2    3    4     11   Jefferstein Bears
+73   8223 Hill        Colin            NO     2    2    4    3     11   Brother Martin
+77   9050 Dermody     Alexander        NO     2    4    2    2     10   Jefferstein Bears
+77   9090 Shaw        Dakota           UH     3    2    2    3     10   Silent Knights
+77   9092 Wiggins     Javari           UH     2    2    4    2     10   Silent Knights
+77   9104 Baugh       Recardo          UH     2    2    2    4     10   Silent Knights
+77   1298 McGee       Nathan           HW     2    2    2    4     10   4 BCAGL + 1 Lakeview SrE
+82   9017 Lane        Zania            DT     3    2    2    2      9   Detroit Cass Endgame
+82   9091 Williams    Taylor           UH     3    2    2    2      9   Silent Knights
+84   9086 Rucker      Shyla            UH     2    2    2    2      8   Mission Implausible
+84   9049 Bavido      Mia              NO     2    2    2    2      8   Jefferstein Bears
+84   9013 Hardges     Jayla            DT     2    2    2    2      8   Detroit Cass Endgame
+87   9097 Muhammad    Nisa-Allah       UH     2    2                4   Silent Knights
+
+
+
+
+                                                                                        Page 3 of 3
+

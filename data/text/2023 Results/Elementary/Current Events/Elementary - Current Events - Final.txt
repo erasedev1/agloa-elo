@@ -1,0 +1,147 @@
+                           2023 AGLOA National Tournament
+                      Elementary Division Current Events Standings as of 5/21/2023 4:31:26PM
+Section: A
+Rank     ID Team Name                                                        GEO       1         2     3           4 Total
+   1   2765 #INDIAN                                                          PB      260       257                     517
+   2   2998 Detroit Mackenzie It's All About The Foo                         DT      200       244                     444
+   3   2766 Elon Musk Bought Twitter                                         PB      220       162                     382
+   4   2648 SA CE Cyclones                                                   CM      232       142                     374
+   5   2932 Beijing Gold Medalists                                           WP      232       108                     340
+   6   2978 Detroit Bates Little Birdies                                     DT      206       123                     329
+   7   3040 We CE the News                                                   PB      192        84                     276
+   8   2935 Long Live the Queen!                                             WP      202        68                     270
+   9   2717 BCAGL Defenders                                                  BV      200        57                     257
+  10   2934 Covid Crusaders                                                  WP      170        76                     246
+  10   2901 Long Live the Queen                                              IU      206        40                     246
+  12   2650 SA CE Journalists                                                CM      194        49                     243
+  13   2649 SA CE Crocodiles                                                 CM      190        51                     241
+  14   3046 BCAGL22                                                          BV      146        92                     238
+  15   2716 BCAGL The Price is Wrong                                         BV      170        62                     232
+  16   2639 MNCCS Victors                                                    CC      146        85                     231
+  17   2937 Don't Tweet, Elon!                                               WP      176        50                     226
+  18   2640 MNCCS Little Keeds                                               CC      170        30                     200
+  19   2936 Ukraine Brigade                                                  WP      158        39                     197
+  20   3003 PTC First Class                                                  PH      142        -1                     141
+  21   3059 3 PTC Superstars                                                 PH       98        34                     132
+  22   3061 1 New Brighton ELCE Individual                                   BV       34        27                      61
+
+
+
+
+                                                                                                     Page 1 of 3
+                                2023 AGLOA National Tournament
+                           Elementary Division Current Events Standings as of 5/21/2023 4:31:26PM
+Rank    ID LAST               FIRST              GEO     1     2     3     4 Total Team
+   1   8899 Sambangi          Poojit            PB     60    63                123   #INDIAN
+   2   8446 Rajesh            Ashwath           PB     60    60                120   #INDIAN
+   3   8449 Sundaram          Anishaa           PB     54    56                110   #INDIAN
+   4   8331 Sundar            Neil              CM     48    55                103   SA CE Cyclones
+   5   8661 Murphy            Lincoln           FR     64    38                102   BCAGL Defenders
+   5   9029 Campbell          Ja'Mya            DT     42    60                102   Detroit Mackenzie It's All About The Foo
+   7   8805 Kumaresan         Yakshitha         CM     62    39                101   SA CE Crocodiles
+   8   9030 Davis             Justice           DT     44    54                 98   Detroit Mackenzie It's All About The Foo
+   9   9035 Perry             Alyssa            DT     44    51                 95   Detroit Mackenzie It's All About The Foo
+  10   8874 Milburn           Brett             ML     64    30                 94   Beijing Gold Medalists
+  11   8894 Menon             Roshan            PB     54    39                 93   #INDIAN
+  12   8893 Karthik           Riya              PB     42    48                 90   Elon Musk Bought Twitter
+  13   8703 Harcar            Lina              CV     42    46                 88   BCAGL22
+  14   8889 Chacon            Zoe               PB     48    39                 87   Elon Musk Bought Twitter
+  15   8979 Alva-Wies         Emmanuel          DT     56    27                 83   Detroit Bates Little Birdies
+  16   8838 Ahmad             Idris             DT     34    48                 82   Detroit Bates Little Birdies
+  17   8338 Vemuganti         Srithan           CM     48    31                 79   SA CE Cyclones
+  17   8444 Patil             Arav              PB     50    29                 79   Elon Musk Bought Twitter
+  19   9031 Horne             Michelle          DT     42    36                 78   Detroit Mackenzie It's All About The Foo
+  20   8763 sloan             luke              SV     46    30                 76   Covid Crusaders
+  20   8813 Barski            Lew               MR     44    32                 76   We CE the News
+  22   8770 jacisin           ella anne         SV     48    27                 75   Ukraine Brigade
+  22   8807 Sridhar           Krish             CM     54    21                 75   SA CE Cyclones
+  24   8336 Pradeep           Adhvik            CM     36    37                 73   SA CE Cyclones
+  25   8762 platt             graham            SV     52    20                 72   Long Live the Queen!
+  26   8888 Begur             Neel              PB     32    39                 71   #INDIAN
+  26   9036 Tate              Ladell            DT     28    43                 71   Detroit Mackenzie It's All About The Foo
+  28   8618 Conley            Allison           MN     56    14                 70   Don't Tweet, Elon!
+  28   6802 Gorman            Owen              RO     40    30                 70   SA CE Journalists
+  30   8621 Strickland        Jonah             MN     50    19                 69   Beijing Gold Medalists
+  31   8772 browne            emily             SV     48    18                 66   Beijing Gold Medalists
+  32   8980 Brown             Jaiden            DT     50    15                 65   Detroit Bates Little Birdies
+  32   8896 Muvuti            Zane              PB     38    27                 65   Elon Musk Bought Twitter
+  34   8285 Kopchinsky        Eli               SV     48    14                 62   Long Live the Queen!
+  35   8892 Hallett           Kadence           PB     42    19                 61   Elon Musk Bought Twitter
+  35   8870 Taylor            Luke              NB     34    27                 61   1 New Brighton ELCE Individual
+  37   9041 Tonda             Mara              PH     38    22                 60   3 PTC Superstars
+  37   8693 Yungwirth         Jonathan          AV     40    20                 60   We CE the News
+  37   8793 Wu                Jayden            CC     36    24                 60   MNCCS Victors
+  40   8767 morley            eliza             SV     48    11                 59   Ukraine Brigade
+  41   8173 Harpine           Tyler             AV     44    14                 58   Covid Crusaders
+  41   8826 Wible             Ryan              HI     54     4                 58   Long Live the Queen
+  41   8654 Rager             Brayden           BF     46    12                 58   BCAGL The Price is Wrong
+  41   8790 Wang              Brian             CC     36    22                 58   MNCCS Little Keeds
+  45   8653 Nightingale       Andrew            BF     40    16                 56   BCAGL22
+  45   8784 Ma                George            CC     34    22                 56   MNCCS Victors
+  45   8796 Dasu              Gita              CM     54     2                 56   SA CE Journalists
+  45   8916 Maharajan         Moorthy           SV     36    20                 56   Beijing Gold Medalists
+  45   8639 Douds             Aaron             GC     42    14                 56   Long Live the Queen
+  50   8845 Bragg             Gabe              BE     32    23                 55   BCAGL Defenders
+  50   8041 Woods             Christian         BL     42    13                 55   BCAGL22
+  50   8749 Sambol            Rohn              MO     40    15                 55   Long Live the Queen
+  50   8765 kaye              brennan           SV     34    21                 55   Beijing Gold Medalists
+  54   8799 Dasu              Vani              CM     44     9                 53   SA CE Journalists
+  55   8695 Innocent          Rania             AV     38    14                 52   Don't Tweet, Elon!
+  55   8898 Perez             Jasmine           PB     42    10                 52   We CE the News
+  57   8984 Parks             Raymond           DT     24    27                 51   Detroit Bates Little Birdies
+  57   8864 Brooks            Dominick          SM     46     5                 51   BCAGL The Price is Wrong
+  57   8281 Esni              Rahdin            SV     48     3                 51   Covid Crusaders
+  57   8694 PaterGriggle      Tony              AV     34    17                 51   Long Live the Queen!
+  61   9044 White             Allie             PH     40    10                 50   PTC First Class
+  62   8437 Akbulut           Zeynep            PB     46     3                 49   We CE the News
+  62   8766 acosta            violet            SV     30    19                 49   Don't Tweet, Elon!
+  64   8981 Glenn             Wesley            DT     42     6                 48   Detroit Bates Little Birdies
+  64   8323 Sutter            Cooper            BE     24    24                 48   BCAGL The Price is Wrong
+  64   8702 Taylor            Ian               CV     26    22                 48   BCAGL The Price is Wrong
+  67   8640 Cooke             Ethan             GC     36    11                 47   Long Live the Queen
+  67   8781 Jin               Yiheng            CC     38     9                 47   MNCCS Little Keeds
+  67   8778 Cao               Rosie             CC     44     3                 47   MNCCS Little Keeds
+  70   8619 Hawk              Kaitlynn          MN     32    12                 44   Long Live the Queen!
+  70   8801 Jaganathan        Aayush            CM     46    -2                 44   SA CE Cyclones
+  70   8782 Kou               Jessica           CC     30    14                 44   MNCCS Victors
+  73   9046 Slinin            Ellie             PH     42     1                 43   PTC First Class
+  74   8339 Ma                Bryce             CM     38     4                 42   SA CE Crocodiles
+
+                                                                                                      Page 2 of 3
+                            2023 AGLOA National Tournament
+                       Elementary Division Current Events Standings as of 5/21/2023 4:31:26PM
+ 75   8322 Anderson       Daniel            BE     48    -7                 41   BCAGL Defenders
+ 75   9045 Craig          Jules             PH     34     7                 41   3 PTC Superstars
+ 75   8761 meeder         alexander         SV     36     5                 41   Long Live the Queen!
+ 78   8771 padgelek       lila rebecca      SV     40     0                 40   Ukraine Brigade
+ 79   8789 Tang           Sophie            CC     24    15                 39   MNCCS Victors
+ 79   8895 Mishra         Aadiv             PB     20    19                 39   We CE the News
+ 81   8704 Wallace        Brookelyn         CV     30     8                 38   BCAGL Defenders
+ 81   8769 takac          kathryn           SV     32     6                 38   Covid Crusaders
+ 83   8802 Vimal          Ashwath           CM     26    10                 36   SA CE Journalists
+ 83   8803 Vignesh        Kavin             CM     32     4                 36   SA CE Crocodiles
+ 85   8791 Wu             Brian             CC     30     5                 35   MNCCS Little Keeds
+ 86   8655 Schriver       Wyatt             BF     22    12                 34   BCAGL22
+ 86   8764 sbrolla        alexander         SV     32     2                 34   Don't Tweet, Elon!
+ 88   8775 Bai            Chloe             CC     22    10                 32   MNCCS Victors
+ 88   8804 Byadagi        Anagha            CM     26     6                 32   SA CE Crocodiles
+ 90   9042 Tonda          Sara              PH     26     5                 31   3 PTC Superstars
+ 91   8334 Chowdhary      Rishi             CM     32    -2                 30   SA CE Crocodiles
+ 91   8102 Hoovler        Karissa           LV     34    -4                 30   Long Live the Queen
+ 91   9043 Brantley       Morgan            PH     20    10                 30   PTC First Class
+ 94   8806 Radeev         Mahathi           CM     30    -2                 28   SA CE Journalists
+ 95   8817 Weir           Lincoln           BL     28    -1                 27   BCAGL The Price is Wrong
+ 96   8617 DeCola         Charlotte         MN     22     1                 23   Ukraine Brigade
+ 96   8873 Prosser        Logan             ML           23                 23   Covid Crusaders
+ 98   8615 Jack           Denton            MN     20     1                 21   Don't Tweet, Elon!
+ 98   2094 Williams       Michael           RO     26    -5                 21   BCAGL Defenders
+100   9040 Barber         Clark             PH     24    -5                 19   PTC First Class
+101   8780 Gu             Jasper            CC     22    -9                 13   MNCCS Little Keeds
+102   8819 Martin         Layla             BL            5                  5   BCAGL22
+103   9039 Prather        Jonethan          PH     16   -17                 -1   PTC First Class
+
+
+
+
+                                                                                                  Page 3 of 3
+

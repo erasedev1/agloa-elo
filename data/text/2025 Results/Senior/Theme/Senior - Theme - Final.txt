@@ -1,0 +1,319 @@
+                         2025 AGLOA National Tournament
+                         Senior Division Theme Standings as of 4/28/2025 11:45:50AM
+Section: A
+Rank     ID Team Name                                                     GEO       1     2     3           4 Total
+   1   3982 Rod's Beard                                                   JF      240   158                     398
+   2   4124 Pushin' Pentagon Papers                                       PB      200   171                     371
+   3   3967 MNCCS Zhangerangs                                             CC      212    92                     304
+   4   3809 Georgetowners                                                 WP      154   129                     283
+   4   3994 Quad Aces, Jack Kicker                                        AA      224    59                     283
+   6   3808 Foggy Bottoms                                                 WP      166   115                     281
+   7   3983 Appeal to Practical Lebronsequences                           JF      168    67                     235
+   8   3933 If We Lose, It's John's Fault                                 IU      174    56                     230
+   9   3932 Mr. Clean                                                     IU      150    72                     222
+  10   3972 Northville LeBongo                                            NR      186    31                     217
+  11   3934 Four Large Lads                                               IU      124    81                     205
+  12   3812 Marvel vs. DC                                                 WP      144    55                     199
+  13   4125 #aintnopartylikeaDCparty                                      PB      132    64                     196
+  14   3995 NBA Bryce Youngboys                                           AA      152    39                     191
+  15   3813 Capitol Letters                                               WP      150    29                     179
+  16   3814 PA Theme Senior Combo                                         WP      150    16                     166
+  17   3810 Monumental Health                                             WP      126    37                     163
+  18   4027 Renaissance Goooooooaaaall Set!!!                             DT      112    26                     138
+  19   4005 RRHS Teen Titans                                              RR      124    13                     137
+  20   3735 BCAGL Ind. Sr. Theme                                          BV       98    38                     136
+  21   3733 BCAGL JeffersonΓÇÖs Geniuses                                  BV      104    27                     131
+  22   4014 RRHS Justice League                                           RR      108    11                     119
+  23   4015 RRHS Doom Patrol                                              RR      114   -46                      68
+  24   4018 RRHS Infiity Inc                                              RR       32     7                      39
+
+
+
+
+                                                                                              Page 1 of 6
+                                 2025 AGLOA National Tournament
+                                 Senior Division Theme Standings as of 4/28/2025 11:45:50AM
+Rank     ID LAST                  FIRST             GEO     1     2      3    4 Total Team
+   1    7562   Kim               Timothy          JF     54   48               102    Rod's Beard
+   2    9486   Ho                Olivia           PB     26   63                89    Pushin' Pentagon Papers
+   3    8401   Tseng             Christine        JF     54   30                84    Rod's Beard
+   4    8467   Alondra           Jeremiah         PB     58   24                82    Pushin' Pentagon Papers
+   5    8982   Triplett          Will             JF     50   31                81    Rod's Beard
+   6    7914   Lyon              Heath            SV     42   37                79    PA Theme Senior Combo
+   6    2675   Gao               Kai              PB     34   45                79    Pushin' Pentagon Papers
+   8    8264   Kapoor            Shaurya          MA     42   36                78    Georgetowners
+   8    9177   Byrne             Owen             ML     36   42                78    Foggy Bottoms
+  10    7487   Shaw              Christopher      GC     46   29                75    Mr. Clean
+  10    8414   Tandon            Neal             JF     48   27                75    Appeal to Practical Lebronsequences
+  12    7703   Reddy             Riya             JF     46   28                74    Rod's Beard
+  13    8527   Tang              Jennifer         AA     60   12                72    Quad Aces, Jack Kicker
+  14    2099   Gibson            Sam              BF     44   27                71    BCAGL Ind. Sr. Theme
+  14    7382   Robbert           Daniel           PB     44   27                71    Pushin' Pentagon Papers
+  16    8053   Cao               Iris             CC     40   30                70    MNCCS Zhangerangs
+  16    9872   Scarvel           Jacob            HI     48   22                70    If We Lose, It's John's Fault
+  18    7909   Esni              Arvand           SV     42   27                69    Foggy Bottoms
+  19    7154   Pushpagiri        Ashrith          JF     38   26                64    Appeal to Practical Lebronsequences
+  20    9765   Watt              Kian             SV     18   45                63    Georgetowners
+  21    7718   Ye                Huawei           CC     38   24                62    MNCCS Zhangerangs
+  22    7669   Geyer             Rogan            AA     42   18                60    NBA Bryce Youngboys
+  22    7728   Lee               Victoria         CC     42   18                60    MNCCS Zhangerangs
+  24    9145   Antol             Hunter           HK     30   29                59    Foggy Bottoms
+  25    8262   Schmitz           Nicholas         MA     36   21                57    Foggy Bottoms
+  25    7641   Budaraju          Ramya            NR     42   15                57    Northville LeBongo
+  25    7349   Mohieldin         Amr              JF     36   21                57    Rod's Beard
+  28    8063   Meng              Xuncheng         CC     42   14                56    MNCCS Zhangerangs
+  28    8015   Chen              Ethan            AA     38   18                56    Quad Aces, Jack Kicker
+  28    9188   Lal               Krish            MA     40   16                56    Georgetowners
+  28    7717   Zhang             Ella             CC     50    6                56    MNCCS Zhangerangs
+  32    9979   Richmond          Grant            AA     42   13                55    Quad Aces, Jack Kicker
+  32    7817   Lampus            Jack             KC     16   39                55    Four Large Lads
+  34    9771   Wagner            Zane             HK     36   18                54    Capitol Letters
+  34    8176   Maxim             Sam              ML     22   32                54    Monumental Health
+  36    9187   Koren             Josh             MA     24   29                53    Georgetowners
+  36    8494   Williams-Watson   Trevarus         RR     36   17                53    RRHS Justice League
+  36    7919   Grupp             Maddox           SV     40   13                53    Marvel vs. DC
+  39    1300   Vukovcan          Ryan             HO     40   12                52    BCAGL JeffersonΓÇÖs Geniuses
+  39    7466   Maurer            Ashley           KC     44    8                52    Four Large Lads
+  39    8306   Chattopadhyay     Rehaan           NR     50    2                52    Northville LeBongo
+  39    8542   Lian              Winnie           JA     46    6                52    Quad Aces, Jack Kicker
+  39    9873   Coxe              Abigail          HI     36   16                52    If We Lose, It's John's Fault
+  44    8831   Tonty             Adam             HI     42    9                51    If We Lose, It's John's Fault
+  44   10075   Steele            Sakari           RR     30   21                51    RRHS Teen Titans
+  46    7250   Ramage            Victoria         MO     26   24                50    Mr. Clean
+  46    9493   Winton            Olivia           PB     38   12                50    Pushin' Pentagon Papers
+  46    7851   Jackson           Amelia           GC     32   18                50    Mr. Clean
+  49    8307   Reddy             Rohit            NR     40    9                49    Northville LeBongo
+  49    7465   Rodgers           Liam             KC     36   13                49    Four Large Lads
+  51    9490   Lee               Alain            PB     30   18                48    #aintnopartylikeaDCparty
+  51   10024   Yimer             Mike             AA     38   10                48    Quad Aces, Jack Kicker
+  51    8908   Spence            Ameera           PB     24   24                48    #aintnopartylikeaDCparty
+  54    8537   McKinney          Donovan          RR     46    0                46    RRHS Teen Titans
+  55    7228   Xu                Andy             AA     36    9                45    NBA Bryce Youngboys
+  56    7483   Miller            Isaac            MA     26   18                44    Marvel vs. DC
+  56    8507   Piper             Darius           DT     36    8                44    Renaissance Goooooooaaaall Set!!!
+  56    8978   Wen               Hannah           JF     42    2                44    Appeal to Practical Lebronsequences
+  59    7908   Kravec            Michael          SV     24   19                43    Marvel vs. DC
+  60    8267   Mandani           Samarth          MA     32   10                42    Capitol Letters
+  60    8035   Howlett           Shayne           BL     24   18                42    BCAGL JeffersonΓÇÖs Geniuses
+  60    7597   Sutter            Ava              BE     32   10                42    BCAGL JeffersonΓÇÖs Geniuses
+  60    7912   Lippert           Eli              SV     44   -2                42    Monumental Health
+  64   10130   Bogue             Parker           PB     20   21                41    #aintnopartylikeaDCparty
+  65    8265   Kranyak           Nicholas         MA     34    6                40    PA Theme Senior Combo
+  65    7670   Wu                Jessica          AA     24   16                40    NBA Bryce Youngboys
+  65    9874   Jones             Alivia           HI     28   12                40    If We Lose, It's John's Fault
+  65    9105   Pitts             Jaylen           RR     22   18                40    RRHS Teen Titans
+  69    7489   Hemmerlin         Deckoda          GC     30    9                39    #aintnopartylikeaDCparty
+  69    8736   Bischof           Jarod            HK     42   -3                39    Capitol Letters
+  71    7512   Braidic           Mitchell         MN     42   -6                36    PA Theme Senior Combo
+  71    8493   Caldwell          Jyon             RR     24   12                36    RRHS Justice League
+  73    9719   Novosel           Mirko            MN     30    5                35    Marvel vs. DC
+  74    7600   Ziegler           Hailey           BE     24   10                34    BCAGL Ind. Sr. Theme
+                                                                                                    Page 2 of 6
+                                2025 AGLOA National Tournament
+                                Senior Division Theme Standings as of 4/28/2025 11:45:50AM
+ 74    8511   Ukomadu           Jeniffer        DT       18    16                 34   Renaissance Goooooooaaaall Set!!!
+ 76    8380   Akinyemi          Iyi             NR       28     5                 33   Northville LeBongo
+ 76    9199   Perdue            Brady           MA       30     3                 33   Georgetowners
+ 76    7425   jayaraman         Rohin           SV       24     9                 33   Monumental Health
+ 79   10071   Wiggins           Faith           RR       20    11                 31   RRHS Infiity Inc
+ 79    7601   Noll              Julian          BE       30     1                 31   BCAGL Ind. Sr. Theme
+ 81    7165   Lieu              Hanson          JF       22     6                 28   Appeal to Practical Lebronsequences
+ 82    7791   Orozco            Benjamin        KC       24     3                 27   Four Large Lads
+ 83    7853   Cunningham        Abby            GC       24     2                 26   Mr. Clean
+ 83    7626   Wood              Maxwell         HK       24     2                 26   Monumental Health
+ 83    8299   Iyengar           Sanyog          NR       26     0                 26   Northville LeBongo
+ 86    8528   McConico          Ava             DT       20     5                 25   Renaissance Goooooooaaaall Set!!!
+ 87    8426   Lee               Jayeun          AA       20     4                 24   NBA Bryce Youngboys
+ 87    8293   Manteau           Clayton (Katie) HK       26    -2                 24   Capitol Letters
+ 87    8503   Horne             Shaun           DT       14    10                 24
+ 87    9517   DeLoach           Christopher     RR       30    -6                 24   RRHS Doom Patrol
+ 87    7701   Gandhi            Arav            JF       18     6                 24   Appeal to Practical Lebronsequences
+ 87    7821   Rowles            Dominic         ML       24     0                 24   Marvel vs. DC
+ 93    7469   Bell              Mason           KC        4    18                 22   Four Large Lads
+ 93    8930   Wang              Jeffrey         AA       30    -8                 22   NBA Bryce Youngboys
+ 93    9660   Clement           Olaoluwa        DT       24    -2                 22   Renaissance Goooooooaaaall Set!!!
+ 93    9114   Smith             Dhondre         RR       22     0                 22   RRHS Doom Patrol
+ 97    8635   Mertz             Mia             GC       22    -1                 21   Mr. Clean
+ 97   10077   Peoples           Amir            RR       34   -13                 21   RRHS Doom Patrol
+ 99    7385   Tadiaman          Jana Belle      PB       28    -8                 20   #aintnopartylikeaDCparty
+ 99    7516   Alarcon           Ethan           MN       14     6                 20   Capitol Letters
+101    9759   Pompili           Chris           MA       22    -4                 18   Foggy Bottoms
+102    8134   Rumelfanger       John            HI       20    -3                 17   If We Lose, It's John's Fault
+103   10078   Gaddy             Dereck          RR       30   -15                 15   RRHS Justice League
+103     351   Williams          Brandon         RR       22    -7                 15   RRHS Doom Patrol
+105    9662   Meadows           Toluwaleyi      DT       14    -1                 13   Renaissance Goooooooaaaall Set!!!
+106    7518   Arora-Jain        Divye           MN       22   -12                 10   PA Theme Senior Combo
+107   10068   Scott             Shanea          RR       10    -1                  9   RRHS Justice League
+107    9111   Williams-Watson   Tabyius         RR       14    -5                  9   RRHS Teen Titans
+109   10070   Harten            Tiye            RR       12    -4                  8   RRHS Infiity Inc
+109    9758   Dengel            Fin             MA       12    -4                  8   Monumental Health
+111    9110   Dickerson         Carnell         RR        8    -2                  6   RRHS Justice League
+112    8483   Cooper            Korbin          RW       10    -9                  1   PA Theme Senior Combo
+113    7598   Vinopal           Grace           BE        8   -13                 -5   BCAGL JeffersonΓÇÖs Geniuses
+114    9109   Reese             Parris          RR       12   -21                 -9   RRHS Teen Titans
+115   10076   Thomas            Tavion          RR        6   -20                -14   RRHS Doom Patrol
+
+
+
+
+                                                                                                     Page 3 of 6
+                         2025 AGLOA National Tournament
+                         Senior Division Theme Standings as of 4/28/2025 11:45:50AM
+Section: A
+Rank     ID Team Name                                                     GEO       1     2     3           4 Total
+   1   3982 Rod's Beard                                                   JF      240   158                     398
+   2   4124 Pushin' Pentagon Papers                                       PB      200   171                     371
+   3   3967 MNCCS Zhangerangs                                             CC      212    92                     304
+   4   3809 Georgetowners                                                 WP      154   129                     283
+   4   3994 Quad Aces, Jack Kicker                                        AA      224    59                     283
+   6   3808 Foggy Bottoms                                                 WP      166   115                     281
+   7   3983 Appeal to Practical Lebronsequences                           JF      168    67                     235
+   8   3933 If We Lose, It's John's Fault                                 IU      174    56                     230
+   9   3932 Mr. Clean                                                     IU      150    72                     222
+  10   3972 Northville LeBongo                                            NR      186    31                     217
+  11   3934 Four Large Lads                                               IU      124    81                     205
+  12   3812 Marvel vs. DC                                                 WP      144    55                     199
+  13   4125 #aintnopartylikeaDCparty                                      PB      132    64                     196
+  14   3995 NBA Bryce Youngboys                                           AA      152    39                     191
+  15   3813 Capitol Letters                                               WP      150    29                     179
+  16   3814 PA Theme Senior Combo                                         WP      150    16                     166
+  17   3810 Monumental Health                                             WP      126    37                     163
+  18   4027 Renaissance Goooooooaaaall Set!!!                             DT      112    26                     138
+  19   4005 RRHS Teen Titans                                              RR      124    13                     137
+  20   3735 BCAGL Ind. Sr. Theme                                          BV       98    38                     136
+  21   3733 BCAGL JeffersonΓÇÖs Geniuses                                  BV      104    27                     131
+  22   4014 RRHS Justice League                                           RR      108    11                     119
+  23   4015 RRHS Doom Patrol                                              RR      114   -46                      68
+  24   4018 RRHS Infiity Inc                                              RR       32     7                      39
+
+
+
+
+                                                                                              Page 4 of 6
+                                 2025 AGLOA National Tournament
+                                 Senior Division Theme Standings as of 4/28/2025 11:45:50AM
+Rank     ID LAST                  FIRST             GEO     1     2      3    4 Total Team
+   1    7562   Kim               Timothy          JF     54   48               102    Rod's Beard
+   2    9486   Ho                Olivia           PB     26   63                89    Pushin' Pentagon Papers
+   3    8401   Tseng             Christine        JF     54   30                84    Rod's Beard
+   4    8467   Alondra           Jeremiah         PB     58   24                82    Pushin' Pentagon Papers
+   5    8982   Triplett          Will             JF     50   31                81    Rod's Beard
+   6    7914   Lyon              Heath            SV     42   37                79    PA Theme Senior Combo
+   6    2675   Gao               Kai              PB     34   45                79    Pushin' Pentagon Papers
+   8    8264   Kapoor            Shaurya          MA     42   36                78    Georgetowners
+   8    9177   Byrne             Owen             ML     36   42                78    Foggy Bottoms
+  10    7487   Shaw              Christopher      GC     46   29                75    Mr. Clean
+  10    8414   Tandon            Neal             JF     48   27                75    Appeal to Practical Lebronsequences
+  12    7703   Reddy             Riya             JF     46   28                74    Rod's Beard
+  13    8527   Tang              Jennifer         AA     60   12                72    Quad Aces, Jack Kicker
+  14    2099   Gibson            Sam              BF     44   27                71    BCAGL Ind. Sr. Theme
+  14    7382   Robbert           Daniel           PB     44   27                71    Pushin' Pentagon Papers
+  16    8053   Cao               Iris             CC     40   30                70    MNCCS Zhangerangs
+  16    9872   Scarvel           Jacob            HI     48   22                70    If We Lose, It's John's Fault
+  18    7909   Esni              Arvand           SV     42   27                69    Foggy Bottoms
+  19    7154   Pushpagiri        Ashrith          JF     38   26                64    Appeal to Practical Lebronsequences
+  20    9765   Watt              Kian             SV     18   45                63    Georgetowners
+  21    7718   Ye                Huawei           CC     38   24                62    MNCCS Zhangerangs
+  22    7669   Geyer             Rogan            AA     42   18                60    NBA Bryce Youngboys
+  22    7728   Lee               Victoria         CC     42   18                60    MNCCS Zhangerangs
+  24    9145   Antol             Hunter           HK     30   29                59    Foggy Bottoms
+  25    8262   Schmitz           Nicholas         MA     36   21                57    Foggy Bottoms
+  25    7641   Budaraju          Ramya            NR     42   15                57    Northville LeBongo
+  25    7349   Mohieldin         Amr              JF     36   21                57    Rod's Beard
+  28    8063   Meng              Xuncheng         CC     42   14                56    MNCCS Zhangerangs
+  28    8015   Chen              Ethan            AA     38   18                56    Quad Aces, Jack Kicker
+  28    9188   Lal               Krish            MA     40   16                56    Georgetowners
+  28    7717   Zhang             Ella             CC     50    6                56    MNCCS Zhangerangs
+  32    9979   Richmond          Grant            AA     42   13                55    Quad Aces, Jack Kicker
+  32    7817   Lampus            Jack             KC     16   39                55    Four Large Lads
+  34    9771   Wagner            Zane             HK     36   18                54    Capitol Letters
+  34    8176   Maxim             Sam              ML     22   32                54    Monumental Health
+  36    9187   Koren             Josh             MA     24   29                53    Georgetowners
+  36    8494   Williams-Watson   Trevarus         RR     36   17                53    RRHS Justice League
+  36    7919   Grupp             Maddox           SV     40   13                53    Marvel vs. DC
+  39    1300   Vukovcan          Ryan             HO     40   12                52    BCAGL JeffersonΓÇÖs Geniuses
+  39    7466   Maurer            Ashley           KC     44    8                52    Four Large Lads
+  39    8306   Chattopadhyay     Rehaan           NR     50    2                52    Northville LeBongo
+  39    8542   Lian              Winnie           JA     46    6                52    Quad Aces, Jack Kicker
+  39    9873   Coxe              Abigail          HI     36   16                52    If We Lose, It's John's Fault
+  44    8831   Tonty             Adam             HI     42    9                51    If We Lose, It's John's Fault
+  44   10075   Steele            Sakari           RR     30   21                51    RRHS Teen Titans
+  46    7250   Ramage            Victoria         MO     26   24                50    Mr. Clean
+  46    9493   Winton            Olivia           PB     38   12                50    Pushin' Pentagon Papers
+  46    7851   Jackson           Amelia           GC     32   18                50    Mr. Clean
+  49    8307   Reddy             Rohit            NR     40    9                49    Northville LeBongo
+  49    7465   Rodgers           Liam             KC     36   13                49    Four Large Lads
+  51    9490   Lee               Alain            PB     30   18                48    #aintnopartylikeaDCparty
+  51   10024   Yimer             Mike             AA     38   10                48    Quad Aces, Jack Kicker
+  51    8908   Spence            Ameera           PB     24   24                48    #aintnopartylikeaDCparty
+  54    8537   McKinney          Donovan          RR     46    0                46    RRHS Teen Titans
+  55    7228   Xu                Andy             AA     36    9                45    NBA Bryce Youngboys
+  56    7483   Miller            Isaac            MA     26   18                44    Marvel vs. DC
+  56    8507   Piper             Darius           DT     36    8                44    Renaissance Goooooooaaaall Set!!!
+  56    8978   Wen               Hannah           JF     42    2                44    Appeal to Practical Lebronsequences
+  59    7908   Kravec            Michael          SV     24   19                43    Marvel vs. DC
+  60    8267   Mandani           Samarth          MA     32   10                42    Capitol Letters
+  60    8035   Howlett           Shayne           BL     24   18                42    BCAGL JeffersonΓÇÖs Geniuses
+  60    7597   Sutter            Ava              BE     32   10                42    BCAGL JeffersonΓÇÖs Geniuses
+  60    7912   Lippert           Eli              SV     44   -2                42    Monumental Health
+  64   10130   Bogue             Parker           PB     20   21                41    #aintnopartylikeaDCparty
+  65    8265   Kranyak           Nicholas         MA     34    6                40    PA Theme Senior Combo
+  65    7670   Wu                Jessica          AA     24   16                40    NBA Bryce Youngboys
+  65    9874   Jones             Alivia           HI     28   12                40    If We Lose, It's John's Fault
+  65    9105   Pitts             Jaylen           RR     22   18                40    RRHS Teen Titans
+  69    7489   Hemmerlin         Deckoda          GC     30    9                39    #aintnopartylikeaDCparty
+  69    8736   Bischof           Jarod            HK     42   -3                39    Capitol Letters
+  71    7512   Braidic           Mitchell         MN     42   -6                36    PA Theme Senior Combo
+  71    8493   Caldwell          Jyon             RR     24   12                36    RRHS Justice League
+  73    9719   Novosel           Mirko            MN     30    5                35    Marvel vs. DC
+  74    7600   Ziegler           Hailey           BE     24   10                34    BCAGL Ind. Sr. Theme
+                                                                                                    Page 5 of 6
+                                2025 AGLOA National Tournament
+                                Senior Division Theme Standings as of 4/28/2025 11:45:50AM
+ 74    8511   Ukomadu           Jeniffer        DT       18    16                 34   Renaissance Goooooooaaaall Set!!!
+ 76    8380   Akinyemi          Iyi             NR       28     5                 33   Northville LeBongo
+ 76    9199   Perdue            Brady           MA       30     3                 33   Georgetowners
+ 76    7425   jayaraman         Rohin           SV       24     9                 33   Monumental Health
+ 79   10071   Wiggins           Faith           RR       20    11                 31   RRHS Infiity Inc
+ 79    7601   Noll              Julian          BE       30     1                 31   BCAGL Ind. Sr. Theme
+ 81    7165   Lieu              Hanson          JF       22     6                 28   Appeal to Practical Lebronsequences
+ 82    7791   Orozco            Benjamin        KC       24     3                 27   Four Large Lads
+ 83    7853   Cunningham        Abby            GC       24     2                 26   Mr. Clean
+ 83    7626   Wood              Maxwell         HK       24     2                 26   Monumental Health
+ 83    8299   Iyengar           Sanyog          NR       26     0                 26   Northville LeBongo
+ 86    8528   McConico          Ava             DT       20     5                 25   Renaissance Goooooooaaaall Set!!!
+ 87    8426   Lee               Jayeun          AA       20     4                 24   NBA Bryce Youngboys
+ 87    8293   Manteau           Clayton (Katie) HK       26    -2                 24   Capitol Letters
+ 87    8503   Horne             Shaun           DT       14    10                 24
+ 87    9517   DeLoach           Christopher     RR       30    -6                 24   RRHS Doom Patrol
+ 87    7701   Gandhi            Arav            JF       18     6                 24   Appeal to Practical Lebronsequences
+ 87    7821   Rowles            Dominic         ML       24     0                 24   Marvel vs. DC
+ 93    7469   Bell              Mason           KC        4    18                 22   Four Large Lads
+ 93    8930   Wang              Jeffrey         AA       30    -8                 22   NBA Bryce Youngboys
+ 93    9660   Clement           Olaoluwa        DT       24    -2                 22   Renaissance Goooooooaaaall Set!!!
+ 93    9114   Smith             Dhondre         RR       22     0                 22   RRHS Doom Patrol
+ 97    8635   Mertz             Mia             GC       22    -1                 21   Mr. Clean
+ 97   10077   Peoples           Amir            RR       34   -13                 21   RRHS Doom Patrol
+ 99    7385   Tadiaman          Jana Belle      PB       28    -8                 20   #aintnopartylikeaDCparty
+ 99    7516   Alarcon           Ethan           MN       14     6                 20   Capitol Letters
+101    9759   Pompili           Chris           MA       22    -4                 18   Foggy Bottoms
+102    8134   Rumelfanger       John            HI       20    -3                 17   If We Lose, It's John's Fault
+103   10078   Gaddy             Dereck          RR       30   -15                 15   RRHS Justice League
+103     351   Williams          Brandon         RR       22    -7                 15   RRHS Doom Patrol
+105    9662   Meadows           Toluwaleyi      DT       14    -1                 13   Renaissance Goooooooaaaall Set!!!
+106    7518   Arora-Jain        Divye           MN       22   -12                 10   PA Theme Senior Combo
+107   10068   Scott             Shanea          RR       10    -1                  9   RRHS Justice League
+107    9111   Williams-Watson   Tabyius         RR       14    -5                  9   RRHS Teen Titans
+109   10070   Harten            Tiye            RR       12    -4                  8   RRHS Infiity Inc
+109    9758   Dengel            Fin             MA       12    -4                  8   Monumental Health
+111    9110   Dickerson         Carnell         RR        8    -2                  6   RRHS Justice League
+112    8483   Cooper            Korbin          RW       10    -9                  1   PA Theme Senior Combo
+113    7598   Vinopal           Grace           BE        8   -13                 -5   BCAGL JeffersonΓÇÖs Geniuses
+114    9109   Reese             Parris          RR       12   -21                 -9   RRHS Teen Titans
+115   10076   Thomas            Tavion          RR        6   -20                -14   RRHS Doom Patrol
+
+
+
+
+                                                                                                     Page 6 of 6
+

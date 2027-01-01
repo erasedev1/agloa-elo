@@ -1,0 +1,129 @@
+                             2026 AGLOA National Tournament
+                            Senior Division Equations Standings as of 4/27/2026 1:16:51PM
+Rank     ID LAST                 FIRST            GEO    1     2    3     4 Total Team
+  1     7728   Lee               Victoria        CC     6    6    6    6     24   MNCCS Kaboom
+  1     7718   Ye                Huawei          CC     6    6    6    6     24   MNCCS Kaboom
+  1     7720   Tian              Haochen         CC     6    6    6    6     24   MNCCS Kaboom
+  4     9486   Ho                Olivia          PB     5    6    6    6     23   Base Muffin
+  4     8426   Lee               Jayeun          AA     6    6    5    6     23   Ginnickgagap
+  4     7716   Gong              Ada             CC     6    5    6    6     23   MNCCS Kaboom
+  7     8186   Calderon          Gabriela        NR     4    6    6    6     22   Northville Odin Din Done
+  7     7717   Zhang             Ella            CC     4    6    6    6     22   MNCCS Kaboom
+  7     7887   Miller            Christian       SB     6    4    6    6     22   Not Curious Anymore
+  7     8527   Tang              Jennifer        AA     6    6    6    4     22   Ginnickgagap
+  7     9664   Roberts           Elise           DT     4    6    6    6     22   Ren Flokirkenuinely
+ 12     9578   Roy               Jayden          JA     6    5    6    4     21   High Cortisol
+ 12    10482   Tseng             Christine       JF     6    4    6    5     21   The AvenGers
+ 12    10321   Barnwal           Arihan          PB     5    4    6    6     21   Base Muffin
+ 15     7448   Ledet             Cruz            NO     6    6    4    4     20   Krewe de Cubes
+ 15     8547   Nguyen            Leo             JA     6    6    6    2     20   High Cortisol
+ 15     8294   Prescott          Annelise        NR     6    4    4    6     20   Northville Odin Din Done
+ 15     8063   Meng              Xuncheng        CC     4    6    6    4     20   Kablaow
+ 19     8542   Lian              Winnie          JA     4    5    6    4     19   High Cortisol
+ 19     9577   Wu                Vincent         JA     6    4    3    6     19   High Cortisol
+ 19    10475   Mohieldin         Amr             JF     5    6    3    5     19   The AvenGers
+ 19    10461   Chakravarty       Ujesh           JF     4    5    4    6     19   The AvenGers
+ 19     8082   Yu                Andy            CC     6    2    6    5     19   Kablaow
+ 19     8430   Iyer              Tarun           AA     6    6    5    2     19   Tarun Tarun Tarun Sahur
+ 19     8147   Pochhareddy       Anvesh          NR     6    4    4    5     19   Northville Sonic No More Knuckles
+ 19     7669   Geyer             Rogan           AA     6    4    4    5     19   Ginnickgagap
+ 19     8431   Jovanovic         Luka            AA     2    5    6    6     19   Tarun Tarun Tarun Sahur
+ 19     7670   Wu                Jessica         AA     4    3    6    6     19   Ginnickgagap
+ 19     9016   Jacy              Onanna          DT     4    3    6    6     19   Cass No Technique; All Skill
+ 19     2528   Lee               Caleb           AA     2    6    5    6     19   Tarun Tarun Tarun Sahur
+ 19     8300   Karanth           Puneet          NR     2    6    6    5     19   Northville Odin Din Done
+ 32     8218   Farnsworth        Jane            NO     5    3    6    4     18   Krewe de Cubes
+ 32     9660   Clement           Olaoluwa        DT     6    4    6    2     18   Ren Flokirkenuinely
+ 32    10011   Krosuru           Ishaan          JA     6    2    5    5     18   High Cortisol
+ 32     9018   Saeed             Zahid           DT     4    6    6    2     18   Cass No Technique; All Skill
+ 32     8148   Akinyemi          Ayo             NR     4    4    4    6     18   Northville Sonic No More Knuckles
+ 32     7928   Kauffman          Seth            MO     3    4    6    5     18   Shrek the Halls
+ 32     7699   White             Caleb           JF     3    5    6    4     18   EQ Tastes Better than Prop
+ 32    10479   Reddy             Riya            JF     2    4    6    6     18   The AvenGers
+ 32     8306   Chattopadhyay     Rehaan          NR     6    3    4    5     18   Northville Odin Din Done
+ 41     9602   Aricioglu         Burak           AA     4    6    4    3     17   Tarun Tarun Tarun Sahur
+ 41     7890   Dewey             Connor          SB     2    3    6    6     17   Not Curious Anymore
+ 41     8052   Li                Yitong          CC     4    5    6    2     17   Kablaow
+ 41     8247   Stein             Amelia          NO     5    2    5    5     17   Krewe de Cubes
+ 41     9003   Jamadagni         Pradyumna       NR     4    4    3    6     17   Northville Sonic No More Knuckles
+ 41     7889   Roussell          Kevin           SB     6    6    2    3     17   Not Curious Anymore
+ 41     8937   Zheng             Sophia          AA     2    6    3    6     17   Tarun Tarun Tarun Sahur
+ 41     8905   Rawlik            Tessa           PB     3    6    4    4     17   Base Muffin
+ 41     8808   Zhao              Diane           CC     4    3    4    6     17   Kablaow
+ 41     9580   Saichandran       Vansh           NR     4    4    4    5     17   Northville Sonic No More Knuckles
+ 41     8232   McCammon          Cate            NO     4    6    4    3     17   Krewe de Cubes
+ 41     9019   Young             Morgan          DT     6    2    3    6     17   Cass No Technique; All Skill
+ 41     8511   Ukomadu           Jeniffer        DT     4    6    2    5     17   Ren Flokirkenuinely
+ 41    10414   Vu                Alvin           SB     6    6    2    3     17   Not Curious Anymore
+ 55     9633   Sarkar            Mrittika        DT     2    6    4    4     16   Cass No Technique; All Skill
+ 55     8982   Triplett          Will            JF     3    5    5    3     16   The AvenGers
+ 55    10132   Martin Verdecie   Dante           PB     4    5    2    5     16   Base Muffin
+ 55     7641   Budaraju          Ramya           NR     5    2    3    6     16   Northville Odin Din Done
+ 55     7159   Lin               Jeremy          JF     2    4    6    4     16   EQ Tastes Better than Prop
+ 55     8132   Yorns             Peyton          MO     2    6    4    4     16   Shrek the Halls
+ 61    10131   Roland            Jarrett         PB     3    6    4    2     15   Base Muffin
+ 61    10466   Gandhi            Arav            JF     5    4    2    4     15   EQ Tastes Better than Prop
+ 61     8930   Wang              Jeffrey         AA     6    3    4    2     15   Ginnickgagap
+ 61     7923   Whippo            Joey            MO     4    3    4    4     15   Shrek the Halls
+ 61     9339   Conti             Angelo          MO     4    2    6    3     15   Shrek the Halls
+ 61     7821   Rowles            Dominic         ML     5    3    4    3     15   Nothing Remainders
+ 67     8528   McConico          Ava             DT     2    6    4    2     14   Ren Flokirkenuinely
+ 67     7810   Chacon            Ethan           MN     6    2    4    2     14   Very-ations
+ 67    10471   Lieu              Hanson          JF     6    3    2    3     14   EQ Tastes Better than Prop
+ 67    10467   He                Keren           JF     2    6    2    4     14   EQ Tastes Better than Prop
+ 67     8151   Rayathatha        Ashni           NR     3    4    4    3     14   Northville Sonic No More Knuckles
+ 67     8507   Piper             Darius          DT     4    2    4    4     14   Ren Flokirkenuinely
+ 67    10439   Reason            Dante           DT     3    2    4    5     14   Cass No Technique; All Skill
+ 67     8176   Maxim             Sam             ML     4    3    4    3     14   Nothing Remainders
+                                                                                               Page 2 of 7
+                             2026 AGLOA National Tournament
+                            Senior Division Equations Standings as of 4/27/2026 1:16:51PM
+  67    9054   Matthews         Benjamin         NO     6    2    2    4     14    Krewe de Cubes
+  67    7853   Cunningham       Abby             GC     5    4    3    2     14    GCf + PoB
+  67    8114   Jamhour          Jenna            SB     5    4    3    2     14    Not Curious Anymore
+  78    9177   Byrne            Owen             ML     4    5    2    2     13    Nothing Remainders
+  78   10452   Lillard          Malik            DT     3    2    2    6     13    BC Senior Individual Equations
+  78    7914   Lyon             Heath            SV     4    2    5    2     13    Nothing Remainders
+  78    8366   Watterson        Ben              ML     4    3    2    4     13    Nothing Remainders
+  78    7385   Tadiaman         Jana             PB     3    4    2    4     13    GCf + PoB
+  78   10252   Zito             Kylie            HO     4    4    2    3     13    BC Senior Individual Equations
+  84    8483   Cooper           Korbin           RW     4    2    2    4     12    Very-ations
+  84    8057   Bai              Yushi            CC     2    4    2    4     12    Kablaow
+  84    7619   McKinney         Mark             MO     2    3    2    5     12    Shrek the Halls
+  84   10251   Chen             Eileen           HO     2    4    4    2     12    BC Senior Individual Equations
+  88    8503   Horne            Shaun            DT     2    2    5    2     11    BC Senior Individual Equations
+  88    7489   Hemmerlin        Deckoda          GC     2    2    2    5     11    GCf + PoB
+  88    8707   Cairns           Liam             CV     3    2    4    2     11    BC Senior Individual Equations
+  88    7908   Kravec           Michael          SV     4    3    2    2     11    Very-ations
+  88    9192   Portoulas        Felicity         LP     2    2    4    3     11    Very-ations
+  93    8485   Baldwin          Carter           RW     2    2    2    4     10    Very-ations
+Section: A
+Rank     ID Team Name                                                        GEO      1      2    3       4 Total
+  1     362 Ginnickgagap                                                     AA      28     22   25      23    98
+  2     644 Northville Odin Din Done                                         NR      23     21   23      28    95
+  3     552 The AvenGers                                                     JF      20     24   24      25    93
+  4     562 Base Muffin                                                      PB      20     27   22      23    92
+  5     438 Not Curious Anymore                                              SB      25     23   19      20    87
+  6       6 Krewe de Cubes                                                   NO      26     19   21      20    86
+  7     633 Ren Flokirkenuinely                                              DT      20     24   22      19    85
+  7     391 Kablaow                                                          CC      20     20   24      21    85
+  9     181 Shrek the Halls                                                  IU      15     18   22      21    76
+ 10     484 BC Senior Individual Equations                                   ZZ      14     14   17      15    60
+ 11     653 GCf + PoB                                                        ZZ      10     10    7      11    38
+
+Section: B
+Rank     ID Team Name                                                        GEO      1      2    3       4 Total
+  1     390 MNCCS Kaboom                                                     CC      28     29   30      30   117
+  2     618 High Cortisol                                                    JA      28     22   26      21    97
+  3     363 Tarun Tarun Tarun Sahur                                          AA      16     29   23      23    91
+  4     639 Northville Sonic No More Knuckles                                NR      21     20   19      25    85
+  5     621 Cass No Technique; All Skill                                     DT      19     19   23      23    84
+  6     553 EQ Tastes Better than Prop                                       JF      18     22   18      19    77
+  7     103 Nothing Remainders                                               WP      21     16   17      14    68
+  8     101 Very-ations                                                      WP      18     11   14      15    58
+
+
+
+
+                                                                                                 Page 3 of 7
+

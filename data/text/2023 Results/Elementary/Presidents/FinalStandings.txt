@@ -1,0 +1,232 @@
+                          2023 AGLOA National Tournament
+                       Elementary Division Presidents Standings as of 5/21/2023 4:31:55PM
+Section: A
+Rank     ID Team Name                                                       GEO       1       2     3           4 Total
+   1   2981 Northville Legends                                              NR      254     300                     554
+   2   2923 Iconic                                                          AA      236     308                     544
+   3   2895 The Honest Abes                                                 IU      230     280                     510
+   4   2925 Nacho Average Team                                              AA      238     270                     508
+   5   2769 Anonymous Winners                                               PB      246     256                     502
+   6   2770 Jefferson Was Down in Ohio                                      PB      208     240                     448
+   7   2679 Piece of Pi                                                     SB      208     234                     442
+   8   2896 Zach Attack!                                                    IU      190     250                     440
+   9   2645 SA Prez Panthers                                                CM      224     214                     438
+  10   3017 SPXYZ Affairs                                                   NO      226     208                     434
+  11   2641 MNCCS Bing Chilling Lovers                                      CC      158     202                     360
+  12   2771 AZM + 2                                                         PB      170     184                     354
+  12   3019 St. Philip Neri - Hynes                                         NO      178     176                     354
+  12   2983 Northville Anonymous                                            NR      160     194                     354
+  15   2970 Maxes and the Crew                                              JF      136     216                     352
+  16   2646 SA Prez Pros                                                    CM      160     186                     346
+  17   2918 Buchanan's Butterbeer                                           WP      162     180                     342
+  18   2919 Lincoln's Lemonade                                              WP      156     162                     318
+  19   2751 BCAGL Founding Fathers                                          BV      152     142                     294
+  19   3020 Go BOLD or Go Home                                              NO      130     164                     294
+  21   2920 Pierce's Pumpkin Spice Lattes                                   WP      148     144                     292
+  22   3018 Christian Brothers                                              NO      118     142                     260
+  23   2647 SA Prez People                                                  CM      126     130                     256
+  23   2740 BCAGL The Roosevelts                                            BV       92     164                     256
+  25   2906 MNCCS Attack on Straw Hats                                      CC      112     120                     232
+  25   2745 BCAGL Bull Moose                                                BV       98     134                     232
+  27   2743 BCAGL Taft's Tubs                                               BV      108      90                     198
+  28   2753 BCAGL Inaugural Addresses                                       BV      100      84                     184
+  29   2755 BCAGL Farewell Addresses                                        BV       60      84                     144
+  30   2921 3 WPAGL + 2 BCAGL ELEM PRES INDIVIDUALS                         WP       64      72                     136
+  31   3003 PTC First Class                                                 PH       60      68                     128
+  32   3060 1 Beaver + 1 Mercer + 1 Detroit EL Prez                                  48      52                     100
+  33   2998 Detroit Mackenzie It's All About The Foo                        DT       36      50                      86
+  34   3059 3 PTC Superstars                                                PH       48      32                      80
+  35   2979 Detroit Bennett Eagles                                          DT       32      40                      72
+
+
+
+
+                                                                                                  Page 1 of 4
+                                  2023 AGLOA National Tournament
+                               Elementary Division Presidents Standings as of 5/21/2023 4:31:55PM
+Rank    ID LAST                 FIRST              GEO     1     2     3      4 Total Team
+   1   8666 Tustin              Alexander         SR     58    70                128   The Honest Abes
+   2   8111 McMullin            Jack              SB     58    70                128   Piece of Pi
+   3   8155 Wu                  Tony              NR     66    60                126   Northville Legends
+   3   8420 Wang                Benjamin          AA     68    58                126   Nacho Average Team
+   5   8449 Sundaram            Anishaa           PB     62    62                124   Anonymous Winners
+   5   8924 Wang                Kate              AA     58    66                124   Iconic
+   7   8152 Jin                 Eric              NR     54    68                122   Northville Legends
+   7   8926 Sharma              Vihaan            AA     56    66                122   Iconic
+   9   8894 Menon               Roshan            PB     54    66                120   Jefferson Was Down in Ohio
+  10   8421 Chen                Varick            AA     52    66                118   Nacho Average Team
+  10   8157 Ishar               Harman            NR     50    68                118   Northville Legends
+  12   8870 Taylor              Luke              NB     54    60                114   BCAGL Founding Fathers
+  13   8156 Mahngar             Navraj            NR     50    62                112   Northville Legends
+  13   8331 Sundar              Neil              CM     54    58                112   SA Prez Panthers
+  13   8678 Brocklehurst        Penn              LV     54    58                112   Zach Attack!
+  16   8066 Mou                 Aiden             CC     40    70                110   MNCCS Bing Chilling Lovers
+  16   8136 Lowry               Kaleb             HI     54    56                110   The Honest Abes
+  18   8253 Wever               James             NO     64    44                108   SPXYZ Affairs
+  18   9067 Radish              Felix             NO     54    54                108   St. Philip Neri - Hynes
+  20   8928 Chowdhury           Priyam            AA     46    60                106   Iconic
+  20   8999 Geng                Landen            NR     48    58                106   Northville Anonymous
+  20   8888 Begur               Neel              PB     42    64                106   Anonymous Winners
+  20   8943 Ramesh              Vedant            JF     44    62                106   Maxes and the Crew
+  24   8897 Park                Mason             PB     50    54                104   AZM + 2
+  24   8339 Ma                  Bryce             CM     52    52                104   SA Prez Panthers
+  24   8890 Chan                Katherine         PB     48    56                104   Jefferson Was Down in Ohio
+  27   8927 Sivaramakrishnan    Siddharth         AA     42    60                102   Iconic
+  27   8768 zimmerman           breanna           SV     42    60                102   Lincoln's Lemonade
+  29   8024 Neal                Zachary           KC     40    58                 98   The Honest Abes
+  29   8718 Haug                Maverick          KC     46    52                 98   The Honest Abes
+  31   8444 Patil               Arav              PB     46    48                 94   Anonymous Winners
+  31   8425 Iyer                Arjun             AA     44    50                 94   Nacho Average Team
+  33   8224 Hodgdon             Hannah            NO     42    50                 92   SPXYZ Affairs
+  33   8997 Liang               Andrew            NR     38    54                 92   Northville Anonymous
+  35   8336 Pradeep             Adhvik            CM     36    54                 90   SA Prez Panthers
+  35   8899 Sambangi            Poojit            PB     56    34                 90   Anonymous Winners
+  35   8893 Karthik             Riya              PB     38    52                 90   Jefferson Was Down in Ohio
+  35   8749 Sambol              Rohn              MO     42    48                 90   Zach Attack!
+  35   8246 Sparacello          Lucy              NO     38    52                 90   SPXYZ Affairs
+  35   8889 Chacon              Zoe               PB     44    46                 90   Jefferson Was Down in Ohio
+  35   8925 Lee                 Jaeyoung          AA     34    56                 90   Iconic
+  42   8424 Jayasundera         Nilshan           AA     36    52                 88   Nacho Average Team
+  42   8446 Rajesh              Ashwath           PB     40    48                 88   Anonymous Winners
+  42   8112 Watson              Bryce             SB     34    54                 88   Piece of Pi
+  42   8669 Mitchell            Karter            SB     52    36                 88   Piece of Pi
+  42   9068 Hinrichs            Rachel            NO     44    44                 88   Go BOLD or Go Home
+  47   8102 Hoovler             Karissa           LV     24    60                 84   Zach Attack!
+  47   8716 Saylor              Xander            KC     38    46                 84   Zach Attack!
+  47   8670 Sibal               Ian               SB     46    38                 84   Piece of Pi
+  47   8826 Wible               Ryan              HI     42    42                 84   AZM + 2
+  51   8206 Bartlett            Lucie             NO     40    42                 82   St. Philip Neri - Hynes
+  51   8931 He                  Andy              AA     38    44                 82   Nacho Average Team
+  51   9062 Bertucci            Andrew            NO     52    30                 82   SPXYZ Affairs
+  51   8694 PaterGriggle        Tony              AV     36    46                 82   Buchanan's Butterbeer
+  51   8998 Patel               Vindhya           NR     30    52                 82   Northville Anonymous
+  56   8240 Petrov              Evangelina        NO     38    42                 80   St. Philip Neri - Hynes
+  56   8802 Vimal               Ashwath           CM     46    34                 80   SA Prez Pros
+  56   8825 Wible               Matthew           HI     34    46                 80   AZM + 2
+  56   8772 browne              emily             SV     44    36                 80   Buchanan's Butterbeer
+  60   8799 Dasu                Vani              CM     34    44                 78   SA Prez People
+  60   8215 Dimm                Henry             NO     30    48                 78   Christian Brothers
+  62   8995 He                  Heidi             NR     34    42                 76   Northville Legends
+  62   8135 Malhi               Kabir             HI     32    44                 76   The Honest Abes
+  62   8762 platt               graham            SV     36    40                 76   Buchanan's Butterbeer
+  65   8945 Triplett            Max               JF     32    42                 74   Maxes and the Crew
+  65   8848 McGraw              Jamie             BE     36    38                 74   BCAGL The Roosevelts
+  65   8769 takac               kathryn           SV     32    42                 74   Lincoln's Lemonade
+  68   8873 Prosser             Logan             ML     28    44                 72   Pierce's Pumpkin Spice Lattes
+  68   8654 Rager               Brayden           BF     22    50                 72   BCAGL The Roosevelts
+  68   8807 Sridhar             Krish             CM     32    40                 72   SA Prez Pros
+  71   8617 DeCola              Charlotte         MN     34    36                 70   Pierce's Pumpkin Spice Lattes
+  71   8061 Wen                 Nathan            CC     36    34                 70   MNCCS Bing Chilling Lovers
+  71   8784 Ma                  George            CC     38    32                 70   MNCCS Attack on Straw Hats
+  71   8710 Smith               Sophia            KC     32    38                 70   Zach Attack!
+
+                                                                                                        Page 2 of 4
+                                2023 AGLOA National Tournament
+                             Elementary Division Presidents Standings as of 5/21/2023 4:31:55PM
+ 71   8338 Vemuganti          Srithan           CM     46    24                 70   SA Prez Panthers
+ 76   8805 Kumaresan          Yakshitha         CM     26    42                 68   SA Prez Pros
+ 76   8806 Radeev             Mahathi           CM     24    44                 68   SA Prez Pros
+ 76   8083 Childers           Isaiah            ME     36    32                 68   1 Beaver + 1 Mercer + 1 Detroit EL Prez
+ 76   9069 Morice             Monticello        NO     34    34                 68   Go BOLD or Go Home
+ 80   8975 Cao                Ella              JF     22    44                 66   Maxes and the Crew
+ 80   8946 Troung             Lucas             JF     30    36                 66   Maxes and the Crew
+ 82   8090 Wang               Alice             CC     30    34                 64   MNCCS Bing Chilling Lovers
+ 82   8714 Serafine           Andrew            KC     28    36                 64   SA Prez People
+ 82   9064 Balash             Jeffrey           NO     30    34                 64   Christian Brothers
+ 85   8801 Jaganathan         Aayush            CM     36    26                 62   SA Prez Panthers
+ 85   8065 Lee                Alaina            CC     26    36                 62   MNCCS Bing Chilling Lovers
+ 85   9063 Denning            Mercie            NO     30    32                 62   SPXYZ Affairs
+ 85   8895 Mishra             Aadiv             PB     32    30                 62   AZM + 2
+ 85   8311 Fontaine           Michael           BE     16    46                 62   BCAGL Bull Moose
+ 90   8695 Innocent           Rania             AV     38    22                 60   Pierce's Pumpkin Spice Lattes
+ 91   8793 Wu                 Jayden            CC     24    34                 58   MNCCS Attack on Straw Hats
+ 91   8803 Vignesh            Kavin             CM     32    26                 58   SA Prez Pros
+ 91   8323 Sutter             Cooper            BE     28    30                 58   BCAGL Founding Fathers
+ 91   8173 Harpine            Tyler             AV     22    36                 58   Buchanan's Butterbeer
+ 95   8796 Dasu               Gita              CM     28    28                 56   SA Prez People
+ 95   9065 Bertucci           Lily              NO     30    26                 56   St. Philip Neri - Hynes
+ 97   8058 Wu                 Amira             CC     26    28                 54   MNCCS Bing Chilling Lovers
+ 97   8770 jacisin            ella anne         SV     40    14                 54   Lincoln's Lemonade
+ 97   8667 Alphonso           Arabella          SB     18    36                 54   Piece of Pi
+100   8861 Hannah             Natalie           BE     28    24                 52   3 WPAGL + 2 BCAGL ELEM PRES INDIVIDUALS
+100   8851 Bixler             Liliana           BE     30    22                 52   BCAGL Bull Moose
+100   8214 Delbert            Holden            NO     22    30                 52   Christian Brothers
+100   9071 Wiggins            Trip              NO     16    36                 52   Go BOLD or Go Home
+104   9070 Spreen             Aubrey            NO     20    30                 50   Go BOLD or Go Home
+104   9000 Babichev           Artem             NR     36    14                 50   Northville Anonymous
+104   8781 Jin                Yiheng            CC     26    24                 50   MNCCS Attack on Straw Hats
+104   8847 Rodgers            Henry             BE     18    32                 50   BCAGL The Roosevelts
+104   8314 Rader              Ryland            BE     32    18                 50   BCAGL Founding Fathers
+109   8662 VanDeCar           Katelyn           FR     28    20                 48   BCAGL Taft's Tubs
+109   8844 O'Neill            Emmett            BE     26    22                 48   BCAGL Inaugural Addresses
+109   8621 Strickland         Jonah             MN     30    18                 48   Lincoln's Lemonade
+109   8619 Hawk               Kaitlynn          MN     24    24                 48   Pierce's Pumpkin Spice Lattes
+113   8322 Anderson           Daniel            BE     18    28                 46   BCAGL Taft's Tubs
+113   8618 Conley             Allison           MN     24    22                 46   Buchanan's Butterbeer
+113   2094 Williams           Michael           RO     20    26                 46   BCAGL Bull Moose
+116   8898 Perez              Jasmine           PB     24    20                 44   Jefferson Was Down in Ohio
+116   8316 Boser              Amelia            BE     28    16                 44   BCAGL Inaugural Addresses
+116   8849 Farmer             Julian            BE     26    18                 44   BCAGL Bull Moose
+119   8310 Selepec            Jackson           BE     20    22                 42   BCAGL Founding Fathers
+119   9043 Brantley           Morgan            PH     24    18                 42   PTC First Class
+119   8874 Milburn            Brett             ML     24    18                 42   Pierce's Pumpkin Spice Lattes
+122   8944 Cardinale          Max               JF      8    32                 40   Maxes and the Crew
+122   8766 acosta             violet            SV     12    28                 40   Lincoln's Lemonade
+122   9046 Slinin             Ellie             PH     22    18                 40   PTC First Class
+122   8041 Woods              Christian         BL     28    12                 40   BCAGL Taft's Tubs
+122   9035 Perry              Alyssa            DT     18    22                 40   Detroit Mackenzie It's All About The Foo
+127   9072 Gubert             Cameron           NO     16    20                 36   Go BOLD or Go Home
+127   6802 Gorman             Owen              RO     12    24                 36   BCAGL Taft's Tubs
+127   8865 Schoenberger       Alexander         BE     22    14                 36   BCAGL Inaugural Addresses
+127   8251 Truxillo           Jude              NO     12    24                 36   Christian Brothers
+127   8315 Keber              Mikenna           BE     14    22                 36   BCAGL Farewell Addresses
+127   9042 Tonda              Sara              PH     18    18                 36   3 PTC Superstars
+133   8858 Peabody            Mason             BE     16    18                 34   BCAGL Inaugural Addresses
+133   8334 Chowdhary          Rishi             CM     24    10                 34   SA Prez People
+135   8993 Fuerte Gonzalez    Sherlin           DT     12    20                 32   1 Beaver + 1 Mercer + 1 Detroit EL Prez
+136   8312 Berenbrok          Jack              BE      6    24                 30   BCAGL The Roosevelts
+136   8791 Wu                 Brian             CC     12    18                 30   MNCCS Attack on Straw Hats
+136   8852 Honey              Logan             BE     10    20                 30   BCAGL The Roosevelts
+136   8864 Brooks             Dominick          SM     18    12                 30   BCAGL Founding Fathers
+136   9045 Craig              Jules             PH     16    14                 30   3 PTC Superstars
+136   8220 Ferreras           Connor            NO     24     6                 30   Christian Brothers
+136   8133 Neilson            Joe               MN     12    18                 30   3 WPAGL + 2 BCAGL ELEM PRES INDIVIDUALS
+136   8842 Jurick             Charlotte         BE     14    16                 30   BCAGL Farewell Addresses
+144   8850 Kudritz            Lila              BE     12    16                 28   BCAGL Farewell Addresses
+144   8859 Ornelas            Carmelita         BE     22     6                 28   BCAGL Taft's Tubs
+144   9066 Piazza             Nicholas          NO     16    12                 28   St. Philip Neri - Hynes
+144   8615 Jack               Denton            MN     12    16                 28   3 WPAGL + 2 BCAGL ELEM PRES INDIVIDUALS
+144   8819 Martin             Layla             BL      6    22                 28   BCAGL Bull Moose
+144   9031 Horne              Michelle          DT     12    16                 28   Detroit Mackenzie It's All About The Foo
+150   8846 Daskalakis         Gia               BE     14    12                 26   BCAGL Farewell Addresses
+                                                                                                      Page 3 of 4
+                            2023 AGLOA National Tournament
+                         Elementary Division Presidents Standings as of 5/21/2023 4:31:55PM
+151   8896 Muvuti         Zane              PB     12    12                 24   AZM + 2
+151   8996 Luan           Tim               NR      8    16                 24   Northville Anonymous
+151   8790 Wang           Brian             CC     12    12                 24   MNCCS Attack on Straw Hats
+151   9040 Barber         Clark             PH      6    18                 24   PTC First Class
+151   8309 Eastman        Molly             BE      6    18                 24   BCAGL Farewell Addresses
+151   8804 Byadagi        Anagha            CM     12    12                 24   SA Prez People
+151   8990 McCoy          Michael           DT     12    12                 24   Detroit Bennett Eagles
+158   8854 Kuntz          Micah             BE      8    14                 22   BCAGL Inaugural Addresses
+159   8853 Gutierrez      Marisol           BE      6    12                 18   3 WPAGL + 2 BCAGL ELEM PRES INDIVIDUALS
+160   8992 Montaivo       Angel             DT      4    12                 16   Detroit Bennett Eagles
+161   8989 Angeles        Dayana            DT      4    10                 14   Detroit Bennett Eagles
+161   9041 Tonda          Mara              PH     14     0                 14   3 PTC Superstars
+161   9044 White          Allie             PH      4    10                 14   PTC First Class
+164   8991 Ramirez-Mas    Darlene           DT     12     0                 12   Detroit Bennett Eagles
+164   9029 Campbell       Ja'Mya            DT      4     8                 12   Detroit Mackenzie It's All About The Foo
+166   8767 morley         eliza             SV      6     2                  8   3 WPAGL + 2 BCAGL ELEM PRES INDIVIDUALS
+166   9039 Prather        Jonethan          PH      4     4                  8   PTC First Class
+168   8559 Gutierrez      Edgar             DT      0     6                  6   Detroit Bennett Eagles
+169   9036 Tate           Ladell            DT      0     4                  4   Detroit Mackenzie It's All About The Foo
+170   9030 Davis          Justice           DT      2     0                  2   Detroit Mackenzie It's All About The Foo
+171   8761 meeder         alexander         SV            0                  0
+171   8862 O'Leary        Owen              BE      0     0                  0   1 Beaver + 1 Mercer + 1 Detroit EL Prez
+
+
+
+
+                                                                                                  Page 4 of 4
+

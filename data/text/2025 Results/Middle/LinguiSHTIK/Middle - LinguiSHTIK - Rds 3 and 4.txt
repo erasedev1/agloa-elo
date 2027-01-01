@@ -1,0 +1,377 @@
+                          2025 AGLOA National Tournament
+                        Middle Division LinguiSHTIK Standings as of 4/27/2025 11:24:50AM
+Section: A
+Rank     ID Team Name                                                       GEO        1    2     3       4 Total
+   1   3921 Falling for Newton                                              AA        28   29    28      27   112
+   2   3966 MNCCS Noodle Ninjas                                             CC        28   27    27      23   105
+   3   4067 Northville We Like Cubes                                        NR        24   26    28      25   103
+   4   3628 4 PA + 1 MNCCS Ling Mid Combo                                   WP        22   20    17      23    82
+   5   4093 Luny Linguists                                                  PB        24   16    22      17    79
+   6   3701 BCAGL Grammar Gurus                                             BV        12   20    17      22    71
+   7   4006 Bates The Senators                                              DT        15   15    15      15    60
+   8   3987 The Glasses Gang                                                JF        13   14    14      15    56
+   9   3816 Grammar Hammers                                                 WP        14   13    12      11    50
+
+Section: B
+Rank     ID Team Name                                                       GEO        1    2     3       4 Total
+   1   3964 MNCCS Sushi Samurais                                            CC        28   25    25      26   104
+   2   3815 D'Mands                                                         WP        26   27    27      20   100
+   3   3923 The Darwinners                                                  AA        21   21    23      25    90
+   4   3981 Current(ly) losing                                              JF        27   17    24      17    85
+   5   3943 The Wilds                                                       IU        16   22    20      20    78
+   6   4092 Nameless Noobs!                                                 PB        18   16    20      20    74
+   7   3818 Lifetime Sentence                                               WP        15   17    15      25    72
+   8   3989 Bates American Dreamers                                         DT        15   19    13      14    61
+   9   4051 3 PB + 2 PA MID LING Combo                                                14   16    13      13    56
+
+Section: C
+Rank     ID Team Name                                                       GEO        1    2     3       4 Total
+   1   3922 The 5 Bohr-ed Piggies                                           AA        30   30    21      26   107
+   2   3965 MNCCS Ramen Raiders                                             CC        21   24    28      25    98
+   3   4113 Northville Ctrl-Shift-Q Cubes                                   NR        21   26    24      22    93
+   4   3817 The Missing Lings                                               WP        24   21    20      23    88
+   4   4091 helo frendz!                                                    PB        20   24    23      21    88
+   6   3942 "King Lebron"                                                   IU        21   15    14      20    70
+   7   4008 Bates The Democats                                              DT        15   13    17      21    66
+   8   3988 Cookie Byte                                                     JF        16   15    18      10    59
+   9   3703 BCAGL The Clause Conquerors                                     BV        12   12    15      12    51
+
+
+
+
+                                                                                                Page 1 of 6
+                                  2025 AGLOA National Tournament
+                              Middle Division LinguiSHTIK Standings as of 4/27/2025 11:24:50AM
+Rank     ID LAST                 FIRST               GEO    1     2     3      4 Total Team
+   1    9462   Li                 Boqian           AA      6     6     6    6      24   Falling for Newton
+   1    8925   Lee                Jaeyoung         AA      6     6     6    6      24   Falling for Newton
+   1    8422   Long               Andrew           AA      6     6     6    6      24   The 5 Bohr-ed Piggies
+   1    8927   Sivaramakrishnan   Siddharth        AA      6     6     6    6      24   Falling for Newton
+   1    9575   Lai                Sophie           AA      6     6     6    6      24   The 5 Bohr-ed Piggies
+   1    8066   Mou                Aiden            CC      6     6     6    6      24   MNCCS Sushi Samurais
+   1    9000   Babichev           Artem            NR      6     6     6    6      24   Northville Ctrl-Shift-Q Cubes
+   1    8421   Chen               Varick           AA      6     6     6    6      24   The Darwinners
+   1    8784   Ma                 George           CC      6     6     6    6      24   MNCCS Ramen Raiders
+  10    8794   Xie                Ella             CC      6     6     6    5      23   MNCCS Noodle Ninjas
+  10    8786   Liu                Andrew           CC      6     6     5    6      23   MNCCS Sushi Samurais
+  10    8152   Jin                Eric             NR      6     5     6    6      23   Northville We Like Cubes
+  10    8732   Lodha              Anay             MA      6     6     5    6      23   D'Mands
+  14    8423   Jovanovic          Leo              AA      6     6     4    6      22   The 5 Bohr-ed Piggies
+  14    8772   browne             emily            SV      6     6     6    4      22   D'Mands
+  14    8061   Wen                Nathan           CC      6     4     6    6      22   MNCCS Sushi Samurais
+  14    8437   Akbulut            Zeynep           PB      4     6     6    6      22   helo frendz!
+  14    8789   Tang               Sophie           CC      6     4     6    6      22   MNCCS Noodle Ninjas
+  14    8778   Cao                Rosie            CC      4     6     6    6      22   MNCCS Ramen Raiders
+  14    9311   Wu                 Joy              NR      6     6     6    4      22   Northville We Like Cubes
+  14    8928   Chowdhury          Priyam           AA      4     6     6    6      22   Falling for Newton
+  22    9461   Fu                 Emma             AA      6     4     5    6      21   The Darwinners
+  22    8782   Kou                Jessica          CC      6     6     6    3      21   MNCCS Noodle Ninjas
+  22    8791   Wu                 Brian            CC      6     4     6    5      21   MNCCS Ramen Raiders
+  22    8775   Bai                Chloe            CC      6     5     6    4      21   MNCCS Noodle Ninjas
+  22    8995   He                 Heidi            NR      6     4     6    5      21   Northville We Like Cubes
+  22    8425   Iyer               Arjun            AA      6     6     3    6      21   The 5 Bohr-ed Piggies
+  28    8133   Neilson            Joe              MN      6     6     3    5      20   The Missing Lings
+  28    8943   Ramesh             Vedant           JF      6     2     6    6      20   Current(ly) losing
+  28    9307   Tran               Nathaniel        CC      4     6     4    6      20   4 PA + 1 MNCCS Ling Mid Combo
+  28    8285   Kopchinsky         Eli              SV      6     4     4    6      20   D'Mands
+  28    8975   Cao                Ella             JF      5     6     5    4      20   Current(ly) losing
+  33    8071   Krantz             Cooper           WM      2     5     6    6      19   The Wilds
+  33    8155   Wu                 Tony             NR      4     5     4    6      19   Northville We Like Cubes
+  33    9965   Park               Sean             AA      3     5     6    5      19   The Darwinners
+  33    8765   kaye               brennan          SV      6     5     6    2      19   D'Mands
+  33    8779   Chen               Daniel           CC      2     6     5    6      19   MNCCS Ramen Raiders
+  33    8838   Ahmad              Idris            DT      4     6     4    5      19   Bates The Senators
+  33    8450   Varak              Aarush           PB      4     3     6    6      19   Nameless Noobs!
+  33    8999   Geng               Landen           NR      4     6     4    5      19   Northville Ctrl-Shift-Q Cubes
+  33    9583   Nagoji             Eshaan           NR      6     4     6    3      19   Northville Ctrl-Shift-Q Cubes
+  42    9484   Yang               Alice            PB      6     4     6    2      18   Luny Linguists
+  42    9466   Chowdhury          Mahd             PB      4     4     5    5      18   helo frendz!
+  42    9849   Habel              Eva              MO      4     6     3    5      18   The Wilds
+  42    9989   Liu                Irene            NR      2     6     6    4      18   Northville Ctrl-Shift-Q Cubes
+  42    8931   He                 Andy             AA      6     5     4    3      18   Falling for Newton
+  42    8451   Varak              Tanush           PB      4     4     4    6      18   helo frendz!
+  42    8058   Wu                 Amira            CC      4     5     5    4      18   MNCCS Sushi Samurais
+  42    8768   zimmerman          breanna          SV      6     2     6    4      18   The Missing Lings
+  42    8998   Patel              Vindhya          NR      2     6     6    4      18   Northville We Like Cubes
+  42    8777   Cao                Callie           CC      4     6     3    5      18   MNCCS Noodle Ninjas
+  52   10121   Vengurlekar        Aditri           PB      6     2     3    6      17   Nameless Noobs!
+  52   10129   Eason              Leah             PB      6     2     3    6      17   Luny Linguists
+  52    9540   Ashad              Saffat           JF      6     3     6    2      17   Current(ly) losing
+  52    9483   Sudhagar           Jay              PB      4     6     4    3      17   Nameless Noobs!
+  52    9356   Luster             Landin           MA      6     6     2    3      17   The Missing Lings
+  52    8065   Lee                Alaina           CC      6     4     3    4      17   MNCCS Sushi Samurais
+  52    9172   Swope              Cameron          SV      2     3     6    6      17   The Missing Lings
+  52    8984   Parks              Raymond          DT      4     6     5    2      17   Bates American Dreamers
+  52    9371   Phillips           Max              SR      6     4     3    4      17   "King Lebron"
+  61    9814   Connors            Aubrey           BU      4     4     3    5      16   4 PA + 1 MNCCS Ling Mid Combo
+  61    8446   Rajesh             Ashwath          PB      6     6     2    2      16   helo frendz!
+  61    9360   Blyzwick           Abby             MA      4     4     4    4      16   4 PA + 1 MNCCS Ling Mid Combo
+  61    8926   Sharma             Vihaan           AA      6     6     2    2      16   The 5 Bohr-ed Piggies
+  61    8981   Glenn              Wesley           DT      4     2     4    6      16   Bates The Democats
+  61    8870   Taylor             Luke             NB      2     6     6    2      16   BCAGL Grammar Gurus
+  61    9541   Xu                 Jennifer         JF      6     4     3    3      16   Current(ly) losing
+  61    9863   Michalik           Adelyn           BX      4     4     2    6      16   BCAGL Grammar Gurus
+  61    8733   Mandani            Samruddhi        MA      2     6     2    6      16   BCAGL Grammar Gurus
+  61    9169   Kodic              Jovan            SV      2     6     6    2      16   D'Mands
+  61    9162   Newbrough          Emily            HK      4     4     3    5      16   The Missing Lings
+  61    9160   Perri              Luciano          HK      4     2     4    6      16   Lifetime Sentence
+  61   10119   Wijegunawardana    Lithika          PB      4     4     4    4      16   Luny Linguists
+  61    8681   Becki              Quinten          LV      6     3     3    4      16   "King Lebron"
+                                                                                                      Page 2 of 6
+                                 2025 AGLOA National Tournament
+                             Middle Division LinguiSHTIK Standings as of 4/27/2025 11:24:50AM
+ 75    9358   Schneider          Maeve           MA       6     2     4     3     15    4 PA + 1 MNCCS Ling Mid Combo
+ 75    9334   Daubenspeck        Graham          MO       3     4     4     4     15    3 PB + 2 PA MID LING Combo
+ 75    8666   Tustin             Alexander       SR       5     3     5     2     15    The Wilds
+ 75    8764   sbrolla            alexander       SV       4     4     2     5     15    4 PA + 1 MNCCS Ling Mid Combo
+ 75    8761   meeder             alexander       SV       2     6     3     4     15    Lifetime Sentence
+ 75    9147   Drosdow            Alexandra (Beau HK       4     3     3     5     15    Lifetime Sentence
+ 81    9964   Wasnik             Ishaan          AA       4     4     2     4     14    The Darwinners
+ 81    9934   Curry              Lexi            DT       4     2     4     4     14    Bates The Senators
+ 81   10118   Wijegunawardana    Nethuki         PB       5     4     3     2     14    Luny Linguists
+ 81   10117   Zulmar             Wiseline        PB       3     2     6     3     14    Luny Linguists
+ 81    8770   Jacisin            Ella            SV       3     4     3     4     14    Lifetime Sentence
+ 81   10127   Manoharan          Sithara         PB       2     4     6     2     14    helo frendz!
+ 87    9296   Shewak             Vivian          SM       2     2     3     6     13    BCAGL Grammar Gurus
+ 87    9612   Miller             Marsaun         DT       3     2     6     2     13    Bates The Democats
+ 87    9777   Sasse              Chase           KN       3     6     2     2     13    The Wilds
+ 87    9794   Bartlett           Samantha        OC       3     4     2     4     13    "King Lebron"
+ 87   10017   Paragi             Adhrit          JF       2     4     4     3     13    The Glasses Gang
+ 87    9336   Domitrovich        Landon          MO       2     2     4     5     13    The Wilds
+ 87    9031   Horne              Michelle        DT       4     2     2     5     13    Bates The Democats
+ 87    8980   Brown              Jaiden          DT       4     3     2     4     13    Bates American Dreamers
+ 87   10123   Scheffing          Isabella        PB       2     3     5     3     13    Nameless Noobs!
+ 87   10019   Muralidhar         Dhyuti          JF       2     4     5     2     13    Cookie Byte
+ 87    9988   Fang               Lucy            NR       3     4     2     4     13    Northville Ctrl-Shift-Q Cubes
+ 87    8817   Weir               Lincoln         BL       2     4     3     4     13    BCAGL The Clause Conquerors
+ 99    9228   Schandelmeier      Paige           BU       2     2     4     4     12    "King Lebron"
+ 99   10135   Bourgeois-Martin   Camden          DT       2     4     2     4     12    Bates The Democats
+ 99    8946   Troung             Lucas           JF       4     2     4     2     12    Current(ly) losing
+ 99    8750   Bshero             Molly           MO       4     4     2     2     12    3 PB + 2 PA MID LING Combo
+ 99   10122   Uddin              Raeesa          PB       3     4     3     2     12    3 PB + 2 PA MID LING Combo
+ 99    9603   Clement            Heru            DT       2     6     2     2     12    Bates American Dreamers
+ 99    9930   Hall               Jacob           RV       4     2     4     2     12    BCAGL The Clause Conquerors
+ 99   10021   Yu                 Zhiming         JF       4     2     4     2     12    Cookie Byte
+ 99    9966   Lu                 Jason           AA       2     2     4     4     12    The Darwinners
+ 99    9847   Bogdan             Charlotte       SV       2     2     2     6     12    Lifetime Sentence
+ 99   10014   Zhang              Aaron           JF       5     2     2     3     12    The Glasses Gang
+ 99    9617   Tobe               Syncere         DT       2     3     3     4     12    Bates The Democats
+ 99    9306   Ly                 Suri            CC       3     2     5     2     12    MNCCS Ramen Raiders
+ 99    9539   Henry              Samuel          JF       2     4     2     4     12    The Glasses Gang
+ 99    8135   Malhi              Kabir           HI       4     2     2     4     12    "King Lebron"
+ 99    9542   White              Cody            JF       4     2     4     2     12    Cookie Byte
+115   10020   Rajesh             Ananya          JF       4     3     2     2     11    Cookie Byte
+115    9773   Harris             Joshua          HK       2     4     3     2     11    Grammar Hammers
+115    9618   Toussaint          Vivica          DT       3     2     2     4     11    Bates American Dreamers
+115    9159   Naughton           Keegan          HK       4     2     3     2     11    Grammar Hammers
+115   10018   Chin               Tiffany         JF       2     4     3     2     11    Cookie Byte
+120    8847   Rodgers            Henry           BE       2     2     4     2     10    BCAGL The Clause Conquerors
+120    9810   LaFaye             Alea            LP       2     2     2     4     10    Grammar Hammers
+120    9865   Birchler           Evie            BX       2     2     4     2     10    BCAGL Grammar Gurus
+120   10015   Pratt              Leo             JF       2     2     3     3     10    The Glasses Gang
+120    9935   Glasker            Jzar            DT       2     3     3     2     10    Bates The Senators
+125    9772   Owens              Julian          HK       4     3     2            9    Grammar Hammers
+125   10016   Pattam             Roshan          JF       2     2     3     2      9    The Glasses Gang
+125   10128   Kapadia            Aahan           PB       2     2     2     3      9    3 PB + 2 PA MID LING Combo
+125    9937   Singletary         Nataliah        DT       3     2     2     2      9    Bates The Senators
+125    8621   Strickland         Jonah           MN       2     2     2     3      9    Grammar Hammers
+130   10124   Raj                Janaki          PB       2     2     2     2      8    3 PB + 2 PA MID LING Combo
+130   10134   Kharon             Thompson        DT       2     2     2     2      8    Bates The Senators
+130    9406   Haugh              Liam            CV       2     2     2     2      8    BCAGL The Clause Conquerors
+130   10120   Vishakh            Rishik          PB       2     2     2     2      8    Nameless Noobs!
+130    8979   Alva-Wies          Emmanuel        DT       2     2     2     2      8    Bates American Dreamers
+130    8726   Akin               Adelee          BX       2     2     2     2      8    BCAGL The Clause Conquerors
+
+
+
+
+                                                                                                      Page 3 of 6
+                          2025 AGLOA National Tournament
+                        Middle Division LinguiSHTIK Standings as of 4/27/2025 11:24:50AM
+Section: A
+Rank     ID Team Name                                                       GEO        1    2     3       4 Total
+   1   3921 Falling for Newton                                              AA        28   29    28      27   112
+   2   3966 MNCCS Noodle Ninjas                                             CC        28   27    27      23   105
+   3   4067 Northville We Like Cubes                                        NR        24   26    28      25   103
+   4   3628 4 PA + 1 MNCCS Ling Mid Combo                                   WP        22   20    17      23    82
+   5   4093 Luny Linguists                                                  PB        24   16    22      17    79
+   6   3701 BCAGL Grammar Gurus                                             BV        12   20    17      22    71
+   7   4006 Bates The Senators                                              DT        15   15    15      15    60
+   8   3987 The Glasses Gang                                                JF        13   14    14      15    56
+   9   3816 Grammar Hammers                                                 WP        14   13    12      11    50
+
+Section: B
+Rank     ID Team Name                                                       GEO        1    2     3       4 Total
+   1   3964 MNCCS Sushi Samurais                                            CC        28   25    25      26   104
+   2   3815 D'Mands                                                         WP        26   27    27      20   100
+   3   3923 The Darwinners                                                  AA        21   21    23      25    90
+   4   3981 Current(ly) losing                                              JF        27   17    24      17    85
+   5   3943 The Wilds                                                       IU        16   22    20      20    78
+   6   4092 Nameless Noobs!                                                 PB        18   16    20      20    74
+   7   3818 Lifetime Sentence                                               WP        15   17    15      25    72
+   8   3989 Bates American Dreamers                                         DT        15   19    13      14    61
+   9   4051 3 PB + 2 PA MID LING Combo                                                14   16    13      13    56
+
+Section: C
+Rank     ID Team Name                                                       GEO        1    2     3       4 Total
+   1   3922 The 5 Bohr-ed Piggies                                           AA        30   30    21      26   107
+   2   3965 MNCCS Ramen Raiders                                             CC        21   24    28      25    98
+   3   4113 Northville Ctrl-Shift-Q Cubes                                   NR        21   26    24      22    93
+   4   3817 The Missing Lings                                               WP        24   21    20      23    88
+   4   4091 helo frendz!                                                    PB        20   24    23      21    88
+   6   3942 "King Lebron"                                                   IU        21   15    14      20    70
+   7   4008 Bates The Democats                                              DT        15   13    17      21    66
+   8   3988 Cookie Byte                                                     JF        16   15    18      10    59
+   9   3703 BCAGL The Clause Conquerors                                     BV        12   12    15      12    51
+
+
+
+
+                                                                                                Page 4 of 6
+                                  2025 AGLOA National Tournament
+                              Middle Division LinguiSHTIK Standings as of 4/27/2025 11:24:50AM
+Rank     ID LAST                 FIRST               GEO    1     2     3      4 Total Team
+   1    9462   Li                 Boqian           AA      6     6     6    6      24   Falling for Newton
+   1    8925   Lee                Jaeyoung         AA      6     6     6    6      24   Falling for Newton
+   1    8422   Long               Andrew           AA      6     6     6    6      24   The 5 Bohr-ed Piggies
+   1    8927   Sivaramakrishnan   Siddharth        AA      6     6     6    6      24   Falling for Newton
+   1    9575   Lai                Sophie           AA      6     6     6    6      24   The 5 Bohr-ed Piggies
+   1    8066   Mou                Aiden            CC      6     6     6    6      24   MNCCS Sushi Samurais
+   1    9000   Babichev           Artem            NR      6     6     6    6      24   Northville Ctrl-Shift-Q Cubes
+   1    8421   Chen               Varick           AA      6     6     6    6      24   The Darwinners
+   1    8784   Ma                 George           CC      6     6     6    6      24   MNCCS Ramen Raiders
+  10    8794   Xie                Ella             CC      6     6     6    5      23   MNCCS Noodle Ninjas
+  10    8786   Liu                Andrew           CC      6     6     5    6      23   MNCCS Sushi Samurais
+  10    8152   Jin                Eric             NR      6     5     6    6      23   Northville We Like Cubes
+  10    8732   Lodha              Anay             MA      6     6     5    6      23   D'Mands
+  14    8423   Jovanovic          Leo              AA      6     6     4    6      22   The 5 Bohr-ed Piggies
+  14    8772   browne             emily            SV      6     6     6    4      22   D'Mands
+  14    8061   Wen                Nathan           CC      6     4     6    6      22   MNCCS Sushi Samurais
+  14    8437   Akbulut            Zeynep           PB      4     6     6    6      22   helo frendz!
+  14    8789   Tang               Sophie           CC      6     4     6    6      22   MNCCS Noodle Ninjas
+  14    8778   Cao                Rosie            CC      4     6     6    6      22   MNCCS Ramen Raiders
+  14    9311   Wu                 Joy              NR      6     6     6    4      22   Northville We Like Cubes
+  14    8928   Chowdhury          Priyam           AA      4     6     6    6      22   Falling for Newton
+  22    9461   Fu                 Emma             AA      6     4     5    6      21   The Darwinners
+  22    8782   Kou                Jessica          CC      6     6     6    3      21   MNCCS Noodle Ninjas
+  22    8791   Wu                 Brian            CC      6     4     6    5      21   MNCCS Ramen Raiders
+  22    8775   Bai                Chloe            CC      6     5     6    4      21   MNCCS Noodle Ninjas
+  22    8995   He                 Heidi            NR      6     4     6    5      21   Northville We Like Cubes
+  22    8425   Iyer               Arjun            AA      6     6     3    6      21   The 5 Bohr-ed Piggies
+  28    8133   Neilson            Joe              MN      6     6     3    5      20   The Missing Lings
+  28    8943   Ramesh             Vedant           JF      6     2     6    6      20   Current(ly) losing
+  28    9307   Tran               Nathaniel        CC      4     6     4    6      20   4 PA + 1 MNCCS Ling Mid Combo
+  28    8285   Kopchinsky         Eli              SV      6     4     4    6      20   D'Mands
+  28    8975   Cao                Ella             JF      5     6     5    4      20   Current(ly) losing
+  33    8071   Krantz             Cooper           WM      2     5     6    6      19   The Wilds
+  33    8155   Wu                 Tony             NR      4     5     4    6      19   Northville We Like Cubes
+  33    9965   Park               Sean             AA      3     5     6    5      19   The Darwinners
+  33    8765   kaye               brennan          SV      6     5     6    2      19   D'Mands
+  33    8779   Chen               Daniel           CC      2     6     5    6      19   MNCCS Ramen Raiders
+  33    8838   Ahmad              Idris            DT      4     6     4    5      19   Bates The Senators
+  33    8450   Varak              Aarush           PB      4     3     6    6      19   Nameless Noobs!
+  33    8999   Geng               Landen           NR      4     6     4    5      19   Northville Ctrl-Shift-Q Cubes
+  33    9583   Nagoji             Eshaan           NR      6     4     6    3      19   Northville Ctrl-Shift-Q Cubes
+  42    9484   Yang               Alice            PB      6     4     6    2      18   Luny Linguists
+  42    9466   Chowdhury          Mahd             PB      4     4     5    5      18   helo frendz!
+  42    9849   Habel              Eva              MO      4     6     3    5      18   The Wilds
+  42    9989   Liu                Irene            NR      2     6     6    4      18   Northville Ctrl-Shift-Q Cubes
+  42    8931   He                 Andy             AA      6     5     4    3      18   Falling for Newton
+  42    8451   Varak              Tanush           PB      4     4     4    6      18   helo frendz!
+  42    8058   Wu                 Amira            CC      4     5     5    4      18   MNCCS Sushi Samurais
+  42    8768   zimmerman          breanna          SV      6     2     6    4      18   The Missing Lings
+  42    8998   Patel              Vindhya          NR      2     6     6    4      18   Northville We Like Cubes
+  42    8777   Cao                Callie           CC      4     6     3    5      18   MNCCS Noodle Ninjas
+  52   10121   Vengurlekar        Aditri           PB      6     2     3    6      17   Nameless Noobs!
+  52   10129   Eason              Leah             PB      6     2     3    6      17   Luny Linguists
+  52    9540   Ashad              Saffat           JF      6     3     6    2      17   Current(ly) losing
+  52    9483   Sudhagar           Jay              PB      4     6     4    3      17   Nameless Noobs!
+  52    9356   Luster             Landin           MA      6     6     2    3      17   The Missing Lings
+  52    8065   Lee                Alaina           CC      6     4     3    4      17   MNCCS Sushi Samurais
+  52    9172   Swope              Cameron          SV      2     3     6    6      17   The Missing Lings
+  52    8984   Parks              Raymond          DT      4     6     5    2      17   Bates American Dreamers
+  52    9371   Phillips           Max              SR      6     4     3    4      17   "King Lebron"
+  61    9814   Connors            Aubrey           BU      4     4     3    5      16   4 PA + 1 MNCCS Ling Mid Combo
+  61    8446   Rajesh             Ashwath          PB      6     6     2    2      16   helo frendz!
+  61    9360   Blyzwick           Abby             MA      4     4     4    4      16   4 PA + 1 MNCCS Ling Mid Combo
+  61    8926   Sharma             Vihaan           AA      6     6     2    2      16   The 5 Bohr-ed Piggies
+  61    8981   Glenn              Wesley           DT      4     2     4    6      16   Bates The Democats
+  61    8870   Taylor             Luke             NB      2     6     6    2      16   BCAGL Grammar Gurus
+  61    9541   Xu                 Jennifer         JF      6     4     3    3      16   Current(ly) losing
+  61    9863   Michalik           Adelyn           BX      4     4     2    6      16   BCAGL Grammar Gurus
+  61    8733   Mandani            Samruddhi        MA      2     6     2    6      16   BCAGL Grammar Gurus
+  61    9169   Kodic              Jovan            SV      2     6     6    2      16   D'Mands
+  61    9162   Newbrough          Emily            HK      4     4     3    5      16   The Missing Lings
+  61    9160   Perri              Luciano          HK      4     2     4    6      16   Lifetime Sentence
+  61   10119   Wijegunawardana    Lithika          PB      4     4     4    4      16   Luny Linguists
+  61    8681   Becki              Quinten          LV      6     3     3    4      16   "King Lebron"
+                                                                                                      Page 5 of 6
+                                 2025 AGLOA National Tournament
+                             Middle Division LinguiSHTIK Standings as of 4/27/2025 11:24:50AM
+ 75    9358   Schneider          Maeve           MA       6     2     4     3     15    4 PA + 1 MNCCS Ling Mid Combo
+ 75    9334   Daubenspeck        Graham          MO       3     4     4     4     15    3 PB + 2 PA MID LING Combo
+ 75    8666   Tustin             Alexander       SR       5     3     5     2     15    The Wilds
+ 75    8764   sbrolla            alexander       SV       4     4     2     5     15    4 PA + 1 MNCCS Ling Mid Combo
+ 75    8761   meeder             alexander       SV       2     6     3     4     15    Lifetime Sentence
+ 75    9147   Drosdow            Alexandra (Beau HK       4     3     3     5     15    Lifetime Sentence
+ 81    9964   Wasnik             Ishaan          AA       4     4     2     4     14    The Darwinners
+ 81    9934   Curry              Lexi            DT       4     2     4     4     14    Bates The Senators
+ 81   10118   Wijegunawardana    Nethuki         PB       5     4     3     2     14    Luny Linguists
+ 81   10117   Zulmar             Wiseline        PB       3     2     6     3     14    Luny Linguists
+ 81    8770   Jacisin            Ella            SV       3     4     3     4     14    Lifetime Sentence
+ 81   10127   Manoharan          Sithara         PB       2     4     6     2     14    helo frendz!
+ 87    9296   Shewak             Vivian          SM       2     2     3     6     13    BCAGL Grammar Gurus
+ 87    9612   Miller             Marsaun         DT       3     2     6     2     13    Bates The Democats
+ 87    9777   Sasse              Chase           KN       3     6     2     2     13    The Wilds
+ 87    9794   Bartlett           Samantha        OC       3     4     2     4     13    "King Lebron"
+ 87   10017   Paragi             Adhrit          JF       2     4     4     3     13    The Glasses Gang
+ 87    9336   Domitrovich        Landon          MO       2     2     4     5     13    The Wilds
+ 87    9031   Horne              Michelle        DT       4     2     2     5     13    Bates The Democats
+ 87    8980   Brown              Jaiden          DT       4     3     2     4     13    Bates American Dreamers
+ 87   10123   Scheffing          Isabella        PB       2     3     5     3     13    Nameless Noobs!
+ 87   10019   Muralidhar         Dhyuti          JF       2     4     5     2     13    Cookie Byte
+ 87    9988   Fang               Lucy            NR       3     4     2     4     13    Northville Ctrl-Shift-Q Cubes
+ 87    8817   Weir               Lincoln         BL       2     4     3     4     13    BCAGL The Clause Conquerors
+ 99    9228   Schandelmeier      Paige           BU       2     2     4     4     12    "King Lebron"
+ 99   10135   Bourgeois-Martin   Camden          DT       2     4     2     4     12    Bates The Democats
+ 99    8946   Troung             Lucas           JF       4     2     4     2     12    Current(ly) losing
+ 99    8750   Bshero             Molly           MO       4     4     2     2     12    3 PB + 2 PA MID LING Combo
+ 99   10122   Uddin              Raeesa          PB       3     4     3     2     12    3 PB + 2 PA MID LING Combo
+ 99    9603   Clement            Heru            DT       2     6     2     2     12    Bates American Dreamers
+ 99    9930   Hall               Jacob           RV       4     2     4     2     12    BCAGL The Clause Conquerors
+ 99   10021   Yu                 Zhiming         JF       4     2     4     2     12    Cookie Byte
+ 99    9966   Lu                 Jason           AA       2     2     4     4     12    The Darwinners
+ 99    9847   Bogdan             Charlotte       SV       2     2     2     6     12    Lifetime Sentence
+ 99   10014   Zhang              Aaron           JF       5     2     2     3     12    The Glasses Gang
+ 99    9617   Tobe               Syncere         DT       2     3     3     4     12    Bates The Democats
+ 99    9306   Ly                 Suri            CC       3     2     5     2     12    MNCCS Ramen Raiders
+ 99    9539   Henry              Samuel          JF       2     4     2     4     12    The Glasses Gang
+ 99    8135   Malhi              Kabir           HI       4     2     2     4     12    "King Lebron"
+ 99    9542   White              Cody            JF       4     2     4     2     12    Cookie Byte
+115   10020   Rajesh             Ananya          JF       4     3     2     2     11    Cookie Byte
+115    9773   Harris             Joshua          HK       2     4     3     2     11    Grammar Hammers
+115    9618   Toussaint          Vivica          DT       3     2     2     4     11    Bates American Dreamers
+115    9159   Naughton           Keegan          HK       4     2     3     2     11    Grammar Hammers
+115   10018   Chin               Tiffany         JF       2     4     3     2     11    Cookie Byte
+120    8847   Rodgers            Henry           BE       2     2     4     2     10    BCAGL The Clause Conquerors
+120    9810   LaFaye             Alea            LP       2     2     2     4     10    Grammar Hammers
+120    9865   Birchler           Evie            BX       2     2     4     2     10    BCAGL Grammar Gurus
+120   10015   Pratt              Leo             JF       2     2     3     3     10    The Glasses Gang
+120    9935   Glasker            Jzar            DT       2     3     3     2     10    Bates The Senators
+125    9772   Owens              Julian          HK       4     3     2            9    Grammar Hammers
+125   10016   Pattam             Roshan          JF       2     2     3     2      9    The Glasses Gang
+125   10128   Kapadia            Aahan           PB       2     2     2     3      9    3 PB + 2 PA MID LING Combo
+125    9937   Singletary         Nataliah        DT       3     2     2     2      9    Bates The Senators
+125    8621   Strickland         Jonah           MN       2     2     2     3      9    Grammar Hammers
+130   10124   Raj                Janaki          PB       2     2     2     2      8    3 PB + 2 PA MID LING Combo
+130   10134   Kharon             Thompson        DT       2     2     2     2      8    Bates The Senators
+130    9406   Haugh              Liam            CV       2     2     2     2      8    BCAGL The Clause Conquerors
+130   10120   Vishakh            Rishik          PB       2     2     2     2      8    Nameless Noobs!
+130    8979   Alva-Wies          Emmanuel        DT       2     2     2     2      8    Bates American Dreamers
+130    8726   Akin               Adelee          BX       2     2     2     2      8    BCAGL The Clause Conquerors
+
+
+
+
+                                                                                                      Page 6 of 6
+

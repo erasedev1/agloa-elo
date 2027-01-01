@@ -1,0 +1,514 @@
+                           2026 AGLOA National Tournament
+                         Middle Division LinguiSHTIK Standings as of 4/26/2026 10:15:59AM
+Section: A
+Rank      ID Team Name                                                       GEO       1     2     3       4 Total
+   1     487 MNCCS Flubbery Five                                             CC       30    30    27      23   110
+   2     634 Northville Sea Pickles                                          NR       23    25    30      28   106
+   3     378 Genuine Team Name                                               AA       22    27    24      24    97
+   4     546 The Flying Pigs                                                 JF       21    23    20      20    84
+   5     451 100% SKILL *                                                    PB       23    18    13      26    80
+   6     220 We Kant Spel                                                    IU       20    14    19      19    72
+   7      78 Going Phrazy                                                    ZZ       12    14    15      14    55
+   8     329 BC MID LING Individual                                          ZZ       13    12    15      12    52
+   9     256 MID LING WPAGL Individuals                                      ZZ        8     8     7       6    29
+
+Section: B
+Rank      ID Team Name                                                       GEO       1     2     3       4 Total
+   1     377 AG Anunoby                                                      AA       25    24    22      28    99
+   2     396 MNCCS Slay Girly                                                CC       22    23    24      21    90
+   3     452 Inverted                                                        PB       22    21    24      20    87
+   3     545 Team Zhang                                                      JF       23    26    19      19    87
+   5     219 REJECTED                                                        IU       23    20    18      23    84
+   6     218 Uncrustables                                                    IU       19    19    19      20    77
+   7     647 Northville ThorLord                                             ZZ       19    15    16      23    73
+   8      69 Ling A Long                                                     ZZ       15    15    22      14    66
+
+Section: C
+Rank      ID Team Name                                                       GEO       1     2     3       4 Total
+   1     376 LeAcademic James                                                AA       30    30    30      28   118
+   2     635 Northville Scubas                                               NR       26    24    29      25   104
+   3     453 The Charlotte Hornets                                           PB       25    21    23      19    88
+   4      68 Ring A Ling                                                     WP       20    20    22      25    87
+   5     221 Ling Things                                                     IU       20    24    17      23    84
+   6     548 D-Jetz                                                          JF       16    21    18      16    71
+   7     627 Munger Ibuprofen                                                DT       18    15    14      17    64
+   7     515 Bates S.H.I.E.L.D                                               DT       15    15    17      17    64
+
+
+
+
+                                                                                                 Page 1 of 9
+                                  2026 AGLOA National Tournament
+                              Middle Division LinguiSHTIK Standings as of 4/26/2026 10:15:59AM
+Rank     ID LAST                 FIRST               GEO     1    2     3      4 Total Team
+   1    9956   Subbu Arumugam     Jyothsana        AA      6     6     6    6      24   LeAcademic James
+   1    9311   Wu                 Joy              NR      6     6     6    6      24   Northville Sea Pickles
+   1    8925   Lee                Jaeyoung         AA      6     6     6    6      24   LeAcademic James
+   1    8927   Sivaramakrishnan   Siddharth        AA      6     6     6    6      24   LeAcademic James
+   1    8782   Kou                Jessica          CC      6     6     6    6      24   MNCCS Slay Girly
+   1    8928   Chowdhury          Priyam           AA      6     6     6    6      24   LeAcademic James
+   1    8789   Tang               Sophie           CC      6     6     6    6      24   MNCCS Flubbery Five
+   8    8777   Cao                Callie           CC      6     6     6    5      23   MNCCS Slay Girly
+   8    9583   Nagoji             Eshaan           NR      6     5     6    6      23   Northville Sea Pickles
+  10    9590   Yang               Grace            NR      4     6     6    6      22   Northville Scubas
+  10    8926   Sharma             Vihaan           AA      6     6     6    4      22   LeAcademic James
+  10    8999   Geng               Landen           NR      4     6     6    6      22   Northville Sea Pickles
+  10   10019   Muralidhar         Dhyuti           JF      6     6     4    6      22   Team Zhang
+  10    9319   Tu                 Leo              CC      6     6     6    4      22   MNCCS Slay Girly
+  10    8791   Wu                 Brian            CC      6     6     6    4      22   MNCCS Flubbery Five
+  10   10117   Zulmar             Wiseline         PB      6     4     6    6      22   The Charlotte Hornets
+  10    8784   Ma                 George           CC      6     6     6    4      22   MNCCS Flubbery Five
+  10    9953   Chen               Alex             AA      4     6     6    6      22   AG Anunoby
+  10   10406   Ashida             Daniel           AA      4     6     6    6      22   AG Anunoby
+  10    9581   Saichandran        Sia              NR      6     4     6    6      22   Northville Scubas
+  10   10009   Wu                 Elaine           AA      6     4     6    6      22   AG Anunoby
+  22   10314   Shah               Raayan           PB      6     6     3    6      21   100% SKILL *
+  22   10519   Jakka              Risha            NR      4     6     6    5      21   Northville Scubas
+  22    9539   Henry              Samuel           JF      4     6     5    6      21   The Flying Pigs
+  22    8775   Bai                Chloe            CC      6     6     3    6      21   MNCCS Flubbery Five
+  22    8794   Xie                Ella             CC      6     6     6    3      21   MNCCS Flubbery Five
+  22   10372   Dong               Shuhao           AA      6     6     3    6      21   Genuine Team Name
+  22    8790   Wang               Brian            CC      4     5     6    6      21   MNCCS Slay Girly
+  22   10518   Dommeti            Suraj            NR      6     4     5    6      21   Northville Scubas
+  30    9806   Wolfe              Sarah            GC      6     2     6    6      20   REJECTED
+  30    9172   Swope              Cameron          SV      6     6     4    4      20   Ring A Ling
+  30   10481   Tender             Nicholas         JF      6     4     6    4      20   The Flying Pigs
+  30    9466   Chowdhury          Mahd             PB      2     6     6    6      20   Inverted
+  30    9540   Ashad              Saffat           JF      6     6     6    2      20   Team Zhang
+  30   10268   Beichner           Drake            SR      6     6     4    4      20   Ling Things
+  30   10373   Chen               Luca             AA      4     5     5    6      20   Genuine Team Name
+  30    8998   Patel              Vindhya          NR      4     4     6    6      20   Northville Sea Pickles
+  30    9952   Lu                 Alexander        AA      4     6     4    6      20   Genuine Team Name
+  30   10312   Le                 Max              PB      6     4     4    6      20   Inverted
+  40    8136   Lowry              Kaleb            HI      6     3     6    4      19   Uncrustables
+  40    8446   Rajesh             Ashwath          PB      6     6     4    3      19   The Charlotte Hornets
+  42   10271   Harriett           Bella            OC      6     2     4    6      18   We Kant Spel
+  42    8772   Browne             Emily            SV      3     4     6    5      18   Ring A Ling
+  42   10310   Kamal              Ayaan            PB      3     6     5    4      18   The Charlotte Hornets
+  42    9349   Becki              Anderson         LV      4     6     4    4      18   MID LING WPAGL Individuals
+  42   10517   Parikh             Tirtha           NR      4     4     6    4      18   Northville ThorLord
+  42   10014   Zhang              Aaron            JF      4     6     5    3      18   The Flying Pigs
+  42    9460   Giddu              Rohit            AA      2     6     6    4      18   Genuine Team Name
+  42   10520   Liang              Jack             NR      6     4     6    2      18   Northville Scubas
+  42   10472   Liu                Tony             JF      4     4     4    6      18   D-Jetz
+  42   10374   Yuan               Audrey           AA      6     4     6    2      18   Genuine Team Name
+  52    9475   Shandalingam       Diya             PB      6     2     6    3      17   Inverted
+  52    9219   Guiney             Willa            GC      6     6     3    2      17   REJECTED
+  52    8764   Sbrolla            Alexander        SV      3     2     6    6      17   Ring A Ling
+  52    8666   Tustin             Alexander        SR      6     2     3    6      17   Ling Things
+  52    9541   Xu                 Jennifer         JF      4     6     3    4      17   Team Zhang
+  52    8825   Wible              Matthew          HI      4     4     4    5      17   Uncrustables
+  52   10197   Pisano             John             GC      5     4     2    6      17   REJECTED
+  52    9964   Wasnik             Ishaan           AA      5     4     2    6      17   AG Anunoby
+  52   10515   Kancharla          Yudhish          NR      3     4     6    4      17   Northville Sea Pickles
+  61    9804   Greleski           Ayla             GC      2     4     6    4      16   Ling Things
+  61   10306   Cassini            Noah             PB      4     4     2    6      16   100% SKILL *
+  61    8765   kaye               brennan          SV      6     2     2    6      16   Ring A Ling
+  61   10198   Robinson           Noah             GC      2     6     3    5      16   REJECTED
+  61   10317   Zurita             Aaron            PB      6     2     4    4      16   The Charlotte Hornets
+  61   10290   Stagnaro           Melia            BU      2     6     2    6      16   Ling Things
+  61    9885   Johns              Lily             SV      2     6     4    4      16   Ring A Ling
+  61    9815   Keeling            Jackson          GV      5     3     4    4      16   BC MID LING Individual
+  61   10311   Lachireddy         Yash             PB      6     2     4    4      16   100% SKILL *
+  61    9316   Xia                Leo              CC      6     2     2    6      16   Northville ThorLord
+  61   10307   Chen               Miya             PB      4     6     4    2      16   Inverted
+  61    9461   Fu                 Emma             AA      6     4     2    4      16   AG Anunoby
+  73    9849   Habel              Eva              MO      4     6     2    3      15   Ling Things
+  73   10433   Reyes              Diego            DT      4     4     4    3      15   Munger Ibuprofen
+                                                                                                      Page 2 of 9
+                                2026 AGLOA National Tournament
+                              Middle Division LinguiSHTIK Standings as of 4/26/2026 10:15:59AM
+ 73   10423   Porter             Dominic           DT      4     3     4    4      15    Bates S.H.I.E.L.D
+ 73   10308   Devireddy          Khyati            PB      3     4     2    6      15   100% SKILL *
+ 73    8826   Wible              Ryan              HI      3     4     4    4      15   Uncrustables
+ 73    9355   Ettiene            Athaliah          MA      3     2     6    4      15   Ling A Long
+ 79   10021   Yu                 Zhiming           JF      2     6     4    2      14   D-Jetz
+ 79   10114   Siddiqui           Arham             PB      4     3     4    3      14   Inverted
+ 79    9228   Schandelmeier      Paige             BU      2     3     6    3      14   We Kant Spel
+ 79   10016   Pattam             Roshan            JF      2     4     3    5      14   Team Zhang
+ 79   10017   Paragi             Adhrit            JF      5     4     3    2      14   Team Zhang
+ 79   10263   Paglia             Sylvan            LP      3     5     4    2      14   Ling A Long
+ 79    9784   Tennant            Zachary           WM      4     2     4    4      14   REJECTED
+ 79   10222   Muvvala            Modak             MA      4     4     2    4      14   Going Phrazy
+ 79   10418   Butler             Vernon            DT      3     4     3    4      14    Bates S.H.I.E.L.D
+ 79    9814   Connors            Aubrey            BU      2     4     2    6      14   We Kant Spel
+ 79   10464   Dong               Valor             JF      4     4     2    4      14   D-Jetz
+ 79   10462   Chen               Ethan             JF      2     4     6    2      14   D-Jetz
+ 79    9718   Dombrowksi         Connor            MN      5     2     4    3      14   Ling A Long
+ 92   10516   Kaza               Guhan             NR      3     2     4    4      13   Northville ThorLord
+ 92   10283   Collingwood        Maxwell           LA      4     3     4    2      13   We Kant Spel
+ 92   10513   Hassouna           Shadi             NR      4     3     2    4      13   Northville ThorLord
+ 92    9406   Haugh              Liam              CV      2     4     3    4      13   BC MID LING Individual
+ 92    9788   Gassner            Wyatt             SH      6     2     3    2      13   We Kant Spel
+ 92   10083   Contreras          Ethan             DT      4     3     4    2      13   Munger Ibuprofen
+ 92    9868   Akin               Aubrey            BX      4     3     4    2      13   BC MID LING Individual
+ 92    9298   Raatz              Owen              HI      4     2     2    5      13   Uncrustables
+ 92    9878   Collar             Xander            HI      2     6     3    2      13   Uncrustables
+ 92   10484   Yang               Vincent           JF      5     3     2    3      13   The Flying Pigs
+ 92    9937   Singletary         Nataliah          DT      4     2     4    3      13    Bates S.H.I.E.L.D
+ 92   10514   Thomas             Daniel            NR      2     4     2    5      13   Northville ThorLord
+ 92   10120   Vishakh            Rishik            PB      4     3     4    2      13   The Charlotte Hornets
+ 92   10223   Faherty            Marie             MA      2     4     4    3      13   Ling A Long
+106    9935   Glasker            Jzar              DT      2     4     2    4      12    Bates S.H.I.E.L.D
+106    9652   Rodriguez          Sarai             DT      4     2     2    4      12   Munger Ibuprofen
+106   10015   Pratt              Leo               JF      2     4     2    4      12   The Flying Pigs
+106   10085   Posadas            Andrew            DT      4     4     2    2      12   Munger Ibuprofen
+106   10432   Parham             Jeremiah          DT      2     2     2    6      12   Munger Ibuprofen
+106   10316   Srivaths           Vishnu            PB      4     2     2    4      12   100% SKILL *
+112   10478   Rana               Zaenab            JF      4     3     2    2      11   D-Jetz
+112    9789   Santucci           Max               AV      2     2     5    2      11   Going Phrazy
+112    9744   Parekh             Rohan             ML      4     2     3    2      11   MID LING WPAGL Individuals
+115   10422   Pitts              Sarah             DT      2     2     4    2      10    Bates S.H.I.E.L.D
+115    9902   Donaldson          Landon            SV      2     4     2    2      10   Going Phrazy
+115   10182   Rujak              Layla             HK      2     2     4    2      10   Ling A Long
+115    9827   Dengler            Jase              BF      2     2     4    2      10   BC MID LING Individual
+115   10262   Sckena             Rudy              LP      2     2     2    4      10   Going Phrazy
+115   10181   Naughton           Keegan            HK      2     2     4    2      10   Going Phrazy
+
+
+
+
+                                                                                                      Page 3 of 9
+                           2026 AGLOA National Tournament
+                         Middle Division LinguiSHTIK Standings as of 4/26/2026 10:15:59AM
+Section: A
+Rank      ID Team Name                                                       GEO       1     2     3       4 Total
+   1     487 MNCCS Flubbery Five                                             CC       30    30    27      23   110
+   2     634 Northville Sea Pickles                                          NR       23    25    30      28   106
+   3     378 Genuine Team Name                                               AA       22    27    24      24    97
+   4     546 The Flying Pigs                                                 JF       21    23    20      20    84
+   5     451 100% SKILL *                                                    PB       23    18    13      26    80
+   6     220 We Kant Spel                                                    IU       20    14    19      19    72
+   7      78 Going Phrazy                                                    ZZ       12    14    15      14    55
+   8     329 BC MID LING Individual                                          ZZ       13    12    15      12    52
+   9     256 MID LING WPAGL Individuals                                      ZZ        8     8     7       6    29
+
+Section: B
+Rank      ID Team Name                                                       GEO       1     2     3       4 Total
+   1     377 AG Anunoby                                                      AA       25    24    22      28    99
+   2     396 MNCCS Slay Girly                                                CC       22    23    24      21    90
+   3     452 Inverted                                                        PB       22    21    24      20    87
+   3     545 Team Zhang                                                      JF       23    26    19      19    87
+   5     219 REJECTED                                                        IU       23    20    18      23    84
+   6     218 Uncrustables                                                    IU       19    19    19      20    77
+   7     647 Northville ThorLord                                             ZZ       19    15    16      23    73
+   8      69 Ling A Long                                                     ZZ       15    15    22      14    66
+
+Section: C
+Rank      ID Team Name                                                       GEO       1     2     3       4 Total
+   1     376 LeAcademic James                                                AA       30    30    30      28   118
+   2     635 Northville Scubas                                               NR       26    24    29      25   104
+   3     453 The Charlotte Hornets                                           PB       25    21    23      19    88
+   4      68 Ring A Ling                                                     WP       20    20    22      25    87
+   5     221 Ling Things                                                     IU       20    24    17      23    84
+   6     548 D-Jetz                                                          JF       16    21    18      16    71
+   7     627 Munger Ibuprofen                                                DT       18    15    14      17    64
+   7     515 Bates S.H.I.E.L.D                                               DT       15    15    17      17    64
+
+
+
+
+                                                                                                 Page 4 of 9
+                                  2026 AGLOA National Tournament
+                              Middle Division LinguiSHTIK Standings as of 4/26/2026 10:15:59AM
+Rank     ID LAST                 FIRST               GEO     1    2     3      4 Total Team
+   1    9956   Subbu Arumugam     Jyothsana        AA      6     6     6    6      24   LeAcademic James
+   1    9311   Wu                 Joy              NR      6     6     6    6      24   Northville Sea Pickles
+   1    8925   Lee                Jaeyoung         AA      6     6     6    6      24   LeAcademic James
+   1    8927   Sivaramakrishnan   Siddharth        AA      6     6     6    6      24   LeAcademic James
+   1    8782   Kou                Jessica          CC      6     6     6    6      24   MNCCS Slay Girly
+   1    8928   Chowdhury          Priyam           AA      6     6     6    6      24   LeAcademic James
+   1    8789   Tang               Sophie           CC      6     6     6    6      24   MNCCS Flubbery Five
+   8    8777   Cao                Callie           CC      6     6     6    5      23   MNCCS Slay Girly
+   8    9583   Nagoji             Eshaan           NR      6     5     6    6      23   Northville Sea Pickles
+  10    9590   Yang               Grace            NR      4     6     6    6      22   Northville Scubas
+  10    8926   Sharma             Vihaan           AA      6     6     6    4      22   LeAcademic James
+  10    8999   Geng               Landen           NR      4     6     6    6      22   Northville Sea Pickles
+  10   10019   Muralidhar         Dhyuti           JF      6     6     4    6      22   Team Zhang
+  10    9319   Tu                 Leo              CC      6     6     6    4      22   MNCCS Slay Girly
+  10    8791   Wu                 Brian            CC      6     6     6    4      22   MNCCS Flubbery Five
+  10   10117   Zulmar             Wiseline         PB      6     4     6    6      22   The Charlotte Hornets
+  10    8784   Ma                 George           CC      6     6     6    4      22   MNCCS Flubbery Five
+  10    9953   Chen               Alex             AA      4     6     6    6      22   AG Anunoby
+  10   10406   Ashida             Daniel           AA      4     6     6    6      22   AG Anunoby
+  10    9581   Saichandran        Sia              NR      6     4     6    6      22   Northville Scubas
+  10   10009   Wu                 Elaine           AA      6     4     6    6      22   AG Anunoby
+  22   10314   Shah               Raayan           PB      6     6     3    6      21   100% SKILL *
+  22   10519   Jakka              Risha            NR      4     6     6    5      21   Northville Scubas
+  22    9539   Henry              Samuel           JF      4     6     5    6      21   The Flying Pigs
+  22    8775   Bai                Chloe            CC      6     6     3    6      21   MNCCS Flubbery Five
+  22    8794   Xie                Ella             CC      6     6     6    3      21   MNCCS Flubbery Five
+  22   10372   Dong               Shuhao           AA      6     6     3    6      21   Genuine Team Name
+  22    8790   Wang               Brian            CC      4     5     6    6      21   MNCCS Slay Girly
+  22   10518   Dommeti            Suraj            NR      6     4     5    6      21   Northville Scubas
+  30    9806   Wolfe              Sarah            GC      6     2     6    6      20   REJECTED
+  30    9172   Swope              Cameron          SV      6     6     4    4      20   Ring A Ling
+  30   10481   Tender             Nicholas         JF      6     4     6    4      20   The Flying Pigs
+  30    9466   Chowdhury          Mahd             PB      2     6     6    6      20   Inverted
+  30    9540   Ashad              Saffat           JF      6     6     6    2      20   Team Zhang
+  30   10268   Beichner           Drake            SR      6     6     4    4      20   Ling Things
+  30   10373   Chen               Luca             AA      4     5     5    6      20   Genuine Team Name
+  30    8998   Patel              Vindhya          NR      4     4     6    6      20   Northville Sea Pickles
+  30    9952   Lu                 Alexander        AA      4     6     4    6      20   Genuine Team Name
+  30   10312   Le                 Max              PB      6     4     4    6      20   Inverted
+  40    8136   Lowry              Kaleb            HI      6     3     6    4      19   Uncrustables
+  40    8446   Rajesh             Ashwath          PB      6     6     4    3      19   The Charlotte Hornets
+  42   10271   Harriett           Bella            OC      6     2     4    6      18   We Kant Spel
+  42    8772   Browne             Emily            SV      3     4     6    5      18   Ring A Ling
+  42   10310   Kamal              Ayaan            PB      3     6     5    4      18   The Charlotte Hornets
+  42    9349   Becki              Anderson         LV      4     6     4    4      18   MID LING WPAGL Individuals
+  42   10517   Parikh             Tirtha           NR      4     4     6    4      18   Northville ThorLord
+  42   10014   Zhang              Aaron            JF      4     6     5    3      18   The Flying Pigs
+  42    9460   Giddu              Rohit            AA      2     6     6    4      18   Genuine Team Name
+  42   10520   Liang              Jack             NR      6     4     6    2      18   Northville Scubas
+  42   10472   Liu                Tony             JF      4     4     4    6      18   D-Jetz
+  42   10374   Yuan               Audrey           AA      6     4     6    2      18   Genuine Team Name
+  52    9475   Shandalingam       Diya             PB      6     2     6    3      17   Inverted
+  52    9219   Guiney             Willa            GC      6     6     3    2      17   REJECTED
+  52    8764   Sbrolla            Alexander        SV      3     2     6    6      17   Ring A Ling
+  52    8666   Tustin             Alexander        SR      6     2     3    6      17   Ling Things
+  52    9541   Xu                 Jennifer         JF      4     6     3    4      17   Team Zhang
+  52    8825   Wible              Matthew          HI      4     4     4    5      17   Uncrustables
+  52   10197   Pisano             John             GC      5     4     2    6      17   REJECTED
+  52    9964   Wasnik             Ishaan           AA      5     4     2    6      17   AG Anunoby
+  52   10515   Kancharla          Yudhish          NR      3     4     6    4      17   Northville Sea Pickles
+  61    9804   Greleski           Ayla             GC      2     4     6    4      16   Ling Things
+  61   10306   Cassini            Noah             PB      4     4     2    6      16   100% SKILL *
+  61    8765   kaye               brennan          SV      6     2     2    6      16   Ring A Ling
+  61   10198   Robinson           Noah             GC      2     6     3    5      16   REJECTED
+  61   10317   Zurita             Aaron            PB      6     2     4    4      16   The Charlotte Hornets
+  61   10290   Stagnaro           Melia            BU      2     6     2    6      16   Ling Things
+  61    9885   Johns              Lily             SV      2     6     4    4      16   Ring A Ling
+  61    9815   Keeling            Jackson          GV      5     3     4    4      16   BC MID LING Individual
+  61   10311   Lachireddy         Yash             PB      6     2     4    4      16   100% SKILL *
+  61    9316   Xia                Leo              CC      6     2     2    6      16   Northville ThorLord
+  61   10307   Chen               Miya             PB      4     6     4    2      16   Inverted
+  61    9461   Fu                 Emma             AA      6     4     2    4      16   AG Anunoby
+  73    9849   Habel              Eva              MO      4     6     2    3      15   Ling Things
+  73   10433   Reyes              Diego            DT      4     4     4    3      15   Munger Ibuprofen
+                                                                                                      Page 5 of 9
+                                2026 AGLOA National Tournament
+                              Middle Division LinguiSHTIK Standings as of 4/26/2026 10:15:59AM
+ 73   10423   Porter             Dominic           DT      4     3     4    4      15    Bates S.H.I.E.L.D
+ 73   10308   Devireddy          Khyati            PB      3     4     2    6      15   100% SKILL *
+ 73    8826   Wible              Ryan              HI      3     4     4    4      15   Uncrustables
+ 73    9355   Ettiene            Athaliah          MA      3     2     6    4      15   Ling A Long
+ 79   10021   Yu                 Zhiming           JF      2     6     4    2      14   D-Jetz
+ 79   10114   Siddiqui           Arham             PB      4     3     4    3      14   Inverted
+ 79    9228   Schandelmeier      Paige             BU      2     3     6    3      14   We Kant Spel
+ 79   10016   Pattam             Roshan            JF      2     4     3    5      14   Team Zhang
+ 79   10017   Paragi             Adhrit            JF      5     4     3    2      14   Team Zhang
+ 79   10263   Paglia             Sylvan            LP      3     5     4    2      14   Ling A Long
+ 79    9784   Tennant            Zachary           WM      4     2     4    4      14   REJECTED
+ 79   10222   Muvvala            Modak             MA      4     4     2    4      14   Going Phrazy
+ 79   10418   Butler             Vernon            DT      3     4     3    4      14    Bates S.H.I.E.L.D
+ 79    9814   Connors            Aubrey            BU      2     4     2    6      14   We Kant Spel
+ 79   10464   Dong               Valor             JF      4     4     2    4      14   D-Jetz
+ 79   10462   Chen               Ethan             JF      2     4     6    2      14   D-Jetz
+ 79    9718   Dombrowksi         Connor            MN      5     2     4    3      14   Ling A Long
+ 92   10516   Kaza               Guhan             NR      3     2     4    4      13   Northville ThorLord
+ 92   10283   Collingwood        Maxwell           LA      4     3     4    2      13   We Kant Spel
+ 92   10513   Hassouna           Shadi             NR      4     3     2    4      13   Northville ThorLord
+ 92    9406   Haugh              Liam              CV      2     4     3    4      13   BC MID LING Individual
+ 92    9788   Gassner            Wyatt             SH      6     2     3    2      13   We Kant Spel
+ 92   10083   Contreras          Ethan             DT      4     3     4    2      13   Munger Ibuprofen
+ 92    9868   Akin               Aubrey            BX      4     3     4    2      13   BC MID LING Individual
+ 92    9298   Raatz              Owen              HI      4     2     2    5      13   Uncrustables
+ 92    9878   Collar             Xander            HI      2     6     3    2      13   Uncrustables
+ 92   10484   Yang               Vincent           JF      5     3     2    3      13   The Flying Pigs
+ 92    9937   Singletary         Nataliah          DT      4     2     4    3      13    Bates S.H.I.E.L.D
+ 92   10514   Thomas             Daniel            NR      2     4     2    5      13   Northville ThorLord
+ 92   10120   Vishakh            Rishik            PB      4     3     4    2      13   The Charlotte Hornets
+ 92   10223   Faherty            Marie             MA      2     4     4    3      13   Ling A Long
+106    9935   Glasker            Jzar              DT      2     4     2    4      12    Bates S.H.I.E.L.D
+106    9652   Rodriguez          Sarai             DT      4     2     2    4      12   Munger Ibuprofen
+106   10015   Pratt              Leo               JF      2     4     2    4      12   The Flying Pigs
+106   10085   Posadas            Andrew            DT      4     4     2    2      12   Munger Ibuprofen
+106   10432   Parham             Jeremiah          DT      2     2     2    6      12   Munger Ibuprofen
+106   10316   Srivaths           Vishnu            PB      4     2     2    4      12   100% SKILL *
+112   10478   Rana               Zaenab            JF      4     3     2    2      11   D-Jetz
+112    9789   Santucci           Max               AV      2     2     5    2      11   Going Phrazy
+112    9744   Parekh             Rohan             ML      4     2     3    2      11   MID LING WPAGL Individuals
+115   10422   Pitts              Sarah             DT      2     2     4    2      10    Bates S.H.I.E.L.D
+115    9902   Donaldson          Landon            SV      2     4     2    2      10   Going Phrazy
+115   10182   Rujak              Layla             HK      2     2     4    2      10   Ling A Long
+115    9827   Dengler            Jase              BF      2     2     4    2      10   BC MID LING Individual
+115   10262   Sckena             Rudy              LP      2     2     2    4      10   Going Phrazy
+115   10181   Naughton           Keegan            HK      2     2     4    2      10   Going Phrazy
+
+
+
+
+                                                                                                      Page 6 of 9
+                           2026 AGLOA National Tournament
+                         Middle Division LinguiSHTIK Standings as of 4/26/2026 10:15:59AM
+Section: A
+Rank      ID Team Name                                                       GEO       1     2     3       4 Total
+   1     487 MNCCS Flubbery Five                                             CC       30    30    27      23   110
+   2     634 Northville Sea Pickles                                          NR       23    25    30      28   106
+   3     378 Genuine Team Name                                               AA       22    27    24      24    97
+   4     546 The Flying Pigs                                                 JF       21    23    20      20    84
+   5     451 100% SKILL *                                                    PB       23    18    13      26    80
+   6     220 We Kant Spel                                                    IU       20    14    19      19    72
+   7      78 Going Phrazy                                                    ZZ       12    14    15      14    55
+   8     329 BC MID LING Individual                                          ZZ       13    12    15      12    52
+   9     256 MID LING WPAGL Individuals                                      ZZ        8     8     7       6    29
+
+Section: B
+Rank      ID Team Name                                                       GEO       1     2     3       4 Total
+   1     377 AG Anunoby                                                      AA       25    24    22      28    99
+   2     396 MNCCS Slay Girly                                                CC       22    23    24      21    90
+   3     452 Inverted                                                        PB       22    21    24      20    87
+   3     545 Team Zhang                                                      JF       23    26    19      19    87
+   5     219 REJECTED                                                        IU       23    20    18      23    84
+   6     218 Uncrustables                                                    IU       19    19    19      20    77
+   7     647 Northville ThorLord                                             ZZ       19    15    16      23    73
+   8      69 Ling A Long                                                     ZZ       15    15    22      14    66
+
+Section: C
+Rank      ID Team Name                                                       GEO       1     2     3       4 Total
+   1     376 LeAcademic James                                                AA       30    30    30      28   118
+   2     635 Northville Scubas                                               NR       26    24    29      25   104
+   3     453 The Charlotte Hornets                                           PB       25    21    23      19    88
+   4      68 Ring A Ling                                                     WP       20    20    22      25    87
+   5     221 Ling Things                                                     IU       20    24    17      23    84
+   6     548 D-Jetz                                                          JF       16    21    18      16    71
+   7     627 Munger Ibuprofen                                                DT       18    15    14      17    64
+   7     515 Bates S.H.I.E.L.D                                               DT       15    15    17      17    64
+
+
+
+
+                                                                                                 Page 7 of 9
+                                  2026 AGLOA National Tournament
+                              Middle Division LinguiSHTIK Standings as of 4/26/2026 10:15:59AM
+Rank     ID LAST                 FIRST               GEO     1    2     3      4 Total Team
+   1    9956   Subbu Arumugam     Jyothsana        AA      6     6     6    6      24   LeAcademic James
+   1    9311   Wu                 Joy              NR      6     6     6    6      24   Northville Sea Pickles
+   1    8925   Lee                Jaeyoung         AA      6     6     6    6      24   LeAcademic James
+   1    8927   Sivaramakrishnan   Siddharth        AA      6     6     6    6      24   LeAcademic James
+   1    8782   Kou                Jessica          CC      6     6     6    6      24   MNCCS Slay Girly
+   1    8928   Chowdhury          Priyam           AA      6     6     6    6      24   LeAcademic James
+   1    8789   Tang               Sophie           CC      6     6     6    6      24   MNCCS Flubbery Five
+   8    8777   Cao                Callie           CC      6     6     6    5      23   MNCCS Slay Girly
+   8    9583   Nagoji             Eshaan           NR      6     5     6    6      23   Northville Sea Pickles
+  10    9590   Yang               Grace            NR      4     6     6    6      22   Northville Scubas
+  10    8926   Sharma             Vihaan           AA      6     6     6    4      22   LeAcademic James
+  10    8999   Geng               Landen           NR      4     6     6    6      22   Northville Sea Pickles
+  10   10019   Muralidhar         Dhyuti           JF      6     6     4    6      22   Team Zhang
+  10    9319   Tu                 Leo              CC      6     6     6    4      22   MNCCS Slay Girly
+  10    8791   Wu                 Brian            CC      6     6     6    4      22   MNCCS Flubbery Five
+  10   10117   Zulmar             Wiseline         PB      6     4     6    6      22   The Charlotte Hornets
+  10    8784   Ma                 George           CC      6     6     6    4      22   MNCCS Flubbery Five
+  10    9953   Chen               Alex             AA      4     6     6    6      22   AG Anunoby
+  10   10406   Ashida             Daniel           AA      4     6     6    6      22   AG Anunoby
+  10    9581   Saichandran        Sia              NR      6     4     6    6      22   Northville Scubas
+  10   10009   Wu                 Elaine           AA      6     4     6    6      22   AG Anunoby
+  22   10314   Shah               Raayan           PB      6     6     3    6      21   100% SKILL *
+  22   10519   Jakka              Risha            NR      4     6     6    5      21   Northville Scubas
+  22    9539   Henry              Samuel           JF      4     6     5    6      21   The Flying Pigs
+  22    8775   Bai                Chloe            CC      6     6     3    6      21   MNCCS Flubbery Five
+  22    8794   Xie                Ella             CC      6     6     6    3      21   MNCCS Flubbery Five
+  22   10372   Dong               Shuhao           AA      6     6     3    6      21   Genuine Team Name
+  22    8790   Wang               Brian            CC      4     5     6    6      21   MNCCS Slay Girly
+  22   10518   Dommeti            Suraj            NR      6     4     5    6      21   Northville Scubas
+  30    9806   Wolfe              Sarah            GC      6     2     6    6      20   REJECTED
+  30    9172   Swope              Cameron          SV      6     6     4    4      20   Ring A Ling
+  30   10481   Tender             Nicholas         JF      6     4     6    4      20   The Flying Pigs
+  30    9466   Chowdhury          Mahd             PB      2     6     6    6      20   Inverted
+  30    9540   Ashad              Saffat           JF      6     6     6    2      20   Team Zhang
+  30   10268   Beichner           Drake            SR      6     6     4    4      20   Ling Things
+  30   10373   Chen               Luca             AA      4     5     5    6      20   Genuine Team Name
+  30    8998   Patel              Vindhya          NR      4     4     6    6      20   Northville Sea Pickles
+  30    9952   Lu                 Alexander        AA      4     6     4    6      20   Genuine Team Name
+  30   10312   Le                 Max              PB      6     4     4    6      20   Inverted
+  40    8136   Lowry              Kaleb            HI      6     3     6    4      19   Uncrustables
+  40    8446   Rajesh             Ashwath          PB      6     6     4    3      19   The Charlotte Hornets
+  42   10271   Harriett           Bella            OC      6     2     4    6      18   We Kant Spel
+  42    8772   Browne             Emily            SV      3     4     6    5      18   Ring A Ling
+  42   10310   Kamal              Ayaan            PB      3     6     5    4      18   The Charlotte Hornets
+  42    9349   Becki              Anderson         LV      4     6     4    4      18   MID LING WPAGL Individuals
+  42   10517   Parikh             Tirtha           NR      4     4     6    4      18   Northville ThorLord
+  42   10014   Zhang              Aaron            JF      4     6     5    3      18   The Flying Pigs
+  42    9460   Giddu              Rohit            AA      2     6     6    4      18   Genuine Team Name
+  42   10520   Liang              Jack             NR      6     4     6    2      18   Northville Scubas
+  42   10472   Liu                Tony             JF      4     4     4    6      18   D-Jetz
+  42   10374   Yuan               Audrey           AA      6     4     6    2      18   Genuine Team Name
+  52    9475   Shandalingam       Diya             PB      6     2     6    3      17   Inverted
+  52    9219   Guiney             Willa            GC      6     6     3    2      17   REJECTED
+  52    8764   Sbrolla            Alexander        SV      3     2     6    6      17   Ring A Ling
+  52    8666   Tustin             Alexander        SR      6     2     3    6      17   Ling Things
+  52    9541   Xu                 Jennifer         JF      4     6     3    4      17   Team Zhang
+  52    8825   Wible              Matthew          HI      4     4     4    5      17   Uncrustables
+  52   10197   Pisano             John             GC      5     4     2    6      17   REJECTED
+  52    9964   Wasnik             Ishaan           AA      5     4     2    6      17   AG Anunoby
+  52   10515   Kancharla          Yudhish          NR      3     4     6    4      17   Northville Sea Pickles
+  61    9804   Greleski           Ayla             GC      2     4     6    4      16   Ling Things
+  61   10306   Cassini            Noah             PB      4     4     2    6      16   100% SKILL *
+  61    8765   kaye               brennan          SV      6     2     2    6      16   Ring A Ling
+  61   10198   Robinson           Noah             GC      2     6     3    5      16   REJECTED
+  61   10317   Zurita             Aaron            PB      6     2     4    4      16   The Charlotte Hornets
+  61   10290   Stagnaro           Melia            BU      2     6     2    6      16   Ling Things
+  61    9885   Johns              Lily             SV      2     6     4    4      16   Ring A Ling
+  61    9815   Keeling            Jackson          GV      5     3     4    4      16   BC MID LING Individual
+  61   10311   Lachireddy         Yash             PB      6     2     4    4      16   100% SKILL *
+  61    9316   Xia                Leo              CC      6     2     2    6      16   Northville ThorLord
+  61   10307   Chen               Miya             PB      4     6     4    2      16   Inverted
+  61    9461   Fu                 Emma             AA      6     4     2    4      16   AG Anunoby
+  73    9849   Habel              Eva              MO      4     6     2    3      15   Ling Things
+  73   10433   Reyes              Diego            DT      4     4     4    3      15   Munger Ibuprofen
+                                                                                                      Page 8 of 9
+                                2026 AGLOA National Tournament
+                              Middle Division LinguiSHTIK Standings as of 4/26/2026 10:15:59AM
+ 73   10423   Porter             Dominic           DT      4     3     4    4      15    Bates S.H.I.E.L.D
+ 73   10308   Devireddy          Khyati            PB      3     4     2    6      15   100% SKILL *
+ 73    8826   Wible              Ryan              HI      3     4     4    4      15   Uncrustables
+ 73    9355   Ettiene            Athaliah          MA      3     2     6    4      15   Ling A Long
+ 79   10021   Yu                 Zhiming           JF      2     6     4    2      14   D-Jetz
+ 79   10114   Siddiqui           Arham             PB      4     3     4    3      14   Inverted
+ 79    9228   Schandelmeier      Paige             BU      2     3     6    3      14   We Kant Spel
+ 79   10016   Pattam             Roshan            JF      2     4     3    5      14   Team Zhang
+ 79   10017   Paragi             Adhrit            JF      5     4     3    2      14   Team Zhang
+ 79   10263   Paglia             Sylvan            LP      3     5     4    2      14   Ling A Long
+ 79    9784   Tennant            Zachary           WM      4     2     4    4      14   REJECTED
+ 79   10222   Muvvala            Modak             MA      4     4     2    4      14   Going Phrazy
+ 79   10418   Butler             Vernon            DT      3     4     3    4      14    Bates S.H.I.E.L.D
+ 79    9814   Connors            Aubrey            BU      2     4     2    6      14   We Kant Spel
+ 79   10464   Dong               Valor             JF      4     4     2    4      14   D-Jetz
+ 79   10462   Chen               Ethan             JF      2     4     6    2      14   D-Jetz
+ 79    9718   Dombrowksi         Connor            MN      5     2     4    3      14   Ling A Long
+ 92   10516   Kaza               Guhan             NR      3     2     4    4      13   Northville ThorLord
+ 92   10283   Collingwood        Maxwell           LA      4     3     4    2      13   We Kant Spel
+ 92   10513   Hassouna           Shadi             NR      4     3     2    4      13   Northville ThorLord
+ 92    9406   Haugh              Liam              CV      2     4     3    4      13   BC MID LING Individual
+ 92    9788   Gassner            Wyatt             SH      6     2     3    2      13   We Kant Spel
+ 92   10083   Contreras          Ethan             DT      4     3     4    2      13   Munger Ibuprofen
+ 92    9868   Akin               Aubrey            BX      4     3     4    2      13   BC MID LING Individual
+ 92    9298   Raatz              Owen              HI      4     2     2    5      13   Uncrustables
+ 92    9878   Collar             Xander            HI      2     6     3    2      13   Uncrustables
+ 92   10484   Yang               Vincent           JF      5     3     2    3      13   The Flying Pigs
+ 92    9937   Singletary         Nataliah          DT      4     2     4    3      13    Bates S.H.I.E.L.D
+ 92   10514   Thomas             Daniel            NR      2     4     2    5      13   Northville ThorLord
+ 92   10120   Vishakh            Rishik            PB      4     3     4    2      13   The Charlotte Hornets
+ 92   10223   Faherty            Marie             MA      2     4     4    3      13   Ling A Long
+106    9935   Glasker            Jzar              DT      2     4     2    4      12    Bates S.H.I.E.L.D
+106    9652   Rodriguez          Sarai             DT      4     2     2    4      12   Munger Ibuprofen
+106   10015   Pratt              Leo               JF      2     4     2    4      12   The Flying Pigs
+106   10085   Posadas            Andrew            DT      4     4     2    2      12   Munger Ibuprofen
+106   10432   Parham             Jeremiah          DT      2     2     2    6      12   Munger Ibuprofen
+106   10316   Srivaths           Vishnu            PB      4     2     2    4      12   100% SKILL *
+112   10478   Rana               Zaenab            JF      4     3     2    2      11   D-Jetz
+112    9789   Santucci           Max               AV      2     2     5    2      11   Going Phrazy
+112    9744   Parekh             Rohan             ML      4     2     3    2      11   MID LING WPAGL Individuals
+115   10422   Pitts              Sarah             DT      2     2     4    2      10    Bates S.H.I.E.L.D
+115    9902   Donaldson          Landon            SV      2     4     2    2      10   Going Phrazy
+115   10182   Rujak              Layla             HK      2     2     4    2      10   Ling A Long
+115    9827   Dengler            Jase              BF      2     2     4    2      10   BC MID LING Individual
+115   10262   Sckena             Rudy              LP      2     2     2    4      10   Going Phrazy
+115   10181   Naughton           Keegan            HK      2     2     4    2      10   Going Phrazy
+
+
+
+
+                                                                                                      Page 9 of 9
+

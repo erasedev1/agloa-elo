@@ -1,0 +1,49 @@
+                                              Academic Games National Championships
+              Middle DIVISION SWEEPTAKES RESULTS
+#Teams Playing Each game: E(37) O(35) L(28) P(47) M(37) A(22) W(0) C(32)
+
+Place ID     GEO   Team Name(s)                           Math (Score)    LA (Score)   SS (Score)   4th (Score)   Total
+    1 3479   (CC) MNCCS The Who                           E(1)            L(2)         A(1)         O(2)            6.0
+                   Nathan Wen
+                   Andrew Hong
+                   Aiden Mou
+                   Ryan Xie
+                   Alice Wang
+    2 3514   (NR) Northville Radioactive                  E(5)            P(1)         M(1)         L(6)           13.0
+                   Ayo Akinyemi
+                   Eric Jin
+                   Tony Wu
+                   Navraj Mahngar
+                   Harman Ishar
+    3 3489   (AA) The Gubble Buppies                      O(5)            L(1)         M(5)         P(7)           18.0
+                   Benjamin Wang
+                   Varick Chen
+                   Andrew Long
+                   Arjun Iyer
+                   Andy He
+    4 3240   (NO) The V is Ours!                          E(2)            P(5.5)       M(7)         O(5)           19.5
+    5 3513   (NR) Northville Orange Crushers              O(1)            L(3)         M(13)        E(3)           20.0
+    6 3450   (JF) For Layman                              E(5)            L(7)         M(4)         O(7)           23.0
+    7 3480   (CC) MNCCS The Why                           O(3)            L(10)        A(6)         E(7)           26.0
+    8 3490   (AA) Humpty Dumpties                         E(5)            L(4.5)       M(19)        O(5)           33.5
+    9 3481   (CC) MNCCS The What                          O(12)           L(4.5)       A(5)         E(20.5)        42.0
+   10 3451   (JF) Abigail Massets Corrupt Cabinet O(10)                   P(12)        M(11)        E(18.5)        51.5
+   11 3241   (NO) Brother Martin                          O(9)            P(19)        M(12)        E(12)          52.0
+   11 3446   (SB) Victory by Penguins!                    O(8)            P(17.5)      M(6)         E(20.5)        52.0
+   13 3518   (DT) DPSCD Bates T Rex                       E(23)           L(14)        A(3)         C(15)          55.0
+   14 3491   (AA) Shell Shocked                           E(10.5)         L(15)        M(20)        O(11)          56.5
+   15 3142   (CM) SA Curry-Munchers                       E(18.5)         P(13)        M(21)        C(6)           58.5
+   16 3515   (NR) Northville Warheads                     E(13)           L(13)        M(22.5)      O(13)          61.5
+   17 3452   (JF) Cardinales                              E(22)           P(10)        M(14)        L(21)          67.0
+   18 3319   (NO) Thinkin' Lincolns                       O(17.5)         P(17.5)      M(9)         E(26.5)        70.5
+   19 3321   (NO) Master Minds                            O(19)           P(22)        M(8)         E(28)          77.0
+   20 3521   (DT) DPSCD Bates Brontosaurus                O(27)           L(23.5)      A(15)        C(25)          90.5
+   21 3520   (DT) Bates Triceratop                        O(28.5)         L(26)        A(18)        C(19)          91.5
+   22 3528   (DT) Bates Velociraptor                      O(32)           L(23.5)      A(10)        C(31)          96.5
+   23 3535   (DT) DPSCD Mackenzie The Justice League
+                                                  O(30)                   P(41)        M(32)        C(3)          106.0
+   24 3532   (DT) DPSCD Clippert Southwest Gurus          O(26)           P(44)        A(21)        C(20)         111.0
+   25 3537   (DT) DPSCD Mackenzie        Lords of the Galaxy
+                                                        O(31)             P(43)        M(33)        C(10)         117.0
+   26 3539   (DT) DPSCD Mackenzie Marvel Madness          O(34)           P(47)        M(36)        C(9)          126.0
+

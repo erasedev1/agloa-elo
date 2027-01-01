@@ -1,0 +1,623 @@
+                          2024 AGLOA National Tournament
+                        Middle Division Propaganda Standings as of 4/22/2024 3:05:00PM
+Section: A
+Rank     ID Team Name                                                      GEO      1      2     3       4 Total
+   1   3514 Northville Radioactive                                         NR     160    170   158     116   604
+   2   3341 Technique #11: Taco Bell                                       PB     142    168   150     138   598
+   3   3424 505-503-4455                                                   IU     126    138   178     152   594
+   4   3427 Prop-fil-A                                                     IU     148    150   136     146   580
+   5   3240 The V is Ours!                                                 NO     124    162   164     118   568
+   5   3479 MNCCS The Who                                                  CC     152    154   146     116   568
+   7   3489 The Gubble Buppies                                             AA     142    150   146     124   562
+   8   3513 Northville Orange Crushers                                     NR     138    138   164     116   556
+   9   3178 Convincers                                                     WP     142    146   154     106   548
+  10   3452 Cardinales                                                     JF     128    140   162     116   546
+  11   3490 Humpty Dumpties                                                AA     122    146   124     142   534
+  12   3451 Abigail Massets Corrupt Cabinet                                JF      94    148   170     118   530
+  13   3142 SA Curry-Munchers                                              CM     122    142   146     114   524
+  14   3480 MNCCS The Why                                                  CC     126    132   146     118   522
+  15   3342 Prop, Paper, Scissors                                          PB      88    150   168     114   520
+  16   3425 Apple Pre-Juice-Dice                                           IU     130    136   134     116   516
+  17   3319 Thinkin' Lincolns                                              NO     110    166   136     100   512
+  17   3446 Victory by Penguins!                                           SB     158    122   142      90   512
+  19   3241 Brother Martin                                                 NO     120    124   142     122   508
+  20   3180 KC and the Sunshine Bandwagon                                  WP     124    118   138     126   506
+  21   3343 Propa-Ghandi's Posse                                           PB     112    142   156      86   496
+  22   3321 Master Minds                                                   NO     106    140   132     108   486
+  23   3285 BCAGL Strawmen MID                                             BV     128    136   140      70   474
+  24   3426 IU4 PropTASTIC                                                 IU     136    138   132      66   472
+  25   3450 For Layman                                                     JF     116    124   144      86   470
+  26   3179 Appeal to Pitt-y                                               WP     134    120   132      82   468
+  27   3286 BCAGL Inconceivables MID                                       BV     112    112   154      88   466
+  28   3491 Shell Shocked                                                  AA     108    134   154      68   464
+  29   3515 Northville Warheads                                            NR     122    116   116      92   446
+  30   3481 MNCCS The What                                                 CC      96    112   140      82   430
+  31   3485 UPSM Marines                                                   UM     104     96   134      70   404
+  32   3288 BCAGL Alternative Facts MID                                    BV      80    138   108      66   392
+  33   3578 3 Beaver + 1 St. Bernard + 1 Jackson Mid                       ZZ      40    122   136      84   382
+  34   3484 UPSM Phantom Troupe                                            UM      68    114   120      70   372
+  34   3289 BCAGL Join the Bandwagon MID                                   BV     100     88   116      68   372
+  36   3423 The Baconators                                                 IU      94    114   106      42   356
+  37   3182 Get Ridiculed                                                  WP      68    122   108      46   344
+  38   3181 Bandwagon on the Run                                           WP      74     92   110      64   340
+  39   3518 DPSCD Bates T Rex                                              DT      62     98   106      52   318
+  40   3521 DPSCD Bates Brontosaurus                                       DT      74     80    74      52   280
+  41   3535 DPSCD Mackenzie The Justice League                             DT      58     70    76      38   242
+  42   3183 WPAGL Mid Prop Individuals                                     WP      46     50    60      42   198
+  43   3537 DPSCD Mackenzie Lords of the Galaxy                            DT      26     42    84      36   188
+  44   3532 DPSCD Clippert Southwest Gurus                                 DT      54     50    46      34   184
+  45   3520 Bates Triceratop                                               DT      24     32    70      52   178
+
+                                                                                               Page 1 of 12
+                        2024 AGLOA National Tournament
+                      Middle Division Propaganda Standings as of 4/22/2024 3:05:00PM
+46   3528 Bates Velociraptor                                             DT       14   44    54      23    135
+47   3539 DPSCD Mackenzie Marvel Madness                                 DT        4   34    28       6     72
+
+
+
+
+                                                                                            Page 2 of 12
+                              2024 AGLOA National Tournament
+                            Middle Division Propaganda Standings as of 4/22/2024 3:05:00PM
+Rank    ID LAST             FIRST              GEO    1    2      3     4 Total Team
+   1   7485 Shaw            Julia            GC     30    36   36    36    138    505-503-4455
+   2   8021 Weckerly        Dmitri           KC     36    36   36    30    138    Prop-fil-A
+   3   8341 Emerson         Anabell          NO     34    36   36    30    136    The V is Ours!
+   4   8148 Akinyemi        Ayo              NR     30    36   36    32    134    Northville Radioactive
+   5   8437 Akbulut         Zeynep           PB     36    36   30    30    132    Technique #11: Taco Bell
+   5   8637 Plummer         Samantha         GC     36    30   36    30    132    505-503-4455
+   7   9067 Radish          Felix            NO     30    36   36    28    130    Master Minds
+   7    568 Parteen         Leeland          JF     36    30   34    30    130    Cardinales
+   9   8153 Pullalarevu     Hrudya           NR     30    32   36    30    128    Northville Warheads
+   9   8420 Wang            Benjamin         AA     36    30   32    30    128    The Gubble Buppies
+  11   8019 Peterson        Ellie            KC     36    34   30    26    126    Prop-fil-A
+  11   8331 Sundar          Neil             CM     30    36   30    30    126    SA Curry-Munchers
+  11   8440 Delos Reyes     Conchessa        PB     36    36   30    24    126    Technique #11: Taco Bell
+  11   8029 Crefeld         Henry            BX     34    26   36    30    126    BCAGL Inconceivables MID
+  11   8786 Liu             Andrew           CC     30    30   36    30    126    MNCCS The Why
+  11   8101 Kudiak          Cole             LV     30    36   30    30    126    Prop-fil-A
+  11   8449 Sundaram        Anishaa          PB     36    28   30    32    126    Prop, Paper, Scissors
+  18   8452 Wang            Micah            PB     34    30   36    24    124    Technique #11: Taco Bell
+  18   8253 Wever           James            NO     28    36   36    24    124    The V is Ours!
+  18   8799 Dasu            Vani             CM     32    30   32    30    124    SA Curry-Munchers
+  18   8046 Hatfield        Graham           GC     34    26   34    30    124    505-503-4455
+  18   8062 Hong            Andrew           CC     30    36   30    28    124    MNCCS The Who
+  23   8547 Nguyen          Leo              JA     30    36   36    20    122    3 Beaver + 1 St. Bernard + 1 Jackson Mid
+  23   8090 Wang            Alice            CC     34    18   36    34    122    MNCCS The Who
+  23   9481 Hoffman         Cole             PB     26    36   36    24    122    Propa-Ghandi's Posse
+  23   8155 Wu              Tony             NR     36    32   30    24    122    Northville Radioactive
+  27   8224 Hodgdon         Hannah           NO     36    30   30    24    120    Thinkin' Lincolns
+  27   8172 PachecoMendez   Rodrigo          AV     36    36   30    18    120    Convincers
+  27   8768 zimmerman       breanna          SV     36    26   32    26    120    KC and the Sunshine Bandwagon
+  27   8024 Neal            Zachary          KC     36    36   24    24    120    IU4 PropTASTIC
+  27   8422 Long            Andrew           AA     22    28   36    34    120    The Gubble Buppies
+  27   9272 Sithisomwong    Panu             NO     26    28   36    30    120    Thinkin' Lincolns
+  27   8156 Mahngar         Navraj           NR     34    36   30    20    120    Northville Radioactive
+  27   9546 Jamhour         Jade             SB     36    36   36    12    120    Victory by Penguins!
+  27   8149 Pavuluri        Tanmay           NR     24    24   36    36    120    Northville Orange Crushers
+  27   9547 Meyers          Remy             SB     30    24   36    30    120    3 Beaver + 1 St. Bernard + 1 Jackson Mid
+  37   8724 Nilsen          Joey             BX     34    30   36    18    118    BCAGL Strawmen MID
+  37   8943 Ramesh          Vedant           JF     36    24   32    26    118    For Layman
+  37   8061 Wen             Nathan           CC     24    34   30    30    118    MNCCS The Who
+  40   8421 Chen            Varick           AA     24    32   36    24    116    The Gubble Buppies
+  40   8147 Pochhareddy     Anvesh           NR     30    32   36    18    116    Northville Orange Crushers
+  40   8393 Davis           Bryce            JF     26    36   36    18    116    Abigail Massets Corrupt Cabinet
+  40   8933 Lu              Natalie          AA     26    36   30    24    116    Humpty Dumpties
+  40   9360 Blyzwick        Abby             MA     26    32   34    24    116    Convincers
+  45   8157 Ishar           Harman           NR     30    36   36    12    114    Northville Radioactive
+  45   8670 Sibal           Ian              SB     36    30   30    18    114    Victory by Penguins!
+  45   8335 Nayyer          Taseen           CM     18    30   36    30    114    SA Curry-Munchers
+  45   9545 Higginbotham    Kenneth          SB     36    24   30    24    114    Victory by Penguins!
+  45   8152 Jin             Eric             NR     30    30   26    28    114    Northville Radioactive
+  45   8311 Fontaine        Michael          BE     30    24   36    24    114    BCAGL Inconceivables MID
+  45   7402 DellaVecchia    Andrew           PB     18    36   30    30    114    Technique #11: Taco Bell
+  52   8386 Hossain         Sameen           JF     30    36   30    16    112    For Layman
+  52   8170 Halimic         Emir             AV     30    28   30    24    112    Convincers
+  52   9567 Weje            Selena           UM     30    30   32    20    112    UPSM Marines
+  55   8143 Yan             Summer           NR     32    28   30    20    110    Northville Orange Crushers
+  55   8840 Caton           Samuel           SR     22    36   24    28    110    Apple Pre-Juice-Dice
+  55   8476 Choi            Isabella         AA     26    30   18    36    110    Humpty Dumpties
+  55   9271 Rivenburgh      Augustin         NO     32    24   36    18    110    Brother Martin
+  55   8229 Kennedy         Robert           NO     30    30   30    20    110    Brother Martin
+  60   8246 Sparacello      Lucy             NO     24    30   36    18    108    The V is Ours!
+  60   8787 Luo             Katie            CC     24    30   30    24    108    MNCCS The What
+  60   8906 Shandalingam    Yuvan            PB     18    30   30    30    108    Propa-Ghandi's Posse
+  60   8226 Hymel           Therese          NO     22    30   30    26    108    The V is Ours!
+  60   8228 Johnston        Avery            NO     28    36   32    12    108    Thinkin' Lincolns
+  60   8396 Manoj Kumar     Anjana           JF     26    30   32    20    108    Abigail Massets Corrupt Cabinet
+  60   9580 Saichandran     Vansh            NR     36    18   24    30    108    Northville Warheads
+  60   8398 Henry           Jasmine          JF     26    24   36    22    108    For Layman
+  60   8451 Varak           Tanush           PB     14    30   36    28    108    Prop, Paper, Scissors
+  60   8078 Xie             Ryan             CC     28    36   30    14    108    MNCCS The Who
+  60   8938 Hwang           Gyurin           AA     26    28   30    24    108    Humpty Dumpties
+  60   8145 Yan             Mia              NR     28    30   32    18    108    Northville Orange Crushers
+  72   9359 Lucci           Ainsley          MA     26    28   32    20    106    Bandwagon on the Run
+
+                                                                                                   Page 3 of 12
+                                2024 AGLOA National Tournament
+                              Middle Division Propaganda Standings as of 4/22/2024 3:05:00PM
+ 72   8124 Jack               William          MN     24    30   20    32    106    Appeal to Pitt-y
+ 72   8675 Cyrus              Adalyn           WE     20    30   26    30    106    Apple Pre-Juice-Dice
+ 72   9332 Shannon            Jacob            MO     32    24   28    22    106    The Baconators
+ 72   8423 Jovanovic          Leo              AA     30    22   30    24    106    Shell Shocked
+ 72   8055 Kalani             Tejas            CC     24    26   30    26    106    MNCCS The Why
+ 72   9537 Pattam             Maya             JF     20    32   36    18    106    Cardinales
+ 72   9536 Duvoisin           Abigail          JF     14    30   36    26    106    Abigail Massets Corrupt Cabinet
+ 72   8945 Triplett           Max              JF     28    30   30    18    106    Cardinales
+ 81   8044 Jackson            Caroline         GC     12    26   36    30    104    505-503-4455
+ 81   8975 Cao                Ella             JF     20    28   32    24    104    Cardinales
+ 81   8173 Harpine            Tyler            AV     24    24   32    24    104    KC and the Sunshine Bandwagon
+ 81   9573 Mudiyanselage      Senith           AA     28    34   32    10    104    Shell Shocked
+ 81   9280 Gorrondona         Kayla            NO     18    28   30    28    104    Master Minds
+ 81   8023 King               Cambryn          KC     36    26   28    14    104    IU4 PropTASTIC
+ 81   8761 meeder             alexander        SV     26    30   26    22    104    KC and the Sunshine Bandwagon
+ 81   8621 Strickland         Jonah            MN     30    26   36    12    104    Convincers
+ 81   8395 Alsaba             Asfia            JF     14    30   36    24    104    Abigail Massets Corrupt Cabinet
+ 90   8391 Kim                Chloe            AA     26    30   14    32    102    Humpty Dumpties
+ 90   9482 Mierzwa            Lucas            PB     24    30   30    18    102    Propa-Ghandi's Posse
+ 90   9594 Rawlings           Miles            UM     26    22   32    22    102    UPSM Marines
+ 90   9597 Murali             Kavin            AA     18    30   36    18    102    Shell Shocked
+ 90   8146 Jiang              Sophia           NR     24    24   30    24    102    Northville Orange Crushers
+ 90   8931 He                 Andy             AA     36    30   18    18    102    The Gubble Buppies
+ 90   8779 Chen               Daniel           CC     30    30   24    18    102    MNCCS The What
+ 90   9478 Arra               Anvith           PB     16    30   24    32    102    WPAGL Mid Prop Individuals
+ 90   8441 Grave de Peralta   Eli              PB     18    30   24    30    102    Technique #11: Taco Bell
+ 90   9223 Knechtel           Sarah            WE     28    28   30    16    102    Apple Pre-Juice-Dice
+ 90   8710 Smith              Sophia           KC     32    22   24    24    102    Apple Pre-Juice-Dice
+101   9279 Elmer              Kathleen         NO     28    30   28    14    100    Master Minds
+101   8258 Dhar               Praytush         MA     14    20   30    36    100    KC and the Sunshine Bandwagon
+101   8059 Mui                Alisa            CC     22    26   28    24    100    MNCCS The Why
+101   9178 Novosat-Clark      Liam             ML     32    18   36    14    100    Appeal to Pitt-y
+101   8022 McFarland          Ty               KC     20    22   28    30    100    Prop-fil-A
+101   9538 Dong               Roy              JF     24    20   30    26    100    Cardinales
+101   8071 Krantz             Cooper           WM     28    30   30    12    100    IU4 PropTASTIC
+108   9274 Nguyen             David            NO     20    22   32    24     98    Brother Martin
+108   8015 Chen               Ethan            AA     18    22   32    26     98    Humpty Dumpties
+108   9479 Bertrand           Berlens          PB      8    26   36    28     98    Prop, Paper, Scissors
+108   8701 Yuhasz             Corbin           CV     26    36   24    12     98    BCAGL Strawmen MID
+108   9494 Chen               Skyler           PB     20    36   30    12     98    Prop, Paper, Scissors
+108   9169 Kodic              Jovan            SV     22    24   30    22     98    Appeal to Pitt-y
+114   8733 Mandani            Samruddhi        MA     20    24   24    28     96    Convincers
+114   9307 Tran               Nathaniel        CC     12    24   30    30     96    MNCCS The What
+114   8133 Neilson            Joe              MN     30    20   36    10     96    WPAGL Mid Prop Individuals
+114   8425 Iyer               Arjun            AA     24    30   24    18     96    The Gubble Buppies
+114   9061 Dobson             Lucas            NO     24    18   18    36     96    Brother Martin
+114   9358 Schneider          Maeve            MA     18    36   24    18     96    Get Ridiculed
+114   9373 Geisner            Zach             SR     14    20   36    26     96    505-503-4455
+114   8069 Tennant            Patrick          WM     28    20   30    18     96    Apple Pre-Juice-Dice
+114   8066 Mou                Aiden            CC     36    30   20    10     96    MNCCS The Who
+114   8065 Lee                Alaina           CC     24    24   28    20     96    MNCCS The Why
+114   8397 Xie                Alyvia           JF     14    22   30    30     96    Abigail Massets Corrupt Cabinet
+125   8058 Wu                 Amira            CC     26    26   24    18     94    MNCCS The Why
+125   9275 Matthews           Christian        NO     14    30   26    24     94    Brother Martin
+125   8098 Monasky            Sophia           SM     18    28   30    18     94    BCAGL Strawmen MID
+128   9543 Chavez             Elbin            SB     24    20   32    16     92    Victory by Penguins!
+128   8660 Collins            Pepper           BF     12    36   26    18     92    BCAGL Alternative Facts MID
+128   8225 Hymel              Camille          NO     16    30   26    20     92    The V is Ours!
+128   8370 Smith              Graham           ML     26    28   26    12     92    Get Ridiculed
+132   8020 Dittman            Brock            KC     26    22   12    30     90    Prop-fil-A
+132   8751 Smith              Kase             MO     26    32   26     6     90    The Baconators
+132   8012 Miller             Avery            BF     26    18   32    14     90    BCAGL Strawmen MID
+132   9480 Chen               Catherine        PB     30    18   30    12     90    Propa-Ghandi's Posse
+132   8450 Varak              Aarush           PB     10    30   36    14     90    Prop, Paper, Scissors
+137   9296 Shewak             Vivian           SM     20    30   26    12     88    BCAGL Join the Bandwagon MID
+137   8150 Sevugan            Rishi            NR     24    24   18    22     88    Northville Warheads
+137   9276 Moore              Brock            NO     12    36   20    20     88    Thinkin' Lincolns
+140   9426 Jeffers            Cash             BE     22    20   28    16     86    BCAGL Inconceivables MID
+140   8920 Jemison            Nicole           UM     14    20   30    22     86    UPSM Phantom Troupe
+140   9211 Vasquez            Kellen           MS     32    24   22     8     86    Appeal to Pitt-y
+140   9566 Hurst              Saxon            UM     16    26   30    14     86    UPSM Phantom Troupe
+144   8934 Sathe              Joell            AA     24    24   30     6     84    Shell Shocked
+144   9268 Kulkarni           Anika            CM     22    30   20    12     84    SA Curry-Munchers
+146   8980 Brown              Jaiden           DT      8    26   28    20     82    DPSCD Bates T Rex
+                                                                                                     Page 4 of 12
+                                 2024 AGLOA National Tournament
+                               Middle Division Propaganda Standings as of 4/22/2024 3:05:00PM
+146   8770 Jacisin             Ella             SV     22    16   20    24     82    Bandwagon on the Run
+146   8094 Barnes              Chloe            SM     16    24   36     6     82    BCAGL Inconceivables MID
+146   9603 Clement             Heru             DT     24    22   18    18     82    DPSCD Bates Brontosaurus
+150   8844 O'Neill             Emmett           BE     18    28   18    16     80    BCAGL Alternative Facts MID
+150   8180 Girish              Nithin           ML     16    26   22    16     80    Get Ridiculed
+150   8726 Adelee              Akin             BX     30    14   12    24     80    BCAGL Join the Bandwagon MID
+150   8922 Jones               Kaleb            UM     24    16   22    18     80    UPSM Marines
+150   9281 Niemann             Zoe              NO     20    24   12    24     80    Master Minds
+155   8315 Keber               Mikenna          BE     14    24   26    14     78    BCAGL Alternative Facts MID
+155   8693 Yungwirth           Jonathan         AV     24    24   24     6     78    Appeal to Pitt-y
+155   1737 Sukiennik-Carelle   Jacob            MS     24    18   18    18     78    KC and the Sunshine Bandwagon
+155   8785 Li                  Dandy            CC     24    20   36    -2     78    MNCCS The What
+155   9612 Miller              Marsaun          DT     22    12   28    16     78    DPSCD Bates Brontosaurus
+160   8259 Armstrong           Jacob            MA     10    30   20    16     76    Bandwagon on the Run
+160   8221 Goertz              Reid             NO      8    36   18    14     76    Thinkin' Lincolns
+160   8309 Eastman             Molly            BE     18    18   22    18     76    BCAGL Join the Bandwagon MID
+160   8807 Sridhar             Krish            CM     20    16   28    12     76    SA Curry-Munchers
+164   9483 Sudhagar            Jay              PB     14    28   30     2     74    Propa-Ghandi's Posse
+164   8636 Jenny               Miles            GC     24    16   26     8     74    IU4 PropTASTIC
+164   8014 Ahern               Michael          BF     24    24   18     8     74    BCAGL Strawmen MID
+164   8138 Breit               Lincoln          HI     12    30   24     8     74    IU4 PropTASTIC
+168   9555 Gambhira            Srikar           NO     10    22   26    14     72    Master Minds
+168   8923 Johnson             Ja'Laya          UM     16    22   14    20     72    UPSM Phantom Troupe
+168   8112 Watson              Bryce            SB     26    12   14    20     72    Victory by Penguins!
+168   9618 Toussaint           Vivica           DT     16    24   18    14     72    DPSCD Bates T Rex
+168   8705 Doerschner          Avery            CV     18    24   18    12     72    BCAGL Alternative Facts MID
+168   8653 Nightingale         Andrew           BF     18    26   24     4     72    BCAGL Join the Bandwagon MID
+174   9441 Pate                Addison          NB     18    26   20     6     70    BCAGL Alternative Facts MID
+175   9034 Levi                Christian        DT     28    24   12     4     68    DPSCD Mackenzie The Justice League
+175   8390 Tandon              Dev              JF      2    28   26    12     68    For Layman
+175   9575 Lai                 Sophie           AA      8    24   26    10     68    Shell Shocked
+175   9000 Babichev            Artem            NR     26    18   14    10     68    Northville Warheads
+175   8979 Alva-Wies           Emmanuel         DT     20    12   26    10     68    DPSCD Bates T Rex
+180   9613 Mills               Logan            DT      6    16   20    22     64    Bates Triceratop
+180   8929 Dennis              Azuri            UM     12    28   18     6     64    UPSM Phantom Troupe
+180   8963 Muhammad            Khan             JF     22    12   20    10     64    For Layman
+180   9564 Ward                Trenton          UM     10    18   28     8     64    UPSM Phantom Troupe
+184   8990 McCoy               Michael          DT     16    18   10    16     60    DPSCD Clippert Southwest Gurus
+184   8171 Mansour             Aleah            AV     16    10   30     4     60    Bandwagon on the Run
+186   9649 Parker              Aaliyah          DT     16     6   18    18     58    DPSCD Mackenzie The Justice League
+186   9029 Campbell            Ja'Mya           DT     10     6   26    16     58    DPSCD Mackenzie Lords of the Galaxy
+186   8314 Rader               Ryland           BE     10    18   18    12     58    BCAGL Inconceivables MID
+189   8921 Guyton              A'rya            UM     16    10   24     6     56    UPSM Marines
+189   8981 Glenn               Wesley           DT     14    14   14    14     56    DPSCD Bates Brontosaurus
+189   8817 Weir                Lincoln          BL     14         32    10     56    BCAGL Join the Bandwagon MID
+192   9334 Daubenspeck         Graham           MO      4    20   20    10     54    The Baconators
+192   9634 Urbina              Matthew          DT     12     8   18    16     54    DPSCD Clippert Southwest Gurus
+192   8747 Paladino            Brayden          MO     10    18   20     6     54    The Baconators
+192   9232 Bertolo             Abrianna         BF      4    18   20    12     54    3 Beaver + 1 St. Bernard + 1 Jackson Mid
+192   9579 Yendrapalli         Dhruv            NR      6    24   24     0     54    Northville Warheads
+192   9570 Canty               Ryleigh          UM      8    18   24     4     54    UPSM Marines
+198   9336 Domitrovich         Landon           MO     22    20   12    -2     52    The Baconators
+199   9031 Horne               Michelle         DT      8    18   16     6     48    DPSCD Bates T Rex
+199   9647 Rucker              Jasmine          DT      6    20   22     0     48    DPSCD Mackenzie The Justice League
+199   8984 Parks               Raymond          DT     10    18   18     2     48    DPSCD Bates T Rex
+202   9306 Ly                  Suri             CC      6     8   20    12     46    MNCCS The What
+202   9028 Brothern            Emonn            DT     12    10   20     4     46    DPSCD Mackenzie Lords of the Galaxy
+202   9616 Taylor              Keyirrah         DT      8     8   12    18     46    Bates Triceratop
+205   8860 Davison             Logan            BE     -6    14   22    14     44    3 Beaver + 1 St. Bernard + 1 Jackson Mid
+206   8857 Enos                Kelton           BE    -18    30   22     8     42    3 Beaver + 1 St. Bernard + 1 Jackson Mid
+206   9037 Vines               Sameer           DT      4    10   18    10     42    DPSCD Mackenzie Lords of the Galaxy
+208   9035 Perry               Alyssa           DT      8    10   16     6     40    DPSCD Mackenzie The Justice League
+208   9179 Carney              James            ML     -2    24   18     0     40    Get Ridiculed
+208   9608 Johnson             Peyton           DT     10    22    4     4     40    DPSCD Bates Brontosaurus
+211   9614 Murphy              Kamryn           DT      6    10   16     7     39    Bates Velociraptor
+212   9643 Smith               Khamari          DT      2    12   18     4     36    DPSCD Mackenzie Lords of the Galaxy
+212   8738 Mick                Ellis            LP     10     8   18     0     36    Get Ridiculed
+214   9604 Daniels             Shannon          DT      6     8   14     4     32    Bates Velociraptor
+215   9611 Lewis               KaCi'            DT      4     4   18     4     30    Bates Triceratop
+215   9022 Martin              Sierra           DT     10     6   16    -2     30    DPSCD Clippert Southwest Gurus
+217   9030 Davis               Justice          DT      0    10    8    10     28    DPSCD Mackenzie The Justice League
+218   9648 Brothern            Blake            DT      2     8   12     4     26    DPSCD Mackenzie Marvel Madness
+218   9607 Johnson             Anisa            DT      0     8   14     4     26    Bates Velociraptor
+218   9609 Leggs               Carly            DT      6     2   14     4     26    Bates Triceratop
+                                                                                                      Page 5 of 12
+                         2024 AGLOA National Tournament
+                       Middle Division Propaganda Standings as of 4/22/2024 3:05:00PM
+221   9617 Tobe        Syncere          DT      4    10   10     0     24    DPSCD Bates Brontosaurus
+221   8992 Montaivo    Angel            DT     12     8    2     2     24    DPSCD Clippert Southwest Gurus
+223   8041 Woods       Christian        BL           22                22
+224   9619 Williams    Kelsi            DT     -6    12    6     8     20    Bates Velociraptor
+225   9605 Franklin    Niah             DT      8     6    4     0     18    Bates Velociraptor
+225   9644 Neely       Anthony          DT      2     4    8     4     18    DPSCD Mackenzie Marvel Madness
+227   9641 Tuggle      Jasmine          DT      4    10    0     2     16    DPSCD Clippert Southwest Gurus
+227   9646 Jackson     Cameron          DT     -2     8    2     8     16    DPSCD Mackenzie Marvel Madness
+227   8758 Maharajan   Maya             SV      0     8    8     0     16    Bandwagon on the Run
+230   9615 Singleton   Sha'Niyah        DT      0     2    6     4     12    Bates Triceratop
+231   9642 Porter      Keyshira         DT     -2     4    2     2      6    DPSCD Mackenzie Marvel Madness
+231   9645 Sanders     Jamon            DT      4    10    4   -12      6    DPSCD Mackenzie Marvel Madness
+231   9640 Williams    Lanay            DT     -2     4    2     2      6    DPSCD Mackenzie Lords of the Galaxy
+
+
+
+
+                                                                                              Page 6 of 12
+                          2024 AGLOA National Tournament
+                        Middle Division Propaganda Standings as of 4/22/2024 3:05:00PM
+Section: A
+Rank     ID Team Name                                                      GEO      1      2     3       4 Total
+   1   3514 Northville Radioactive                                         NR     160    170   158     116   604
+   2   3341 Technique #11: Taco Bell                                       PB     142    168   150     138   598
+   3   3424 505-503-4455                                                   IU     126    138   178     152   594
+   4   3427 Prop-fil-A                                                     IU     148    150   136     146   580
+   5   3240 The V is Ours!                                                 NO     124    162   164     118   568
+   5   3479 MNCCS The Who                                                  CC     152    154   146     116   568
+   7   3489 The Gubble Buppies                                             AA     142    150   146     124   562
+   8   3513 Northville Orange Crushers                                     NR     138    138   164     116   556
+   9   3178 Convincers                                                     WP     142    146   154     106   548
+  10   3452 Cardinales                                                     JF     128    140   162     116   546
+  11   3490 Humpty Dumpties                                                AA     122    146   124     142   534
+  12   3451 Abigail Massets Corrupt Cabinet                                JF      94    148   170     118   530
+  13   3142 SA Curry-Munchers                                              CM     122    142   146     114   524
+  14   3480 MNCCS The Why                                                  CC     126    132   146     118   522
+  15   3342 Prop, Paper, Scissors                                          PB      88    150   168     114   520
+  16   3425 Apple Pre-Juice-Dice                                           IU     130    136   134     116   516
+  17   3319 Thinkin' Lincolns                                              NO     110    166   136     100   512
+  17   3446 Victory by Penguins!                                           SB     158    122   142      90   512
+  19   3241 Brother Martin                                                 NO     120    124   142     122   508
+  20   3180 KC and the Sunshine Bandwagon                                  WP     124    118   138     126   506
+  21   3343 Propa-Ghandi's Posse                                           PB     112    142   156      86   496
+  22   3321 Master Minds                                                   NO     106    140   132     108   486
+  23   3285 BCAGL Strawmen MID                                             BV     128    136   140      70   474
+  24   3426 IU4 PropTASTIC                                                 IU     136    138   132      66   472
+  25   3450 For Layman                                                     JF     116    124   144      86   470
+  26   3179 Appeal to Pitt-y                                               WP     134    120   132      82   468
+  27   3286 BCAGL Inconceivables MID                                       BV     112    112   154      88   466
+  28   3491 Shell Shocked                                                  AA     108    134   154      68   464
+  29   3515 Northville Warheads                                            NR     122    116   116      92   446
+  30   3481 MNCCS The What                                                 CC      96    112   140      82   430
+  31   3485 UPSM Marines                                                   UM     104     96   134      70   404
+  32   3288 BCAGL Alternative Facts MID                                    BV      80    138   108      66   392
+  33   3578 3 Beaver + 1 St. Bernard + 1 Jackson Mid                       ZZ      40    122   136      84   382
+  34   3484 UPSM Phantom Troupe                                            UM      68    114   120      70   372
+  34   3289 BCAGL Join the Bandwagon MID                                   BV     100     88   116      68   372
+  36   3423 The Baconators                                                 IU      94    114   106      42   356
+  37   3182 Get Ridiculed                                                  WP      68    122   108      46   344
+  38   3181 Bandwagon on the Run                                           WP      74     92   110      64   340
+  39   3518 DPSCD Bates T Rex                                              DT      62     98   106      52   318
+  40   3521 DPSCD Bates Brontosaurus                                       DT      74     80    74      52   280
+  41   3535 DPSCD Mackenzie The Justice League                             DT      58     70    76      38   242
+  42   3183 WPAGL Mid Prop Individuals                                     WP      46     50    60      42   198
+  43   3537 DPSCD Mackenzie Lords of the Galaxy                            DT      26     42    84      36   188
+  44   3532 DPSCD Clippert Southwest Gurus                                 DT      54     50    46      34   184
+  45   3520 Bates Triceratop                                               DT      24     32    70      52   178
+
+                                                                                               Page 7 of 12
+                        2024 AGLOA National Tournament
+                      Middle Division Propaganda Standings as of 4/22/2024 3:05:00PM
+46   3528 Bates Velociraptor                                             DT       14   44    54      23    135
+47   3539 DPSCD Mackenzie Marvel Madness                                 DT        4   34    28       6     72
+
+
+
+
+                                                                                            Page 8 of 12
+                              2024 AGLOA National Tournament
+                            Middle Division Propaganda Standings as of 4/22/2024 3:05:00PM
+Rank    ID LAST             FIRST              GEO    1    2      3     4 Total Team
+   1   7485 Shaw            Julia            GC     30    36   36    36    138    505-503-4455
+   2   8021 Weckerly        Dmitri           KC     36    36   36    30    138    Prop-fil-A
+   3   8341 Emerson         Anabell          NO     34    36   36    30    136    The V is Ours!
+   4   8148 Akinyemi        Ayo              NR     30    36   36    32    134    Northville Radioactive
+   5   8437 Akbulut         Zeynep           PB     36    36   30    30    132    Technique #11: Taco Bell
+   5   8637 Plummer         Samantha         GC     36    30   36    30    132    505-503-4455
+   7   9067 Radish          Felix            NO     30    36   36    28    130    Master Minds
+   7    568 Parteen         Leeland          JF     36    30   34    30    130    Cardinales
+   9   8153 Pullalarevu     Hrudya           NR     30    32   36    30    128    Northville Warheads
+   9   8420 Wang            Benjamin         AA     36    30   32    30    128    The Gubble Buppies
+  11   8019 Peterson        Ellie            KC     36    34   30    26    126    Prop-fil-A
+  11   8331 Sundar          Neil             CM     30    36   30    30    126    SA Curry-Munchers
+  11   8440 Delos Reyes     Conchessa        PB     36    36   30    24    126    Technique #11: Taco Bell
+  11   8029 Crefeld         Henry            BX     34    26   36    30    126    BCAGL Inconceivables MID
+  11   8786 Liu             Andrew           CC     30    30   36    30    126    MNCCS The Why
+  11   8101 Kudiak          Cole             LV     30    36   30    30    126    Prop-fil-A
+  11   8449 Sundaram        Anishaa          PB     36    28   30    32    126    Prop, Paper, Scissors
+  18   8452 Wang            Micah            PB     34    30   36    24    124    Technique #11: Taco Bell
+  18   8253 Wever           James            NO     28    36   36    24    124    The V is Ours!
+  18   8799 Dasu            Vani             CM     32    30   32    30    124    SA Curry-Munchers
+  18   8046 Hatfield        Graham           GC     34    26   34    30    124    505-503-4455
+  18   8062 Hong            Andrew           CC     30    36   30    28    124    MNCCS The Who
+  23   8547 Nguyen          Leo              JA     30    36   36    20    122    3 Beaver + 1 St. Bernard + 1 Jackson Mid
+  23   8090 Wang            Alice            CC     34    18   36    34    122    MNCCS The Who
+  23   9481 Hoffman         Cole             PB     26    36   36    24    122    Propa-Ghandi's Posse
+  23   8155 Wu              Tony             NR     36    32   30    24    122    Northville Radioactive
+  27   8224 Hodgdon         Hannah           NO     36    30   30    24    120    Thinkin' Lincolns
+  27   8172 PachecoMendez   Rodrigo          AV     36    36   30    18    120    Convincers
+  27   8768 zimmerman       breanna          SV     36    26   32    26    120    KC and the Sunshine Bandwagon
+  27   8024 Neal            Zachary          KC     36    36   24    24    120    IU4 PropTASTIC
+  27   8422 Long            Andrew           AA     22    28   36    34    120    The Gubble Buppies
+  27   9272 Sithisomwong    Panu             NO     26    28   36    30    120    Thinkin' Lincolns
+  27   8156 Mahngar         Navraj           NR     34    36   30    20    120    Northville Radioactive
+  27   9546 Jamhour         Jade             SB     36    36   36    12    120    Victory by Penguins!
+  27   8149 Pavuluri        Tanmay           NR     24    24   36    36    120    Northville Orange Crushers
+  27   9547 Meyers          Remy             SB     30    24   36    30    120    3 Beaver + 1 St. Bernard + 1 Jackson Mid
+  37   8724 Nilsen          Joey             BX     34    30   36    18    118    BCAGL Strawmen MID
+  37   8943 Ramesh          Vedant           JF     36    24   32    26    118    For Layman
+  37   8061 Wen             Nathan           CC     24    34   30    30    118    MNCCS The Who
+  40   8421 Chen            Varick           AA     24    32   36    24    116    The Gubble Buppies
+  40   8147 Pochhareddy     Anvesh           NR     30    32   36    18    116    Northville Orange Crushers
+  40   8393 Davis           Bryce            JF     26    36   36    18    116    Abigail Massets Corrupt Cabinet
+  40   8933 Lu              Natalie          AA     26    36   30    24    116    Humpty Dumpties
+  40   9360 Blyzwick        Abby             MA     26    32   34    24    116    Convincers
+  45   8157 Ishar           Harman           NR     30    36   36    12    114    Northville Radioactive
+  45   8670 Sibal           Ian              SB     36    30   30    18    114    Victory by Penguins!
+  45   8335 Nayyer          Taseen           CM     18    30   36    30    114    SA Curry-Munchers
+  45   9545 Higginbotham    Kenneth          SB     36    24   30    24    114    Victory by Penguins!
+  45   8152 Jin             Eric             NR     30    30   26    28    114    Northville Radioactive
+  45   8311 Fontaine        Michael          BE     30    24   36    24    114    BCAGL Inconceivables MID
+  45   7402 DellaVecchia    Andrew           PB     18    36   30    30    114    Technique #11: Taco Bell
+  52   8386 Hossain         Sameen           JF     30    36   30    16    112    For Layman
+  52   8170 Halimic         Emir             AV     30    28   30    24    112    Convincers
+  52   9567 Weje            Selena           UM     30    30   32    20    112    UPSM Marines
+  55   8143 Yan             Summer           NR     32    28   30    20    110    Northville Orange Crushers
+  55   8840 Caton           Samuel           SR     22    36   24    28    110    Apple Pre-Juice-Dice
+  55   8476 Choi            Isabella         AA     26    30   18    36    110    Humpty Dumpties
+  55   9271 Rivenburgh      Augustin         NO     32    24   36    18    110    Brother Martin
+  55   8229 Kennedy         Robert           NO     30    30   30    20    110    Brother Martin
+  60   8246 Sparacello      Lucy             NO     24    30   36    18    108    The V is Ours!
+  60   8787 Luo             Katie            CC     24    30   30    24    108    MNCCS The What
+  60   8906 Shandalingam    Yuvan            PB     18    30   30    30    108    Propa-Ghandi's Posse
+  60   8226 Hymel           Therese          NO     22    30   30    26    108    The V is Ours!
+  60   8228 Johnston        Avery            NO     28    36   32    12    108    Thinkin' Lincolns
+  60   8396 Manoj Kumar     Anjana           JF     26    30   32    20    108    Abigail Massets Corrupt Cabinet
+  60   9580 Saichandran     Vansh            NR     36    18   24    30    108    Northville Warheads
+  60   8398 Henry           Jasmine          JF     26    24   36    22    108    For Layman
+  60   8451 Varak           Tanush           PB     14    30   36    28    108    Prop, Paper, Scissors
+  60   8078 Xie             Ryan             CC     28    36   30    14    108    MNCCS The Who
+  60   8938 Hwang           Gyurin           AA     26    28   30    24    108    Humpty Dumpties
+  60   8145 Yan             Mia              NR     28    30   32    18    108    Northville Orange Crushers
+  72   9359 Lucci           Ainsley          MA     26    28   32    20    106    Bandwagon on the Run
+
+                                                                                                   Page 9 of 12
+                                2024 AGLOA National Tournament
+                              Middle Division Propaganda Standings as of 4/22/2024 3:05:00PM
+ 72   8124 Jack               William          MN     24    30   20    32    106    Appeal to Pitt-y
+ 72   8675 Cyrus              Adalyn           WE     20    30   26    30    106    Apple Pre-Juice-Dice
+ 72   9332 Shannon            Jacob            MO     32    24   28    22    106    The Baconators
+ 72   8423 Jovanovic          Leo              AA     30    22   30    24    106    Shell Shocked
+ 72   8055 Kalani             Tejas            CC     24    26   30    26    106    MNCCS The Why
+ 72   9537 Pattam             Maya             JF     20    32   36    18    106    Cardinales
+ 72   9536 Duvoisin           Abigail          JF     14    30   36    26    106    Abigail Massets Corrupt Cabinet
+ 72   8945 Triplett           Max              JF     28    30   30    18    106    Cardinales
+ 81   8044 Jackson            Caroline         GC     12    26   36    30    104    505-503-4455
+ 81   8975 Cao                Ella             JF     20    28   32    24    104    Cardinales
+ 81   8173 Harpine            Tyler            AV     24    24   32    24    104    KC and the Sunshine Bandwagon
+ 81   9573 Mudiyanselage      Senith           AA     28    34   32    10    104    Shell Shocked
+ 81   9280 Gorrondona         Kayla            NO     18    28   30    28    104    Master Minds
+ 81   8023 King               Cambryn          KC     36    26   28    14    104    IU4 PropTASTIC
+ 81   8761 meeder             alexander        SV     26    30   26    22    104    KC and the Sunshine Bandwagon
+ 81   8621 Strickland         Jonah            MN     30    26   36    12    104    Convincers
+ 81   8395 Alsaba             Asfia            JF     14    30   36    24    104    Abigail Massets Corrupt Cabinet
+ 90   8391 Kim                Chloe            AA     26    30   14    32    102    Humpty Dumpties
+ 90   9482 Mierzwa            Lucas            PB     24    30   30    18    102    Propa-Ghandi's Posse
+ 90   9594 Rawlings           Miles            UM     26    22   32    22    102    UPSM Marines
+ 90   9597 Murali             Kavin            AA     18    30   36    18    102    Shell Shocked
+ 90   8146 Jiang              Sophia           NR     24    24   30    24    102    Northville Orange Crushers
+ 90   8931 He                 Andy             AA     36    30   18    18    102    The Gubble Buppies
+ 90   8779 Chen               Daniel           CC     30    30   24    18    102    MNCCS The What
+ 90   9478 Arra               Anvith           PB     16    30   24    32    102    WPAGL Mid Prop Individuals
+ 90   8441 Grave de Peralta   Eli              PB     18    30   24    30    102    Technique #11: Taco Bell
+ 90   9223 Knechtel           Sarah            WE     28    28   30    16    102    Apple Pre-Juice-Dice
+ 90   8710 Smith              Sophia           KC     32    22   24    24    102    Apple Pre-Juice-Dice
+101   9279 Elmer              Kathleen         NO     28    30   28    14    100    Master Minds
+101   8258 Dhar               Praytush         MA     14    20   30    36    100    KC and the Sunshine Bandwagon
+101   8059 Mui                Alisa            CC     22    26   28    24    100    MNCCS The Why
+101   9178 Novosat-Clark      Liam             ML     32    18   36    14    100    Appeal to Pitt-y
+101   8022 McFarland          Ty               KC     20    22   28    30    100    Prop-fil-A
+101   9538 Dong               Roy              JF     24    20   30    26    100    Cardinales
+101   8071 Krantz             Cooper           WM     28    30   30    12    100    IU4 PropTASTIC
+108   9274 Nguyen             David            NO     20    22   32    24     98    Brother Martin
+108   8015 Chen               Ethan            AA     18    22   32    26     98    Humpty Dumpties
+108   9479 Bertrand           Berlens          PB      8    26   36    28     98    Prop, Paper, Scissors
+108   8701 Yuhasz             Corbin           CV     26    36   24    12     98    BCAGL Strawmen MID
+108   9494 Chen               Skyler           PB     20    36   30    12     98    Prop, Paper, Scissors
+108   9169 Kodic              Jovan            SV     22    24   30    22     98    Appeal to Pitt-y
+114   8733 Mandani            Samruddhi        MA     20    24   24    28     96    Convincers
+114   9307 Tran               Nathaniel        CC     12    24   30    30     96    MNCCS The What
+114   8133 Neilson            Joe              MN     30    20   36    10     96    WPAGL Mid Prop Individuals
+114   8425 Iyer               Arjun            AA     24    30   24    18     96    The Gubble Buppies
+114   9061 Dobson             Lucas            NO     24    18   18    36     96    Brother Martin
+114   9358 Schneider          Maeve            MA     18    36   24    18     96    Get Ridiculed
+114   9373 Geisner            Zach             SR     14    20   36    26     96    505-503-4455
+114   8069 Tennant            Patrick          WM     28    20   30    18     96    Apple Pre-Juice-Dice
+114   8066 Mou                Aiden            CC     36    30   20    10     96    MNCCS The Who
+114   8065 Lee                Alaina           CC     24    24   28    20     96    MNCCS The Why
+114   8397 Xie                Alyvia           JF     14    22   30    30     96    Abigail Massets Corrupt Cabinet
+125   8058 Wu                 Amira            CC     26    26   24    18     94    MNCCS The Why
+125   9275 Matthews           Christian        NO     14    30   26    24     94    Brother Martin
+125   8098 Monasky            Sophia           SM     18    28   30    18     94    BCAGL Strawmen MID
+128   9543 Chavez             Elbin            SB     24    20   32    16     92    Victory by Penguins!
+128   8660 Collins            Pepper           BF     12    36   26    18     92    BCAGL Alternative Facts MID
+128   8225 Hymel              Camille          NO     16    30   26    20     92    The V is Ours!
+128   8370 Smith              Graham           ML     26    28   26    12     92    Get Ridiculed
+132   8020 Dittman            Brock            KC     26    22   12    30     90    Prop-fil-A
+132   8751 Smith              Kase             MO     26    32   26     6     90    The Baconators
+132   8012 Miller             Avery            BF     26    18   32    14     90    BCAGL Strawmen MID
+132   9480 Chen               Catherine        PB     30    18   30    12     90    Propa-Ghandi's Posse
+132   8450 Varak              Aarush           PB     10    30   36    14     90    Prop, Paper, Scissors
+137   9296 Shewak             Vivian           SM     20    30   26    12     88    BCAGL Join the Bandwagon MID
+137   8150 Sevugan            Rishi            NR     24    24   18    22     88    Northville Warheads
+137   9276 Moore              Brock            NO     12    36   20    20     88    Thinkin' Lincolns
+140   9426 Jeffers            Cash             BE     22    20   28    16     86    BCAGL Inconceivables MID
+140   8920 Jemison            Nicole           UM     14    20   30    22     86    UPSM Phantom Troupe
+140   9211 Vasquez            Kellen           MS     32    24   22     8     86    Appeal to Pitt-y
+140   9566 Hurst              Saxon            UM     16    26   30    14     86    UPSM Phantom Troupe
+144   8934 Sathe              Joell            AA     24    24   30     6     84    Shell Shocked
+144   9268 Kulkarni           Anika            CM     22    30   20    12     84    SA Curry-Munchers
+146   8980 Brown              Jaiden           DT      8    26   28    20     82    DPSCD Bates T Rex
+                                                                                                     Page 10 of 12
+                                 2024 AGLOA National Tournament
+                               Middle Division Propaganda Standings as of 4/22/2024 3:05:00PM
+146   8770 Jacisin             Ella             SV     22    16   20    24     82    Bandwagon on the Run
+146   8094 Barnes              Chloe            SM     16    24   36     6     82    BCAGL Inconceivables MID
+146   9603 Clement             Heru             DT     24    22   18    18     82    DPSCD Bates Brontosaurus
+150   8844 O'Neill             Emmett           BE     18    28   18    16     80    BCAGL Alternative Facts MID
+150   8180 Girish              Nithin           ML     16    26   22    16     80    Get Ridiculed
+150   8726 Adelee              Akin             BX     30    14   12    24     80    BCAGL Join the Bandwagon MID
+150   8922 Jones               Kaleb            UM     24    16   22    18     80    UPSM Marines
+150   9281 Niemann             Zoe              NO     20    24   12    24     80    Master Minds
+155   8315 Keber               Mikenna          BE     14    24   26    14     78    BCAGL Alternative Facts MID
+155   8693 Yungwirth           Jonathan         AV     24    24   24     6     78    Appeal to Pitt-y
+155   1737 Sukiennik-Carelle   Jacob            MS     24    18   18    18     78    KC and the Sunshine Bandwagon
+155   8785 Li                  Dandy            CC     24    20   36    -2     78    MNCCS The What
+155   9612 Miller              Marsaun          DT     22    12   28    16     78    DPSCD Bates Brontosaurus
+160   8259 Armstrong           Jacob            MA     10    30   20    16     76    Bandwagon on the Run
+160   8221 Goertz              Reid             NO      8    36   18    14     76    Thinkin' Lincolns
+160   8309 Eastman             Molly            BE     18    18   22    18     76    BCAGL Join the Bandwagon MID
+160   8807 Sridhar             Krish            CM     20    16   28    12     76    SA Curry-Munchers
+164   9483 Sudhagar            Jay              PB     14    28   30     2     74    Propa-Ghandi's Posse
+164   8636 Jenny               Miles            GC     24    16   26     8     74    IU4 PropTASTIC
+164   8014 Ahern               Michael          BF     24    24   18     8     74    BCAGL Strawmen MID
+164   8138 Breit               Lincoln          HI     12    30   24     8     74    IU4 PropTASTIC
+168   9555 Gambhira            Srikar           NO     10    22   26    14     72    Master Minds
+168   8923 Johnson             Ja'Laya          UM     16    22   14    20     72    UPSM Phantom Troupe
+168   8112 Watson              Bryce            SB     26    12   14    20     72    Victory by Penguins!
+168   9618 Toussaint           Vivica           DT     16    24   18    14     72    DPSCD Bates T Rex
+168   8705 Doerschner          Avery            CV     18    24   18    12     72    BCAGL Alternative Facts MID
+168   8653 Nightingale         Andrew           BF     18    26   24     4     72    BCAGL Join the Bandwagon MID
+174   9441 Pate                Addison          NB     18    26   20     6     70    BCAGL Alternative Facts MID
+175   9034 Levi                Christian        DT     28    24   12     4     68    DPSCD Mackenzie The Justice League
+175   8390 Tandon              Dev              JF      2    28   26    12     68    For Layman
+175   9575 Lai                 Sophie           AA      8    24   26    10     68    Shell Shocked
+175   9000 Babichev            Artem            NR     26    18   14    10     68    Northville Warheads
+175   8979 Alva-Wies           Emmanuel         DT     20    12   26    10     68    DPSCD Bates T Rex
+180   9613 Mills               Logan            DT      6    16   20    22     64    Bates Triceratop
+180   8929 Dennis              Azuri            UM     12    28   18     6     64    UPSM Phantom Troupe
+180   8963 Muhammad            Khan             JF     22    12   20    10     64    For Layman
+180   9564 Ward                Trenton          UM     10    18   28     8     64    UPSM Phantom Troupe
+184   8990 McCoy               Michael          DT     16    18   10    16     60    DPSCD Clippert Southwest Gurus
+184   8171 Mansour             Aleah            AV     16    10   30     4     60    Bandwagon on the Run
+186   9649 Parker              Aaliyah          DT     16     6   18    18     58    DPSCD Mackenzie The Justice League
+186   9029 Campbell            Ja'Mya           DT     10     6   26    16     58    DPSCD Mackenzie Lords of the Galaxy
+186   8314 Rader               Ryland           BE     10    18   18    12     58    BCAGL Inconceivables MID
+189   8921 Guyton              A'rya            UM     16    10   24     6     56    UPSM Marines
+189   8981 Glenn               Wesley           DT     14    14   14    14     56    DPSCD Bates Brontosaurus
+189   8817 Weir                Lincoln          BL     14         32    10     56    BCAGL Join the Bandwagon MID
+192   9334 Daubenspeck         Graham           MO      4    20   20    10     54    The Baconators
+192   9634 Urbina              Matthew          DT     12     8   18    16     54    DPSCD Clippert Southwest Gurus
+192   8747 Paladino            Brayden          MO     10    18   20     6     54    The Baconators
+192   9232 Bertolo             Abrianna         BF      4    18   20    12     54    3 Beaver + 1 St. Bernard + 1 Jackson Mid
+192   9579 Yendrapalli         Dhruv            NR      6    24   24     0     54    Northville Warheads
+192   9570 Canty               Ryleigh          UM      8    18   24     4     54    UPSM Marines
+198   9336 Domitrovich         Landon           MO     22    20   12    -2     52    The Baconators
+199   9031 Horne               Michelle         DT      8    18   16     6     48    DPSCD Bates T Rex
+199   9647 Rucker              Jasmine          DT      6    20   22     0     48    DPSCD Mackenzie The Justice League
+199   8984 Parks               Raymond          DT     10    18   18     2     48    DPSCD Bates T Rex
+202   9306 Ly                  Suri             CC      6     8   20    12     46    MNCCS The What
+202   9028 Brothern            Emonn            DT     12    10   20     4     46    DPSCD Mackenzie Lords of the Galaxy
+202   9616 Taylor              Keyirrah         DT      8     8   12    18     46    Bates Triceratop
+205   8860 Davison             Logan            BE     -6    14   22    14     44    3 Beaver + 1 St. Bernard + 1 Jackson Mid
+206   8857 Enos                Kelton           BE    -18    30   22     8     42    3 Beaver + 1 St. Bernard + 1 Jackson Mid
+206   9037 Vines               Sameer           DT      4    10   18    10     42    DPSCD Mackenzie Lords of the Galaxy
+208   9035 Perry               Alyssa           DT      8    10   16     6     40    DPSCD Mackenzie The Justice League
+208   9179 Carney              James            ML     -2    24   18     0     40    Get Ridiculed
+208   9608 Johnson             Peyton           DT     10    22    4     4     40    DPSCD Bates Brontosaurus
+211   9614 Murphy              Kamryn           DT      6    10   16     7     39    Bates Velociraptor
+212   9643 Smith               Khamari          DT      2    12   18     4     36    DPSCD Mackenzie Lords of the Galaxy
+212   8738 Mick                Ellis            LP     10     8   18     0     36    Get Ridiculed
+214   9604 Daniels             Shannon          DT      6     8   14     4     32    Bates Velociraptor
+215   9611 Lewis               KaCi'            DT      4     4   18     4     30    Bates Triceratop
+215   9022 Martin              Sierra           DT     10     6   16    -2     30    DPSCD Clippert Southwest Gurus
+217   9030 Davis               Justice          DT      0    10    8    10     28    DPSCD Mackenzie The Justice League
+218   9648 Brothern            Blake            DT      2     8   12     4     26    DPSCD Mackenzie Marvel Madness
+218   9607 Johnson             Anisa            DT      0     8   14     4     26    Bates Velociraptor
+218   9609 Leggs               Carly            DT      6     2   14     4     26    Bates Triceratop
+                                                                                                      Page 11 of 12
+                         2024 AGLOA National Tournament
+                       Middle Division Propaganda Standings as of 4/22/2024 3:05:00PM
+221   9617 Tobe        Syncere          DT      4    10   10     0     24    DPSCD Bates Brontosaurus
+221   8992 Montaivo    Angel            DT     12     8    2     2     24    DPSCD Clippert Southwest Gurus
+223   8041 Woods       Christian        BL           22                22
+224   9619 Williams    Kelsi            DT     -6    12    6     8     20    Bates Velociraptor
+225   9605 Franklin    Niah             DT      8     6    4     0     18    Bates Velociraptor
+225   9644 Neely       Anthony          DT      2     4    8     4     18    DPSCD Mackenzie Marvel Madness
+227   9641 Tuggle      Jasmine          DT      4    10    0     2     16    DPSCD Clippert Southwest Gurus
+227   9646 Jackson     Cameron          DT     -2     8    2     8     16    DPSCD Mackenzie Marvel Madness
+227   8758 Maharajan   Maya             SV      0     8    8     0     16    Bandwagon on the Run
+230   9615 Singleton   Sha'Niyah        DT      0     2    6     4     12    Bates Triceratop
+231   9642 Porter      Keyshira         DT     -2     4    2     2      6    DPSCD Mackenzie Marvel Madness
+231   9645 Sanders     Jamon            DT      4    10    4   -12      6    DPSCD Mackenzie Marvel Madness
+231   9640 Williams    Lanay            DT     -2     4    2     2      6    DPSCD Mackenzie Lords of the Galaxy
+
+
+
+
+                                                                                              Page 12 of 12
+

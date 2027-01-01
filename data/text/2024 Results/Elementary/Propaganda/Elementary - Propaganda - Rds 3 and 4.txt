@@ -1,0 +1,622 @@
+                          2024 AGLOA National Tournament
+                      Elementary Division Propaganda Standings as of 4/22/2024 2:24:12PM
+Section: A
+Rank     ID Team Name                                                      GEO      1        2     3       4 Total
+   1   3498 Northville Soap Dispensers                                     NR     142      156   150     133   581
+   2   3391 PropTASTIC                                                     IU     154      144   144     136   578
+   3   3143 SA Big Brainers                                                CM     122      138   170     134   564
+   4   3465 EggLOA                                                         AA     140      136   154     130   560
+   5   3448 Yuuup                                                          SB     146      150   132     124   552
+   6   3325 Frank-WIN Roosevelt                                            NO     116      146   166     106   534
+   6   3204 Totally Tabloid                                                WP     146      102   174     112   534
+   8   3460 MNCCS OWO                                                      CC     128      134   152     114   528
+   9   3260 BCAGL Victory by Definition                                    BV     114      136   148     124   522
+  10   3323 Appeal to Us                                                   PB     116      134   168      86   504
+  11   3144 SA Cyclones                                                    CM     138      115   142     104   499
+  12   3205 Ecstatic Emphasizers                                           WP     116      108   152     116   492
+  13   3393 Appeal to Victory                                              IU     122      136   124      98   480
+  14   3459 MNCCS Get Grammarly                                            CC     112      110   160      90   472
+  15   3458 MNCCS GoTouchGrass                                             CC     128      132   108     102   470
+  16   3206 Blissful Bandwagon Joiners                                     WP     116      146   104     100   466
+  17   3327 n we'll beat U 2                                               NO      88      122   140      94   444
+  18   3394 #9 Ryan's Fault                                                IU      98      104   134      84   420
+  19   3447 WHAXS                                                          JF      86       94   122     116   418
+  20   3324 Proper Ridicules                                               PB     110      112   116      74   412
+  21   3207 Lovely Line Drawers                                            WP      88      124   114      82   408
+  22   3329 the NO Nothing Party                                           NO      62      110   130     104   406
+  23   3488 Cracked Eggs                                                   AA      86      122   106      82   396
+  24   3145 SA G.O.A.T.s                                                   CM      66      106   128      62   362
+  24   3500 Northville Eastville                                           NR      88      104   104      66   362
+  26   3208 Merry Meaning Shifters                                         WP      82       88    98      74   342
+  27   3499 Northville Southville                                          NR      94       70    90      80   334
+  27   3574 1 Hickory + 1 Islamic League + 1 Slipper                       ZZ      94       60   120      60   334
+  29   3262 BCAGL Inconcievables                                           BV      68      102   118      34   322
+  29   3461 MNCCS WiFi Routers                                             CC     106       98    84      34   322
+  31   3265 BCAGL Appeal to Victory                                        BV      48       92   118      60   318
+  32   3261 BCAGL Strawmen                                                 BV      60      108    94      48   310
+  33   3526 DPSCD Chrysler, Bunche, Edison Blended                         DT      88      116    74      22   300
+  34   3457 NOAGL EL 4                                                     NO      40       92    96      54   282
+  35   3392 Hop on Prop                                                    IU      70       62    94      48   274
+  35   3549 BC-PBAGL EL PROP                                               ZZ      68       70    72      64   274
+  37   3462 MNCCS/Northville Bingchilling                                  CC      74       70    84      30   258
+  38   3269 BCAGL The Panel is Wrong                                       BV      62       72    78      42   254
+  39   3263 BCAGL Practical Consequences                                   BV      32       98    94      20   244
+  40   3210 Repetition, Repetition, Repetition                             WP      18       84    68      64   234
+  41   3209 Rosy Rationalizers                                             WP      58       62    74      38   232
+  42   3376 The Rizzlers                                                   PH      30       86    60      46   222
+  43   3146 SA Jaguars                                                     CM      46       42    86      40   214
+  44   3268 BCAGL Join the Bandwagon                                       BV      40       70    78      22   210
+  45   3533 DPSCD The Edison/Chrysler Galactic Five                        DT      -6       62    62      32   150
+  46   3378 The Croissants                                                 PH      30       24    62      18   134
+                                                                                                 Page 1 of 12
+                          2024 AGLOA National Tournament
+                     Elementary Division Propaganda Standings as of 4/22/2024 2:24:12PM
+47   3377 Fluffy Clouds                                                   PH       16     36    28      24    104
+
+
+
+
+                                                                                               Page 2 of 12
+                                   2024 AGLOA National Tournament
+                               Elementary Division Propaganda Standings as of 4/22/2024 2:24:12PM
+Rank    ID LAST                  FIRST              GEO    1     2    3     4 Total Team
+   1   9404 Roperti              Daniel           CV     36    36   36    30    138    BCAGL Victory by Definition
+   1   8111 McMullin             Jack             SB     36    30   36    36    138    Yuuup
+   1   8801 Jaganathan           Aayush           CM     30    36   36    36    138    SA Cyclones
+   4   8694 PaterGriggle         Tony             AV     30    36   36    32    134    Blissful Bandwagon Joiners
+   5   8772 browne               emily            SV     34    24   36    36    130    Totally Tabloid
+   6   8678 Brocklehurst         Penn             LV     36    30   30    32    128    PropTASTIC
+   7   9266 Raval                Hetvi            CM     36    30   30    30    126    SA Big Brainers
+   7   9319 Tu                   Leo              CC     36    36   36    18    126    MNCCS OWO
+   7   9069 Morice               Monticello       NO     36    36   36    18    126    Frank-WIN Roosevelt
+   7   8927 Sivaramakrishnan     Siddharth        AA     36    30   24    36    126    EggLOA
+   7   8214 Delbert              Holden           NO     24    36   36    30    126    Frank-WIN Roosevelt
+   7   9548 Bastoe               Micah            SB     36    36   24    30    126    Yuuup
+  13   8890 Chan                 Katherine        PB     26    32   36    30    124    Appeal to Us
+  13   8995 He                   Heidi            NR     30    36   32    26    124    Northville Soap Dispensers
+  15   9589 Wu                   Joshua           NR     24    36   34    27    121    Northville Soap Dispensers
+  16   9591 Huang                William          NR     36    30   30    24    120    Northville Soap Dispensers
+  16   8718 Haug                 Maverick         KC     36    30   24    30    120    PropTASTIC
+  18   8802 Vimal                Ashwath          CM     22    30   36    30    118    SA Big Brainers
+  18   8796 Dasu                 Gita             CM     36    22   30    30    118    SA Cyclones
+  18   8928 Chowdhury            Priyam           AA     24    28   36    30    118    EggLOA
+  18   9552 Do                   Andy             SB     34    26   36    22    118    1 Hickory + 1 Islamic League + 1 Slipper
+  22   9298 Raatz                Owen             HI     34    30   32    20    116    #9 Ryan's Fault
+  22   9371 Phillips             Max              SR     26    30   30    30    116    PropTASTIC
+  24   9202 Paglia               Sylvan           ME     36    24   30    24    114    Hop on Prop
+  25   9599 Jayakumar            Akshanth         AA     14    36   30    32    112    Cracked Eggs
+  25   9240 Roy                  John             SV     24    28   36    24    112    Ecstatic Emphasizers
+  25   9260 Goyal                Kabir            CM     14    32   36    30    112    SA Big Brainers
+  25   8136 Lowry                Kaleb            HI     28    28   34    22    112    #9 Ryan's Fault
+  29   8334 Chowdhary            Rishi            CM     20    24   36    30    110    SA G.O.A.T.s
+  29   8765 kaye                 brennan          SV     36    14   36    24    110    Totally Tabloid
+  31   8926 Sharma               Vihaan           AA     30    24   36    18    108    EggLOA
+  31   8661 Murphy               Lincoln          FR     22    24   36    26    108    BCAGL Victory by Definition
+  31   9462 Li                   Boqian           AA     26    26   32    24    108    EggLOA
+  31   9144 McElravy             Deklan           KC     30    36   22    20    108    Appeal to Victory
+  31   9587 Gandhe               Vaishnavi        NR     26    30   24    28    108    Northville Soap Dispensers
+  31   8997 Liang                Andrew           NR     26    24   30    28    108    Northville Soap Dispensers
+  31   9287 Kirchem              Charles          NO     24    30   36    18    108    n we'll beat U 2
+  31   8803 Vignesh              Kavin            CM     26    24   34    24    108    SA Big Brainers
+  31   8889 Chacon               Zoe              PB     24    36   36    12    108    Appeal to Us
+  31   9219 Guiney               Willa            GC     30    24   36    18    108    PropTASTIC
+  31   8769 takac                kathryn          SV     28    24   30    26    108    Ecstatic Emphasizers
+  42   8764 sbrolla              alexander        SV     30    22   30    24    106    Totally Tabloid
+  42   9220 Verbois              Elise            GC     26    30   24    26    106    PropTASTIC
+  42   8750 Bshero               Molly            MO     30    20   24    32    106    Appeal to Victory
+  42   9156 Kim                  Vincent          MN     36    30   26    14    106    Blissful Bandwagon Joiners
+  46   9549 Bauer                Tyler            SB     20    30   30    24    104    Yuuup
+  46   9592 Ling                 Beiyi            NR     22    28   30    24    104    Northville Eastville
+  46   9321 Shi                  Gavin            CC     22    22   36    24    104    MNCCS OWO
+  46   9285 Jones                Langston         NO     20    28   30    26    104    the NO Nothing Party
+  46   9246 Polas                Briele           SV     26    24   28    26    104    Ecstatic Emphasizers
+  46   9539 Henry                Samuel           JF     24    20   36    24    104    WHAXS
+  46   8847 Rodgers              Henry            BE     22    28   36    18    104    BCAGL Victory by Definition
+  46   8775 Bai                  Chloe            CC     24    26   36    18    104    MNCCS GoTouchGrass
+  54   9318 Wang                 Michael          CC     24    24   24    30    102    MNCCS OWO
+  54   9550 Dewey                Grace            SB     24    36   18    24    102    Yuuup
+  54   9469 Gandla               Shaila           PB     28    28   26    20    102    Proper Ridicules
+  54   9182 Guadagnino           Frank            ML     30    12   36    24    102    Ecstatic Emphasizers
+  54   8788 Su                   Justin           CC     28    20   36    18    102    MNCCS Get Grammarly
+  54   9157 Wilson               Ethan            MN     30    22   28    22    102    Merry Meaning Shifters
+  54   8784 Ma                   George           CC     26    24   22    30    102    MNCCS GoTouchGrass
+  54   8206 Bartlett             Lucie            NO     20    34   30    18    102    Frank-WIN Roosevelt
+  62   8925 Lee                  Jaeyoung         AA     24    28   26    22    100    EggLOA
+  62   9313 Liu                  Emma             CC     28    26   28    18    100    MNCCS OWO
+  62   9070 Spreen               Aubrey           NO     16    30   28    26    100    n we'll beat U 2
+  62   9554 Christensen          Ayden            NO     20    24   36    20    100    NOAGL EL 4
+  62   9270 Sinha                Ananya           CM     24    22   34    20    100    SA Big Brainers
+  62   8240 Petrov               Evangelina       NO     20    22   30    28    100    the NO Nothing Party
+  68   9583 Nagoji               Eshaan           NR     26    24   24    24     98    Northville Southville
+  68   9357 DiDesiderio          Grady            MA     20    24   28    26     98    Lovely Line Drawers
+  68   9467 Elshenawy            Noreena          PB     28    22   36    12     98    Appeal to Us
+  68   9155 Arora-Jain           Drishti          MN     22    30   24    22     98    Lovely Line Drawers
+  68   8749 Sambol               Rohn             MO     24    20   30    24     98    Appeal to Victory
+  68   9625 Whitfield            Kayode           DT     30    26   32    10     98    DPSCD Chrysler, Bunche, Edison Blended
+  74   8782 Kou                  Jessica          CC     22    26   30    18     96    MNCCS Get Grammarly
+                                                                                                        Page 3 of 12
+                                2024 AGLOA National Tournament
+                            Elementary Division Propaganda Standings as of 4/22/2024 2:24:12PM
+ 74   9443 Kwidis             Eleni            NB     24    18   36    18     96    BCAGL Appeal to Victory
+ 74   9540 Ashad              Saffat           JF     18    22   30    26     96    WHAXS
+ 74   9474 Sauveur            Matthew          PB     24    30   24    18     96    Proper Ridicules
+ 74   9261 Rasi               Neal             CM     24    30   32    10     96    SA G.O.A.T.s
+ 74   9316 Xia                Leo              CC     18    26   28    24     96    MNCCS OWO
+ 74   8763 sloan              luke             SV     24    24   36    12     96    Totally Tabloid
+ 81   8805 Kumaresan          Yakshitha        CM     28    23   30    14     95    SA Cyclones
+ 82   8778 Cao                Rosie            CC     26    20   30    18     94    MNCCS WiFi Routers
+ 82   9374 Caton              Ivy              SR     20    32   26    16     94    Appeal to Victory
+ 82   8789 Tang               Sophie           CC     30    30   24    10     94    MNCCS GoTouchGrass
+ 85   8790 Wang               Brian            CC     22    24   32    14     92    MNCCS Get Grammarly
+ 85   9475 Shandalingam       Diya             PB     12    22   36    22     92    Appeal to Us
+ 85   9288 Morice             Nicolo           NO     24    18   26    24     92    n we'll beat U 2
+ 85   8617 DeCola             Charlotte        MN     28    30   18    16     92    Blissful Bandwagon Joiners
+ 85   9172 Swope              Cameron          SV     22    18   36    16     92    Totally Tabloid
+ 85   8793 Wu                 Jayden           CC     18    18   36    20     92    MNCCS Get Grammarly
+ 85   9653 Lee                Lenaya           AA     22    24   32    14     92    Cracked Eggs
+ 92   8858 Peabody            Mason            BE     24    24   18    24     90    BCAGL Victory by Definition
+ 92   8777 Cao                Callie           CC     22    22   26    20     90    MNCCS Get Grammarly
+ 92   8135 Malhi              Kabir            HI     20    20   32    18     90    #9 Ryan's Fault
+ 92   9265 Sharma             Ayanna           CM     16    26   28    20     90    SA Jaguars
+ 92   9289 Stein              Elliot           NO     24    16   28    22     90    Frank-WIN Roosevelt
+ 92   9071 Wiggins            Trip             NO     12    24   36    18     90    Frank-WIN Roosevelt
+ 92   9326 Yu                 Bo               CC     20    26   30    14     90    MNCCS/Northville Bingchilling
+ 99   9585 Nyilas             Emma             NR     20    20   32    16     88    Northville Eastville
+ 99   8615 Jack               Denton           MN     30    26   24     8     88    Lovely Line Drawers
+ 99   9541 Xu                 Jennifer         JF     16    22   26    24     88    WHAXS
+ 99   8794 Xie                Ella             CC     24    26   14    24     88    MNCCS GoTouchGrass
+103   9430 Crefeld            Phillip          BX     20    22   24    18     84    BC-PBAGL EL PROP
+103   8854 Kuntz              Micah            BE     24    18   30    12     84    BCAGL Join the Bandwagon
+103   8781 Jin                Yiheng           CC     24    24   24    12     84    MNCCS WiFi Routers
+103   9154 Neilson            Katie            MN     10    32   22    20     84    Repetition, Repetition, Repetition
+103   8896 Muvuti             Zane             PB     16    26   30    12     84    BC-PBAGL EL PROP
+108   8791 Wu                 Brian            CC     24    26   12    20     82    MNCCS GoTouchGrass
+108   8998 Patel              Vindhya          NR     12    20   36    14     82    Northville Southville
+108   9294 Saquet             Veronica         NO      6    22   28    26     82    the NO Nothing Party
+108   9477 Sundaram           Talinn           PB     26    22   24    10     82    Appeal to Us
+108   9412 Kachur             Eliana           BE     10    24   22    26     82    BCAGL Victory by Definition
+108   9551 Lindheim           Devin            SB     30    18   24    10     82    Yuuup
+114   9249 Schuster           Cameron          SV     16    26   18    20     80    Merry Meaning Shifters
+114   8873 Prosser            Logan            ML     20    22    8    30     80    Blissful Bandwagon Joiners
+116   9208 Gibbs              Skye             MS     16    20   26    14     76    Lovely Line Drawers
+116   9410 Rietscha           Charisma         BE     12    26   26    12     76    BCAGL Inconcievables
+116   9476 Spinosi            Paolo            PB     20    14   32    10     76    Proper Ridicules
+116   9416 Bauman             Emmett           BE     10    24   30    12     76    BCAGL Strawmen
+116   8806 Radeev             Mahathi          CM     24    24   28     0     76    SA Cyclones
+121   9544 Shin               Lea              JF     14    16   22    22     74    WHAXS
+121   9291 Collord            Aidan            NO     16    20   26    12     74    n we'll beat U 2
+121   9328 Piccirillo         JR               MO     18    28   22     6     74    Appeal to Victory
+121   9292 Hafford            Hunter           NO     16    18   20    20     74    the NO Nothing Party
+121   9470 Gurram             Kethan           PB     22    24   18    10     74    Proper Ridicules
+121   9574 Bian               Roy              AA     12    26   12    24     74    Cracked Eggs
+121   9581 Saichandran        Sia              NR     14    24   18    18     74    Northville Eastville
+121   9423 Jeffers            Grant            BE     14    28   16    16     74    BCAGL Strawmen
+129   9320 Sun                Antonio          CC     20    22   32    -2     72    MNCCS WiFi Routers
+129   9621 Dinkins            Courtney         DT     28    26   20    -2     72    DPSCD Chrysler, Bunche, Edison Blended
+129   9259 Gokulakrishnan     Adithan          CM     20    10   18    24     72    SA Cyclones
+132   9290 Davis              Henry            NO      8    24   24    14     70    n we'll beat U 2
+132   9406 Haugh              Liam             CV     22    14   18    16     70    BCAGL Strawmen
+132   9415 Milko              Timothy          BE     16    20   24    10     70    BCAGL The Panel is Wrong
+135   9181 Evan               Garren           ML      6    18   16    28     68    Repetition, Repetition, Repetition
+135   8862 O'Leary            Owen             BE     18    10   30    10     68    BCAGL Inconcievables
+135   9500 Chen               Chloe            PH     14    18   22    14     68    The Rizzlers
+135   9349 Becki              Anderson         LV     16    14   30     8     68    Hop on Prop
+135   9405 Boyd               Bryce            CV      8    22   24    14     68    BCAGL Inconcievables
+140   9417 Bechtel            Alexander        BE     10    24   22    10     66    BCAGL Appeal to Victory
+140   8916 Maharajan          Moorthy          SV      8    20   22    16     66    Ecstatic Emphasizers
+142   9442 Berger             Brooke           NB     26    12   20     6     64    BCAGL The Panel is Wrong
+142   9471 Iyer               Jay              PB     16    16   16    16     64    Proper Ridicules
+142   9473 Rajan              Jayani           PB     18    16   12    18     64    BC-PBAGL EL PROP
+142   8666 Tustin             Alexander        SR     22     2   28    12     64    1 Hickory + 1 Islamic League + 1 Slipper
+142   9361 Schomburg          Lucas            FR     10    14   20    20     64    BCAGL The Panel is Wrong
+147   9250 Shiflett           Jack             SV     20    12   22     8     62    Merry Meaning Shifters
+147   9503 Skott              Nathan           PH     18    12   30     2     62    The Croissants
+147   9588 Jakka              Risha            NR     24     4   20    14     62    Northville Southville
+                                                                                                     Page 4 of 12
+                             2024 AGLOA National Tournament
+                         Elementary Division Propaganda Standings as of 4/22/2024 2:24:12PM
+150   9264 Saxena          Adhrit           CM     10    16   22    12     60    SA G.O.A.T.s
+150   8716 Saylor          Xander           KC     12    22   16    10     60    Hop on Prop
+150   9411 Hanton          Chase            BE      4    16   30    10     60    BCAGL Practical Consequences
+150   9444 Circle          Evan             NB      6    30   16     8     60    BCAGL Join the Bandwagon
+150   9243 Bryer           Georgia          SV     10    10   20    20     60    Rosy Rationalizers
+150   9461 Fu              Emma             AA     20    10   20    10     60    Cracked Eggs
+150   9395 Poplin          Wyatt            RO     14    20   24     2     60    BCAGL Practical Consequences
+157   8846 Daskalakis      Gia              BE     16    30   14    -2     58    BCAGL Strawmen
+157   9180 Eshenbaugh      Dylan            ML     20    20   12     6     58    Rosy Rationalizers
+157   9693 Best            Rayzerra         MS     12    16   22     8     58    1 Hickory + 1 Islamic League + 1 Slipper
+157   9263 Samatam         Abhaysai         CM      8    10   30    10     58    SA Jaguars
+157   9460 Giddu           Rohit            AA     18    26   12     2     58    Cracked Eggs
+157   9421 Davis           Kenzington       BE      8    18   22    10     58    BCAGL Appeal to Victory
+157   9046 Slinin          Ellie            PH      2    26   18    12     58    The Rizzlers
+164   9435 Lowry           Cohen            NO      4    18   14    20     56    NOAGL EL 4
+164   9438 Cao             Claire           CC     18    14   18     6     56    MNCCS/Northville Bingchilling
+164   9542 White           Cody             JF     14    14    8    20     56    WHAXS
+164   9204 Galasso         Matteo           AV      8    18   22     8     56    Repetition, Repetition, Repetition
+164   9622 Howard          Mekhi            DT     14    22   16     4     56    DPSCD Chrysler, Bunche, Edison Blended
+164   8849 Farmer          Julian           BE     12    24   24    -4     56    BCAGL Inconcievables
+170   9455 Musser          Landon           AM     18    20   14     2     54    BCAGL Inconcievables
+170   8826 Wible           Ryan             HI      8     4   20    22     54    #9 Ryan's Fault
+170   9245 Houk            Katelyn          SV      2    28   16     8     54    Blissful Bandwagon Joiners
+170   9624 McCall          Brendan          DT      6    12   28     8     54    DPSCD The Edison/Chrysler Galactic Five
+174   9590 Yang            Grace            NR     20    10   -4    26     52    Northville Southville
+174   9273 Duba            Vishal           CM      8    18   22     4     52    SA G.O.A.T.s
+176   9299 Raatz           Connor           HI      6    18   14    12     50    1 Hickory + 1 Islamic League + 1 Slipper
+176   9434 LeBouef         Connor           NO     14    18   16     2     50    NOAGL EL 4
+176   9431 Necaster        Anna             BX      6    14   16    14     50    BCAGL Appeal to Victory
+176   9424 Rowse           Linden           BE     12    26   12     0     50    BCAGL Practical Consequences
+176   9586 Undyala         Medha            NR     20    12   14     4     50    Northville Eastville
+176   9252 Weinreich       Courtney         SV      8    20    6    16     50    Merry Meaning Shifters
+182   8695 Innocent        Rania            AV     18     6   20     4     48    Rosy Rationalizers
+182   9153 Annready        Manasvik         MN      8     8   24     8     48    Merry Meaning Shifters
+182   8825 Wible           Matthew          HI      8    22   16     2     48    #9 Ryan's Fault
+182   9422 Bovalino        Evan             BE      0    18   22     8     48    BCAGL Appeal to Victory
+182   9242 Zezza           Zach             SV      0    24   12    12     48    Lovely Line Drawers
+187   9066 Piazza          Nicholas         NO      0    20   22     4     46    the NO Nothing Party
+187   9584 Nyilas          Laura            NR     12    20   10     4     46    Northville Eastville
+187   9322 Yang            Dana             CC     20    10   14     2     46    MNCCS/Northville Bingchilling
+190   9468 Mohammed        Danish           IL     20    -2   20     6     44    1 Hickory + 1 Islamic League + 1 Slipper
+190   9258 Srivastava      Aayansh          CM      4    18   16     6     44    SA G.O.A.T.s
+192   9278 Vimalnath       Ritvik           CM     10     6   20     6     42    SA Jaguars
+192   9115 Prather         Sarah            PH      4    18   12     8     42    Fluffy Clouds
+192   9526 Goertz          Ross             NO      0    24   10     8     42    NOAGL EL 4
+192   9413 Cothen          Margie           BE      4    22   14     2     42    BCAGL Practical Consequences
+192   9458 Loftus          Briella          AM     14     6    6    16     42    BC-PBAGL EL PROP
+192   9638 Granger         Aubrey           DT      4    24    8     6     42    DPSCD Chrysler, Bunche, Edison Blended
+198   8999 Geng            Landen           NR     12    12   14     2     40    Northville Southville
+198   9317 Wu              Max              CC     16    14    4     6     40    MNCCS/Northville Bingchilling
+200   9501 Glover          Kennedy          PH      2    20    2    14     38    The Rizzlers
+200   9314 Liu             Lucas            CC     24    12   -2     4     38    MNCCS WiFi Routers
+202   9039 Prather         Jonethan         PH      2    10   18     6     36    The Rizzlers
+202   9457 Fodor           Britney          AM      6    24    4     2     36    BCAGL The Panel is Wrong
+204   9183 Bloomburg       Preston          ML      0    12   18     4     34    Rosy Rationalizers
+204   9184 Junker          Thomas           ML      4    16    6     8     34    Repetition, Repetition, Repetition
+204   8780 Gu              Jasper           CC     12    20    0     2     34    MNCCS WiFi Routers
+204   9295 Grieshaber      Domenick         NO      2     8   20     4     34    NOAGL EL 4
+208   9639 Gholson         Isaac            DT     -8     8   16    16     32    DPSCD The Edison/Chrysler Galactic Five
+208   9414 Hale            Xavier           BE     -2    14   14     6     32    BCAGL Practical Consequences
+208   9623 West            Mariah           DT     12    18   -2     4     32    DPSCD Chrysler, Bunche, Edison Blended
+208   9209 Bowie           Rome're          MS     10    14    4     4     32    Rosy Rationalizers
+208   9409 Courteau        Brooklynn        BE     -2    12   16     6     32    BCAGL Strawmen
+213   9636 Rosa            Ariel            DT      0    10   12     8     30    DPSCD The Edison/Chrysler Galactic Five
+214   9635 Scott           Maranda          DT      6    16    0     6     28    DPSCD The Edison/Chrysler Galactic Five
+214   9362 McGowan         Jameson          FR      4     6   16     2     28    BCAGL Join the Bandwagon
+216   9505 Brown           Donavon          PH     10     0   10     6     26    The Croissants
+216   9582 Nanthabalan     Nivashni         NR      0     6   18     2     26    MNCCS/Northville Bingchilling
+218   9363 Bruce           Eli              FR      6     4   18    -4     24    BCAGL Join the Bandwagon
+218   9043 Brantley        Morgan           PH      2    10    8     4     24    Fluffy Clouds
+220   9041 Tonda           Mara             PH     10    12                22    The Rizzlers
+221   9445 Carson          Kit              NB      4     2   10     4     20    BCAGL The Panel is Wrong
+221   9330 McDowell        James            MO      6     2    6     6     20    SA Jaguars
+221   9348 Johnson         Luke             LV      6     0   12     2     20    Hop on Prop
+224   9045 Craig           Jules            PH      2     4    8     4     18    The Croissants
+                                                                                                  Page 5 of 12
+                               2024 AGLOA National Tournament
+                           Elementary Division Propaganda Standings as of 4/22/2024 2:24:12PM
+225   9504 Reuter            Trey             PH      0     6   10     0     16    The Croissants
+225   9044 White             Allie            PH      8     0    2     6     16    Fluffy Clouds
+227   9396 Egley             Jordan           RO      0    12   -2     4     14    BCAGL Join the Bandwagon
+228   9506 Hackney           Tristan          PH      0     2    4     6     12    The Croissants
+228   9228 Schandelmeier     Paige            BU      0     2    6     4     12    Hop on Prop
+228   9042 Tonda             Sara             PH      0     4    4     4     12    Fluffy Clouds
+231   9040 Barber            Clark            PH      2     4    2     2     10    Fluffy Clouds
+232   9637 Gholson           Donovan          DT    -10    16    6    -6      6    DPSCD The Edison/Chrysler Galactic Five
+233   9262 Nishar            Nivaan           CM      6    -2    2    -2      4    SA Jaguars
+234   9205 Durdyyeva         Soyli            AV    -10     0    2     0     -8    Repetition, Repetition, Repetition
+
+
+
+
+                                                                                                    Page 6 of 12
+                          2024 AGLOA National Tournament
+                      Elementary Division Propaganda Standings as of 4/22/2024 2:24:12PM
+Section: A
+Rank     ID Team Name                                                      GEO      1        2     3       4 Total
+   1   3498 Northville Soap Dispensers                                     NR     142      156   150     133   581
+   2   3391 PropTASTIC                                                     IU     154      144   144     136   578
+   3   3143 SA Big Brainers                                                CM     122      138   170     134   564
+   4   3465 EggLOA                                                         AA     140      136   154     130   560
+   5   3448 Yuuup                                                          SB     146      150   132     124   552
+   6   3325 Frank-WIN Roosevelt                                            NO     116      146   166     106   534
+   6   3204 Totally Tabloid                                                WP     146      102   174     112   534
+   8   3460 MNCCS OWO                                                      CC     128      134   152     114   528
+   9   3260 BCAGL Victory by Definition                                    BV     114      136   148     124   522
+  10   3323 Appeal to Us                                                   PB     116      134   168      86   504
+  11   3144 SA Cyclones                                                    CM     138      115   142     104   499
+  12   3205 Ecstatic Emphasizers                                           WP     116      108   152     116   492
+  13   3393 Appeal to Victory                                              IU     122      136   124      98   480
+  14   3459 MNCCS Get Grammarly                                            CC     112      110   160      90   472
+  15   3458 MNCCS GoTouchGrass                                             CC     128      132   108     102   470
+  16   3206 Blissful Bandwagon Joiners                                     WP     116      146   104     100   466
+  17   3327 n we'll beat U 2                                               NO      88      122   140      94   444
+  18   3394 #9 Ryan's Fault                                                IU      98      104   134      84   420
+  19   3447 WHAXS                                                          JF      86       94   122     116   418
+  20   3324 Proper Ridicules                                               PB     110      112   116      74   412
+  21   3207 Lovely Line Drawers                                            WP      88      124   114      82   408
+  22   3329 the NO Nothing Party                                           NO      62      110   130     104   406
+  23   3488 Cracked Eggs                                                   AA      86      122   106      82   396
+  24   3145 SA G.O.A.T.s                                                   CM      66      106   128      62   362
+  24   3500 Northville Eastville                                           NR      88      104   104      66   362
+  26   3208 Merry Meaning Shifters                                         WP      82       88    98      74   342
+  27   3499 Northville Southville                                          NR      94       70    90      80   334
+  27   3574 1 Hickory + 1 Islamic League + 1 Slipper                       ZZ      94       60   120      60   334
+  29   3262 BCAGL Inconcievables                                           BV      68      102   118      34   322
+  29   3461 MNCCS WiFi Routers                                             CC     106       98    84      34   322
+  31   3265 BCAGL Appeal to Victory                                        BV      48       92   118      60   318
+  32   3261 BCAGL Strawmen                                                 BV      60      108    94      48   310
+  33   3526 DPSCD Chrysler, Bunche, Edison Blended                         DT      88      116    74      22   300
+  34   3457 NOAGL EL 4                                                     NO      40       92    96      54   282
+  35   3392 Hop on Prop                                                    IU      70       62    94      48   274
+  35   3549 BC-PBAGL EL PROP                                               ZZ      68       70    72      64   274
+  37   3462 MNCCS/Northville Bingchilling                                  CC      74       70    84      30   258
+  38   3269 BCAGL The Panel is Wrong                                       BV      62       72    78      42   254
+  39   3263 BCAGL Practical Consequences                                   BV      32       98    94      20   244
+  40   3210 Repetition, Repetition, Repetition                             WP      18       84    68      64   234
+  41   3209 Rosy Rationalizers                                             WP      58       62    74      38   232
+  42   3376 The Rizzlers                                                   PH      30       86    60      46   222
+  43   3146 SA Jaguars                                                     CM      46       42    86      40   214
+  44   3268 BCAGL Join the Bandwagon                                       BV      40       70    78      22   210
+  45   3533 DPSCD The Edison/Chrysler Galactic Five                        DT      -6       62    62      32   150
+  46   3378 The Croissants                                                 PH      30       24    62      18   134
+
+                                                                                                 Page 7 of 12
+                          2024 AGLOA National Tournament
+                     Elementary Division Propaganda Standings as of 4/22/2024 2:24:12PM
+47   3377 Fluffy Clouds                                                   PH       16     36    28      24    104
+
+
+
+
+                                                                                               Page 8 of 12
+                                   2024 AGLOA National Tournament
+                               Elementary Division Propaganda Standings as of 4/22/2024 2:24:12PM
+Rank    ID LAST                  FIRST              GEO    1     2    3     4 Total Team
+   1   9404 Roperti              Daniel           CV     36    36   36    30    138    BCAGL Victory by Definition
+   1   8111 McMullin             Jack             SB     36    30   36    36    138    Yuuup
+   1   8801 Jaganathan           Aayush           CM     30    36   36    36    138    SA Cyclones
+   4   8694 PaterGriggle         Tony             AV     30    36   36    32    134    Blissful Bandwagon Joiners
+   5   8772 browne               emily            SV     34    24   36    36    130    Totally Tabloid
+   6   8678 Brocklehurst         Penn             LV     36    30   30    32    128    PropTASTIC
+   7   9266 Raval                Hetvi            CM     36    30   30    30    126    SA Big Brainers
+   7   9319 Tu                   Leo              CC     36    36   36    18    126    MNCCS OWO
+   7   9069 Morice               Monticello       NO     36    36   36    18    126    Frank-WIN Roosevelt
+   7   8927 Sivaramakrishnan     Siddharth        AA     36    30   24    36    126    EggLOA
+   7   8214 Delbert              Holden           NO     24    36   36    30    126    Frank-WIN Roosevelt
+   7   9548 Bastoe               Micah            SB     36    36   24    30    126    Yuuup
+  13   8890 Chan                 Katherine        PB     26    32   36    30    124    Appeal to Us
+  13   8995 He                   Heidi            NR     30    36   32    26    124    Northville Soap Dispensers
+  15   9589 Wu                   Joshua           NR     24    36   34    27    121    Northville Soap Dispensers
+  16   9591 Huang                William          NR     36    30   30    24    120    Northville Soap Dispensers
+  16   8718 Haug                 Maverick         KC     36    30   24    30    120    PropTASTIC
+  18   8802 Vimal                Ashwath          CM     22    30   36    30    118    SA Big Brainers
+  18   8796 Dasu                 Gita             CM     36    22   30    30    118    SA Cyclones
+  18   8928 Chowdhury            Priyam           AA     24    28   36    30    118    EggLOA
+  18   9552 Do                   Andy             SB     34    26   36    22    118    1 Hickory + 1 Islamic League + 1 Slipper
+  22   9298 Raatz                Owen             HI     34    30   32    20    116    #9 Ryan's Fault
+  22   9371 Phillips             Max              SR     26    30   30    30    116    PropTASTIC
+  24   9202 Paglia               Sylvan           ME     36    24   30    24    114    Hop on Prop
+  25   9599 Jayakumar            Akshanth         AA     14    36   30    32    112    Cracked Eggs
+  25   9240 Roy                  John             SV     24    28   36    24    112    Ecstatic Emphasizers
+  25   9260 Goyal                Kabir            CM     14    32   36    30    112    SA Big Brainers
+  25   8136 Lowry                Kaleb            HI     28    28   34    22    112    #9 Ryan's Fault
+  29   8334 Chowdhary            Rishi            CM     20    24   36    30    110    SA G.O.A.T.s
+  29   8765 kaye                 brennan          SV     36    14   36    24    110    Totally Tabloid
+  31   8926 Sharma               Vihaan           AA     30    24   36    18    108    EggLOA
+  31   8661 Murphy               Lincoln          FR     22    24   36    26    108    BCAGL Victory by Definition
+  31   9462 Li                   Boqian           AA     26    26   32    24    108    EggLOA
+  31   9144 McElravy             Deklan           KC     30    36   22    20    108    Appeal to Victory
+  31   9587 Gandhe               Vaishnavi        NR     26    30   24    28    108    Northville Soap Dispensers
+  31   8997 Liang                Andrew           NR     26    24   30    28    108    Northville Soap Dispensers
+  31   9287 Kirchem              Charles          NO     24    30   36    18    108    n we'll beat U 2
+  31   8803 Vignesh              Kavin            CM     26    24   34    24    108    SA Big Brainers
+  31   8889 Chacon               Zoe              PB     24    36   36    12    108    Appeal to Us
+  31   9219 Guiney               Willa            GC     30    24   36    18    108    PropTASTIC
+  31   8769 takac                kathryn          SV     28    24   30    26    108    Ecstatic Emphasizers
+  42   8764 sbrolla              alexander        SV     30    22   30    24    106    Totally Tabloid
+  42   9220 Verbois              Elise            GC     26    30   24    26    106    PropTASTIC
+  42   8750 Bshero               Molly            MO     30    20   24    32    106    Appeal to Victory
+  42   9156 Kim                  Vincent          MN     36    30   26    14    106    Blissful Bandwagon Joiners
+  46   9549 Bauer                Tyler            SB     20    30   30    24    104    Yuuup
+  46   9592 Ling                 Beiyi            NR     22    28   30    24    104    Northville Eastville
+  46   9321 Shi                  Gavin            CC     22    22   36    24    104    MNCCS OWO
+  46   9285 Jones                Langston         NO     20    28   30    26    104    the NO Nothing Party
+  46   9246 Polas                Briele           SV     26    24   28    26    104    Ecstatic Emphasizers
+  46   9539 Henry                Samuel           JF     24    20   36    24    104    WHAXS
+  46   8847 Rodgers              Henry            BE     22    28   36    18    104    BCAGL Victory by Definition
+  46   8775 Bai                  Chloe            CC     24    26   36    18    104    MNCCS GoTouchGrass
+  54   9318 Wang                 Michael          CC     24    24   24    30    102    MNCCS OWO
+  54   9550 Dewey                Grace            SB     24    36   18    24    102    Yuuup
+  54   9469 Gandla               Shaila           PB     28    28   26    20    102    Proper Ridicules
+  54   9182 Guadagnino           Frank            ML     30    12   36    24    102    Ecstatic Emphasizers
+  54   8788 Su                   Justin           CC     28    20   36    18    102    MNCCS Get Grammarly
+  54   9157 Wilson               Ethan            MN     30    22   28    22    102    Merry Meaning Shifters
+  54   8784 Ma                   George           CC     26    24   22    30    102    MNCCS GoTouchGrass
+  54   8206 Bartlett             Lucie            NO     20    34   30    18    102    Frank-WIN Roosevelt
+  62   8925 Lee                  Jaeyoung         AA     24    28   26    22    100    EggLOA
+  62   9313 Liu                  Emma             CC     28    26   28    18    100    MNCCS OWO
+  62   9070 Spreen               Aubrey           NO     16    30   28    26    100    n we'll beat U 2
+  62   9554 Christensen          Ayden            NO     20    24   36    20    100    NOAGL EL 4
+  62   9270 Sinha                Ananya           CM     24    22   34    20    100    SA Big Brainers
+  62   8240 Petrov               Evangelina       NO     20    22   30    28    100    the NO Nothing Party
+  68   9583 Nagoji               Eshaan           NR     26    24   24    24     98    Northville Southville
+  68   9357 DiDesiderio          Grady            MA     20    24   28    26     98    Lovely Line Drawers
+  68   9467 Elshenawy            Noreena          PB     28    22   36    12     98    Appeal to Us
+  68   9155 Arora-Jain           Drishti          MN     22    30   24    22     98    Lovely Line Drawers
+  68   8749 Sambol               Rohn             MO     24    20   30    24     98    Appeal to Victory
+  68   9625 Whitfield            Kayode           DT     30    26   32    10     98    DPSCD Chrysler, Bunche, Edison Blended
+  74   8782 Kou                  Jessica          CC     22    26   30    18     96    MNCCS Get Grammarly
+                                                                                                        Page 9 of 12
+                                2024 AGLOA National Tournament
+                            Elementary Division Propaganda Standings as of 4/22/2024 2:24:12PM
+ 74   9443 Kwidis             Eleni            NB     24    18   36    18     96    BCAGL Appeal to Victory
+ 74   9540 Ashad              Saffat           JF     18    22   30    26     96    WHAXS
+ 74   9474 Sauveur            Matthew          PB     24    30   24    18     96    Proper Ridicules
+ 74   9261 Rasi               Neal             CM     24    30   32    10     96    SA G.O.A.T.s
+ 74   9316 Xia                Leo              CC     18    26   28    24     96    MNCCS OWO
+ 74   8763 sloan              luke             SV     24    24   36    12     96    Totally Tabloid
+ 81   8805 Kumaresan          Yakshitha        CM     28    23   30    14     95    SA Cyclones
+ 82   8778 Cao                Rosie            CC     26    20   30    18     94    MNCCS WiFi Routers
+ 82   9374 Caton              Ivy              SR     20    32   26    16     94    Appeal to Victory
+ 82   8789 Tang               Sophie           CC     30    30   24    10     94    MNCCS GoTouchGrass
+ 85   8790 Wang               Brian            CC     22    24   32    14     92    MNCCS Get Grammarly
+ 85   9475 Shandalingam       Diya             PB     12    22   36    22     92    Appeal to Us
+ 85   9288 Morice             Nicolo           NO     24    18   26    24     92    n we'll beat U 2
+ 85   8617 DeCola             Charlotte        MN     28    30   18    16     92    Blissful Bandwagon Joiners
+ 85   9172 Swope              Cameron          SV     22    18   36    16     92    Totally Tabloid
+ 85   8793 Wu                 Jayden           CC     18    18   36    20     92    MNCCS Get Grammarly
+ 85   9653 Lee                Lenaya           AA     22    24   32    14     92    Cracked Eggs
+ 92   8858 Peabody            Mason            BE     24    24   18    24     90    BCAGL Victory by Definition
+ 92   8777 Cao                Callie           CC     22    22   26    20     90    MNCCS Get Grammarly
+ 92   8135 Malhi              Kabir            HI     20    20   32    18     90    #9 Ryan's Fault
+ 92   9265 Sharma             Ayanna           CM     16    26   28    20     90    SA Jaguars
+ 92   9289 Stein              Elliot           NO     24    16   28    22     90    Frank-WIN Roosevelt
+ 92   9071 Wiggins            Trip             NO     12    24   36    18     90    Frank-WIN Roosevelt
+ 92   9326 Yu                 Bo               CC     20    26   30    14     90    MNCCS/Northville Bingchilling
+ 99   9585 Nyilas             Emma             NR     20    20   32    16     88    Northville Eastville
+ 99   8615 Jack               Denton           MN     30    26   24     8     88    Lovely Line Drawers
+ 99   9541 Xu                 Jennifer         JF     16    22   26    24     88    WHAXS
+ 99   8794 Xie                Ella             CC     24    26   14    24     88    MNCCS GoTouchGrass
+103   9430 Crefeld            Phillip          BX     20    22   24    18     84    BC-PBAGL EL PROP
+103   8854 Kuntz              Micah            BE     24    18   30    12     84    BCAGL Join the Bandwagon
+103   8781 Jin                Yiheng           CC     24    24   24    12     84    MNCCS WiFi Routers
+103   9154 Neilson            Katie            MN     10    32   22    20     84    Repetition, Repetition, Repetition
+103   8896 Muvuti             Zane             PB     16    26   30    12     84    BC-PBAGL EL PROP
+108   8791 Wu                 Brian            CC     24    26   12    20     82    MNCCS GoTouchGrass
+108   8998 Patel              Vindhya          NR     12    20   36    14     82    Northville Southville
+108   9294 Saquet             Veronica         NO      6    22   28    26     82    the NO Nothing Party
+108   9477 Sundaram           Talinn           PB     26    22   24    10     82    Appeal to Us
+108   9412 Kachur             Eliana           BE     10    24   22    26     82    BCAGL Victory by Definition
+108   9551 Lindheim           Devin            SB     30    18   24    10     82    Yuuup
+114   9249 Schuster           Cameron          SV     16    26   18    20     80    Merry Meaning Shifters
+114   8873 Prosser            Logan            ML     20    22    8    30     80    Blissful Bandwagon Joiners
+116   9208 Gibbs              Skye             MS     16    20   26    14     76    Lovely Line Drawers
+116   9410 Rietscha           Charisma         BE     12    26   26    12     76    BCAGL Inconcievables
+116   9476 Spinosi            Paolo            PB     20    14   32    10     76    Proper Ridicules
+116   9416 Bauman             Emmett           BE     10    24   30    12     76    BCAGL Strawmen
+116   8806 Radeev             Mahathi          CM     24    24   28     0     76    SA Cyclones
+121   9544 Shin               Lea              JF     14    16   22    22     74    WHAXS
+121   9291 Collord            Aidan            NO     16    20   26    12     74    n we'll beat U 2
+121   9328 Piccirillo         JR               MO     18    28   22     6     74    Appeal to Victory
+121   9292 Hafford            Hunter           NO     16    18   20    20     74    the NO Nothing Party
+121   9470 Gurram             Kethan           PB     22    24   18    10     74    Proper Ridicules
+121   9574 Bian               Roy              AA     12    26   12    24     74    Cracked Eggs
+121   9581 Saichandran        Sia              NR     14    24   18    18     74    Northville Eastville
+121   9423 Jeffers            Grant            BE     14    28   16    16     74    BCAGL Strawmen
+129   9320 Sun                Antonio          CC     20    22   32    -2     72    MNCCS WiFi Routers
+129   9621 Dinkins            Courtney         DT     28    26   20    -2     72    DPSCD Chrysler, Bunche, Edison Blended
+129   9259 Gokulakrishnan     Adithan          CM     20    10   18    24     72    SA Cyclones
+132   9290 Davis              Henry            NO      8    24   24    14     70    n we'll beat U 2
+132   9406 Haugh              Liam             CV     22    14   18    16     70    BCAGL Strawmen
+132   9415 Milko              Timothy          BE     16    20   24    10     70    BCAGL The Panel is Wrong
+135   9181 Evan               Garren           ML      6    18   16    28     68    Repetition, Repetition, Repetition
+135   8862 O'Leary            Owen             BE     18    10   30    10     68    BCAGL Inconcievables
+135   9500 Chen               Chloe            PH     14    18   22    14     68    The Rizzlers
+135   9349 Becki              Anderson         LV     16    14   30     8     68    Hop on Prop
+135   9405 Boyd               Bryce            CV      8    22   24    14     68    BCAGL Inconcievables
+140   9417 Bechtel            Alexander        BE     10    24   22    10     66    BCAGL Appeal to Victory
+140   8916 Maharajan          Moorthy          SV      8    20   22    16     66    Ecstatic Emphasizers
+142   9442 Berger             Brooke           NB     26    12   20     6     64    BCAGL The Panel is Wrong
+142   9471 Iyer               Jay              PB     16    16   16    16     64    Proper Ridicules
+142   9473 Rajan              Jayani           PB     18    16   12    18     64    BC-PBAGL EL PROP
+142   8666 Tustin             Alexander        SR     22     2   28    12     64    1 Hickory + 1 Islamic League + 1 Slipper
+142   9361 Schomburg          Lucas            FR     10    14   20    20     64    BCAGL The Panel is Wrong
+147   9250 Shiflett           Jack             SV     20    12   22     8     62    Merry Meaning Shifters
+147   9503 Skott              Nathan           PH     18    12   30     2     62    The Croissants
+147   9588 Jakka              Risha            NR     24     4   20    14     62    Northville Southville
+                                                                                                     Page 10 of 12
+                             2024 AGLOA National Tournament
+                         Elementary Division Propaganda Standings as of 4/22/2024 2:24:12PM
+150   9264 Saxena          Adhrit           CM     10    16   22    12     60    SA G.O.A.T.s
+150   8716 Saylor          Xander           KC     12    22   16    10     60    Hop on Prop
+150   9411 Hanton          Chase            BE      4    16   30    10     60    BCAGL Practical Consequences
+150   9444 Circle          Evan             NB      6    30   16     8     60    BCAGL Join the Bandwagon
+150   9243 Bryer           Georgia          SV     10    10   20    20     60    Rosy Rationalizers
+150   9461 Fu              Emma             AA     20    10   20    10     60    Cracked Eggs
+150   9395 Poplin          Wyatt            RO     14    20   24     2     60    BCAGL Practical Consequences
+157   8846 Daskalakis      Gia              BE     16    30   14    -2     58    BCAGL Strawmen
+157   9180 Eshenbaugh      Dylan            ML     20    20   12     6     58    Rosy Rationalizers
+157   9693 Best            Rayzerra         MS     12    16   22     8     58    1 Hickory + 1 Islamic League + 1 Slipper
+157   9263 Samatam         Abhaysai         CM      8    10   30    10     58    SA Jaguars
+157   9460 Giddu           Rohit            AA     18    26   12     2     58    Cracked Eggs
+157   9421 Davis           Kenzington       BE      8    18   22    10     58    BCAGL Appeal to Victory
+157   9046 Slinin          Ellie            PH      2    26   18    12     58    The Rizzlers
+164   9435 Lowry           Cohen            NO      4    18   14    20     56    NOAGL EL 4
+164   9438 Cao             Claire           CC     18    14   18     6     56    MNCCS/Northville Bingchilling
+164   9542 White           Cody             JF     14    14    8    20     56    WHAXS
+164   9204 Galasso         Matteo           AV      8    18   22     8     56    Repetition, Repetition, Repetition
+164   9622 Howard          Mekhi            DT     14    22   16     4     56    DPSCD Chrysler, Bunche, Edison Blended
+164   8849 Farmer          Julian           BE     12    24   24    -4     56    BCAGL Inconcievables
+170   9455 Musser          Landon           AM     18    20   14     2     54    BCAGL Inconcievables
+170   8826 Wible           Ryan             HI      8     4   20    22     54    #9 Ryan's Fault
+170   9245 Houk            Katelyn          SV      2    28   16     8     54    Blissful Bandwagon Joiners
+170   9624 McCall          Brendan          DT      6    12   28     8     54    DPSCD The Edison/Chrysler Galactic Five
+174   9590 Yang            Grace            NR     20    10   -4    26     52    Northville Southville
+174   9273 Duba            Vishal           CM      8    18   22     4     52    SA G.O.A.T.s
+176   9299 Raatz           Connor           HI      6    18   14    12     50    1 Hickory + 1 Islamic League + 1 Slipper
+176   9434 LeBouef         Connor           NO     14    18   16     2     50    NOAGL EL 4
+176   9431 Necaster        Anna             BX      6    14   16    14     50    BCAGL Appeal to Victory
+176   9424 Rowse           Linden           BE     12    26   12     0     50    BCAGL Practical Consequences
+176   9586 Undyala         Medha            NR     20    12   14     4     50    Northville Eastville
+176   9252 Weinreich       Courtney         SV      8    20    6    16     50    Merry Meaning Shifters
+182   8695 Innocent        Rania            AV     18     6   20     4     48    Rosy Rationalizers
+182   9153 Annready        Manasvik         MN      8     8   24     8     48    Merry Meaning Shifters
+182   8825 Wible           Matthew          HI      8    22   16     2     48    #9 Ryan's Fault
+182   9422 Bovalino        Evan             BE      0    18   22     8     48    BCAGL Appeal to Victory
+182   9242 Zezza           Zach             SV      0    24   12    12     48    Lovely Line Drawers
+187   9066 Piazza          Nicholas         NO      0    20   22     4     46    the NO Nothing Party
+187   9584 Nyilas          Laura            NR     12    20   10     4     46    Northville Eastville
+187   9322 Yang            Dana             CC     20    10   14     2     46    MNCCS/Northville Bingchilling
+190   9468 Mohammed        Danish           IL     20    -2   20     6     44    1 Hickory + 1 Islamic League + 1 Slipper
+190   9258 Srivastava      Aayansh          CM      4    18   16     6     44    SA G.O.A.T.s
+192   9278 Vimalnath       Ritvik           CM     10     6   20     6     42    SA Jaguars
+192   9115 Prather         Sarah            PH      4    18   12     8     42    Fluffy Clouds
+192   9526 Goertz          Ross             NO      0    24   10     8     42    NOAGL EL 4
+192   9413 Cothen          Margie           BE      4    22   14     2     42    BCAGL Practical Consequences
+192   9458 Loftus          Briella          AM     14     6    6    16     42    BC-PBAGL EL PROP
+192   9638 Granger         Aubrey           DT      4    24    8     6     42    DPSCD Chrysler, Bunche, Edison Blended
+198   8999 Geng            Landen           NR     12    12   14     2     40    Northville Southville
+198   9317 Wu              Max              CC     16    14    4     6     40    MNCCS/Northville Bingchilling
+200   9501 Glover          Kennedy          PH      2    20    2    14     38    The Rizzlers
+200   9314 Liu             Lucas            CC     24    12   -2     4     38    MNCCS WiFi Routers
+202   9039 Prather         Jonethan         PH      2    10   18     6     36    The Rizzlers
+202   9457 Fodor           Britney          AM      6    24    4     2     36    BCAGL The Panel is Wrong
+204   9183 Bloomburg       Preston          ML      0    12   18     4     34    Rosy Rationalizers
+204   9184 Junker          Thomas           ML      4    16    6     8     34    Repetition, Repetition, Repetition
+204   8780 Gu              Jasper           CC     12    20    0     2     34    MNCCS WiFi Routers
+204   9295 Grieshaber      Domenick         NO      2     8   20     4     34    NOAGL EL 4
+208   9639 Gholson         Isaac            DT     -8     8   16    16     32    DPSCD The Edison/Chrysler Galactic Five
+208   9414 Hale            Xavier           BE     -2    14   14     6     32    BCAGL Practical Consequences
+208   9623 West            Mariah           DT     12    18   -2     4     32    DPSCD Chrysler, Bunche, Edison Blended
+208   9209 Bowie           Rome're          MS     10    14    4     4     32    Rosy Rationalizers
+208   9409 Courteau        Brooklynn        BE     -2    12   16     6     32    BCAGL Strawmen
+213   9636 Rosa            Ariel            DT      0    10   12     8     30    DPSCD The Edison/Chrysler Galactic Five
+214   9635 Scott           Maranda          DT      6    16    0     6     28    DPSCD The Edison/Chrysler Galactic Five
+214   9362 McGowan         Jameson          FR      4     6   16     2     28    BCAGL Join the Bandwagon
+216   9505 Brown           Donavon          PH     10     0   10     6     26    The Croissants
+216   9582 Nanthabalan     Nivashni         NR      0     6   18     2     26    MNCCS/Northville Bingchilling
+218   9363 Bruce           Eli              FR      6     4   18    -4     24    BCAGL Join the Bandwagon
+218   9043 Brantley        Morgan           PH      2    10    8     4     24    Fluffy Clouds
+220   9041 Tonda           Mara             PH     10    12                22    The Rizzlers
+221   9445 Carson          Kit              NB      4     2   10     4     20    BCAGL The Panel is Wrong
+221   9330 McDowell        James            MO      6     2    6     6     20    SA Jaguars
+221   9348 Johnson         Luke             LV      6     0   12     2     20    Hop on Prop
+224   9045 Craig           Jules            PH      2     4    8     4     18    The Croissants
+                                                                                                  Page 11 of 12
+                               2024 AGLOA National Tournament
+                           Elementary Division Propaganda Standings as of 4/22/2024 2:24:12PM
+225   9504 Reuter            Trey             PH      0     6   10     0     16    The Croissants
+225   9044 White             Allie            PH      8     0    2     6     16    Fluffy Clouds
+227   9396 Egley             Jordan           RO      0    12   -2     4     14    BCAGL Join the Bandwagon
+228   9506 Hackney           Tristan          PH      0     2    4     6     12    The Croissants
+228   9228 Schandelmeier     Paige            BU      0     2    6     4     12    Hop on Prop
+228   9042 Tonda             Sara             PH      0     4    4     4     12    Fluffy Clouds
+231   9040 Barber            Clark            PH      2     4    2     2     10    Fluffy Clouds
+232   9637 Gholson           Donovan          DT    -10    16    6    -6      6    DPSCD The Edison/Chrysler Galactic Five
+233   9262 Nishar            Nivaan           CM      6    -2    2    -2      4    SA Jaguars
+234   9205 Durdyyeva         Soyli            AV    -10     0    2     0     -8    Repetition, Repetition, Repetition
+
+
+
+
+                                                                                                    Page 12 of 12
+

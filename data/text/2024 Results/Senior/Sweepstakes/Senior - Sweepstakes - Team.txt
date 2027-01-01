@@ -1,0 +1,33 @@
+                                              Academic Games National Championships
+              Senior DIVISION SWEEPTAKES RESULTS
+#Teams Playing Each game: E(19) O(15) L(10) P(24) M(16) A(17) W(0) C(22)
+
+Place ID     GEO   Team Name(s)                           Math (Score)    LA (Score)   SS (Score)   4th (Score)   Total
+    1 3495   (AA) We Don't Talk About Bruno               O(1)            L(1)         A(1)         E(2)           5.0
+                   David Chen
+                   Andy Xu
+                   Ryan Chen
+                   Bruno Garcia
+                   Mason Holst
+    2 3439   (SB) Don't Ask Don't Tell Our Scores E(1)                    P(3)         M(3)         L(5)          12.0
+                   Tania White
+                   Selina Li
+                   Trey Meyers
+                   Kimberly Quintanilla
+                   Kenny Quach
+    3 3444   (JF) Haynes SeniorA                          O(3)            L(2.5)       M(4)         E(5.5)        15.0
+                   Unmesh Chakravarty
+                   Musa Cheema
+                   Timothy Kim
+                   Anurup Bhakta
+                   Neal Tandon
+    4 3234   (NO) What's 4+4?                             O(5)            P(4)         M(1)         E(7)          17.0
+    5 3516   (NR) Northville Last Clause                  O(2)            L(4)         M(12)        E(4)          22.0
+    6 3235   (NO) The Silly Geese (TM)                    O(4)            P(10)        M(8)         E(5.5)        27.5
+    7 3401   (IU) Insert Team Name Here                   E(8)            P(14)        A(7)         O(8)          37.0
+    8 3545   (DT) DPSCD Renaissance Lucky Charms          E(9)            L(8.5)       A(14)        O(9)          40.5
+    9 3536   (DT) DPSCD Cass Code Red                     O(10)           P(18)        A(13)        E(14)         55.0
+   10 3547   (UH) Detroit UPAD Krew X                     E(13)           P(19)        A(17)        C(20)         69.0
+   11 3548   (UH) Detroit UPAD Standing on Business
+                                                  E(17)                   P(22)        A(16)        C(22)         77.0
+

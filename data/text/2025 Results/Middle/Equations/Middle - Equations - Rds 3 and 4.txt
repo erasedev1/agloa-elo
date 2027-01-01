@@ -1,0 +1,501 @@
+                         2025 AGLOA National Tournament
+                        Middle Division Equations Standings as of 4/28/2025 10:21:52AM
+Section: A
+Rank     ID Team Name                                                       GEO       1    2     3       4 Total
+   1   3922 The 5 Bohr-ed Piggies                                           AA       27   29    28      23   107
+   2   4113 Northville Ctrl-Shift-Q Cubes                                   NR       25   22    27      28   102
+   3   3965 MNCCS Ramen Raiders                                             CC       27   27    22      25   101
+   4   3918 Jem Squared                                                     IU       22   28    24      21    95
+   5   3612 You Said That at Practice?                                      NO       22   22    24      26    94
+   6   3987 The Glasses Gang                                                JF       19   20    22      18    79
+   7   4085 Pretty Princesses                                               PB       22   18    18      18    76
+   8   3630 WPAGL EQ Mid Individuals                                        WP       18   17    17      17    69
+   9   4035 UPAD Mustangs                                                   UP       10   16    19      21    66
+  10   4020 Clippert Southwest Einsteins                                    DT       18   12    15      19    64
+  11   3765 BCAGL The Function Force                                        BV       20   19    12      12    63
+
+Section: B
+Rank     ID Team Name                                                       GEO       1    2     3       4 Total
+   1   3921 Falling for Newton                                              AA       29   29    30      30   118
+   2   3989 Bates American Dreamers                                         DT       24   28    20      28   100
+   3   3981 Current(ly) losing                                              JF       26   25    23      21    95
+   4   3889 One + One                                                       IU       20   24    26      23    93
+   5   3629 Zero Wild                                                       WP       22   16    21      17    76
+   6   4021 Clippert Southwest Geniuses                                     DT       19   18    19      14    70
+   7   4036 Mustang Soldiers                                                UP       14   15    12      19    60
+   8   3763 BCAGL Absolute Value Victors                                    BV       14   13    17      14    58
+   9   3762 2 BV + 1 Detroit MID EQ Combo                                   BV       10    6     6       8    30
+
+Section: C
+Rank     ID Team Name                                                       GEO       1    2     3       4 Total
+   1   4084 S-V-DO                                                          PB       24   26    25      26   101
+   2   3966 MNCCS Noodle Ninjas                                             CC       28   27    27      17    99
+   3   4067 Northville We Like Cubes                                        NR       21   25    27      25    98
+   4   4003 Jiffy Carter                                                    SB       24   15    20      22    81
+   5   3613 Harry TruWIN                                                    NO       21   18    19      20    78
+   6   3919 Wicked Smaht                                                    IU       15   21    20      21    77
+   7   4008 Bates The Democats                                              DT       15   21    15      19    70
+   8   3624 Challengers                                                     WP       20   13    16      19    68
+   9   4025 Munger Sigma                                                    DT       12   14    11      11    48
+
+Section: D
+Rank     ID Team Name                                                       GEO       1    2     3       4 Total
+   1   3964 MNCCS Sushi Samurais                                            CC       26   28    28      28   110
+   2   3923 The Darwinners                                                  AA       25   25    28      24   102
+   3   3625 Smallest Prime                                                  WP       25   26    21      24    96
+   4   4086 No Variations                                                   PB       14   23    22      21    80
+   5   3920 I'm Hungry                                                      IU       22   16    20      19    77
+   6   4006 Bates The Senators                                              DT       17   20    18      21    76
+   7   3988 Cookie Byte                                                     JF       18   16    17      21    72
+   8   4024 Munger Low Taper Fade                                           DT       17   14    16      12    59
+
+
+                                                                                               Page 1 of 8
+                                   2025 AGLOA National Tournament
+                                  Middle Division Equations Standings as of 4/28/2025 10:21:52AM
+Rank     ID LAST                    FIRST               GEO     1    2      3     4 Total Team
+   1    8061   Wen                  Nathan            CC      6    6     6     6     24   MNCCS Sushi Samurais
+   1    8066   Mou                  Aiden             CC      6    6     6     6     24   MNCCS Sushi Samurais
+   1    9462   Li                   Boqian            AA      6    6     6     6     24   Falling for Newton
+   1    9965   Park                 Sean              AA      6    6     6     6     24   The Darwinners
+   1    8732   Lodha                Anay              MA      6    6     6     6     24   Smallest Prime
+   1    8925   Lee                  Jaeyoung          AA      6    6     6     6     24   Falling for Newton
+   1    9067   Radish               Felix             NO      6    6     6     6     24   You Said That at Practice?
+   1    8931   He                   Andy              AA      6    6     6     6     24   Falling for Newton
+   1    8928   Chowdhury            Priyam            AA      6    6     6     6     24   Falling for Newton
+  10    9000   Babichev             Artem             NR      5    6     6     6     23   Northville Ctrl-Shift-Q Cubes
+  10    9575   Lai                  Sophie            AA      6    6     5     6     23   The 5 Bohr-ed Piggies
+  10    8784   Ma                   George            CC      5    6     6     6     23   MNCCS Ramen Raiders
+  10    8999   Geng                 Landen            NR      5    6     6     6     23   Northville Ctrl-Shift-Q Cubes
+  10    8926   Sharma               Vihaan            AA      5    6     6     6     23   The 5 Bohr-ed Piggies
+  10    8451   Varak                Tanush            PB      6    6     6     5     23   S-V-DO
+  16    8423   Jovanovic            Leo               AA      6    6     6     4     22   The 5 Bohr-ed Piggies
+  16    8747   Paladino             Brayden           MO      5    6     5     6     22   Jem Squared
+  16    8777   Cao                  Callie            CC      6    6     6     4     22   MNCCS Noodle Ninjas
+  16    9461   Fu                   Emma              AA      4    6     6     6     22   The Darwinners
+  16    8893   Karthik              Riya              PB      4    6     6     6     22   S-V-DO
+  16    8794   Xie                  Ella              CC      6    6     6     4     22   MNCCS Noodle Ninjas
+  16    8927   Sivaramakrishnan     Siddharth         AA      5    5     6     6     22   Falling for Newton
+  16    9483   Sudhagar             Jay               PB      5    6     6     5     22   S-V-DO
+  16    8437   Akbulut              Zeynep            PB      6    6     4     6     22   S-V-DO
+  16    8943   Ramesh               Vedant            JF      4    6     6     6     22   Current(ly) losing
+  16    8421   Chen                 Varick            AA      6    4     6     6     22   The Darwinners
+  27    8786   Liu                  Andrew            CC      3    6     6     6     21   MNCCS Sushi Samurais
+  27    8136   Lowry                Kaleb             HI      6    5     6     4     21   I'm Hungry
+  27    8751   Smith                Kase              MO      5    6     6     4     21   Jem Squared
+  27    8791   Wu                   Brian             CC      6    6     3     6     21   MNCCS Ramen Raiders
+  27    8995   He                   Heidi             NR      6    6     4     5     21   Northville We Like Cubes
+  27    8779   Chen                 Daniel            CC      6    6     3     6     21   MNCCS Ramen Raiders
+  27    9618   Toussaint            Vivica            DT      6    6     4     5     21   Bates American Dreamers
+  27    8152   Jin                  Eric              NR      5    5     6     5     21   Northville We Like Cubes
+  27    9989   Liu                  Irene             NR      6    3     6     6     21   Northville Ctrl-Shift-Q Cubes
+  27    8311   Fontaine             Michael           BE      6    6     3     6     21   BCAGL The Function Force
+  27    8058   Wu                   Amira             CC      5    6     6     4     21   MNCCS Sushi Samurais
+  27    8980   Brown                Jaiden            DT      4    5     6     6     21   Bates American Dreamers
+  27    8984   Parks                Raymond           DT      6    5     4     6     21   Bates American Dreamers
+  40    8789   Tang                 Sophie            CC      6    5     6     3     20   MNCCS Noodle Ninjas
+  40    8065   Lee                  Alaina            CC      6    4     4     6     20   MNCCS Sushi Samurais
+  40    8946   Troung               Lucas             JF      6    4     6     4     20   Current(ly) losing
+  40    9350   Fry-Stutzman         Cylas             LV      2    6     6     6     20   One + One
+  40    8422   Long                 Andrew            AA      6    5     5     4     20   The 5 Bohr-ed Piggies
+  40    8111   McMullin             Jack              SB      4    5     6     5     20   Jiffy Carter
+  40    9812   Pacoe                Maddix            BU      6    3     6     5     20   One + One
+  40    8446   Rajesh               Ashwath           PB      4    6     4     6     20   No Variations
+  40    8246   Sparacello           Lucy              NO      6    3     5     6     20   You Said That at Practice?
+  40    8155   Wu                   Tony              NR      6    4     5     5     20   Northville We Like Cubes
+  40    9603   Clement              Heru              DT      6    6     2     6     20   Bates American Dreamers
+  40    9307   Tran                 Nathaniel         CC      6    6     6     2     20   Smallest Prime
+  40    8998   Patel                Vindhya           NR      2    6     6     6     20   Northville We Like Cubes
+  40    9069   Morice               Monticello        NO      6    4     4     6     20   Harry TruWIN
+  40    8838   Ahmad                Idris             DT      2    6     6     6     20   Bates The Senators
+  40    8809   Hauser               Trisha            LA      6    4     6     4     20   One + One
+  56    9612   Miller               Marsaun           DT      2    6     5     6     19   Bates The Democats
+  56   10134   Kharon               Thompson          DT      5    2     6     6     19   Bates The Senators
+  56    8069   Tennant              Patrick           WM      4    5     6     4     19   Wicked Smaht
+  56    8133   Neilson              Joe               MN      5    6     2     6     19   Smallest Prime
+  56    8778   Cao                  Rosie             CC      4    6     6     3     19   MNCCS Ramen Raiders
+  56    8975   Cao                  Ella              JF      6    5     4     4     19   Current(ly) losing
+  56    9721   Hackett              Spencer           NO      4    3     6     6     19   You Said That at Practice?
+  56    8425   Iyer                 Arjun             AA      4    6     6     3     19   The 5 Bohr-ed Piggies
+  56   10120   Vishakh              Rishik            PB      3    5     6     5     19   No Variations
+  56   10121   Vengurlekar          Aditri            PB      6    4     6     3     19   Pretty Princesses
+  66    8870   Taylor               Luke              NB      6    4     4     4     18   2 BV + 1 Detroit MID EQ Combo
+  66    9332   Shannon              Jacob             MO      5    6     3     4     18   Jem Squared
+  66    8782   Kou                  Jessica           CC      6    5     5     2     18   MNCCS Noodle Ninjas
+  66    9336   Domitrovich          Landon            MO      4    4     6     4     18   Jem Squared
+  66    8681   Becki                Quinten           LV      4    6     6     2     18   One + One
+  66    8135   Malhi                Kabir             HI      5    4     4     5     18   I'm Hungry
+  66    8450   Varak                Aarush            PB      4    4     6     4     18   Pretty Princesses
+  66    9766   Kobelak              Ayden             SV      6    4     4     4     18   Smallest Prime
+  66   10014   Zhang                Aaron             JF      4    4     6     4     18   The Glasses Gang
+                                                                                                        Page 2 of 8
+                                 2025 AGLOA National Tournament
+                                Middle Division Equations Standings as of 4/28/2025 10:21:52AM
+ 66    9583   Nagoji              Eshaan            NR      4     4     6     4     18    Northville Ctrl-Shift-Q Cubes
+ 76    9964   Wasnik              Ishaan            AA      4     5     6     2     17    The Darwinners
+ 76    9966   Lu                  Jason             AA      5     4     4     4     17    The Darwinners
+ 76    9988   Fang                Lucy              NR      5     3     3     6     17    Northville Ctrl-Shift-Q Cubes
+ 76    9070   Spreen              Aubrey            NO      6     2     3     6     17    Harry TruWIN
+ 76    9306   Ly                  Suri              CC      6     3     4     4     17    MNCCS Ramen Raiders
+ 76    9334   Daubenspeck         Graham            MO      3     5     4     5     17    Wicked Smaht
+ 76   10017   Paragi              Adhrit            JF      3     6     4     4     17    The Glasses Gang
+ 76    9847   Bogdan              Charlotte         SV      6     2     6     3     17    Zero Wild
+ 76    8979   Alva-Wies           Emmanuel          DT      2     6     4     5     17    Bates American Dreamers
+ 76    9172   Swope               Cameron           SV      4     4     6     3     17    Zero Wild
+ 76    9542   White               Cody              JF      4     4     3     6     17    Cookie Byte
+ 76    9546   Jamhour             Jade              SB      3     2     6     6     17    Jiffy Carter
+ 76    9541   Xu                  Jennifer          JF      6     4     3     4     17    Current(ly) losing
+ 76    9540   Ashad               Saffat            JF      4     6     4     3     17    Current(ly) losing
+ 76    9539   Henry               Samuel            JF      6     5     4     2     17    The Glasses Gang
+ 76    8775   Bai                 Chloe             CC      4     5     4     4     17    MNCCS Noodle Ninjas
+ 76    9543   Chavez              Elbin             SB      6     2     3     6     17    Jiffy Carter
+ 76    8693   Yungwirth           Jonathan          AV      4     6     3     4     17    Zero Wild
+ 94    9634   Urbina              Matthew           DT      4     5     4     3     16    Clippert Southwest Geniuses
+ 94    8285   Kopchinsky          Eli               SV      4     2     4     6     16    Challengers
+ 94   10019   Muralidhar          Dhyuti            JF      6     2     4     4     16    Cookie Byte
+ 94    9622   Howard              Mekhi             DT      5     4     5     2     16    Clippert Southwest Geniuses
+ 94    8768   zimmerman           breanna           SV      2     4     4     6     16    WPAGL EQ Mid Individuals
+ 94    9844   Brenner             Drew              MO      3     6     4     3     16    Jem Squared
+ 94   10124   Raj                 Janaki            PB      6     2     2     6     16    Pretty Princesses
+ 94   10097   Cartwright          Connor            UP      2     4     4     6     16    Mustang Soldiers
+ 94    9311   Wu                  Joy               NR      2     4     6     4     16    Northville We Like Cubes
+ 94    8670   Sibal               Ian               NO      4     4     2     6     16    You Said That at Practice?
+104    8206   Bartlett            Lucie             NO      2     5     6     2     15    Harry TruWIN
+104    9720   Canizaro            Clark             NO      2     6     5     2     15    You Said That at Practice?
+104    9777   Sasse               Chase             KN      2     5     2     6     15    One + One
+104    8196   Rivas               Daniel            DT      6     2     4     3     15    Clippert Southwest Einsteins
+104    8764   sbrolla             alexander         SV      4     5     4     2     15    Challengers
+104    8873   Prosser             Logan             ML      2     4     3     6     15    Smallest Prime
+104   10081   Rodriguez           Sergi             DT      4     4     3     4     15    Munger Low Taper Fade
+104   10093   Willis              Terrell           UP      2     4     6     3     15    UPAD Mustangs
+104   10119   Wijegunawardana     Lithika           PB      2     6     4     3     15    No Variations
+104    8761   meeder              alexander         SV      4     2     3     6     15    Challengers
+104    9406   Haugh               Liam              CV      4     4     5     2     15    BCAGL The Function Force
+104    9849   Habel               Eva               MO      2     3     5     5     15    Wicked Smaht
+104    9934   Curry               Lexi              DT      4     6     2     3     15    Bates The Senators
+104   10016   Pattam              Roshan            JF      4     3     4     4     15    The Glasses Gang
+104    8770   Jacisin             Ella              SV      6     2     2     5     15    Zero Wild
+104    9617   Tobe                Syncere           DT      4     3     4     4     15    Bates The Democats
+120    9652   Rodriguez           Sarai             DT      4     4     4     2     14    Munger Low Taper Fade
+120    9657   Castro              Anthony           DT      6     2     4     2     14    Munger Low Taper Fade
+120    8167   Kodare              Landon            MR      6     2     3     3     14    WPAGL EQ Mid Individuals
+120   10087   Farris              Davion            UP      2     4     4     4     14    UPAD Mustangs
+120    9810   LaFaye              Alea              LP      3     3     4     4     14    WPAGL EQ Mid Individuals
+120   10046   Nahhas              Issa              DT      4     3     4     3     14    Clippert Southwest Geniuses
+120    8195   Guzman              Jonathan          DT      4     4     4     2     14    Clippert Southwest Geniuses
+120   10095   Adkins              Noah              UP      2     2     4     6     14    UPAD Mustangs
+120    8648   Olson               Grant             HO      4     4     4     2     14    BCAGL Absolute Value Victors
+120    9814   Connors             Aubrey            BU      5     3     2     4     14    I'm Hungry
+120    9545   Higginbotham        Kenneth           SB      6     3     3     2     14    Jiffy Carter
+120   10018   Chin                Tiffany           JF      4     2     4     4     14    Cookie Byte
+120    9062   Bertucci            Andrew            NO      5     3     2     4     14    Harry TruWIN
+133    9021   Garnica             Jonathan          DT      2     3     4     4     13    Clippert Southwest Einsteins
+133   10129   Eason               Leah              PB      2     2     6     3     13    No Variations
+133    9169   Kodic               Jovan             SV      3     6     2     2     13    WPAGL EQ Mid Individuals
+133    8981   Glenn               Wesley            DT      4     5     2     2     13    Bates The Democats
+133   10020   Rajesh              Ananya            JF      2     5     2     4     13    Cookie Byte
+133   10028   Do                  Evelynn           SB      5     3     2     3     13    Jiffy Carter
+133    8992   Montaivo            Angel             DT      4     3     2     4     13    Clippert Southwest Einsteins
+133    8666   Tustin              Alexander         SR      4     2     2     5     13    Wicked Smaht
+133    9228   Schandelmeier       Paige             BU      2     6     3     2     13    Wicked Smaht
+133   10091   Webb-Winters        Amari             UP      4     4     2     3     13    Mustang Soldiers
+133    9836   McGowan             Shane             FR      2     2     5     4     13    BCAGL Absolute Value Victors
+133    9466   Chowdhury           Mahd              PB      4     4     2     3     13    Pretty Princesses
+133   10117   Zulmar              Wiseline          PB      3     4     2     4     13    No Variations
+133   10090   Webb                Dalante           UP      2     3     2     6     13    Mustang Soldiers
+147   10088   Donner              Adele             UP      2     2     2     6     12    UPAD Mustangs
+147    8214   Delbert             Holden            NO      2     4     4     2     12    Harry TruWIN
+147    9031   Horne               Michelle          DT      2     3     2     5     12    Bates The Democats
+                                                                                                        Page 3 of 8
+                                  2025 AGLOA National Tournament
+                                 Middle Division Equations Standings as of 4/28/2025 10:21:52AM
+147   10082   Castro               Jeycob            DT      4     3     2     3     12    Munger Sigma
+147    8655   Schriver             Wyatt             BF      4     4     2     2     12    BCAGL The Function Force
+147    8370   Smith                Graham            ML      4     2     4     2     12    WPAGL EQ Mid Individuals
+147    9937   Singletary           Nataliah          DT      2     4     2     4     12    Bates The Senators
+147    8772   browne               emily             SV      6     2     2     2     12    Challengers
+147    8194   Hernandez            Saul              DT      3     2     3     4     12    Clippert Southwest Einsteins
+147    9794   Bartlett             Samantha          OC      4     2     4     2     12    I'm Hungry
+147   10021   Yu                   Zhiming           JF      2     3     4     3     12    Cookie Byte
+147   10015   Pratt                Leo               JF      2     2     4     4     12    The Glasses Gang
+147   10128   Kapadia              Aahan             PB      3     2     3     4     12    S-V-DO
+147    9922   Weaver               Elena             BE      4     2     2     4     12    2 BV + 1 Detroit MID EQ Combo
+147    8750   Bshero               Molly             MO      2     2     4     4     12    I'm Hungry
+162    8990   McCoy                Michael           DT      3     2     2     4     11    Clippert Southwest Einsteins
+162   10135   Bourgeois-Martin     Camden            DT      3     4     2     2     11    Bates The Democats
+162    9452   Palmer               Jayda             AM      2     3     4     2     11    BCAGL Absolute Value Victors
+162    8847   Rodgers              Henry             BE      4     3     2     2     11    BCAGL The Function Force
+162   10089   Graydon              Kylie             UP      2     4     3     2     11    UPAD Mustangs
+162    9659   Gutierrez            Dylan             DT      3     4     2     2     11    Munger Low Taper Fade
+168    9157   Wilson               Ethan             MN      2     2     4     2     10    Zero Wild
+168   10084   Chavez               Yoana             DT      2     4     2     2     10    Munger Sigma
+168    9415   Milko                Timothy           BE      2     2     2     4     10    BCAGL Absolute Value Victors
+168   10092   Whitfield            Keaton            UP      4     2     2     2     10    Mustang Soldiers
+168   10085   Posadas              Andrew            DT      2     3     3     2     10    Munger Sigma
+168    8309   Eastman              Molly             BE      4     2     2     2     10    BCAGL Absolute Value Victors
+168   10047   Verde                David             DT      2     2     2     4     10    Clippert Southwest Geniuses
+168    8765   kaye                 brennan           SV      2     2     3     3     10    Challengers
+168    9935   Glasker              Jzar              DT      4     2     2     2     10    Bates The Senators
+168   10127   Manoharan            Sithara           PB      2     4     2     2     10    Pretty Princesses
+178   10086   Sanchez              Diana             DT      2     2     2     2      8    Munger Sigma
+178   10094   Phenezy              Kennedy           UP      2     2     2     2      8    Mustang Soldiers
+178   10083   Contreras            Ethan             DT      2     2     2     2      8    Munger Sigma
+181    9658   Morris               Laveal            DT                  3     2      5    Munger Low Taper Fade
+182    9865   Birchler             Evie              BX      2     2                  4    BCAGL The Function Force
+183    9793   Thiel                Aiden             MA                  0            0
+
+
+
+
+                                                                                                         Page 4 of 8
+                         2025 AGLOA National Tournament
+                        Middle Division Equations Standings as of 4/28/2025 10:21:52AM
+Section: A
+Rank     ID Team Name                                                       GEO       1    2     3       4 Total
+   1   3922 The 5 Bohr-ed Piggies                                           AA       27   29    28      23   107
+   2   4113 Northville Ctrl-Shift-Q Cubes                                   NR       25   22    27      28   102
+   3   3965 MNCCS Ramen Raiders                                             CC       27   27    22      25   101
+   4   3918 Jem Squared                                                     IU       22   28    24      21    95
+   5   3612 You Said That at Practice?                                      NO       22   22    24      26    94
+   6   3987 The Glasses Gang                                                JF       19   20    22      18    79
+   7   4085 Pretty Princesses                                               PB       22   18    18      18    76
+   8   3630 WPAGL EQ Mid Individuals                                        WP       18   17    17      17    69
+   9   4035 UPAD Mustangs                                                   UP       10   16    19      21    66
+  10   4020 Clippert Southwest Einsteins                                    DT       18   12    15      19    64
+  11   3765 BCAGL The Function Force                                        BV       20   19    12      12    63
+
+Section: B
+Rank     ID Team Name                                                       GEO       1    2     3       4 Total
+   1   3921 Falling for Newton                                              AA       29   29    30      30   118
+   2   3989 Bates American Dreamers                                         DT       24   28    20      28   100
+   3   3981 Current(ly) losing                                              JF       26   25    23      21    95
+   4   3889 One + One                                                       IU       20   24    26      23    93
+   5   3629 Zero Wild                                                       WP       22   16    21      17    76
+   6   4021 Clippert Southwest Geniuses                                     DT       19   18    19      14    70
+   7   4036 Mustang Soldiers                                                UP       14   15    12      19    60
+   8   3763 BCAGL Absolute Value Victors                                    BV       14   13    17      14    58
+   9   3762 2 BV + 1 Detroit MID EQ Combo                                   BV       10    6     6       8    30
+
+Section: C
+Rank     ID Team Name                                                       GEO       1    2     3       4 Total
+   1   4084 S-V-DO                                                          PB       24   26    25      26   101
+   2   3966 MNCCS Noodle Ninjas                                             CC       28   27    27      17    99
+   3   4067 Northville We Like Cubes                                        NR       21   25    27      25    98
+   4   4003 Jiffy Carter                                                    SB       24   15    20      22    81
+   5   3613 Harry TruWIN                                                    NO       21   18    19      20    78
+   6   3919 Wicked Smaht                                                    IU       15   21    20      21    77
+   7   4008 Bates The Democats                                              DT       15   21    15      19    70
+   8   3624 Challengers                                                     WP       20   13    16      19    68
+   9   4025 Munger Sigma                                                    DT       12   14    11      11    48
+
+Section: D
+Rank     ID Team Name                                                       GEO       1    2     3       4 Total
+   1   3964 MNCCS Sushi Samurais                                            CC       26   28    28      28   110
+   2   3923 The Darwinners                                                  AA       25   25    28      24   102
+   3   3625 Smallest Prime                                                  WP       25   26    21      24    96
+   4   4086 No Variations                                                   PB       14   23    22      21    80
+   5   3920 I'm Hungry                                                      IU       22   16    20      19    77
+   6   4006 Bates The Senators                                              DT       17   20    18      21    76
+   7   3988 Cookie Byte                                                     JF       18   16    17      21    72
+   8   4024 Munger Low Taper Fade                                           DT       17   14    16      12    59
+
+
+                                                                                               Page 5 of 8
+                                   2025 AGLOA National Tournament
+                                  Middle Division Equations Standings as of 4/28/2025 10:21:52AM
+Rank     ID LAST                    FIRST               GEO     1    2      3     4 Total Team
+   1    8061   Wen                  Nathan            CC      6    6     6     6     24   MNCCS Sushi Samurais
+   1    8066   Mou                  Aiden             CC      6    6     6     6     24   MNCCS Sushi Samurais
+   1    9462   Li                   Boqian            AA      6    6     6     6     24   Falling for Newton
+   1    9965   Park                 Sean              AA      6    6     6     6     24   The Darwinners
+   1    8732   Lodha                Anay              MA      6    6     6     6     24   Smallest Prime
+   1    8925   Lee                  Jaeyoung          AA      6    6     6     6     24   Falling for Newton
+   1    9067   Radish               Felix             NO      6    6     6     6     24   You Said That at Practice?
+   1    8931   He                   Andy              AA      6    6     6     6     24   Falling for Newton
+   1    8928   Chowdhury            Priyam            AA      6    6     6     6     24   Falling for Newton
+  10    9000   Babichev             Artem             NR      5    6     6     6     23   Northville Ctrl-Shift-Q Cubes
+  10    9575   Lai                  Sophie            AA      6    6     5     6     23   The 5 Bohr-ed Piggies
+  10    8784   Ma                   George            CC      5    6     6     6     23   MNCCS Ramen Raiders
+  10    8999   Geng                 Landen            NR      5    6     6     6     23   Northville Ctrl-Shift-Q Cubes
+  10    8926   Sharma               Vihaan            AA      5    6     6     6     23   The 5 Bohr-ed Piggies
+  10    8451   Varak                Tanush            PB      6    6     6     5     23   S-V-DO
+  16    8423   Jovanovic            Leo               AA      6    6     6     4     22   The 5 Bohr-ed Piggies
+  16    8747   Paladino             Brayden           MO      5    6     5     6     22   Jem Squared
+  16    8777   Cao                  Callie            CC      6    6     6     4     22   MNCCS Noodle Ninjas
+  16    9461   Fu                   Emma              AA      4    6     6     6     22   The Darwinners
+  16    8893   Karthik              Riya              PB      4    6     6     6     22   S-V-DO
+  16    8794   Xie                  Ella              CC      6    6     6     4     22   MNCCS Noodle Ninjas
+  16    8927   Sivaramakrishnan     Siddharth         AA      5    5     6     6     22   Falling for Newton
+  16    9483   Sudhagar             Jay               PB      5    6     6     5     22   S-V-DO
+  16    8437   Akbulut              Zeynep            PB      6    6     4     6     22   S-V-DO
+  16    8943   Ramesh               Vedant            JF      4    6     6     6     22   Current(ly) losing
+  16    8421   Chen                 Varick            AA      6    4     6     6     22   The Darwinners
+  27    8786   Liu                  Andrew            CC      3    6     6     6     21   MNCCS Sushi Samurais
+  27    8136   Lowry                Kaleb             HI      6    5     6     4     21   I'm Hungry
+  27    8751   Smith                Kase              MO      5    6     6     4     21   Jem Squared
+  27    8791   Wu                   Brian             CC      6    6     3     6     21   MNCCS Ramen Raiders
+  27    8995   He                   Heidi             NR      6    6     4     5     21   Northville We Like Cubes
+  27    8779   Chen                 Daniel            CC      6    6     3     6     21   MNCCS Ramen Raiders
+  27    9618   Toussaint            Vivica            DT      6    6     4     5     21   Bates American Dreamers
+  27    8152   Jin                  Eric              NR      5    5     6     5     21   Northville We Like Cubes
+  27    9989   Liu                  Irene             NR      6    3     6     6     21   Northville Ctrl-Shift-Q Cubes
+  27    8311   Fontaine             Michael           BE      6    6     3     6     21   BCAGL The Function Force
+  27    8058   Wu                   Amira             CC      5    6     6     4     21   MNCCS Sushi Samurais
+  27    8980   Brown                Jaiden            DT      4    5     6     6     21   Bates American Dreamers
+  27    8984   Parks                Raymond           DT      6    5     4     6     21   Bates American Dreamers
+  40    8789   Tang                 Sophie            CC      6    5     6     3     20   MNCCS Noodle Ninjas
+  40    8065   Lee                  Alaina            CC      6    4     4     6     20   MNCCS Sushi Samurais
+  40    8946   Troung               Lucas             JF      6    4     6     4     20   Current(ly) losing
+  40    9350   Fry-Stutzman         Cylas             LV      2    6     6     6     20   One + One
+  40    8422   Long                 Andrew            AA      6    5     5     4     20   The 5 Bohr-ed Piggies
+  40    8111   McMullin             Jack              SB      4    5     6     5     20   Jiffy Carter
+  40    9812   Pacoe                Maddix            BU      6    3     6     5     20   One + One
+  40    8446   Rajesh               Ashwath           PB      4    6     4     6     20   No Variations
+  40    8246   Sparacello           Lucy              NO      6    3     5     6     20   You Said That at Practice?
+  40    8155   Wu                   Tony              NR      6    4     5     5     20   Northville We Like Cubes
+  40    9603   Clement              Heru              DT      6    6     2     6     20   Bates American Dreamers
+  40    9307   Tran                 Nathaniel         CC      6    6     6     2     20   Smallest Prime
+  40    8998   Patel                Vindhya           NR      2    6     6     6     20   Northville We Like Cubes
+  40    9069   Morice               Monticello        NO      6    4     4     6     20   Harry TruWIN
+  40    8838   Ahmad                Idris             DT      2    6     6     6     20   Bates The Senators
+  40    8809   Hauser               Trisha            LA      6    4     6     4     20   One + One
+  56    9612   Miller               Marsaun           DT      2    6     5     6     19   Bates The Democats
+  56   10134   Kharon               Thompson          DT      5    2     6     6     19   Bates The Senators
+  56    8069   Tennant              Patrick           WM      4    5     6     4     19   Wicked Smaht
+  56    8133   Neilson              Joe               MN      5    6     2     6     19   Smallest Prime
+  56    8778   Cao                  Rosie             CC      4    6     6     3     19   MNCCS Ramen Raiders
+  56    8975   Cao                  Ella              JF      6    5     4     4     19   Current(ly) losing
+  56    9721   Hackett              Spencer           NO      4    3     6     6     19   You Said That at Practice?
+  56    8425   Iyer                 Arjun             AA      4    6     6     3     19   The 5 Bohr-ed Piggies
+  56   10120   Vishakh              Rishik            PB      3    5     6     5     19   No Variations
+  56   10121   Vengurlekar          Aditri            PB      6    4     6     3     19   Pretty Princesses
+  66    8870   Taylor               Luke              NB      6    4     4     4     18   2 BV + 1 Detroit MID EQ Combo
+  66    9332   Shannon              Jacob             MO      5    6     3     4     18   Jem Squared
+  66    8782   Kou                  Jessica           CC      6    5     5     2     18   MNCCS Noodle Ninjas
+  66    9336   Domitrovich          Landon            MO      4    4     6     4     18   Jem Squared
+  66    8681   Becki                Quinten           LV      4    6     6     2     18   One + One
+  66    8135   Malhi                Kabir             HI      5    4     4     5     18   I'm Hungry
+  66    8450   Varak                Aarush            PB      4    4     6     4     18   Pretty Princesses
+  66    9766   Kobelak              Ayden             SV      6    4     4     4     18   Smallest Prime
+  66   10014   Zhang                Aaron             JF      4    4     6     4     18   The Glasses Gang
+                                                                                                        Page 6 of 8
+                                 2025 AGLOA National Tournament
+                                Middle Division Equations Standings as of 4/28/2025 10:21:52AM
+ 66    9583   Nagoji              Eshaan            NR      4     4     6     4     18    Northville Ctrl-Shift-Q Cubes
+ 76    9964   Wasnik              Ishaan            AA      4     5     6     2     17    The Darwinners
+ 76    9966   Lu                  Jason             AA      5     4     4     4     17    The Darwinners
+ 76    9988   Fang                Lucy              NR      5     3     3     6     17    Northville Ctrl-Shift-Q Cubes
+ 76    9070   Spreen              Aubrey            NO      6     2     3     6     17    Harry TruWIN
+ 76    9306   Ly                  Suri              CC      6     3     4     4     17    MNCCS Ramen Raiders
+ 76    9334   Daubenspeck         Graham            MO      3     5     4     5     17    Wicked Smaht
+ 76   10017   Paragi              Adhrit            JF      3     6     4     4     17    The Glasses Gang
+ 76    9847   Bogdan              Charlotte         SV      6     2     6     3     17    Zero Wild
+ 76    8979   Alva-Wies           Emmanuel          DT      2     6     4     5     17    Bates American Dreamers
+ 76    9172   Swope               Cameron           SV      4     4     6     3     17    Zero Wild
+ 76    9542   White               Cody              JF      4     4     3     6     17    Cookie Byte
+ 76    9546   Jamhour             Jade              SB      3     2     6     6     17    Jiffy Carter
+ 76    9541   Xu                  Jennifer          JF      6     4     3     4     17    Current(ly) losing
+ 76    9540   Ashad               Saffat            JF      4     6     4     3     17    Current(ly) losing
+ 76    9539   Henry               Samuel            JF      6     5     4     2     17    The Glasses Gang
+ 76    8775   Bai                 Chloe             CC      4     5     4     4     17    MNCCS Noodle Ninjas
+ 76    9543   Chavez              Elbin             SB      6     2     3     6     17    Jiffy Carter
+ 76    8693   Yungwirth           Jonathan          AV      4     6     3     4     17    Zero Wild
+ 94    9634   Urbina              Matthew           DT      4     5     4     3     16    Clippert Southwest Geniuses
+ 94    8285   Kopchinsky          Eli               SV      4     2     4     6     16    Challengers
+ 94   10019   Muralidhar          Dhyuti            JF      6     2     4     4     16    Cookie Byte
+ 94    9622   Howard              Mekhi             DT      5     4     5     2     16    Clippert Southwest Geniuses
+ 94    8768   zimmerman           breanna           SV      2     4     4     6     16    WPAGL EQ Mid Individuals
+ 94    9844   Brenner             Drew              MO      3     6     4     3     16    Jem Squared
+ 94   10124   Raj                 Janaki            PB      6     2     2     6     16    Pretty Princesses
+ 94   10097   Cartwright          Connor            UP      2     4     4     6     16    Mustang Soldiers
+ 94    9311   Wu                  Joy               NR      2     4     6     4     16    Northville We Like Cubes
+ 94    8670   Sibal               Ian               NO      4     4     2     6     16    You Said That at Practice?
+104    8206   Bartlett            Lucie             NO      2     5     6     2     15    Harry TruWIN
+104    9720   Canizaro            Clark             NO      2     6     5     2     15    You Said That at Practice?
+104    9777   Sasse               Chase             KN      2     5     2     6     15    One + One
+104    8196   Rivas               Daniel            DT      6     2     4     3     15    Clippert Southwest Einsteins
+104    8764   sbrolla             alexander         SV      4     5     4     2     15    Challengers
+104    8873   Prosser             Logan             ML      2     4     3     6     15    Smallest Prime
+104   10081   Rodriguez           Sergi             DT      4     4     3     4     15    Munger Low Taper Fade
+104   10093   Willis              Terrell           UP      2     4     6     3     15    UPAD Mustangs
+104   10119   Wijegunawardana     Lithika           PB      2     6     4     3     15    No Variations
+104    8761   meeder              alexander         SV      4     2     3     6     15    Challengers
+104    9406   Haugh               Liam              CV      4     4     5     2     15    BCAGL The Function Force
+104    9849   Habel               Eva               MO      2     3     5     5     15    Wicked Smaht
+104    9934   Curry               Lexi              DT      4     6     2     3     15    Bates The Senators
+104   10016   Pattam              Roshan            JF      4     3     4     4     15    The Glasses Gang
+104    8770   Jacisin             Ella              SV      6     2     2     5     15    Zero Wild
+104    9617   Tobe                Syncere           DT      4     3     4     4     15    Bates The Democats
+120    9652   Rodriguez           Sarai             DT      4     4     4     2     14    Munger Low Taper Fade
+120    9657   Castro              Anthony           DT      6     2     4     2     14    Munger Low Taper Fade
+120    8167   Kodare              Landon            MR      6     2     3     3     14    WPAGL EQ Mid Individuals
+120   10087   Farris              Davion            UP      2     4     4     4     14    UPAD Mustangs
+120    9810   LaFaye              Alea              LP      3     3     4     4     14    WPAGL EQ Mid Individuals
+120   10046   Nahhas              Issa              DT      4     3     4     3     14    Clippert Southwest Geniuses
+120    8195   Guzman              Jonathan          DT      4     4     4     2     14    Clippert Southwest Geniuses
+120   10095   Adkins              Noah              UP      2     2     4     6     14    UPAD Mustangs
+120    8648   Olson               Grant             HO      4     4     4     2     14    BCAGL Absolute Value Victors
+120    9814   Connors             Aubrey            BU      5     3     2     4     14    I'm Hungry
+120    9545   Higginbotham        Kenneth           SB      6     3     3     2     14    Jiffy Carter
+120   10018   Chin                Tiffany           JF      4     2     4     4     14    Cookie Byte
+120    9062   Bertucci            Andrew            NO      5     3     2     4     14    Harry TruWIN
+133    9021   Garnica             Jonathan          DT      2     3     4     4     13    Clippert Southwest Einsteins
+133   10129   Eason               Leah              PB      2     2     6     3     13    No Variations
+133    9169   Kodic               Jovan             SV      3     6     2     2     13    WPAGL EQ Mid Individuals
+133    8981   Glenn               Wesley            DT      4     5     2     2     13    Bates The Democats
+133   10020   Rajesh              Ananya            JF      2     5     2     4     13    Cookie Byte
+133   10028   Do                  Evelynn           SB      5     3     2     3     13    Jiffy Carter
+133    8992   Montaivo            Angel             DT      4     3     2     4     13    Clippert Southwest Einsteins
+133    8666   Tustin              Alexander         SR      4     2     2     5     13    Wicked Smaht
+133    9228   Schandelmeier       Paige             BU      2     6     3     2     13    Wicked Smaht
+133   10091   Webb-Winters        Amari             UP      4     4     2     3     13    Mustang Soldiers
+133    9836   McGowan             Shane             FR      2     2     5     4     13    BCAGL Absolute Value Victors
+133    9466   Chowdhury           Mahd              PB      4     4     2     3     13    Pretty Princesses
+133   10117   Zulmar              Wiseline          PB      3     4     2     4     13    No Variations
+133   10090   Webb                Dalante           UP      2     3     2     6     13    Mustang Soldiers
+147   10088   Donner              Adele             UP      2     2     2     6     12    UPAD Mustangs
+147    8214   Delbert             Holden            NO      2     4     4     2     12    Harry TruWIN
+147    9031   Horne               Michelle          DT      2     3     2     5     12    Bates The Democats
+                                                                                                        Page 7 of 8
+                                  2025 AGLOA National Tournament
+                                 Middle Division Equations Standings as of 4/28/2025 10:21:52AM
+147   10082   Castro               Jeycob            DT      4     3     2     3     12    Munger Sigma
+147    8655   Schriver             Wyatt             BF      4     4     2     2     12    BCAGL The Function Force
+147    8370   Smith                Graham            ML      4     2     4     2     12    WPAGL EQ Mid Individuals
+147    9937   Singletary           Nataliah          DT      2     4     2     4     12    Bates The Senators
+147    8772   browne               emily             SV      6     2     2     2     12    Challengers
+147    8194   Hernandez            Saul              DT      3     2     3     4     12    Clippert Southwest Einsteins
+147    9794   Bartlett             Samantha          OC      4     2     4     2     12    I'm Hungry
+147   10021   Yu                   Zhiming           JF      2     3     4     3     12    Cookie Byte
+147   10015   Pratt                Leo               JF      2     2     4     4     12    The Glasses Gang
+147   10128   Kapadia              Aahan             PB      3     2     3     4     12    S-V-DO
+147    9922   Weaver               Elena             BE      4     2     2     4     12    2 BV + 1 Detroit MID EQ Combo
+147    8750   Bshero               Molly             MO      2     2     4     4     12    I'm Hungry
+162    8990   McCoy                Michael           DT      3     2     2     4     11    Clippert Southwest Einsteins
+162   10135   Bourgeois-Martin     Camden            DT      3     4     2     2     11    Bates The Democats
+162    9452   Palmer               Jayda             AM      2     3     4     2     11    BCAGL Absolute Value Victors
+162    8847   Rodgers              Henry             BE      4     3     2     2     11    BCAGL The Function Force
+162   10089   Graydon              Kylie             UP      2     4     3     2     11    UPAD Mustangs
+162    9659   Gutierrez            Dylan             DT      3     4     2     2     11    Munger Low Taper Fade
+168    9157   Wilson               Ethan             MN      2     2     4     2     10    Zero Wild
+168   10084   Chavez               Yoana             DT      2     4     2     2     10    Munger Sigma
+168    9415   Milko                Timothy           BE      2     2     2     4     10    BCAGL Absolute Value Victors
+168   10092   Whitfield            Keaton            UP      4     2     2     2     10    Mustang Soldiers
+168   10085   Posadas              Andrew            DT      2     3     3     2     10    Munger Sigma
+168    8309   Eastman              Molly             BE      4     2     2     2     10    BCAGL Absolute Value Victors
+168   10047   Verde                David             DT      2     2     2     4     10    Clippert Southwest Geniuses
+168    8765   kaye                 brennan           SV      2     2     3     3     10    Challengers
+168    9935   Glasker              Jzar              DT      4     2     2     2     10    Bates The Senators
+168   10127   Manoharan            Sithara           PB      2     4     2     2     10    Pretty Princesses
+178   10086   Sanchez              Diana             DT      2     2     2     2      8    Munger Sigma
+178   10094   Phenezy              Kennedy           UP      2     2     2     2      8    Mustang Soldiers
+178   10083   Contreras            Ethan             DT      2     2     2     2      8    Munger Sigma
+181    9658   Morris               Laveal            DT                  3     2      5    Munger Low Taper Fade
+182    9865   Birchler             Evie              BX      2     2                  4    BCAGL The Function Force
+183    9793   Thiel                Aiden             MA                  0            0
+
+
+
+
+                                                                                                         Page 8 of 8
+

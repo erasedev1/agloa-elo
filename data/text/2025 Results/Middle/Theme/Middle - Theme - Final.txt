@@ -1,0 +1,393 @@
+                         2025 AGLOA National Tournament
+                         Middle Division Theme Standings as of 4/27/2025 10:15:34PM
+Section: A
+Rank     ID Team Name                                                     GEO       1     2     3           4 Total
+   1   3964 MNCCS Sushi Samurais                                          CC      278   221                     499
+   2   4096 Watergate Waffles                                             PB      228   234                     462
+   3   4097 In the Neighborhood                                           PB      232   196                     428
+   4   3989 Bates American Dreamers                                       DT      212   187                     399
+   5   3939 America's Backyard                                            IU      198   176                     374
+   6   4098 C U L8R                                                       PB      214   155                     369
+   7   3966 MNCCS Noodle Ninjas                                           CC      226   133                     359
+   8   3965 MNCCS Ramen Raiders                                           CC      198   144                     342
+   9   3646 The Commanders                                                WP      178   162                     340
+  10   3650 The Mystics                                                   WP      178   112                     290
+  11   3936 If We Lose, It's Mav's Fault                                  IU      176   109                     285
+  12   3726 BCAGL The Lincoln Legends                                     BV      182   100                     282
+  13   3647 The Nationals                                                 WP      188    93                     281
+  14   3940 DC Dumber Than You                                            IU      176   102                     278
+  15   3728 BCAGL The White House Whizzes                                 BV      166   108                     274
+  16   4136 3PA + 1 PB + 1 MNCCS Mid Theme Combo                                  148   108                     256
+  17   4008 Bates The Democats                                            DT      138    95                     233
+  18   3987 The Glasses Gang                                              JF      148    83                     231
+  19   3730 BCAGL The Founding Minds                                      BV      136    91                     227
+  20   3649 The Wizards                                                   WP      134    81                     215
+  21   4006 Bates The Senators                                            DT      151    60                     211
+  22   4020 Clippert Southwest Einsteins                                  DT      110    86                     196
+  23   4155 BCAGL Lincoln's Lawyers                                       BV      166    29                     195
+  24   3648 The Capitals                                                  WP      146    47                     193
+  25   4035 UPAD Mustangs                                                 UP      142    49                     191
+  26   4036 Mustang Soldiers                                              UP      130    56                     186
+  27   3988 Cookie Byte                                                   JF      122    53                     175
+  28   4021 Clippert Southwest Geniuses                                   DT      130    43                     173
+  29   4024 Munger Low Taper Fade                                         DT      158    12                     170
+  30   4025 Munger Sigma                                                  DT       94   -12                      82
+
+
+
+
+                                                                                              Page 1 of 6
+                                 2025 AGLOA National Tournament
+                                 Middle Division Theme Standings as of 4/27/2025 10:15:34PM
+Rank     ID LAST                  FIRST             GEO     1     2      3    4 Total Team
+   1    8066   Mou                Aiden           CC     64   57               121    MNCCS Sushi Samurais
+   2    9478   Arra               Anvith          PB     52   60               112    Watergate Waffles
+   3    8065   Lee                Alaina          CC     58   51               109    MNCCS Sushi Samurais
+   4    8786   Liu                Andrew          CC     60   47               107    MNCCS Sushi Samurais
+   5    8446   Rajesh             Ashwath         PB     44   60               104    Watergate Waffles
+   6    9618   Toussaint          Vivica          DT     30   72               102    Bates American Dreamers
+   7    9466   Chowdhury          Mahd            PB     60   39                99    C U L8R
+   7   10123   Scheffing          Isabella        PB     54   45                99    Watergate Waffles
+   7    8870   Taylor             Luke            NB     36   63                99    BCAGL The Founding Minds
+  10   10119   Wijegunawardana    Lithika         PB     50   48                98    Watergate Waffles
+  11    8794   Xie                Ella            CC     52   44                96    MNCCS Noodle Ninjas
+  12    9484   Yang               Alice           PB     52   39                91    In the Neighborhood
+  13   10122   Uddin              Raeesa          PB     48   42                90    In the Neighborhood
+  14    8791   Wu                 Brian           CC     34   54                88    MNCCS Ramen Raiders
+  15    9802   Tkacik             Crosby          GC     44   43                87    DC Dumber Than You
+  15    8893   Karthik            Riya            PB     42   45                87    C U L8R
+  15   10118   Wijegunawardana    Nethuki         PB     48   39                87    In the Neighborhood
+  18    9332   Shannon            Jacob           MO     32   54                86    DC Dumber Than You
+  19    9793   Thiel              Aiden           MA     48   37                85    The Mystics
+  20    8782   Kou                Jessica         CC     44   39                83    MNCCS Noodle Ninjas
+  21   10120   Vishakh            Rishik          PB     46   36                82    In the Neighborhood
+  21    8768   zimmerman          breanna         SV     46   36                82    The Nationals
+  21    8136   Lowry              Kaleb           HI     34   48                82    America's Backyard
+  21    8061   Wen                Nathan          CC     46   36                82    MNCCS Sushi Samurais
+  25    8714   Serafine           Andrew          KC     42   39                81    If We Lose, It's Mav's Fault
+  25    9307   Tran               Nathaniel       CC     42   39                81    3PA + 1 PB + 1 MNCCS Mid Theme Combo
+  25   10126   Nuzzolo            Massimo         PB     44   37                81    C U L8R
+  25    8980   Brown              Jaiden          DT     48   33                81    Bates American Dreamers
+  25    8984   Parks              Raymond         DT     44   37                81    Bates American Dreamers
+  30    8024   Neal               Zachary         KC     50   30                80    If We Lose, It's Mav's Fault
+  30    8058   Wu                 Amira           CC     50   30                80    MNCCS Sushi Samurais
+  30    8979   Alva-Wies          Emmanuel        DT     44   36                80    Bates American Dreamers
+  33    8765   kaye               brennan         SV     40   39                79    The Commanders
+  33    8437   Akbulut            Zeynep          PB     58   21                79    3PA + 1 PB + 1 MNCCS Mid Theme Combo
+  33    8639   Douds              Aaron           GC     48   31                79    America's Backyard
+  36    8045   Donnelly           Abby            GC     42   36                78    America's Backyard
+  36    8772   browne             emily           SV     36   42                78    The Nationals
+  36   10117   Zulmar             Wiseline        PB     38   40                78    In the Neighborhood
+  39    8370   Smith              Graham          ML     36   39                75    The Commanders
+  40    9800   Verbois            Katie           GC     44   30                74    America's Backyard
+  40    8784   Ma                 George          CC     32   42                74    MNCCS Ramen Raiders
+  42    9847   Bogdan             Charlotte       SV     36   36                72    The Commanders
+  43    8779   Chen               Daniel          CC     56   15                71    MNCCS Ramen Raiders
+  43    8848   McGraw             Jamie           BE     32   39                71    BCAGL The White House Whizzes
+  45    9306   Ly                 Suri            CC     46   24                70    MNCCS Ramen Raiders
+  46    8761   meeder             alexander       SV     48   21                69    The Wizards
+  47    8873   Prosser            Logan           ML     38   30                68    The Commanders
+  47    9297   Krupp              Alexander       SM     44   24                68    BCAGL The Lincoln Legends
+  47    8789   Tang               Sophie          CC     42   26                68    MNCCS Noodle Ninjas
+  50    8451   Varak              Tanush          PB     40   26                66    C U L8R
+  50    9612   Miller             Marsaun         DT     30   36                66    Bates The Democats
+  52    9652   Rodriguez          Sarai           DT     42   22                64    Munger Low Taper Fade
+  52    8173   Harpine            Tyler           AV     50   14                64    The Nationals
+  52    9452   Palmer             Jayda           AM     34   30                64    BCAGL Lincoln's Lawyers
+  52    8285   Kopchinsky         Eli             SV     28   36                64    BCAGL The White House Whizzes
+  56    8838   Ahmad              Idris           DT     34   29                63    Bates The Senators
+  56    9617   Tobe               Syncere         DT     24   39                63    Bates The Democats
+  56    8311   Fontaine           Michael         BE     36   27                63    BCAGL The Lincoln Legends
+  59    8775   Bai                Chloe           CC     44   18                62    MNCCS Noodle Ninjas
+  60    9794   Bartlett           Samantha        OC     34   27                61    3PA + 1 PB + 1 MNCCS Mid Theme Combo
+  60    9922   Weaver             Elena           BE     40   21                61    BCAGL The White House Whizzes
+  60    9799   Gildersleeve       Drew            GC     30   31                61    America's Backyard
+  60    9766   Kobelak            Ayden           SV     46   15                61    The Mystics
+  64    9356   Luster             Landin          MA     30   28                58    The Mystics
+  65    9169   Kodic              Jovan           SV     42   15                57    The Capitals
+  65    9634   Urbina             Matthew         DT     38   19                57    Clippert Southwest Geniuses
+  65    8844   O'Neill            Emmett          BE     36   21                57    BCAGL The Lincoln Legends
+  65   10014   Zhang              Aaron           JF     36   21                57    The Glasses Gang
+  65    9160   Perri              Luciano         HK     30   27                57    The Mystics
+  70   10090   Webb               Dalante         UP     30   25                55    Mustang Soldiers
+  70    9603   Clement            Heru            DT     46    9                55    Bates American Dreamers
+  72    9658   Morris             Laveal          DT     50    4                54    Munger Low Taper Fade
+  72    9159   Naughton           Keegan          HK     32   22                54    The Wizards
+  74    9147   Drosdow            Alexandra (Beau HK     38   15                53    The Capitals
+                                                                                                    Page 2 of 6
+                                 2025 AGLOA National Tournament
+                                 Middle Division Theme Standings as of 4/27/2025 10:15:34PM
+ 74   10021   Yu                  Zhiming          JF     34    19                 53   Cookie Byte
+ 76    8710   Smith               Sophia           KC     32    20                 52   If We Lose, It's Mav's Fault
+ 76   10097   Cartwright          Connor           UP     22    30                 52   Mustang Soldiers
+ 78    8990   McCoy               Michael          DT     20    31                 51   Clippert Southwest Einsteins
+ 79    8323   Sutter              Cooper           BE     32    18                 50   BCAGL The White House Whizzes
+ 79    8777   Cao                 Callie           CC     44     6                 50   MNCCS Noodle Ninjas
+ 81    8662   VanDeCar            Katelyn          FR     32    17                 49   BCAGL The Lincoln Legends
+ 81   10125   Nambiar             Jithin           PB     28    21                 49   Watergate Waffles
+ 83    8041   Woods               Christian        BL     34    14                 48   BCAGL The Founding Minds
+ 84    8694   PaterGriggle        Tony             AV     32    15                 47   The Wizards
+ 85    9693   Best                Rayzerra         MS     28    18                 46   The Commanders
+ 85    8309   Eastman             Molly            BE     36    10                 46   BCAGL The Founding Minds
+ 85   10088   Donner              Adele            UP     42     4                 46   UPAD Mustangs
+ 88   10093   Willis              Terrell          UP     28    17                 45   UPAD Mustangs
+ 88   10016   Pattam              Roshan           JF     32    13                 45   The Glasses Gang
+ 88   10017   Paragi              Adhrit           JF     26    19                 45   The Glasses Gang
+ 88    9157   Wilson              Ethan            MN     22    23                 45   The Wizards
+ 88    8819   Martin              Layla            BL     34    11                 45   BCAGL The Lincoln Legends
+ 88    9801   Moeller             Efraim           GC     44     1                 45   DC Dumber Than You
+ 94   10134   Kharon              Thompson         DT     34    10                 44   Bates The Senators
+ 94   10047   Verde               David            DT     26    18                 44   Clippert Southwest Geniuses
+ 94    9539   Henry               Samuel           JF     24    20                 44   The Glasses Gang
+ 94    9021   Garnica             Jonathan         DT     36     8                 44   Clippert Southwest Einsteins
+ 98    9232   Bertolo             Abrianna         BF     28    15                 43   BCAGL Lincoln's Lawyers
+ 98    8992   Montaivo            Angel            DT     16    27                 43   Clippert Southwest Einsteins
+ 98   10020   Rajesh              Ananya           JF     24    19                 43   Cookie Byte
+101    9210   Todd                Aniysia          MS     30    12                 42   The Capitals
+102   10087   Farris              Davion           UP     24    17                 41   UPAD Mustangs
+102   10019   Muralidhar          Dhyuti           JF     28    13                 41   Cookie Byte
+102    9162   Newbrough           Emily            HK     36     5                 41   The Capitals
+102    9031   Horne               Michelle         DT     32     9                 41   Bates The Democats
+106   10015   Pratt               Leo              JF     30    10                 40   The Glasses Gang
+107    8778   Cao                 Rosie            CC     30     9                 39   MNCCS Ramen Raiders
+108    9172   Swope               Cameron          SV     38     0                 38   The Nationals
+108    8025   Patsy               Peyton           KC     24    14                 38   If We Lose, It's Mav's Fault
+110   10089   Graydon             Kylie            UP     26    11                 37   UPAD Mustangs
+111    9934   Curry               Lexi             DT     30     6                 36   Bates The Senators
+111    8981   Glenn               Wesley           DT     30     6                 36   Bates The Democats
+111    8450   Varak               Aarush           PB     28     8                 36   C U L8R
+114    8751   Smith               Kase             MO     14    21                 35   3PA + 1 PB + 1 MNCCS Mid Theme Combo
+114    9937   Singletary          Nataliah         DT     26     9                 35   Bates The Senators
+114   10046   Nahhas              Issa             DT     30     5                 35   Clippert Southwest Geniuses
+117   10091   Webb-Winters        Amari            UP     28     6                 34   Mustang Soldiers
+117    9415   Milko               Timothy          BE     30     4                 34   BCAGL The Founding Minds
+117    8196   Rivas               Daniel           DT     20    14                 34   Clippert Southwest Einsteins
+117    8718   Haug                Maverick         KC     28     6                 34   If We Lose, It's Mav's Fault
+117   10094   Phenezy             Kennedy          UP     16    18                 34   Mustang Soldiers
+117    9826   Collins             Ivy              BF     40    -6                 34   BCAGL Lincoln's Lawyers
+123    9935   Glasker             Jzar             DT     27     6                 33   Bates The Senators
+124   10018   Chin                Tiffany          JF     18    13                 31   Cookie Byte
+125    9296   Shewak              Vivian           SM     40   -10                 30   BCAGL Lincoln's Lawyers
+125    9734   Fox, Aubrey         NULL             KC     30     0                 30   DC Dumber Than You
+125    8046   Hatfield            Graham           GC     26     4                 30   DC Dumber Than You
+128    9810   LaFaye              Alea             LP     24     5                 29   The Mystics
+129    8315   Keber               Mikenna          BE     34    -6                 28   BCAGL The White House Whizzes
+130   10135   Bourgeois-Martin    Camden           DT     22     5                 27   Bates The Democats
+131   10081   Rodriguez           Sergi            DT     20     4                 24   Munger Low Taper Fade
+131    8194   Hernandez           Saul             DT     18     6                 24   Clippert Southwest Einsteins
+131    9622   Howard              Mekhi            DT     18     6                 24   Clippert Southwest Geniuses
+131    8846   Daskalakis          Gia              BE     24     0                 24   BCAGL Lincoln's Lawyers
+135   10095   Adkins              Noah             UP     22     0                 22   UPAD Mustangs
+135   10083   Contreras           Ethan            DT     26    -4                 22   Munger Sigma
+137   10082   Castro              Jeycob           DT      6    14                 20   Munger Sigma
+137   10086   Sanchez             Diana            DT     28    -8                 20   Munger Sigma
+139    8621   Strickland          Jonah            MN     18     1                 19   The Nationals
+139    9659   Gutierrez           Dylan            DT     22    -3                 19   Munger Low Taper Fade
+141    8195   Guzman              Jonathan         DT     18    -5                 13   Clippert Southwest Geniuses
+142   10085   Posadas             Andrew           DT     12     0                 12   Munger Sigma
+143   10092   Whitfield           Keaton           UP     34   -23                 11   Mustang Soldiers
+144    9657   Castro              Anthony          DT     24   -15                  9   Munger Low Taper Fade
+145   10084   Chavez              Yoana            DT     22   -14                  8   Munger Sigma
+146    9542   White               Cody             JF     18   -11                  7   Cookie Byte
+147    8206   Bartlett            Lucie            NO      0                        0
+
+
+
+                                                                                                      Page 3 of 6
+                         2025 AGLOA National Tournament
+                         Middle Division Theme Standings as of 4/27/2025 10:15:34PM
+Section: A
+Rank     ID Team Name                                                     GEO       1     2     3           4 Total
+   1   3964 MNCCS Sushi Samurais                                          CC      278   221                     499
+   2   4096 Watergate Waffles                                             PB      228   234                     462
+   3   4097 In the Neighborhood                                           PB      232   196                     428
+   4   3989 Bates American Dreamers                                       DT      212   187                     399
+   5   3939 America's Backyard                                            IU      198   176                     374
+   6   4098 C U L8R                                                       PB      214   155                     369
+   7   3966 MNCCS Noodle Ninjas                                           CC      226   133                     359
+   8   3965 MNCCS Ramen Raiders                                           CC      198   144                     342
+   9   3646 The Commanders                                                WP      178   162                     340
+  10   3650 The Mystics                                                   WP      178   112                     290
+  11   3936 If We Lose, It's Mav's Fault                                  IU      176   109                     285
+  12   3726 BCAGL The Lincoln Legends                                     BV      182   100                     282
+  13   3647 The Nationals                                                 WP      188    93                     281
+  14   3940 DC Dumber Than You                                            IU      176   102                     278
+  15   3728 BCAGL The White House Whizzes                                 BV      166   108                     274
+  16   4136 3PA + 1 PB + 1 MNCCS Mid Theme Combo                                  148   108                     256
+  17   4008 Bates The Democats                                            DT      138    95                     233
+  18   3987 The Glasses Gang                                              JF      148    83                     231
+  19   3730 BCAGL The Founding Minds                                      BV      136    91                     227
+  20   3649 The Wizards                                                   WP      134    81                     215
+  21   4006 Bates The Senators                                            DT      151    60                     211
+  22   4020 Clippert Southwest Einsteins                                  DT      110    86                     196
+  23   4155 BCAGL Lincoln's Lawyers                                       BV      166    29                     195
+  24   3648 The Capitals                                                  WP      146    47                     193
+  25   4035 UPAD Mustangs                                                 UP      142    49                     191
+  26   4036 Mustang Soldiers                                              UP      130    56                     186
+  27   3988 Cookie Byte                                                   JF      122    53                     175
+  28   4021 Clippert Southwest Geniuses                                   DT      130    43                     173
+  29   4024 Munger Low Taper Fade                                         DT      158    12                     170
+  30   4025 Munger Sigma                                                  DT       94   -12                      82
+
+
+
+
+                                                                                              Page 4 of 6
+                                 2025 AGLOA National Tournament
+                                 Middle Division Theme Standings as of 4/27/2025 10:15:34PM
+Rank     ID LAST                  FIRST             GEO     1     2      3    4 Total Team
+   1    8066   Mou                Aiden           CC     64   57               121    MNCCS Sushi Samurais
+   2    9478   Arra               Anvith          PB     52   60               112    Watergate Waffles
+   3    8065   Lee                Alaina          CC     58   51               109    MNCCS Sushi Samurais
+   4    8786   Liu                Andrew          CC     60   47               107    MNCCS Sushi Samurais
+   5    8446   Rajesh             Ashwath         PB     44   60               104    Watergate Waffles
+   6    9618   Toussaint          Vivica          DT     30   72               102    Bates American Dreamers
+   7    9466   Chowdhury          Mahd            PB     60   39                99    C U L8R
+   7   10123   Scheffing          Isabella        PB     54   45                99    Watergate Waffles
+   7    8870   Taylor             Luke            NB     36   63                99    BCAGL The Founding Minds
+  10   10119   Wijegunawardana    Lithika         PB     50   48                98    Watergate Waffles
+  11    8794   Xie                Ella            CC     52   44                96    MNCCS Noodle Ninjas
+  12    9484   Yang               Alice           PB     52   39                91    In the Neighborhood
+  13   10122   Uddin              Raeesa          PB     48   42                90    In the Neighborhood
+  14    8791   Wu                 Brian           CC     34   54                88    MNCCS Ramen Raiders
+  15    9802   Tkacik             Crosby          GC     44   43                87    DC Dumber Than You
+  15    8893   Karthik            Riya            PB     42   45                87    C U L8R
+  15   10118   Wijegunawardana    Nethuki         PB     48   39                87    In the Neighborhood
+  18    9332   Shannon            Jacob           MO     32   54                86    DC Dumber Than You
+  19    9793   Thiel              Aiden           MA     48   37                85    The Mystics
+  20    8782   Kou                Jessica         CC     44   39                83    MNCCS Noodle Ninjas
+  21   10120   Vishakh            Rishik          PB     46   36                82    In the Neighborhood
+  21    8768   zimmerman          breanna         SV     46   36                82    The Nationals
+  21    8136   Lowry              Kaleb           HI     34   48                82    America's Backyard
+  21    8061   Wen                Nathan          CC     46   36                82    MNCCS Sushi Samurais
+  25    8714   Serafine           Andrew          KC     42   39                81    If We Lose, It's Mav's Fault
+  25    9307   Tran               Nathaniel       CC     42   39                81    3PA + 1 PB + 1 MNCCS Mid Theme Combo
+  25   10126   Nuzzolo            Massimo         PB     44   37                81    C U L8R
+  25    8980   Brown              Jaiden          DT     48   33                81    Bates American Dreamers
+  25    8984   Parks              Raymond         DT     44   37                81    Bates American Dreamers
+  30    8024   Neal               Zachary         KC     50   30                80    If We Lose, It's Mav's Fault
+  30    8058   Wu                 Amira           CC     50   30                80    MNCCS Sushi Samurais
+  30    8979   Alva-Wies          Emmanuel        DT     44   36                80    Bates American Dreamers
+  33    8765   kaye               brennan         SV     40   39                79    The Commanders
+  33    8437   Akbulut            Zeynep          PB     58   21                79    3PA + 1 PB + 1 MNCCS Mid Theme Combo
+  33    8639   Douds              Aaron           GC     48   31                79    America's Backyard
+  36    8045   Donnelly           Abby            GC     42   36                78    America's Backyard
+  36    8772   browne             emily           SV     36   42                78    The Nationals
+  36   10117   Zulmar             Wiseline        PB     38   40                78    In the Neighborhood
+  39    8370   Smith              Graham          ML     36   39                75    The Commanders
+  40    9800   Verbois            Katie           GC     44   30                74    America's Backyard
+  40    8784   Ma                 George          CC     32   42                74    MNCCS Ramen Raiders
+  42    9847   Bogdan             Charlotte       SV     36   36                72    The Commanders
+  43    8779   Chen               Daniel          CC     56   15                71    MNCCS Ramen Raiders
+  43    8848   McGraw             Jamie           BE     32   39                71    BCAGL The White House Whizzes
+  45    9306   Ly                 Suri            CC     46   24                70    MNCCS Ramen Raiders
+  46    8761   meeder             alexander       SV     48   21                69    The Wizards
+  47    8873   Prosser            Logan           ML     38   30                68    The Commanders
+  47    9297   Krupp              Alexander       SM     44   24                68    BCAGL The Lincoln Legends
+  47    8789   Tang               Sophie          CC     42   26                68    MNCCS Noodle Ninjas
+  50    8451   Varak              Tanush          PB     40   26                66    C U L8R
+  50    9612   Miller             Marsaun         DT     30   36                66    Bates The Democats
+  52    9652   Rodriguez          Sarai           DT     42   22                64    Munger Low Taper Fade
+  52    8173   Harpine            Tyler           AV     50   14                64    The Nationals
+  52    9452   Palmer             Jayda           AM     34   30                64    BCAGL Lincoln's Lawyers
+  52    8285   Kopchinsky         Eli             SV     28   36                64    BCAGL The White House Whizzes
+  56    8838   Ahmad              Idris           DT     34   29                63    Bates The Senators
+  56    9617   Tobe               Syncere         DT     24   39                63    Bates The Democats
+  56    8311   Fontaine           Michael         BE     36   27                63    BCAGL The Lincoln Legends
+  59    8775   Bai                Chloe           CC     44   18                62    MNCCS Noodle Ninjas
+  60    9794   Bartlett           Samantha        OC     34   27                61    3PA + 1 PB + 1 MNCCS Mid Theme Combo
+  60    9922   Weaver             Elena           BE     40   21                61    BCAGL The White House Whizzes
+  60    9799   Gildersleeve       Drew            GC     30   31                61    America's Backyard
+  60    9766   Kobelak            Ayden           SV     46   15                61    The Mystics
+  64    9356   Luster             Landin          MA     30   28                58    The Mystics
+  65    9169   Kodic              Jovan           SV     42   15                57    The Capitals
+  65    9634   Urbina             Matthew         DT     38   19                57    Clippert Southwest Geniuses
+  65    8844   O'Neill            Emmett          BE     36   21                57    BCAGL The Lincoln Legends
+  65   10014   Zhang              Aaron           JF     36   21                57    The Glasses Gang
+  65    9160   Perri              Luciano         HK     30   27                57    The Mystics
+  70   10090   Webb               Dalante         UP     30   25                55    Mustang Soldiers
+  70    9603   Clement            Heru            DT     46    9                55    Bates American Dreamers
+  72    9658   Morris             Laveal          DT     50    4                54    Munger Low Taper Fade
+  72    9159   Naughton           Keegan          HK     32   22                54    The Wizards
+  74    9147   Drosdow            Alexandra (Beau HK     38   15                53    The Capitals
+                                                                                                    Page 5 of 6
+                                 2025 AGLOA National Tournament
+                                 Middle Division Theme Standings as of 4/27/2025 10:15:34PM
+ 74   10021   Yu                  Zhiming          JF     34    19                 53   Cookie Byte
+ 76    8710   Smith               Sophia           KC     32    20                 52   If We Lose, It's Mav's Fault
+ 76   10097   Cartwright          Connor           UP     22    30                 52   Mustang Soldiers
+ 78    8990   McCoy               Michael          DT     20    31                 51   Clippert Southwest Einsteins
+ 79    8323   Sutter              Cooper           BE     32    18                 50   BCAGL The White House Whizzes
+ 79    8777   Cao                 Callie           CC     44     6                 50   MNCCS Noodle Ninjas
+ 81    8662   VanDeCar            Katelyn          FR     32    17                 49   BCAGL The Lincoln Legends
+ 81   10125   Nambiar             Jithin           PB     28    21                 49   Watergate Waffles
+ 83    8041   Woods               Christian        BL     34    14                 48   BCAGL The Founding Minds
+ 84    8694   PaterGriggle        Tony             AV     32    15                 47   The Wizards
+ 85    9693   Best                Rayzerra         MS     28    18                 46   The Commanders
+ 85    8309   Eastman             Molly            BE     36    10                 46   BCAGL The Founding Minds
+ 85   10088   Donner              Adele            UP     42     4                 46   UPAD Mustangs
+ 88   10093   Willis              Terrell          UP     28    17                 45   UPAD Mustangs
+ 88   10016   Pattam              Roshan           JF     32    13                 45   The Glasses Gang
+ 88   10017   Paragi              Adhrit           JF     26    19                 45   The Glasses Gang
+ 88    9157   Wilson              Ethan            MN     22    23                 45   The Wizards
+ 88    8819   Martin              Layla            BL     34    11                 45   BCAGL The Lincoln Legends
+ 88    9801   Moeller             Efraim           GC     44     1                 45   DC Dumber Than You
+ 94   10134   Kharon              Thompson         DT     34    10                 44   Bates The Senators
+ 94   10047   Verde               David            DT     26    18                 44   Clippert Southwest Geniuses
+ 94    9539   Henry               Samuel           JF     24    20                 44   The Glasses Gang
+ 94    9021   Garnica             Jonathan         DT     36     8                 44   Clippert Southwest Einsteins
+ 98    9232   Bertolo             Abrianna         BF     28    15                 43   BCAGL Lincoln's Lawyers
+ 98    8992   Montaivo            Angel            DT     16    27                 43   Clippert Southwest Einsteins
+ 98   10020   Rajesh              Ananya           JF     24    19                 43   Cookie Byte
+101    9210   Todd                Aniysia          MS     30    12                 42   The Capitals
+102   10087   Farris              Davion           UP     24    17                 41   UPAD Mustangs
+102   10019   Muralidhar          Dhyuti           JF     28    13                 41   Cookie Byte
+102    9162   Newbrough           Emily            HK     36     5                 41   The Capitals
+102    9031   Horne               Michelle         DT     32     9                 41   Bates The Democats
+106   10015   Pratt               Leo              JF     30    10                 40   The Glasses Gang
+107    8778   Cao                 Rosie            CC     30     9                 39   MNCCS Ramen Raiders
+108    9172   Swope               Cameron          SV     38     0                 38   The Nationals
+108    8025   Patsy               Peyton           KC     24    14                 38   If We Lose, It's Mav's Fault
+110   10089   Graydon             Kylie            UP     26    11                 37   UPAD Mustangs
+111    9934   Curry               Lexi             DT     30     6                 36   Bates The Senators
+111    8981   Glenn               Wesley           DT     30     6                 36   Bates The Democats
+111    8450   Varak               Aarush           PB     28     8                 36   C U L8R
+114    8751   Smith               Kase             MO     14    21                 35   3PA + 1 PB + 1 MNCCS Mid Theme Combo
+114    9937   Singletary          Nataliah         DT     26     9                 35   Bates The Senators
+114   10046   Nahhas              Issa             DT     30     5                 35   Clippert Southwest Geniuses
+117   10091   Webb-Winters        Amari            UP     28     6                 34   Mustang Soldiers
+117    9415   Milko               Timothy          BE     30     4                 34   BCAGL The Founding Minds
+117    8196   Rivas               Daniel           DT     20    14                 34   Clippert Southwest Einsteins
+117    8718   Haug                Maverick         KC     28     6                 34   If We Lose, It's Mav's Fault
+117   10094   Phenezy             Kennedy          UP     16    18                 34   Mustang Soldiers
+117    9826   Collins             Ivy              BF     40    -6                 34   BCAGL Lincoln's Lawyers
+123    9935   Glasker             Jzar             DT     27     6                 33   Bates The Senators
+124   10018   Chin                Tiffany          JF     18    13                 31   Cookie Byte
+125    9296   Shewak              Vivian           SM     40   -10                 30   BCAGL Lincoln's Lawyers
+125    9734   Fox, Aubrey         NULL             KC     30     0                 30   DC Dumber Than You
+125    8046   Hatfield            Graham           GC     26     4                 30   DC Dumber Than You
+128    9810   LaFaye              Alea             LP     24     5                 29   The Mystics
+129    8315   Keber               Mikenna          BE     34    -6                 28   BCAGL The White House Whizzes
+130   10135   Bourgeois-Martin    Camden           DT     22     5                 27   Bates The Democats
+131   10081   Rodriguez           Sergi            DT     20     4                 24   Munger Low Taper Fade
+131    8194   Hernandez           Saul             DT     18     6                 24   Clippert Southwest Einsteins
+131    9622   Howard              Mekhi            DT     18     6                 24   Clippert Southwest Geniuses
+131    8846   Daskalakis          Gia              BE     24     0                 24   BCAGL Lincoln's Lawyers
+135   10095   Adkins              Noah             UP     22     0                 22   UPAD Mustangs
+135   10083   Contreras           Ethan            DT     26    -4                 22   Munger Sigma
+137   10082   Castro              Jeycob           DT      6    14                 20   Munger Sigma
+137   10086   Sanchez             Diana            DT     28    -8                 20   Munger Sigma
+139    8621   Strickland          Jonah            MN     18     1                 19   The Nationals
+139    9659   Gutierrez           Dylan            DT     22    -3                 19   Munger Low Taper Fade
+141    8195   Guzman              Jonathan         DT     18    -5                 13   Clippert Southwest Geniuses
+142   10085   Posadas             Andrew           DT     12     0                 12   Munger Sigma
+143   10092   Whitfield           Keaton           UP     34   -23                 11   Mustang Soldiers
+144    9657   Castro              Anthony          DT     24   -15                  9   Munger Low Taper Fade
+145   10084   Chavez              Yoana            DT     22   -14                  8   Munger Sigma
+146    9542   White               Cody             JF     18   -11                  7   Cookie Byte
+147    8206   Bartlett            Lucie            NO      0                        0
+
+
+
+                                                                                                      Page 6 of 6
+

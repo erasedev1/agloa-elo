@@ -1,0 +1,420 @@
+                         2025 AGLOA National Tournament
+                        Middle Division Presidents Standings as of 4/26/2025 5:03:27PM
+Section: A
+Rank     ID Team Name                                                       GEO      1   2     3           4 Total
+   1   3921 Falling for Newton                                              AA     346                         346
+   2   4003 Jiffy Carter                                                    SB     294                         294
+   3   3923 The Darwinners                                                  AA     292                         292
+   4   4099 Where's the Beef?                                               PB     276                         276
+   5   3922 The 5 Bohr-ed Piggies                                           AA     264                         264
+   5   4067 Northville We Like Cubes                                        NR     264                         264
+   7   3612 You Said That at Practice?                                      NO     262                         262
+   8   3613 Harry TruWIN                                                    NO     244                         244
+   9   3950 LeBama #44                                                      IU     242                         242
+  10   3631 Washington's Warriors                                           WP     226                         226
+  11   3936 If We Lose, It's Mav's Fault                                    IU     212                         212
+  12   3632 Jackson's Juggernauts                                           WP     176                         176
+  12   3981 Current(ly) losing                                              JF     176                         176
+  12   3633 Jefferson's Jetsetters                                          WP     176                         176
+  12   3710 BCAGL Cabinet Commanders                                        BV     176                         176
+  16   4113 Northville Ctrl-Shift-Q Cubes                                   NR     174                         174
+  17   4100 The Cabinet                                                     PB     170                         170
+  18   4101 #45                                                             PB     168                         168
+  19   3714 BCAGL MadisonΓÇÖs Mavericks                                     BV     162                         162
+  20   3715 BCAGL JeffersonΓÇÖs Thinkers                                    BV     124                         124
+  21   3951 RIP Jimmy                                                       IU     114                         114
+  21   3987 The Glasses Gang                                                JF     114                         114
+  21   3718 2 MNCCS + 2 Moon + 1 BCAGL Mid Pres                             BV     114                         114
+  24   4021 Clippert Southwest Geniuses                                     DT      86                          86
+  25   4103 Fitzgerald                                                      PB      84                          84
+  26   3634 Tyler's Titans                                                  WP      76                          76
+  27   4036 Mustang Soldiers                                                UP      74                          74
+  28   4020 Clippert Southwest Einsteins                                    DT      72                          72
+  29   3635 Fillmore's Flamingos                                            WP      58                          58
+  30   4131 Mackenzie Combo - Prez                                                  52                          52
+  31   4035 UPAD Mustangs                                                   UP      48                          48
+  32   4023 Mackenzie President is a Black Job                              DT      38                          38
+
+
+
+
+                                                                                             Page 1 of 7
+                               2025 AGLOA National Tournament
+                              Middle Division Presidents Standings as of 4/26/2025 5:03:27PM
+Rank   ID LAST               FIRST              GEO      1    2     3      4 Total Team
+   1 8927 Sivaramakrishnan   Siddharth         AA     72                       72   Falling for Newton
+   1 8155 Wu                 Tony              NR     72                       72   Northville We Like Cubes
+   1 8926 Sharma             Vihaan            AA     72                       72   The 5 Bohr-ed Piggies
+   1 8928 Chowdhury          Priyam            AA     72                       72   Falling for Newton
+   1 8925 Lee                Jaeyoung          AA     72                       72   Falling for Newton
+   6 8421 Chen               Varick            AA     70                       70   The Darwinners
+   7 9964 Wasnik             Ishaan            AA     68                       68   The Darwinners
+   7 9067 Radish             Felix             NO     68                       68   You Said That at Practice?
+   7 8931 He                 Andy              AA     68                       68   Falling for Newton
+   7 8666 Tustin             Alexander         SR     68                       68   LeBama #44
+   7 9543 Chavez             Elbin             SB     68                       68   Jiffy Carter
+  12 8111 McMullin           Jack              SB     66                       66   Jiffy Carter
+  12 8423 Jovanovic          Leo               AA     66                       66   The 5 Bohr-ed Piggies
+  14 8152 Jin                Eric              NR     64                       64   Northville We Like Cubes
+  14 9545 Higginbotham       Kenneth           SB     64                       64   Jiffy Carter
+  16 8943 Ramesh             Vedant            JF     62                       62   Current(ly) losing
+  16 9462 Li                 Boqian            AA     62                       62   Falling for Newton
+  18 10119 Wijegunawardana   Lithika           PB     60                       60   Where's the Beef?
+  18 9478 Arra               Anvith            PB     60                       60   Where's the Beef?
+  18 9583 Nagoji             Eshaan            NR     60                       60   Northville Ctrl-Shift-Q Cubes
+  21 8071 Krantz             Cooper            WM     58                       58   LeBama #44
+  21 9966 Lu                 Jason             AA     58                       58   The Darwinners
+  21 9466 Chowdhury          Mahd              PB     58                       58   Where's the Beef?
+  21 8214 Delbert            Holden            NO     58                       58   Harry TruWIN
+  25 8370 Smith              Graham            ML     56                       56   Washington's Warriors
+  25 8024 Neal               Zachary           KC     56                       56   If We Lose, It's Mav's Fault
+  25 8446 Rajesh             Ashwath           PB     56                       56   Where's the Beef?
+  28 9461 Fu                 Emma              AA     54                       54   The Darwinners
+  28 10028 Do                Evelynn           SB     54                       54   Jiffy Carter
+  28 8025 Patsy              Peyton            KC     54                       54   If We Lose, It's Mav's Fault
+  31 9159 Naughton           Keegan            HK     52                       52   Jefferson's Jetsetters
+  31 8999 Geng               Landen            NR     52                       52   Northville Ctrl-Shift-Q Cubes
+  31 8670 Sibal              Ian               NO     52                       52   You Said That at Practice?
+  31 8995 He                 Heidi             NR     52                       52   Northville We Like Cubes
+  31 9070 Spreen             Aubrey            NO     52                       52   Harry TruWIN
+  31 8246 Sparacello         Lucy              NO     52                       52   You Said That at Practice?
+  37 9062 Bertucci           Andrew            NO     50                       50   Harry TruWIN
+  37 9210 Todd               Aniysia           MS     50                       50   Jefferson's Jetsetters
+  37 8136 Lowry              Kaleb             HI     50                       50   LeBama #44
+  40 8422 Long               Andrew            AA     48                       48   The 5 Bohr-ed Piggies
+  40 9404 Roperti            Daniel            CV     48                       48   BCAGL Cabinet Commanders
+  40 8206 Bartlett           Lucie             NO     48                       48   Harry TruWIN
+  40 9720 Canizaro           Clark             NO     48                       48   You Said That at Practice?
+  40 8173 Harpine            Tyler             AV     48                       48   Washington's Warriors
+  40 10047 Verde             David             DT     48                       48   Clippert Southwest Geniuses
+  40 8662 VanDeCar           Katelyn           FR     48                       48   BCAGL MadisonΓÇÖs Mavericks
+  47 9484 Yang               Alice             PB     46                       46   #45
+  47 9311 Wu                 Joy               NR     46                       46   Northville We Like Cubes
+  47 9169 Kodic              Jovan             SV     46                       46   Washington's Warriors
+  50 9801 Moeller            Efraim            GC     44                       44   LeBama #44
+  50 8066 Mou                Aiden             CC     44                       44   2 MNCCS + 2 Moon + 1 BCAGL Mid Pres
+  50 8714 Serafine           Andrew            KC     44                       44   If We Lose, It's Mav's Fault
+  50 9162 Newbrough          Emily             HK     44                       44   Washington's Warriors
+  50 9356 Luster             Landin            MA     44                       44   Jackson's Juggernauts
+  50 8694 PaterGriggle       Tony              AV     44                       44   Jackson's Juggernauts
+  56 10126 Nuzzolo           Massimo           PB     42                       42   Where's the Beef?
+  56 9965 Park               Sean              AA     42                       42   The Darwinners
+  56 8045 Donnelly           Abby              GC     42                       42   RIP Jimmy
+  56 9575 Lai                Sophie            AA     42                       42   The 5 Bohr-ed Piggies
+  56 9546 Jamhour            Jade              SB     42                       42   Jiffy Carter
+  56 9541 Xu                 Jennifer          JF     42                       42   Current(ly) losing
+  56 9721 Hackett            Spencer           NO     42                       42   You Said That at Practice?
+  56 9861 Singh              Simon             AM     42                       42   BCAGL MadisonΓÇÖs Mavericks
+  64 9793 Thiel              Aiden             MA     40                       40   Jackson's Juggernauts
+  65 10117 Zulmar            Wiseline          PB     38                       38   The Cabinet
+  65 10016 Pattam            Roshan            JF     38                       38   The Glasses Gang
+  65 8770 Jacisin            Ella              SV     38                       38   Jackson's Juggernauts
+  65 10122 Uddin             Raeesa            PB     38                       38   #45
+  69 9069 Morice             Monticello        NO     36                       36   Harry TruWIN
+  69 9000 Babichev           Artem             NR     36                       36   Northville Ctrl-Shift-Q Cubes
+  69 9297 Krupp              Alexander         SM     36                       36   BCAGL Cabinet Commanders
+  69 9483 Sudhagar           Jay               PB     36                       36   The Cabinet
+  69 10120 Vishakh           Rishik            PB     36                       36   The Cabinet
+  69 8425 Iyer               Arjun             AA     36                       36   The 5 Bohr-ed Piggies
+                                                                                                     Page 2 of 7
+                              2025 AGLOA National Tournament
+                            Middle Division Presidents Standings as of 4/26/2025 5:03:27PM
+ 75 9540 Ashad              Saffat          JF      34                       34   Current(ly) losing
+ 75 10128 Kapadia           Aahan           PB      34                       34   #45
+ 75 10129 Eason             Leah            PB      34                       34   Fitzgerald
+ 75 8647 BuleBush           Jack            HO      34                       34   BCAGL JeffersonΓÇÖs Thinkers
+ 79 10125 Nambiar           Jithin          PB      32                       32   The Cabinet
+ 79 8661 Murphy             Lincoln         FR      32                       32   BCAGL Cabinet Commanders
+ 79 8765 kaye               brennan         SV      32                       32   Washington's Warriors
+ 79 8135 Malhi              Kabir           HI      32                       32   RIP Jimmy
+ 83 8323 Sutter             Cooper          BE      30                       30   BCAGL Cabinet Commanders
+ 83 8998 Patel              Vindhya         NR      30                       30   Northville We Like Cubes
+ 83 8848 McGraw             Jamie           BE      30                       30   BCAGL Cabinet Commanders
+ 83 8041 Woods              Christian       BL      30                       30   BCAGL MadisonΓÇÖs Mavericks
+ 83 8873 Prosser            Logan           ML      30                       30   Jefferson's Jetsetters
+ 83 8844 O'Neill            Emmett          BE      30                       30   BCAGL JeffersonΓÇÖs Thinkers
+ 83 10121 Vengurlekar       Aditri          PB      30                       30   Fitzgerald
+ 83 8718 Haug               Maverick        KC      30                       30   If We Lose, It's Mav's Fault
+ 91 10118 Wijegunawardana   Nethuki         PB      28                       28   The Cabinet
+ 91 10127 Manoharan         Sithara         PB      28                       28   #45
+ 91 9307 Tran               Nathaniel       CC      28                       28   2 MNCCS + 2 Moon + 1 BCAGL Mid Pres
+ 91 10017 Paragi            Adhrit          JF      28                       28   The Glasses Gang
+ 91 8710 Smith              Sophia          KC      28                       28   If We Lose, It's Mav's Fault
+ 96 9160 Perri              Luciano         HK      26                       26   Tyler's Titans
+ 96 10095 Adkins            Noah            UP      26                       26   UPAD Mustangs
+ 98 8975 Cao                Ella            JF      24                       24   Current(ly) losing
+ 98 8196 Rivas              Daniel          DT      24                       24   Clippert Southwest Einsteins
+ 98 9777 Sasse              Chase           KN      24                       24   RIP Jimmy
+ 98 9826 Collins            Ivy             BF      24                       24   BCAGL MadisonΓÇÖs Mavericks
+ 98 8870 Taylor             Luke            NB      24                       24   BCAGL JeffersonΓÇÖs Thinkers
+ 98 9773 Harris             Joshua          HK      24                       24   Jefferson's Jetsetters
+ 98 9539 Henry              Samuel          JF      24                       24   The Glasses Gang
+105 9794 Bartlett           Samantha        OC      22                       22   LeBama #44
+105 8772 browne             emily           SV      22                       22   Fillmore's Flamingos
+105 8893 Karthik            Riya            PB      22                       22   #45
+108 8621 Strickland         Jonah           MN      20                       20   Jefferson's Jetsetters
+108 9988 Fang               Lucy            NR      20                       20   Northville Ctrl-Shift-Q Cubes
+108 10090 Webb              Dalante         UP      20                       20   Mustang Soldiers
+111 10091 Webb-Winters      Amari           UP      18                       18   Mustang Soldiers
+111 9922 Weaver             Elena           BE      18                       18   BCAGL JeffersonΓÇÖs Thinkers
+111 10014 Zhang             Aaron           JF      18                       18   The Glasses Gang
+111 8648 Olson              Grant           HO      18                       18   BCAGL JeffersonΓÇÖs Thinkers
+111 9634 Urbina             Matthew         DT      18                       18   Clippert Southwest Geniuses
+111 8311 Fontaine           Michael         BE      18                       18   BCAGL MadisonΓÇÖs Mavericks
+111 9693 Best               Rayzerra        MS      18                       18   Tyler's Titans
+111 8194 Hernandez          Saul            DT      18                       18   Clippert Southwest Einsteins
+119 8733 Mandani            Samruddhi       MA      16                       16   2 MNCCS + 2 Moon + 1 BCAGL Mid Pres
+119 9734 Fox, Aubrey        NULL            KC      16                       16   Mackenzie Combo - Prez
+119 10094 Phenezy           Kennedy         UP      16                       16   Mustang Soldiers
+122 9847 Bogdan             Charlotte       SV      14                       14   Fillmore's Flamingos
+122 8315 Keber              Mikenna         BE      14                       14   2 MNCCS + 2 Moon + 1 BCAGL Mid Pres
+122 8946 Troung             Lucas           JF      14                       14   Current(ly) losing
+122 9640 Williams           Lanay           DT      14                       14   Mackenzie Combo - Prez
+122 8990 McCoy              Michael         DT      14                       14   Clippert Southwest Einsteins
+122 10046 Nahhas            Issa            DT      14                       14   Clippert Southwest Geniuses
+122 9147 Drosdow            Alexandra (Beau HK      14                       14   Tyler's Titans
+129 9810 LaFaye             Alea            LP      12                       12   Tyler's Titans
+129 8846 Daskalakis         Gia             BE      12                       12   Fillmore's Flamingos
+129 9647 Rucker             Jasmine         DT      12                       12   Mackenzie President is a Black Job
+129 10059 Porter            Keshira         DT      12                       12   Mackenzie Combo - Prez
+129 8450 Varak              Aarush          PB      12                       12   Fitzgerald
+129 8992 Montaivo           Angel           DT      12                       12   Clippert Southwest Einsteins
+129 9358 Schneider          Maeve           MA      12                       12   2 MNCCS + 2 Moon + 1 BCAGL Mid Pres
+129 9035 Perry              Alyssa          DT      12                       12   Mackenzie President is a Black Job
+137 10097 Cartwright        Connor          UP      10                       10   Mustang Soldiers
+137 10088 Donner            Adele           UP      10                       10   UPAD Mustangs
+137 10092 Whitfield         Keaton          UP      10                       10   Mustang Soldiers
+137 9172 Swope              Cameron         SV      10                       10   Jackson's Juggernauts
+137 9332 Shannon            Jacob           MO      10                       10   RIP Jimmy
+137 9645 Sanders            Jamon           DT      10                       10   Mackenzie Combo - Prez
+137 9360 Blyzwick           Abby            MA      10                       10   Fillmore's Flamingos
+144 10087 Farris            Davion          UP       8                        8   UPAD Mustangs
+144 9649 Parker             Aaliyah         DT       8                        8   Mackenzie President is a Black Job
+146 8046 Hatfield           Graham          GC       6                        6   RIP Jimmy
+146 9772 Owens              Julian          HK       6                        6   Tyler's Titans
+146 10015 Pratt             Leo             JF       6                        6   The Glasses Gang
+146 9029 Campbell           Ja'Mya          DT       6                        6   Mackenzie President is a Black Job
+                                                                                                   Page 3 of 7
+                          2025 AGLOA National Tournament
+                        Middle Division Presidents Standings as of 4/26/2025 5:03:27PM
+ 146 9989 Liu           Irene            NR      6                        6    Northville Ctrl-Shift-Q Cubes
+ 146 8451 Varak         Tanush           PB      6                        6    Fitzgerald
+ 146 8195 Guzman        Jonathan         DT      6                        6    Clippert Southwest Geniuses
+ 153 9021 Garnica       Jonathan         DT      4                        4    Clippert Southwest Einsteins
+ 153 10093 Willis       Terrell          UP      4                        4    UPAD Mustangs
+ 155 10124 Raj          Janaki           PB      2                        2    Fitzgerald
+ 156 9030 Davis         Justice          DT      0                        0    Mackenzie President is a Black Job
+ 156 10089 Graydon      Kylie            UP      0                        0    UPAD Mustangs
+ 156 9336 Domitrovich   Landon           MO      0                        0    Mackenzie Combo - Prez
+Section: A
+Rank     ID Team Name                                                         GEO     1    2      3           4 Total
+   1   3921 Falling for Newton                                                AA    346                           346
+   2   4003 Jiffy Carter                                                      SB    294                           294
+   3   3923 The Darwinners                                                    AA    292                           292
+   4   4099 Where's the Beef?                                                 PB    276                           276
+   5   3922 The 5 Bohr-ed Piggies                                             AA    264                           264
+   5   4067 Northville We Like Cubes                                          NR    264                           264
+   7   3612 You Said That at Practice?                                        NO    262                           262
+   8   3613 Harry TruWIN                                                      NO    244                           244
+   9   3950 LeBama #44                                                        IU    242                           242
+  10   3631 Washington's Warriors                                             WP    226                           226
+  11   3936 If We Lose, It's Mav's Fault                                      IU    212                           212
+  12   3632 Jackson's Juggernauts                                             WP    176                           176
+  12   3981 Current(ly) losing                                                JF    176                           176
+  12   3633 Jefferson's Jetsetters                                            WP    176                           176
+  12   3710 BCAGL Cabinet Commanders                                          BV    176                           176
+  16   4113 Northville Ctrl-Shift-Q Cubes                                     NR    174                           174
+  17   4100 The Cabinet                                                       PB    170                           170
+  18   4101 #45                                                               PB    168                           168
+  19   3714 BCAGL MadisonΓÇÖs Mavericks                                       BV    162                           162
+  20   3715 BCAGL JeffersonΓÇÖs Thinkers                                      BV    124                           124
+  21   3951 RIP Jimmy                                                         IU    114                           114
+  21   3987 The Glasses Gang                                                  JF    114                           114
+  21   3718 2 MNCCS + 2 Moon + 1 BCAGL Mid Pres                               BV    114                           114
+  24   4021 Clippert Southwest Geniuses                                       DT     86                            86
+  25   4103 Fitzgerald                                                        PB     84                            84
+  26   3634 Tyler's Titans                                                    WP     76                            76
+  27   4036 Mustang Soldiers                                                  UP     74                            74
+  28   4020 Clippert Southwest Einsteins                                      DT     72                            72
+  29   3635 Fillmore's Flamingos                                              WP     58                            58
+  30   4131 Mackenzie Combo - Prez                                                   52                            52
+  31   4035 UPAD Mustangs                                                     UP     48                            48
+  32   4023 Mackenzie President is a Black Job                                DT     38                            38
+
+
+
+
+                                                                                                Page 4 of 7
+                               2025 AGLOA National Tournament
+                              Middle Division Presidents Standings as of 4/26/2025 5:03:27PM
+Rank   ID LAST               FIRST              GEO      1    2     3      4 Total Team
+   1 8927 Sivaramakrishnan   Siddharth         AA     72                       72   Falling for Newton
+   1 8155 Wu                 Tony              NR     72                       72   Northville We Like Cubes
+   1 8926 Sharma             Vihaan            AA     72                       72   The 5 Bohr-ed Piggies
+   1 8928 Chowdhury          Priyam            AA     72                       72   Falling for Newton
+   1 8925 Lee                Jaeyoung          AA     72                       72   Falling for Newton
+   6 8421 Chen               Varick            AA     70                       70   The Darwinners
+   7 9964 Wasnik             Ishaan            AA     68                       68   The Darwinners
+   7 9067 Radish             Felix             NO     68                       68   You Said That at Practice?
+   7 8931 He                 Andy              AA     68                       68   Falling for Newton
+   7 8666 Tustin             Alexander         SR     68                       68   LeBama #44
+   7 9543 Chavez             Elbin             SB     68                       68   Jiffy Carter
+  12 8111 McMullin           Jack              SB     66                       66   Jiffy Carter
+  12 8423 Jovanovic          Leo               AA     66                       66   The 5 Bohr-ed Piggies
+  14 8152 Jin                Eric              NR     64                       64   Northville We Like Cubes
+  14 9545 Higginbotham       Kenneth           SB     64                       64   Jiffy Carter
+  16 8943 Ramesh             Vedant            JF     62                       62   Current(ly) losing
+  16 9462 Li                 Boqian            AA     62                       62   Falling for Newton
+  18 10119 Wijegunawardana   Lithika           PB     60                       60   Where's the Beef?
+  18 9478 Arra               Anvith            PB     60                       60   Where's the Beef?
+  18 9583 Nagoji             Eshaan            NR     60                       60   Northville Ctrl-Shift-Q Cubes
+  21 8071 Krantz             Cooper            WM     58                       58   LeBama #44
+  21 9966 Lu                 Jason             AA     58                       58   The Darwinners
+  21 9466 Chowdhury          Mahd              PB     58                       58   Where's the Beef?
+  21 8214 Delbert            Holden            NO     58                       58   Harry TruWIN
+  25 8370 Smith              Graham            ML     56                       56   Washington's Warriors
+  25 8024 Neal               Zachary           KC     56                       56   If We Lose, It's Mav's Fault
+  25 8446 Rajesh             Ashwath           PB     56                       56   Where's the Beef?
+  28 9461 Fu                 Emma              AA     54                       54   The Darwinners
+  28 10028 Do                Evelynn           SB     54                       54   Jiffy Carter
+  28 8025 Patsy              Peyton            KC     54                       54   If We Lose, It's Mav's Fault
+  31 9159 Naughton           Keegan            HK     52                       52   Jefferson's Jetsetters
+  31 8999 Geng               Landen            NR     52                       52   Northville Ctrl-Shift-Q Cubes
+  31 8670 Sibal              Ian               NO     52                       52   You Said That at Practice?
+  31 8995 He                 Heidi             NR     52                       52   Northville We Like Cubes
+  31 9070 Spreen             Aubrey            NO     52                       52   Harry TruWIN
+  31 8246 Sparacello         Lucy              NO     52                       52   You Said That at Practice?
+  37 9062 Bertucci           Andrew            NO     50                       50   Harry TruWIN
+  37 9210 Todd               Aniysia           MS     50                       50   Jefferson's Jetsetters
+  37 8136 Lowry              Kaleb             HI     50                       50   LeBama #44
+  40 8422 Long               Andrew            AA     48                       48   The 5 Bohr-ed Piggies
+  40 9404 Roperti            Daniel            CV     48                       48   BCAGL Cabinet Commanders
+  40 8206 Bartlett           Lucie             NO     48                       48   Harry TruWIN
+  40 9720 Canizaro           Clark             NO     48                       48   You Said That at Practice?
+  40 8173 Harpine            Tyler             AV     48                       48   Washington's Warriors
+  40 10047 Verde             David             DT     48                       48   Clippert Southwest Geniuses
+  40 8662 VanDeCar           Katelyn           FR     48                       48   BCAGL MadisonΓÇÖs Mavericks
+  47 9484 Yang               Alice             PB     46                       46   #45
+  47 9311 Wu                 Joy               NR     46                       46   Northville We Like Cubes
+  47 9169 Kodic              Jovan             SV     46                       46   Washington's Warriors
+  50 9801 Moeller            Efraim            GC     44                       44   LeBama #44
+  50 8066 Mou                Aiden             CC     44                       44   2 MNCCS + 2 Moon + 1 BCAGL Mid Pres
+  50 8714 Serafine           Andrew            KC     44                       44   If We Lose, It's Mav's Fault
+  50 9162 Newbrough          Emily             HK     44                       44   Washington's Warriors
+  50 9356 Luster             Landin            MA     44                       44   Jackson's Juggernauts
+  50 8694 PaterGriggle       Tony              AV     44                       44   Jackson's Juggernauts
+  56 10126 Nuzzolo           Massimo           PB     42                       42   Where's the Beef?
+  56 9965 Park               Sean              AA     42                       42   The Darwinners
+  56 8045 Donnelly           Abby              GC     42                       42   RIP Jimmy
+  56 9575 Lai                Sophie            AA     42                       42   The 5 Bohr-ed Piggies
+  56 9546 Jamhour            Jade              SB     42                       42   Jiffy Carter
+  56 9541 Xu                 Jennifer          JF     42                       42   Current(ly) losing
+  56 9721 Hackett            Spencer           NO     42                       42   You Said That at Practice?
+  56 9861 Singh              Simon             AM     42                       42   BCAGL MadisonΓÇÖs Mavericks
+  64 9793 Thiel              Aiden             MA     40                       40   Jackson's Juggernauts
+  65 10117 Zulmar            Wiseline          PB     38                       38   The Cabinet
+  65 10016 Pattam            Roshan            JF     38                       38   The Glasses Gang
+  65 8770 Jacisin            Ella              SV     38                       38   Jackson's Juggernauts
+  65 10122 Uddin             Raeesa            PB     38                       38   #45
+  69 9069 Morice             Monticello        NO     36                       36   Harry TruWIN
+  69 9000 Babichev           Artem             NR     36                       36   Northville Ctrl-Shift-Q Cubes
+  69 9297 Krupp              Alexander         SM     36                       36   BCAGL Cabinet Commanders
+  69 9483 Sudhagar           Jay               PB     36                       36   The Cabinet
+  69 10120 Vishakh           Rishik            PB     36                       36   The Cabinet
+  69 8425 Iyer               Arjun             AA     36                       36   The 5 Bohr-ed Piggies
+                                                                                                     Page 5 of 7
+                              2025 AGLOA National Tournament
+                            Middle Division Presidents Standings as of 4/26/2025 5:03:27PM
+ 75 9540 Ashad              Saffat          JF      34                       34   Current(ly) losing
+ 75 10128 Kapadia           Aahan           PB      34                       34   #45
+ 75 10129 Eason             Leah            PB      34                       34   Fitzgerald
+ 75 8647 BuleBush           Jack            HO      34                       34   BCAGL JeffersonΓÇÖs Thinkers
+ 79 10125 Nambiar           Jithin          PB      32                       32   The Cabinet
+ 79 8661 Murphy             Lincoln         FR      32                       32   BCAGL Cabinet Commanders
+ 79 8765 kaye               brennan         SV      32                       32   Washington's Warriors
+ 79 8135 Malhi              Kabir           HI      32                       32   RIP Jimmy
+ 83 8323 Sutter             Cooper          BE      30                       30   BCAGL Cabinet Commanders
+ 83 8998 Patel              Vindhya         NR      30                       30   Northville We Like Cubes
+ 83 8848 McGraw             Jamie           BE      30                       30   BCAGL Cabinet Commanders
+ 83 8041 Woods              Christian       BL      30                       30   BCAGL MadisonΓÇÖs Mavericks
+ 83 8873 Prosser            Logan           ML      30                       30   Jefferson's Jetsetters
+ 83 8844 O'Neill            Emmett          BE      30                       30   BCAGL JeffersonΓÇÖs Thinkers
+ 83 10121 Vengurlekar       Aditri          PB      30                       30   Fitzgerald
+ 83 8718 Haug               Maverick        KC      30                       30   If We Lose, It's Mav's Fault
+ 91 10118 Wijegunawardana   Nethuki         PB      28                       28   The Cabinet
+ 91 10127 Manoharan         Sithara         PB      28                       28   #45
+ 91 9307 Tran               Nathaniel       CC      28                       28   2 MNCCS + 2 Moon + 1 BCAGL Mid Pres
+ 91 10017 Paragi            Adhrit          JF      28                       28   The Glasses Gang
+ 91 8710 Smith              Sophia          KC      28                       28   If We Lose, It's Mav's Fault
+ 96 9160 Perri              Luciano         HK      26                       26   Tyler's Titans
+ 96 10095 Adkins            Noah            UP      26                       26   UPAD Mustangs
+ 98 8975 Cao                Ella            JF      24                       24   Current(ly) losing
+ 98 8196 Rivas              Daniel          DT      24                       24   Clippert Southwest Einsteins
+ 98 9777 Sasse              Chase           KN      24                       24   RIP Jimmy
+ 98 9826 Collins            Ivy             BF      24                       24   BCAGL MadisonΓÇÖs Mavericks
+ 98 8870 Taylor             Luke            NB      24                       24   BCAGL JeffersonΓÇÖs Thinkers
+ 98 9773 Harris             Joshua          HK      24                       24   Jefferson's Jetsetters
+ 98 9539 Henry              Samuel          JF      24                       24   The Glasses Gang
+105 9794 Bartlett           Samantha        OC      22                       22   LeBama #44
+105 8772 browne             emily           SV      22                       22   Fillmore's Flamingos
+105 8893 Karthik            Riya            PB      22                       22   #45
+108 8621 Strickland         Jonah           MN      20                       20   Jefferson's Jetsetters
+108 9988 Fang               Lucy            NR      20                       20   Northville Ctrl-Shift-Q Cubes
+108 10090 Webb              Dalante         UP      20                       20   Mustang Soldiers
+111 10091 Webb-Winters      Amari           UP      18                       18   Mustang Soldiers
+111 9922 Weaver             Elena           BE      18                       18   BCAGL JeffersonΓÇÖs Thinkers
+111 10014 Zhang             Aaron           JF      18                       18   The Glasses Gang
+111 8648 Olson              Grant           HO      18                       18   BCAGL JeffersonΓÇÖs Thinkers
+111 9634 Urbina             Matthew         DT      18                       18   Clippert Southwest Geniuses
+111 8311 Fontaine           Michael         BE      18                       18   BCAGL MadisonΓÇÖs Mavericks
+111 9693 Best               Rayzerra        MS      18                       18   Tyler's Titans
+111 8194 Hernandez          Saul            DT      18                       18   Clippert Southwest Einsteins
+119 8733 Mandani            Samruddhi       MA      16                       16   2 MNCCS + 2 Moon + 1 BCAGL Mid Pres
+119 9734 Fox, Aubrey        NULL            KC      16                       16   Mackenzie Combo - Prez
+119 10094 Phenezy           Kennedy         UP      16                       16   Mustang Soldiers
+122 9847 Bogdan             Charlotte       SV      14                       14   Fillmore's Flamingos
+122 8315 Keber              Mikenna         BE      14                       14   2 MNCCS + 2 Moon + 1 BCAGL Mid Pres
+122 8946 Troung             Lucas           JF      14                       14   Current(ly) losing
+122 9640 Williams           Lanay           DT      14                       14   Mackenzie Combo - Prez
+122 8990 McCoy              Michael         DT      14                       14   Clippert Southwest Einsteins
+122 10046 Nahhas            Issa            DT      14                       14   Clippert Southwest Geniuses
+122 9147 Drosdow            Alexandra (Beau HK      14                       14   Tyler's Titans
+129 9810 LaFaye             Alea            LP      12                       12   Tyler's Titans
+129 8846 Daskalakis         Gia             BE      12                       12   Fillmore's Flamingos
+129 9647 Rucker             Jasmine         DT      12                       12   Mackenzie President is a Black Job
+129 10059 Porter            Keshira         DT      12                       12   Mackenzie Combo - Prez
+129 8450 Varak              Aarush          PB      12                       12   Fitzgerald
+129 8992 Montaivo           Angel           DT      12                       12   Clippert Southwest Einsteins
+129 9358 Schneider          Maeve           MA      12                       12   2 MNCCS + 2 Moon + 1 BCAGL Mid Pres
+129 9035 Perry              Alyssa          DT      12                       12   Mackenzie President is a Black Job
+137 10097 Cartwright        Connor          UP      10                       10   Mustang Soldiers
+137 10088 Donner            Adele           UP      10                       10   UPAD Mustangs
+137 10092 Whitfield         Keaton          UP      10                       10   Mustang Soldiers
+137 9172 Swope              Cameron         SV      10                       10   Jackson's Juggernauts
+137 9332 Shannon            Jacob           MO      10                       10   RIP Jimmy
+137 9645 Sanders            Jamon           DT      10                       10   Mackenzie Combo - Prez
+137 9360 Blyzwick           Abby            MA      10                       10   Fillmore's Flamingos
+144 10087 Farris            Davion          UP       8                        8   UPAD Mustangs
+144 9649 Parker             Aaliyah         DT       8                        8   Mackenzie President is a Black Job
+146 8046 Hatfield           Graham          GC       6                        6   RIP Jimmy
+146 9772 Owens              Julian          HK       6                        6   Tyler's Titans
+146 10015 Pratt             Leo             JF       6                        6   The Glasses Gang
+146 9029 Campbell           Ja'Mya          DT       6                        6   Mackenzie President is a Black Job
+                                                                                                   Page 6 of 7
+                         2025 AGLOA National Tournament
+                       Middle Division Presidents Standings as of 4/26/2025 5:03:27PM
+146 9989 Liu           Irene            NR      6                        6   Northville Ctrl-Shift-Q Cubes
+146 8451 Varak         Tanush           PB      6                        6   Fitzgerald
+146 8195 Guzman        Jonathan         DT      6                        6   Clippert Southwest Geniuses
+153 9021 Garnica       Jonathan         DT      4                        4   Clippert Southwest Einsteins
+153 10093 Willis       Terrell          UP      4                        4   UPAD Mustangs
+155 10124 Raj          Janaki           PB      2                        2   Fitzgerald
+156 9030 Davis         Justice          DT      0                        0   Mackenzie President is a Black Job
+156 10089 Graydon      Kylie            UP      0                        0   UPAD Mustangs
+156 9336 Domitrovich   Landon           MO      0                        0   Mackenzie Combo - Prez
+
+
+
+
+                                                                                              Page 7 of 7
+

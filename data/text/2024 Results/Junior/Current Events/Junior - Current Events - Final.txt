@@ -1,0 +1,187 @@
+                     2024 AGLOA National Tournament
+                  Junior Division Current Events Standings as of 4/21/2024 5:32:54PM
+Section: A
+Rank  ID Team Name                                                   GEO  1   2          3       4 Total
+  1 3259 BCAGL Eras Tour                                             BV 234 247                      481
+  2 3134 The Supreme Courtship                                       WP 262 144                      406
+  3 3406 The Flat Tires                                              IU 226 176                      402
+  4 3358 Rishi Nation                                                PB 238 150                      388
+  5 3493 Born Tarun                                                  AA 258 123                      381
+  6 3084 Navalny's Resistance                                        WP 232 145                      377
+  6 3414 Blame it on Brad                                            IU 240 137                      377
+  8 3492 Wu-Tang Clan                                                AA 220 133                      353
+  9 3135 Ballot Box Brawlers                                         WP 208 123                      331
+ 10 3276 BCAGL Blame Canada JR                                       BV 204 119                      323
+ 11 3543 DPSCD Renaissance Fruity Pebbles                            DT 176 124                      300
+ 12 3512 Northville Loaf of Bread - CE                               NR 200 87                       287
+ 13 3456 MNCCS Almost Six Feet                                       CC 186 93                       279
+ 14 3570 1 Beaver + 1 Northville + 1 NO Jr CE Ind                    ZZ 162 110                      272
+ 14 3471 MNCCS Unmuted                                               CC 174 98                       272
+ 16 3137 Smith-Montgomery, Don't Drink the Water                     WP 170 85                       255
+ 17 3266 BCAGL Trainwrecks JR                                        BV 182 70                       252
+ 18 3267 BCAGL On Strike JR                                          BV 166 83                       249
+ 19 3529 DPSCD Cass The Walking Dead                                 DT 178 60                       238
+ 20 3540 DPSCD Cass Fantastic 4                                      DT 190 46                       236
+ 21 3538 DPSCD Cass The Last of Us                                   DT 202 30                       232
+ 22 3133 The Ballot Boxers                                           WP 200 26                       226
+ 23 3569 3 Mohawk + 2 Beaver Jr CE Combo                             ZZ 144 76                       220
+ 24 3494 Burak and Roll                                              AA 180 36                       216
+ 25 3544 DPSCD Renaissance Cheerios                                  DT 142 69                       211
+ 26 3415 Sort of Studied                                             IU 158 33                       191
+ 27 3136 The East Palestine Train Derailments                        WP 158 26                       184
+ 28 3138 1 Moon + 2 NO + 1 MNCCS JR CE Combo                         WP 112 65                       177
+
+
+
+
+                                                                                       Page 1 of 6
+                               2024 AGLOA National Tournament
+                         Junior Division Current Events Standings as of 4/21/2024 5:32:54PM
+Rank    ID LAST              FIRST             GEO    1    2    3     4 Total Team
+  1    7484 Haas               Sam           BF    62   63               125   BCAGL Eras Tour
+  2    7909 Esni               Arvand        SV    62   58               120   Navalny's Resistance
+  3    8478 Brown              Rocco         RW    64   51               115   1 Beaver + 1 Northville + 1 NO Jr CE In
+  3    1300 Vukovcan           Ryan          HO    52   63               115   BCAGL Eras Tour
+  5    7669 Geyer              Rogan         AA    68   45               113   Wu-Tang Clan
+  6    7821 Rowles             Dominic       ML    66   42               108   The Supreme Courtship
+  6    9145 Antol              Hunter        HK    60   48               108   The East Palestine Train Derailments
+  6    7673 Long               Lucas         AA    60   48               108   Born Tarun
+  9    9486 Ho                 Olivia        PB    54   49               103   Rishi Nation
+ 10    9487 Huang              Scarlett      PB    46   54               100   Rishi Nation
+ 11    8484 Grimes             Tatum         RW    50   48                98   Ballot Box Brawlers
+ 12    8394 Fallaha            Yousef        NO    54   43                97   1 Beaver + 1 Northville + 1 NO Jr CE In
+ 13    9177 Byrne              Owen          ML    54   42                96   Navalny's Resistance
+ 14    8634 Krenzer            Brayden       GC    62   33                95   Blame it on Brad
+ 15    8132 Yorns              Peyton        MO    46   48                94   The Flat Tires
+ 16    7619 McKinney           Mark          MO    56   36                92   The Flat Tires
+ 17    7487 Shaw               Christopher   GC    52   39                91   Blame it on Brad
+ 18    7810 Chacon             Ethan         MN    52   36                88   The Supreme Courtship
+ 19    8057 Bai                Yushi         CC    54   32                86   MNCCS Unmuted
+ 20    7448 Ledet              Cruz          NO    54   31                85   1 Moon + 2 NO + 1 MNCCS JR CE Combo
+ 21    7718 Ye                 Huawei        CC    60   24                84   MNCCS Almost Six Feet
+ 21    7719 Deng               Shenhao       CC    30   54                84   MNCCS Almost Six Feet
+ 21    8863 McCanna            Payton        BE    44   40                84   BCAGL Eras Tour
+ 24    2099 Gibson             Sam           BF    52   31                83   BCAGL Trainwrecks JR
+ 24    8503 Horne              Shaun         DT    44   39                83   DPSCD Renaissance Fruity Pebbles
+ 26    8511 Ukomadu            Jeniffer      DT    42   40                82   DPSCD Renaissance Fruity Pebbles
+ 26    8937 Zheng              Sophia        AA    58   24                82   Born Tarun
+ 28    8176 Maxim              Sam           ML    48   33                81   Navalny's Resistance
+ 28    8035 Howlett            Shayne        BL    36   45                81   BCAGL Eras Tour
+ 30    1302 Honeywill          Allison       HO    44   36                80   BCAGL Blame Canada JR
+ 31    8527 Tang               Jennifer      AA    40   39                79   Wu-Tang Clan
+ 32    7927 Contreras          Connor        MO    36   42                78   3 Mohawk + 2 Beaver Jr CE Combo
+ 33    8739 Mick               Emmett        LP    52   25                77   The Supreme Courtship
+ 34    8267 Mandani            Samarth       MA    58   18                76   The Supreme Courtship
+ 34    7929 Gangone            Trey          MO    40   36                76   The Flat Tires
+ 34    8664 Brandon            Noah          FR    40   36                76   BCAGL Eras Tour
+ 37    8431 Jovanovic          Luka          AA    54   21                75   Burak and Roll
+ 37    8299 Iyengar            Sanyog        NR    58   17                75   Northville Loaf of Bread - CE
+ 39    8635 Mertz              Mia           GC    50   24                74   Blame it on Brad
+ 39    7671 Gopal              Aakash        AA    56   18                74   Born Tarun
+ 41    7852 Slivka             Sophia        GC    38   35                73   Sort of Studied
+ 41    9366 Blank              Colton        FR    44   29                73   BCAGL Blame Canada JR
+ 43    9196 Schweikert         Noah          LP    48   24                72   Ballot Box Brawlers
+ 43    9215 DelRosso           Vincent       RW    48   24                72   Smith-Montgomery, Don't Drink the Water
+ 45    8458 Iyer               Rishi         PB    48   23                71   Rishi Nation
+ 46    7928 Kauffman           Seth          MO    44   26                70   The Flat Tires
+ 46    9339 Conti              Angelo        MO    40   30                70   The Flat Tires
+ 48    9633 Sarkar             Mrittika      DT    46   23                69   DPSCD Cass Fantastic 4
+ 49    8430 Iyer               Tarun         AA    56   12                68   Born Tarun
+ 49    9663 Parker             Kennady       DT    34   34                68   DPSCD Renaissance Cheerios
+ 51    8082 Yu                 Andy          CC    36   30                66   MNCCS Unmuted
+ 52    7641 Budaraju           Ramya         NR    36   29                65   Northville Loaf of Bread - CE
+ 53    8053 Cao                Iris          CC    46   18                64   MNCCS Unmuted
+ 53    8904 Chen               Wenning       PB    46   18                64   Rishi Nation
+ 55    1948 Goss               Dehlia        CV    40   22                62   BCAGL Blame Canada JR
+ 55    9198 Paladino           Carolyn       MA    36   26                62   Ballot Box Brawlers
+ 57    7851 Jackson            Amelia        GC    40   21                61   Blame it on Brad
+ 57    7670 Wu                 Jessica       AA    28   33                61   Wu-Tang Clan
+ 57    8307 Reddy              Rohit         NR    38   23                61   Northville Loaf of Bread - CE
+ 60    9402 Reinstadtler       Chloe         CV    26   34                60   BCAGL On Strike JR
+ 61    9016 Jacy               Onanna        DT    40   17                57   DPSCD Cass The Last of Us
+ 61    7919 Grupp              Maddox        SV    34   23                57   The Supreme Courtship
+ 61    7923 Whippo             Joey          MO    34   23                57   3 Mohawk + 2 Beaver Jr CE Combo
+ 64    8523 Gonzales-Riviera   Brizait       DT    32   24                56   DPSCD Cass The Walking Dead
+ 64    9218 Hong               Dimitri       RW    44   12                56   Smith-Montgomery, Don't Drink the Water
+ 64    9231 Austin             Titus         BF    38   18                56   BCAGL On Strike JR
+ 64    9660 Clement            Olaoluwa      DT    40   16                56   DPSCD Renaissance Cheerios
+ 64    9305 Smith              Rachael       WM    36   20                56   Blame it on Brad
+ 69    9418 Schreibeis         Cara          BE    32   23                55   BCAGL Blame Canada JR
+ 69    8528 McConico           Ava           DT    32   23                55   DPSCD Renaissance Fruity Pebbles
+ 69    8498 Akins              Karlton       DT    40   15                55   DPSCD Cass The Walking Dead
+ 72    7853 Cunningham         Abby          GC    36   18                54   Sort of Studied
+
+                                                                                               Page 2 of 6
+                             2024 AGLOA National Tournament
+                        Junior Division Current Events Standings as of 4/21/2024 5:32:54PM
+ 72   7720 Tian              Haochen        CC    44    10               54   MNCCS Almost Six Feet
+ 74   8326 Churovia          Bella          BE    44     9               53   BCAGL Blame Canada JR
+ 74   9052 Nguyen            Truc           NO    34    19               53   1 Moon + 2 NO + 1 MNCCS JR CE Combo
+ 74   9214 Longstreth        Braden         RW    50     3               53   The Ballot Boxers
+ 74   9656 Garcia            Stella         AA    26    27               53   Burak and Roll
+ 74   8306 Chattopadhyay     Rehaan         NR    44     9               53   Northville Loaf of Bread - CE
+ 79   9018 Saeed             Zahid          DT    40    12               52   DPSCD Cass The Last of Us
+ 79   8988 Vaughn            Londyn         DT    34    18               52   DPSCD Cass Fantastic 4
+ 79   8426 Lee               Jayeun         AA    48     4               52   Wu-Tang Clan
+ 79   7914 Lyon              Heath          SV    28    24               52   Smith-Montgomery, Don't Drink the Water
+ 83   8264 Kapoor            Shaurya        MA    34    17               51   The Ballot Boxers
+ 83   7912 Lippert           Eli            SV    42     9               51   The Ballot Boxers
+ 85   8453 Alam              Mabruk         PB    44     6               50   Rishi Nation
+ 85   9216 Moses             John           RW    38    12               50   Ballot Box Brawlers
+ 85   9627 Glasker           Jaren          DT    42     8               50   DPSCD Cass The Walking Dead
+ 85   7250 Ramage            Victoria       MO    20    30               50   3 Mohawk + 2 Beaver Jr CE Combo
+ 89   7728 Lee               Victoria       CC    22    27               49   MNCCS Unmuted
+ 89   2528 Lee               Caleb          AA    28    21               49   Born Tarun
+ 89   9192 Portoulas         Felicity       LP    36    13               49   Ballot Box Brawlers
+ 92   8429 Chen              Angela         AA    36    12               48   Wu-Tang Clan
+ 92   9631 Sanchez           Arath          DT    46     2               48   DPSCD Cass Fantastic 4
+ 92   9448 Miller            Isaac          BF    36    12               48   BCAGL On Strike JR
+ 95   7716 Gong              Ada            CC    32    15               47   MNCCS Almost Six Feet
+ 96   8657 DeJeu             Will           BF    36    10               46   BCAGL On Strike JR
+ 96   8327 Churovia          Grace          BE    38     8               46   BCAGL Trainwrecks JR
+ 96   8507 Piper             Darius         DT    28    18               46   DPSCD Renaissance Fruity Pebbles
+ 96   7908 Kravec            Michael        SV    40     6               46   Navalny's Resistance
+100   9014 Harris            Patricia       DT    48    -3               45   DPSCD Cass The Last of Us
+101   9629 Rafa              Jannathul      DT    36     8               44   DPSCD Cass Fantastic 4
+102   8843 Rodgers           Cora           BE    26    17               43   BCAGL Trainwrecks JR
+102   8272 Suereth           Cora           SV    50    -7               43   The Ballot Boxers
+102   9610 Mathew            Hannah         AA    42     1               43   Burak and Roll
+105   9150 Meola             Noah           HK    24    18               42   Smith-Montgomery, Don't Drink the Water
+105   8663 Reynolds          Calla          FR    32    10               42   BCAGL Trainwrecks JR
+105   8504 Kimbrough         Nadia          DT    36     6               42   DPSCD Cass The Last of Us
+108   7489 Hemmerlin         Deckoda        GC    32     9               41   Sort of Studied
+108   7883 Burket            Jenna          HK    44    -3               41   The East Palestine Train Derailments
+110   8839 Akins             Chimere        DT    30     9               39   DPSCD Cass The Walking Dead
+110   8186 Calderon          Gabriela       NR    30     9               39   1 Beaver + 1 Northville + 1 NO Jr CE In
+110   7805 VanDeCar          Olivia         FR    30     9               39   BCAGL On Strike JR
+110   8052 Li                Yitong         CC    24    15               39   1 Moon + 2 NO + 1 MNCCS JR CE Combo
+114   7804 Metzger           Nick           FR    34     4               38   BCAGL Trainwrecks JR
+114   9015 Hunter            Celes          DT    34     4               38   DPSCD Cass The Walking Dead
+116   9664 Roberts           Elise          DT    28     9               37   DPSCD Renaissance Cheerios
+117   9019 Young             Morgan         DT    38    -2               36   DPSCD Cass The Last of Us
+118   8318 Saulsberry        Niara          DT    30     4               34   DPSCD Renaissance Fruity Pebbles
+118   8481 Chen              Emily          RW    28     6               34   Navalny's Resistance
+120   8294 Prescott          Annelise       NR    24     9               33   Northville Loaf of Bread - CE
+120   8293 Manteau           Clayton        HK    26     7               33   Smith-Montgomery, Don't Drink the Water
+122   8328 Gedman            Vivian         BE    28     3               31   3 Mohawk + 2 Beaver Jr CE Combo
+122   9602 Aricioglu         Burak          AA    40    -9               31   Burak and Roll
+124   9194 Pashuta           Talya          LP    24     4               28   The Ballot Boxers
+125   9661 Hudson            Sydney         DT    16     9               25   DPSCD Renaissance Cheerios
+125   8508 Powell            Christian      DT    24     1               25   DPSCD Renaissance Cheerios
+125   9167 Runkel            Caden          HK    24     1               25   The East Palestine Train Derailments
+128   9632 Roy               Nibdita        DT    28    -5               23   DPSCD Cass Fantastic 4
+129   9425 Kretchmar         Bianca         BE    14     7               21   1 Beaver + 1 Northville + 1 NO Jr CE In
+130   9601 Pimental Walker   John Paulo     AA    18    -4               14   Burak and Roll
+131   9327 Heath             Thomas         MO    24   -12               12   Sort of Studied
+132   8683 Johnson           Ethan          LV    28   -17               11   Sort of Studied
+133   7717 Zhang             Ella           CC    20   -10               10   MNCCS Almost Six Feet
+134   9185 Biggerstaff       Helaina        MA    20   -11                9   The East Palestine Train Derailments
+135   8063 Meng              Xuncheng       CC    16    -9                7   MNCCS Unmuted
+136   8841 Mateer            Anna           BE    26   -22                4   3 Mohawk + 2 Beaver Jr CE Combo
+137   8736 Bischof           Jarod          HK    10    -9                1   The East Palestine Train Derailments
+
+
+
+
+                                                                                              Page 3 of 6
+

@@ -1,0 +1,256 @@
+                          2023 AGLOA National Tournament
+                        Middle Division Propaganda Standings as of 4/24/2023 12:46:15PM
+Section: A
+Rank     ID Team Name                                                       GEO      1      2     3       4 Total
+   1   2839 Appeal to Victory                                               IU     142    156   162     120   580
+   2   2949 Steelers Sophistical Formulas                                   WP     102    170   160     126   558
+   3   2654 Wishful Thinkers                                                SB     112    172   168     104   556
+   4   2842 Pink Lemonade                                                   IU     118    142   156     124   540
+   5   2995 Academic Weapons                                                JF      96    138   140     122   496
+   6   2779 MNCCS Milk Cartons                                              CC     108    130   137     120   495
+   7   3014 Sacred Heart - Willow - SCB                                     NO      98    118   132     138   486
+   7   2924 Gouda Than You                                                  AA      98    116   152     120   486
+   7   2997 Smarties                                                        JF      98    106   172     110   486
+  10   2677 BCAGL Mickey's Mice                                             BV      84    108   152     136   480
+  11   3015 No technique...we're just better                                NO      94    114   136     124   468
+  12   2929 Yeet the Cheese                                                 AA      96    106   148     112   462
+  12   2948 Penguin Prestige                                                WP     102    112   142     106   462
+  14   2775 We the Propaganders                                             PB      86    118   148     104   456
+  15   2776 Do u know the muffin man?                                       PB     102    108   146      92   448
+  16   2782 MNCCS Froot Loops                                               CC      82    110   160      74   426
+  17   2971 The Logishtiks                                                  JF      82    102   128     110   422
+  18   3016 Audubon - St. George's - CBS                                    NO     114     86   114     106   420
+  19   2947 Pirate Practical Consequences                                   WP     102     74   152      82   410
+  20   2985 Oh snap! It's Northville!                                       NR      64    106   156      82   408
+  21   2681 BCAGL Attacking The Strawmen                                    BV      76    100   140      90   406
+  22   2986 Northville Robber Duckies                                       NR      85     90   136      74   385
+  23   2784 MNCCS Mini Wheats                                               CC      84     82   122      82   370
+  24   2678 BCAGL Minions                                                   BV      60     70   140      96   366
+  25   2680 BCAGL AD Hominems                                               BV      82     84   134      62   362
+  26   2933 The Curd Nerds                                                  AA      82     84   122      56   344
+  27   2868 Kool-Aid                                                        IU      44     82   132      80   338
+  28   2777 The Strawmen                                                    PB      42     76   114      78   310
+  29   3047 BCAGL PropMS                                                    BV      48     62   110      64   284
+  30   3056 2 SV + 1 GC + 1 KC + 1 Mohawk MIDPROP In                                38     80   122      20   260
+  31   2999 Chair                                                           JF      74     24   124      34   256
+  31   2682 BCAGL Drawing the Line                                          BV      44     60   102      50   256
+  33   2946 Carnegie Conservatism                                           WP      42     64    76      46   228
+  34   2974 Detroit Bates Birden of Proof                                   DT      40     46    92      18   196
+  35   2994 Detroit Mackenzie Donut Lords                                   DT      44     24    54      14   136
+  36   3021 Mighty Mustangs                                                 UP      32      8   116     -34   122
+  37   2992 Detroit Clippert Southwest Prodigies                            DT      14      6    58      16    94
+  38   2977 Detroit Bates Bird Brains                                       DT      10     14    40      20    84
+  39   2993 Detroit Clippert Southwest Legends                              DT      14     24    38       2    78
+
+
+
+
+                                                                                                Page 1 of 4
+                                  2023 AGLOA National Tournament
+                                Middle Division Propaganda Standings as of 4/24/2023 12:46:15PM
+Rank    ID LAST                 FIRST              GEO    1     2     3      4 Total Team
+   1   7890 Dewey               Connor            SB    30    36    36   30     132   Wishful Thinkers
+   2   8101 Kudiak              Cole              LV    36    36    30   24     126   Appeal to Victory
+   2   7485 Shaw                Julia             GC    24    36    36   30     126   Pink Lemonade
+   2   7810 Chacon              Ethan             MN    24    36    36   30     126   Steelers Sophistical Formulas
+   5   8228 Johnston            Avery             NO    26    26    36   36     124   No technique...we're just better
+   6   8272 Suereth             Cora              SV    26    36    30   30     122   Steelers Sophistical Formulas
+   7   7797 Summerville         Hannah            KC    36    30    30   24     120   Appeal to Victory
+   7   8114 Jamhour             Jenna             SB    24    36    36   24     120   Wishful Thinkers
+   7   8153 Pullalarevu         Hrudya            NR    26    28    36   30     120   Northville Robber Duckies
+   7   8391 Kim                 Chloe             AA    24    24    36   36     120   Yeet the Cheese
+  11   8410 Chakravarty         Ujesh             JF    26    26    30   36     118   The Logishtiks
+  12   8476 Choi                Isabella          AA    20    30    30   36     116   Yeet the Cheese
+  12   8113 Netter              Chelsea           SB    24    36    36   20     116   Wishful Thinkers
+  12   8395 Alsaba              Asfia             JF    28    28    30   30     116   Smarties
+  12   8429 Chen                Angela            AA    32    30    26   28     116   Gouda Than You
+  12   8328 Gedman              Vivian            BE    18    26    36   36     116   BCAGL Mickey's Mice
+  17   8386 Hossain             Sameen            JF    20    32    34   28     114   Academic Weapons
+  17   8021 Weckerly            Dmitri            KC    22    32    36   24     114   Appeal to Victory
+  19   8044 Jackson             Caroline          GC    28    24    30   30     112   Pink Lemonade
+  19   8057 Bai                 Yushi             CC    20    28    30   34     112   MNCCS Milk Cartons
+  21   8682 Reynolds            Quinn             LV    26    24    36   24     110   Appeal to Victory
+  21   8075 Nguyen              Christopher       HW    26    24    30   30     110   BCAGL Minions
+  21   8250 Teall               Graham            NO    24    26    24   36     110   Audubon - St. George's - CBS
+  21   8019 Peterson            Ellie             KC    22    34    30   24     110   Appeal to Victory
+  21   8123 DeCola              Emilia            MN    20    26    34   30     110   Steelers Sophistical Formulas
+  26   8905 Rawlik              Tessa             PB    18    30    30   30     108   We the Propaganders
+  26   7928 Kauffman            Seth              MO    18    30    30   30     108   Pink Lemonade
+  28   8148 Akinyemi            Ayo               NR    20    28    32   26     106   Northville Robber Duckies
+  28   8863 Betz-Koutsourais    Payton            BE    26    28    30   22     106   BCAGL AD Hominems
+  28   9055 Stanovnov           Anton             NO    22    22    36   26     106   No technique...we're just better
+  28   6823 Murtaugh            Roxanne           CV    20    26    30   30     106   BCAGL Attacking The Strawmen
+  32   8430 Iyer                Tarun             AA    24    28    32   20     104   Gouda Than You
+  32   8440 Delos Reyes         Conchessa         PB    22    20    32   30     104   Do u know the muffin man?
+  32   7843 Schriver            Lynndee           BF    22    16    36   30     104   BCAGL Mickey's Mice
+  32   8274 Pimenov             Albert            SV    20    36    30   18     104   Steelers Sophistical Formulas
+  32   8226 Hymel               Therese           NO    20    26    30   28     104   Sacred Heart - Willow - SCB
+  32   8427 Wang                Thomas            AA    20    24    30   30     104   Gouda Than You
+  32   8757 Conway              Billy             SV    28    14    36   26     104   Penguin Prestige
+  39   8453 Alam                Mabruk            PB    16    22    32   32     102   We the Propaganders
+  39   8938 Hwang               Gyurin            AA    30    24    30   18     102   The Curd Nerds
+  39   8055 Kalani              Tejas             CC    26    34    18   24     102   MNCCS Mini Wheats
+  39   8397 Xie                 Alyvia            JF    20    24    36   22     102   Smarties
+  39   8637 Plummer             Samantha          GC    20    30    36   16     102   Pink Lemonade
+  39   8227 Jayawickramarajah   Ayan              NO    18    24    30   30     102   Sacred Heart - Willow - SCB
+  45   8390 Tandon              Dev               JF    22    30    30   18     100   Academic Weapons
+  45    568 Parteen             Leeland           JF    12    28    30   30     100   Academic Weapons
+  45   8287 Sbrolla             Erin              SV    28    24    36   12     100   Penguin Prestige
+  45   8052 Li                  Yitong            CC    24    22    30   24     100   MNCCS Milk Cartons
+  49   8649 Creason             Abigayle          SB    16    34    30   18      98   Wishful Thinkers
+  49   8063 Meng                Xuncheng          CC    22    28    24   24      98   MNCCS Milk Cartons
+  49   8904 Liang Chen          Wenning           PB    20    18    30   30      98   The Strawmen
+  52   8341 Emerson             Anabell           NO    20    18    28   30      96   Sacred Heart - Willow - SCB
+  52   8398 Henry               Jasmine           JF    16    24    34   22      96   Smarties
+  52   8405 Wu                  Yuhang            JF    18    24    30   24      96   The Logishtiks
+  52   8462 Maddukuri           Pranav            PB    18    28    36   14      96   Do u know the muffin man?
+  52   8393 Davis               Bryce             JF    20    30    24   22      96   Academic Weapons
+  52   8404 He                  Keren             JF    14    16    36   30      96   Smarties
+  52   8279 Buchanan            Caelan            SV    12    36    30   18      96   Steelers Sophistical Formulas
+  52   8053 Cao                 Iris              CC    20    32    24   20      96   MNCCS Milk Cartons
+  60   8012 Miller              Avery             BF    22    18    30   24      94   BCAGL Mickey's Mice
+  60   8229 Kennedy             Robert            NO    24    26    18   26      94   Sacred Heart - Willow - SCB
+  60   8903 Karlapudi           Advaita           PB    18    32    32   12      94   We the Propaganders
+  60   8147 Pochhareddy         Anvesh            NR    14    32    32   16      94   Oh snap! It's Northville!
+  60   8077 Zhen                Evan              CC    20    26    30   18      94   MNCCS Froot Loops
+  60   8146 Jiang               Sophia            NR    12    22    36   24      94   Oh snap! It's Northville!
+  60   8170 Halimic             Emir              AV    26    16    32   20      94   Pirate Practical Consequences
+  67   8902 Goldberg            Daniel            PB    16    28    30   18      92   The Strawmen
+  67   8675 Cyrus               Adalyn            WX    28    22    24   18      92   Pink Lemonade
+  69   8099 Brazil              Zoe               SM    22    22    28   18      90   BCAGL Attacking The Strawmen
+  69   8225 Hymel               Camille           NO    16    24    26   24      90   Sacred Heart - Willow - SCB
+  69   8186 Calderon            Gabriela          NR    16    22    30   22      90   Oh snap! It's Northville!
+  69   8172 PachecoMendez       Rodrigo           AV    16    30    20   24      90   Penguin Prestige
+  69   8690 Mator               Talon             AV     6    18    36   30      90   Pirate Practical Consequences
+  69   8647 Persi-Jones         Elijah            HW    24    24    28   14      90   BCAGL AD Hominems
+                                                                                                       Page 2 of 4
+                                2023 AGLOA National Tournament
+                              Middle Division Propaganda Standings as of 4/24/2023 12:46:15PM
+ 69   9061 Dobson             Lucas             NO    32    14    26   18      90   Audubon - St. George's - CBS
+ 69   8652 Scully             William           SB    18    30    30   12      90   Wishful Thinkers
+ 69   8059 Mui                Alisa             CC    22    10    34   24      90   MNCCS Mini Wheats
+ 69   7402 DellaVecchia       Andrew            PB    28    28    22   12      90   Do u know the muffin man?
+ 69   9054 Matthews           Benjamin          NO    20    30    16   24      90   No technique...we're just better
+ 80   8082 Yu                 Andy              CC    22    20    29   18      89   MNCCS Milk Cartons
+ 81   7699 White              Caleb             JF     8    20    36   24      88   The Logishtiks
+ 81   8078 Xie                Ryan              CC    20    20    30   18      88   MNCCS Froot Loops
+ 81   8064 Ji                 Lucas             CC    14    32    28   14      88   MNCCS Froot Loops
+ 81   8056 Hu                 Allen             CC    18    18    22   30      88   MNCCS Mini Wheats
+ 81   7895 Kaltenbaugh        Anderson          LV    22    24    36    6      88   Kool-Aid
+ 81   1734 Pettus-Watkins     Khloe             MW    20    22    26   20      88   Penguin Prestige
+ 81   8062 Hong               Andrew            CC    18    22    36   12      88   MNCCS Froot Loops
+ 88   8689 Redman             Andrew            AV    28    26    24    8      86   Pirate Practical Consequences
+ 88   9056 Taravella          Justin            NO    18     8    30   30      86   No technique...we're just better
+ 88   8029 Crefeld            Henry             BX    18    22    24   22      86   BCAGL Minions
+ 88   8459 Jain               Bhav              PB    22    16    20   28      86   Do u know the muffin man?
+ 88   8648 Bushnell           RJ                HW    10    28    24   24      86   BCAGL Mickey's Mice
+ 88   8394 Fallaha            Yousef            JF    22    18    22   24      86   Academic Weapons
+ 94   7109 Good               Omar              MW    16    10    36   22      84   Pirate Practical Consequences
+ 95   9058 GĆ³mez             Violeta           NO    24    16    24   18      82   Audubon - St. George's - CBS
+ 95   2528 Lee                Caleb             AA    16    18    30   18      82   Gouda Than You
+ 97   8932 Zhou               Katherine         AA     6    16    34   24      80   Gouda Than You
+ 97   8124 Jack               William           MN    10    22    24   24      80   Penguin Prestige
+ 97   8441 Grave de Peralta   Eli               PB     6    20    30   24      80   We the Propaganders
+ 97   8706 Householder        Tarasa            CV    18    18    36    8      80   BCAGL AD Hominems
+ 97   8015 Chen               Ethan             AA    16    16    28   20      80   Yeet the Cheese
+ 97   8037 Shipley            Robert            BL    16    18    30   16      80   BCAGL PropMS
+ 97   8657 DeJeu              Will              BF    12    20    26   22      80   BCAGL Mickey's Mice
+104   8098 Monasky            Sophia            SM    18    14    32   14      78   BCAGL Minions
+105   8346 Holzer             Tessa             CV    14    16    30   16      76   BCAGL PropMS
+105   8094 Barnes             Chloe             SM    10    18    36   12      76   BCAGL Attacking The Strawmen
+105   8305 Sankepalle         Srihan            NR    16    10    32   18      76   Oh snap! It's Northville!
+105   8396 Manoj Kumar        Anjana            JF    20    14    36    6      76   Smarties
+109   8937 Zheng              Sophia            AA    20    16    28   10      74   The Curd Nerds
+109   8933 Lu                 Natalie           AA    20    20    22   12      74   Yeet the Cheese
+109   8935 Zhang              Liya              AA    16    16    28   14      74   The Curd Nerds
+109   8692 Hodill             Sedona            AV    16    20    12   26      74   Carnegie Conservatism
+109   8840 Caton              Samuel            SR    14     6    30   24      74   Kool-Aid
+109   8967 Lieu               Thomas            JF    20    12    30   12      74   Chair
+115   8934 Sathe              Joell             AA    16    16    32    8      72   Yeet the Cheese
+115   8841 Mateer             Anna              BF    14    16    24   18      72   BCAGL Attacking The Strawmen
+115   9034 Levi               Christian         DT    18    20    26    8      72   Detroit Mackenzie Donut Lords
+115   8456 Balmuri            Vidush            PB    28    14    24    6      72   We the Propaganders
+115   8900 Arun Kumar         Rithi             PB    12    16    36    8      72   Do u know the muffin man?
+120   8286 LaGamba            Joey              SV    18    24    26    2      70   Carnegie Conservatism
+120   9059 Ghelase            Zoe               NO    12    20    14   24      70   Audubon - St. George's - CBS
+120   8660 Collins            Pepper            BF    16    20    22   12      70   BCAGL Drawing the Line
+123   8638 Mathieson          Zach              GC    14    20    22   12      68   2 SV + 1 GC + 1 KC + 1 Mohawk MIDPROP In
+123   9060 Villavaso          Branden           NO    22    10    26   10      68   Audubon - St. George's - CBS
+123   8963 Muhammad           Khan              JF    24     2    32   10      68   Chair
+123   8745 Stratton           Cash              MO    10    14    34   10      68   2 SV + 1 GC + 1 KC + 1 Mohawk MIDPROP In
+123   8808 Zhao               Diane             CC    10    10    36   12      68   MNCCS Froot Loops
+128   8392 Bai                Allen             AA    18    16    18   12      64   The Curd Nerds
+129   9057 Bertucci           Joseph            NO     8    28    18    8      62   No technique...we're just better
+129   7834 Stockdale          Isabella          CV    10    18    22   12      62   BCAGL Attacking The Strawmen
+129   9003 Jamadagni          Pradyumna         NR     8    14    26   14      62   Northville Robber Duckies
+129   8138 Breit              Lincoln           HI     0    20    24   18      62   Kool-Aid
+129   8962 Smyk               Leonid            JF    16    16    18   12      62   The Logishtiks
+134   8988 Vaughn             Londyn            DT    14    10    28    8      60   Detroit Bates Birden of Proof
+134   9002 Sambatur           Vineeth           NR    20    16    26   -2      60   Northville Robber Duckies
+136   9080 Nelson             Aiden             UP    18    20    24   -4      58   Mighty Mustangs
+136   8049 Gamble             Jordan            GC     8    12    30    8      58   Kool-Aid
+136   8958 Jin                Philit            JF    14    16    14   14      58   The Logishtiks
+139   8318 Saulsberry         Niara             DT     8    14    28    6      56   Detroit Bates Birden of Proof
+139   8258 Dhar               Praytush          MA    26     4    24    2      56   Pirate Practical Consequences
+139   8466 Siddiqui           Arsalan           PB     6    16    26    8      56   The Strawmen
+139   8871 Wesley             Rylie             NB     8    10    24   14      56   BCAGL Drawing the Line
+139   2521 Wang               Daniel            BE     2     6    24   24      56   BCAGL Minions
+139   8828 Nguyen             Ethan             HI     0    20    12   24      56   Kool-Aid
+145   8708 Fitzgerald         Alexis            CV     6     8    18   22      54   BCAGL PropMS
+145   8304 Gone               Varun             NR     6    20    26    2      54   Oh snap! It's Northville!
+145   8498 Akins              Karlton           DT    12     8    18   16      54   Detroit Bates Birden of Proof
+145   8079 Cook               Cecilia           CC    14     8    24    8      54   MNCCS Mini Wheats
+145   8724 Nilsen             Joey              BX    10     8    24   12      54   BCAGL Drawing the Line
+                                                                                                     Page 3 of 4
+                           2023 AGLOA National Tournament
+                         Middle Division Propaganda Standings as of 4/24/2023 12:46:15PM
+145   8713 Kiser         Cody              KC     6    18    26     4     54   2 SV + 1 GC + 1 KC + 1 Mohawk MIDPROP In
+151   8901 Babji Rao     Trisha            PB    -2    10    28    16     52   The Strawmen
+151   8400 Muktadir      Junaid            JF    14    14    26    -2     52   Chair
+153   8326 Churovia      Bella             BE     8    12    22     8     50   BCAGL Drawing the Line
+153   8856 Miller        Abigail           BE    12    10    16    12     50   BCAGL AD Hominems
+155   8855 Allison       Victoria          BE    10    12    18     8     48   BCAGL PropMS
+156   8508 Powell        Christian         DT    14    20    10     0     44   Detroit Bates Birden of Proof
+157   8409 Cardinale     Luca              JF    12    -6    24    12     42   Chair
+158   8283 Gretz         Caleb             SV     4    18    28   -10     40   2 SV + 1 GC + 1 KC + 1 Mohawk MIDPROP In
+159   8308 Patel         Rishan            NR    11     4    16     6     37   Northville Robber Duckies
+160   7803 Denhup        Trevor            BE     2     4    24     6     36   BCAGL AD Hominems
+160   9023 Mercado       Juan Daniel       DT     0    12    24     0     36   Detroit Clippert Southwest Prodigies
+160   8060 Mui           Alex              CC     4    12    24    -4     36   MNCCS Mini Wheats
+160   8014 Ahern         Michael           BF    -4     4    30     6     36   BCAGL Minions
+164   9022 Martin        Sierra            DT     4     8    16     6     34   Detroit Clippert Southwest Legends
+164   8259 Armstrong     Jacob             MA     2     8    16     8     34   Carnegie Conservatism
+166   8987 Webb          Jevon             DT    12     2    18     0     32   Detroit Bates Bird Brains
+167   8758 Maharajan     Maya              SV     4    10    12     4     30   2 SV + 1 GC + 1 KC + 1 Mohawk MIDPROP In
+167   8936 Velivela      Amogh             AA    -2    12    18     2     30   The Curd Nerds
+169   9082 Gregory       Zoe               UP     6    -6    26     0     26   Mighty Mustangs
+169   8728 Leah          Reaghan           MA     0     6    12     8     26   Carnegie Conservatism
+169   8860 Davison       Logan             BE     2     8    14     2     26   BCAGL PropMS
+169   8104 Wakeley       Audrey            NB     2    10    10     4     26   BCAGL Drawing the Line
+173   9079 Pouncy        Mireya            UP     0     6    24    -6     24   Mighty Mustangs
+173   9028 Brothern      Emonn             DT    10    -4    16     2     24   Detroit Mackenzie Donut Lords
+173   9026 Vazquez       Erick             DT     6     0    14     4     24   Detroit Clippert Southwest Prodigies
+173   8278 Biertempfel   Kai               SV     6     6    10     2     24   Carnegie Conservatism
+177   8983 Mitchell      Noah              DT    -4     4    14     8     22   Detroit Bates Bird Brains
+177   9032 Jones         Brianna           DT    18     0     0     4     22   Detroit Mackenzie Donut Lords
+179   9021 Garnica       Jonathan          DT     0     8    10     2     20   Detroit Clippert Southwest Legends
+179   8416 Elsharkawy    Sanad             JF     4     2    12     2     20   Chair
+181   9077 Jones         Kenneth           UP     6    -6    30   -12     18   Mighty Mustangs
+181   9037 Vines         Sameer            DT    -2     8    12     0     18   Detroit Mackenzie Donut Lords
+183   8195 Guzman        Jonathan          DT     6     6    10    -8     14   Detroit Clippert Southwest Legends
+183   8986 Taylor        Leland            DT     2     4     4     4     14   Detroit Bates Bird Brains
+183   8190 Garcia        Ivan              DT     6    -2     0    10     14   Detroit Clippert Southwest Prodigies
+186   9025 Ugalde        Zair              DT     2    -4    12     2     12   Detroit Clippert Southwest Prodigies
+186   8985 Ross          Marc              DT     8     0     0     4     12   Detroit Bates Bird Brains
+186   8438 Alvarez       Cruz              PB     2     4     0     6     12   The Strawmen
+189   9024 Morales       Jacob             DT     4     2     2     2     10   Detroit Clippert Southwest Legends
+190   8193 Hernandez     Saidah            DT     0     0     8     0      8   Detroit Clippert Southwest Prodigies
+191   8499 Asomugha      Charles           DT    -8     4     4     4      4   Detroit Bates Bird Brains
+192   9078 Logan         Makenzie          UP     2    -6    12   -12     -4   Mighty Mustangs
+193   8839 Akins         Chimere           DT    -8    -6     8   -12    -18   Detroit Bates Birden of Proof
+
+
+
+
+                                                                                                Page 4 of 4
+

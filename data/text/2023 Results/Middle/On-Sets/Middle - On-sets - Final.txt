@@ -1,0 +1,195 @@
+                             2023 AGLOA National Tournament
+                             Middle Division On-Sets Standings as of 4/23/2023 7:26:14AM
+Section:
+Rank   ID Team Name                                                            GEO          1    2     3       4 Total
+   1 2959 1 WPAGL + Slippery Rock + Hickory MID OS                             WP          12   17    14      12    55
+
+Section: A
+Rank         ID Team Name                                                      GEO          1    2     3       4 Total
+   1       2924 Gouda Than You                                                 AA          30   30    26      29   115
+   2       2784 MNCCS Mini Wheats                                              CC          26   24    23      21    94
+   3       3015 No technique...we're just better                               NO          19   22    23      26    90
+   4       2986 Northville Robber Duckies                                      NR          19   28    20      20    87
+   5       2997 Smarties                                                       JF          18   20    22      21    81
+   6       2999 Chair                                                          JF          20   19    19      20    78
+   7       3021 Mighty Mustangs                                                UP          20   16    13      18    67
+   8       2956 What restriction statement?                                    WP          17   11    21      14    63
+   9       2977 Detroit Bates Bird Brains                                      DT          11   12    15      15    53
+
+Section: B
+Rank         ID Team Name                                                      GEO          1    2     3       4 Total
+   1       2779 MNCCS Milk Cartons                                             CC          26   26    28      28   108
+   2       2929 Yeet the Cheese                                                AA          25   26    27      24   102
+   3       3014 Sacred Heart - Willow - SCB                                    NO          17   28    24      25    94
+   4       2654 Wishful Thinkers                                               SB          21   20    22      24    87
+   5       2995 Academic Weapons                                               JF          18   23    20      20    81
+   6       2915 UPSM Elite Change Makers                                       UM          19   21    16      22    78
+   7       2992 Detroit Clippert Southwest Prodigies                           DT          19   13    17      15    64
+   8       2958 What, how many cards?                                          WP          18   15    15      14    62
+   9       2955 I Heart the Blank Card                                         WP          17   11    15      12    55
+
+Section: C
+Rank         ID Team Name                                                      GEO          1    2     3       4 Total
+   1       2985 Oh snap! It's Northville!                                      NR          28   26    27      26   107
+   1       2782 MNCCS Froot Loops                                              CC          27   23    27      30   107
+   3       2971 The Logishtiks                                                 JF          21   22    22      26    91
+   4       2933 The Curd Nerds                                                 AA          23   21    21      20    85
+   5       2846 The Cube Killers                                               IU          20   18    25      18    81
+   6       3016 Audubon - St. George's - CBS                                   NO          13   20    20      20    73
+   7       2974 Detroit Bates Birden of Proof                                  DT          15   15    19      15    64
+   8       2957 Yes, Null Restriction!                                         WP          16   21    11      13    61
+   9       2993 Detroit Clippert Southwest Legends                             DT          15   14    10      14    53
+
+
+
+
+                                                                                                     Page 1 of 3
+                            2023 AGLOA National Tournament
+                           Middle Division On-Sets Standings as of 4/23/2023 7:26:14AM
+Rank    ID LAST           FIRST             GEO     1     2    3      4 Total Team
+   1   8063 Meng          Xuncheng         CC      6     6    6     6     24    MNCCS Milk Cartons
+   2   8430 Iyer          Tarun            AA      6     6    6     6     24    Gouda Than You
+   3   8147 Pochhareddy   Anvesh           NR      6     6    6     6     24    Oh snap! It's Northville!
+   3   8429 Chen          Angela           AA      6     6    6     6     24    Gouda Than You
+   3   8053 Cao           Iris             CC      6     6    6     6     24    MNCCS Milk Cartons
+   6   2528 Lee           Caleb            AA      6     6    6     5     23    Gouda Than You
+   6   8808 Zhao          Diane            CC      5     6    6     6     23    MNCCS Froot Loops
+   6   8064 Ji            Lucas            CC      6     5    6     6     23    MNCCS Froot Loops
+   6   8062 Hong          Andrew           CC      6     6    5     6     23    MNCCS Froot Loops
+   6   8146 Jiang         Sophia           NR      6     5    6     6     23    Oh snap! It's Northville!
+   6   8933 Lu            Natalie          AA      6     5    6     6     23    Yeet the Cheese
+  12   8060 Mui           Alex             CC      6     6    4     6     22    MNCCS Mini Wheats
+  12   7890 Dewey         Connor           SB      6     6    4     6     22    Wishful Thinkers
+  12   8932 Zhou          Katherine        AA      6     6    4     6     22    Gouda Than You
+  12   8305 Sankepalle    Srihan           NR      5     5    6     6     22    Oh snap! It's Northville!
+  12   8059 Mui           Alisa            CC      4     6    6     6     22    MNCCS Mini Wheats
+  12   8405 Wu            Yuhang           JF      6     4    6     6     22    The Logishtiks
+  12   8427 Wang          Thomas           AA      6     6    4     6     22    Gouda Than You
+  12   8394 Fallaha       Yousef           JF      5     6    5     6     22    Academic Weapons
+  12   8052 Li            Yitong           CC      4     6    6     6     22    MNCCS Milk Cartons
+  21   8938 Hwang         Gyurin           AA      6     5    6     4     21    The Curd Nerds
+  21   8476 Choi          Isabella         AA      3     6    6     6     21    Yeet the Cheese
+  21   8935 Zhang         Liya             AA      6     5    6     4     21    The Curd Nerds
+  21   8056 Hu            Allen            CC      6     6    5     4     21    MNCCS Mini Wheats
+  21   8226 Hymel         Therese          NO      6     6    6     3     21    Sacred Heart - Willow - SCB
+  21   8341 Emerson       Anabell          NO      3     6    6     6     21    Sacred Heart - Willow - SCB
+  21   8225 Hymel         Camille          NO      4     6    5     6     21    Sacred Heart - Willow - SCB
+  28   8114 Jamhour       Jenna            SB      6     4    6     4     20    Wishful Thinkers
+  28   8409 Cardinale     Luca             JF      4     4    6     6     20    Chair
+  28   8410 Chakravarty   Ujesh            JF      4     4    6     6     20    The Logishtiks
+  28   8392 Bai           Allen            AA      6     5    3     6     20    The Curd Nerds
+  28   8078 Xie           Ryan             CC      4     4    6     6     20    MNCCS Froot Loops
+  28   8015 Chen          Ethan            AA      6     4    6     4     20    Yeet the Cheese
+  28   8082 Yu            Andy             CC      6     4    4     6     20    MNCCS Milk Cartons
+  28   8828 Nguyen        Ethan            HI      4     6    6     4     20    1 WPAGL + Slippery Rock + Hickory MID OS
+  28   7928 Kauffman      Seth             MO      4     6    6     4     20    The Cube Killers
+  28   8652 Scully        William          SB      4     4    6     6     20    Wishful Thinkers
+  38   8055 Kalani        Tejas            CC      6     4    6     3     19    MNCCS Mini Wheats
+  38   8148 Akinyemi      Ayo              NR      4     6    3     6     19    Northville Robber Duckies
+  38   7699 White         Caleb            JF      3     6    4     6     19    The Logishtiks
+  38   8391 Kim           Chloe            AA      6     5    4     4     19    Yeet the Cheese
+  38   9080 Nelson        Aiden            UP      6     4    3     6     19    Mighty Mustangs
+  38   8304 Gone          Varun            NR      6     6    5     2     19    Oh snap! It's Northville!
+  38   8934 Sathe         Joell            AA      4     6    5     4     19    Yeet the Cheese
+  38   8318 Saulsberry    Niara            DT      4     5    6     4     19    Detroit Bates Birden of Proof
+  38   9055 Stanovnov     Anton            NO      3     6    4     6     19    No technique...we're just better
+  38   9002 Sambatur      Vineeth          NR      6     6    3     4     19    Northville Robber Duckies
+  38   8229 Kennedy       Robert           NO      2     6    5     6     19    Sacred Heart - Willow - SCB
+  38   8228 Johnston      Avery            NO      4     4    5     6     19    No technique...we're just better
+  38   8308 Patel         Rishan           NR      3     6    6     4     19    Northville Robber Duckies
+  38   8840 Caton         Samuel           SR      6     5    4     4     19    1 WPAGL + Slippery Rock + Hickory MID OS
+  38   8186 Calderon      Gabriela         NR      5     4    4     6     19    Oh snap! It's Northville!
+  38   9054 Matthews      Benjamin         NO      4     4    5     6     19    No technique...we're just better
+  54   8396 Manoj Kumar   Anjana           JF      2     4    6     6     18    Smarties
+  54   8395 Alsaba        Asfia            JF      6     4    4     4     18    Smarties
+  54   8398 Henry         Jasmine          JF      6     4    6     2     18    Smarties
+  54   8745 Stratton      Cash             MO      3     6    5     4     18    The Cube Killers
+  54   8057 Bai           Yushi            CC      4     4    6     4     18    MNCCS Milk Cartons
+  54   8077 Zhen          Evan             CC      6     2    4     6     18    MNCCS Froot Loops
+  54   8250 Teall         Graham           NO      3     4    5     6     18    Audubon - St. George's - CBS
+  61   9057 Bertucci      Joseph           NO      4     4    3     6     17    No technique...we're just better
+  61   8967 Lieu          Thomas           JF      4     4    5     4     17    Chair
+  61   8921 Smith         Kaamilah         UM      3     4    5     5     17    UPSM Elite Change Makers
+  61   8386 Hossain       Sameen           JF      2     6    5     4     17    Academic Weapons
+  61   8691 Fancella      Caleb            AV      6     4    3     4     17    Yes, Null Restriction!
+  61    568 Parteen       Leeland          JF      6     6    2     3     17    Academic Weapons
+  67   9056 Taravella     Justin           NO      4     4    6     2     16    No technique...we're just better
+  67   8400 Muktadir      Junaid           JF      6     4    2     4     16    Chair
+  67   8922 Davis         Jaylen           UM      4     4    2     6     16    UPSM Elite Change Makers
+  67   8923 Wesley        Winter           UM      2     6    2     6     16    UPSM Elite Change Makers
+  67   8958 Jin           Philit           JF      6     2    2     6     16    The Logishtiks
+  67   8195 Guzman        Jonathan         DT      6     4    2     4     16    Detroit Clippert Southwest Legends
+  67   7622 Bissett       Jamie            HK      2     6    4     4     16    1 WPAGL + Slippery Rock + Hickory MID OS
+  67   8638 Mathieson     Zach             GC      4     2    6     4     16    The Cube Killers
+                                                                                                 Page 2 of 3
+                                 2023 AGLOA National Tournament
+                                Middle Division On-Sets Standings as of 4/23/2023 7:26:14AM
+ 67   9003 Jamadagni           Pradyumna       NR       4    6     4     2     16   Northville Robber Duckies
+ 76   8929 Dennis              Azuri           UM       6    3     4     2     15   UPSM Elite Change Makers
+ 76   9058 GĆ³mez              Violeta         NO       4    2     5     4     15   Audubon - St. George's - CBS
+ 76   8397 Xie                 Alyvia          JF       2    6     2     5     15   Smarties
+ 76   9059 Ghelase             Zoe             NO       2    4     3     6     15   Audubon - St. George's - CBS
+ 76   8937 Zheng               Sophia          AA       3    4     4     4     15   The Curd Nerds
+ 76   8258 Dhar                Praytush        MA       3    4     3     5     15   What, how many cards?
+ 76   9082 Gregory             Zoe             UP       3    6     2     4     15   Mighty Mustangs
+ 83   8692 Hodill              Sedona          AV       4    2     4     4     14   What restriction statement?
+ 83   8758 Maharajan           Maya            SV       4    5     2     3     14   What, how many cards?
+ 83   9023 Mercado             Juan Daniel     DT       6    4     2     2     14   Detroit Clippert Southwest Prodigies
+ 83   8988 Vaughn              Londyn          DT       3    2     5     4     14   Detroit Bates Birden of Proof
+ 83   8679 Barcheck            Jacob           LV       4    2     4     4     14   The Cube Killers
+ 83   8920 Moss                Dayla           UM       4    4     3     3     14   UPSM Elite Change Makers
+ 83   9021 Garnica             Jonathan        DT       2    4     4     4     14   Detroit Clippert Southwest Legends
+ 83   8390 Tandon              Dev             JF       3    2     6     3     14   Academic Weapons
+ 83   8416 Elsharkawy          Sanad           JF       3    4     4     3     14   Chair
+ 83   8986 Taylor              Leland          DT       2    4     4     4     14   Detroit Bates Bird Brains
+ 83   9061 Dobson              Lucas           NO       2    6     4     2     14   Audubon - St. George's - CBS
+ 83   8153 Pullalarevu         Hrudya          NR       2    4     4     4     14   Northville Robber Duckies
+ 83   8962 Smyk                Leonid          JF       2    6     4     2     14   The Logishtiks
+ 83   9026 Vazquez             Erick           DT       5    3     4     2     14   Detroit Clippert Southwest Prodigies
+ 83   8272 Suereth             Cora            SV       6    2     4     2     14   I Heart the Blank Card
+ 98   8649 Creason             Abigayle        SB       3    4     3     3     13   Wishful Thinkers
+ 98   7810 Chacon              Ethan           MN       3    2     6     2     13   What restriction statement?
+ 98   8138 Breit               Lincoln         HI       5    2     4     2     13   The Cube Killers
+101   8170 Halimic             Emir            AV       4    4     2     2     12   Yes, Null Restriction!
+101   8193 Hernandez           Saidah          DT       4    2     2     4     12   Detroit Clippert Southwest Prodigies
+101   8737 Cromwell            Preston         HK       2    5     2     3     12   Yes, Null Restriction!
+101   8690 Mator               Talon           AV       2    3     5     2     12   What restriction statement?
+101   8190 Garcia              Ivan            DT       2    2     6     2     12   Detroit Clippert Southwest Prodigies
+101   8227 Jayawickramarajah   Ayan            NO       2    4     2     4     12   Sacred Heart - Willow - SCB
+101   8739 Mick                Emmett          HK       4    2     4     2     12   What, how many cards?
+101   8987 Webb                Jevon           DT       2    2     5     3     12   Detroit Bates Bird Brains
+101   8113 Netter              Chelsea         SB       2    2     3     5     12   Wishful Thinkers
+101   9022 Martin              Sierra          DT       4    2     2     4     12   Detroit Clippert Southwest Legends
+101   7883 Burket              Jenna           HK       2    6     2     2     12   Yes, Null Restriction!
+101   9078 Logan               Makenzie        UP       6    2     2     2     12   Mighty Mustangs
+101   8283 Gretz               Caleb           SV       4    2     2     4     12   What restriction statement?
+101   8404 He                  Keren           JF       2    2     4     4     12   Smarties
+101   8279 Buchanan            Caelan          SV       4    2     4     2     12   What restriction statement?
+101   9025 Ugalde              Zair            DT       2    2     3     5     12   Detroit Clippert Southwest Prodigies
+117   8393 Davis               Bryce           JF       2    3     2     4     11   Academic Weapons
+117   8729 Vaseeharan          Viveshan        MA       5    2     2     2     11   What, how many cards?
+117   9077 Jones               Kenneth         UP       3    2     2     4     11   Mighty Mustangs
+117   9060 Villavaso           Branden         NO       2    4     3     2     11   Audubon - St. George's - CBS
+117   8124 Jack                William         MN       5    2     2     2     11   I Heart the Blank Card
+117   8274 Pimenov             Albert          SV       2    3     2     4     11   I Heart the Blank Card
+117   8963 Muhammad            Khan            JF       3    3     2     3     11   Chair
+117   9024 Morales             Jacob           DT       3    4     2     2     11   Detroit Clippert Southwest Legends
+117   8508 Powell              Christian       DT       2    4     2     3     11   Detroit Bates Birden of Proof
+126   8738 Mick                Ellis           HK       2    2     4     2     10   What, how many cards?
+126   8498 Akins               Karlton         DT       4    2     2     2     10   Detroit Bates Birden of Proof
+126   8287 Sbrolla             Erin            SV       2    2     4     2     10   I Heart the Blank Card
+126   8839 Akins               Chimere         DT       2    2     4     2     10   Detroit Bates Birden of Proof
+126   8983 Mitchell            Noah            DT       2    2     2     4     10   Detroit Bates Bird Brains
+126   9079 Pouncy              Mireya          UP       2    2     4     2     10   Mighty Mustangs
+126   8079 Cook                Cecilia         CC       4    2     2     2     10   MNCCS Mini Wheats
+133   8985 Ross                Marc            DT       3    2     2     2      9   Detroit Bates Bird Brains
+133   8286 LaGamba             Joey            SV       2    2     3     2      9   I Heart the Blank Card
+135   8689 Redman              Andrew          AV       2    2     2     2      8   Yes, Null Restriction!
+135   8499 Asomugha            Charles         DT       2    2     2     2      8   Detroit Bates Bird Brains
+135   8936 Velivela            Amogh           AA       2    2     2     2      8   The Curd Nerds
+
+
+
+
+                                                                                                     Page 3 of 3
+

@@ -1,0 +1,614 @@
+                       2026 AGLOA National Tournament
+                     Elementary Division On-Sets Standings as of 4/25/2026 4:35:32PM
+Section: A
+Rank     ID Team Name                                                 GEO      1        2    3       4 Total
+  1     243 It's Connor's Fault                                       IU      25       25   26      25   101
+  2     379 1 Brain, 4 Problems                                       AA      29       26   26      19   100
+  3     543 Det. Guardians of the Galaxy                              DT      17       27   26      24    94
+  4     242 Set on Winning                                            IU      22       23   25      22    92
+  5     382 Ronal-Do Not Disturb                                      AA      22       24   22      22    90
+  6     640 Northville Out 4 Redemption                               NR      22       21   18      25    86
+  7      66 MNCCS Meaws                                               CC      18       18   19      22    77
+  8      67 MNCCS Dino Nuggets                                        CC      19       17   20      18    74
+  9      60 Keep the Ball Rolling                                     NO      17       13   19      14    63
+ 10      25 Double Set WM + WPAGL                                     ZZ      19       15   12      16    62
+ 11      22 Pittsburgh U Power                                        WP      14       13   16      18    61
+ 12      24 The Empty Netters                                         WP      16       18   11      15    60
+
+Section: B
+Rank     ID Team Name                                                 GEO      1        2    3       4 Total
+  1      65 MNCCS Cheese                                              CC      26       24   23      26    99
+  2      61 NOLA Knowledge Krewe                                      NO      21       23   27      26    97
+  3     380 His Accidency                                             AA      26       19   24      23    92
+  4     244 We're Not Required'                                       IU      19       25   22      23    89
+  5      20 Steel-n-City                                              WP      21       20   20      23    84
+  6     381 The Tangerines                                            AA      19       24   23      17    83
+  7     641 Northville Thunder Blades                                 NR      18       16   18      12    64
+  8     619 Detroit Goal Setters                                      DT      15       15   12      15    57
+  9     659 Golden Gamers OS                                          ZZ      15       14   11      15    55
+
+Section: C
+Rank     ID Team Name                                                 GEO      1        2    3       4 Total
+  1      63 MNCCS Hamooda Habibi                                      CC      28       23   26      28   105
+  2     392 Haw Haw He                                                AA      20       22   23      24    89
+  3      59 Guardians of the Golden Thinker                           NO      22       22   19      18    81
+  3     530 Bates The Avengers'                                       DT      19       19   21      22    81
+  5     522 Tiger Ambush                                              UM      21       22   18      19    80
+  6      62 NOAGL Elementary All Stars                                NO      20       16   23      19    78
+  7      21 Mon U Allegheny                                           WP      16       21   21      14    72
+  8     485 ╧Çrates                                                   SB      20       17   13      21    71
+  9      23 Steel City Set                                            WP      14       18   16      15    63
+
+
+
+
+                                                                                            Page 1 of 10
+                                2026 AGLOA National Tournament
+                          Elementary Division On-Sets Standings as of 4/25/2026 4:35:32PM
+Rank     ID LAST               FIRST             GEO    1    2     3     4 Total Team
+  1     9910   Ji                Jason          CC     6    6    6    6     24   MNCCS Hamooda Habibi
+  1     9300   Gibb              Henry          HI     6    6    6    6     24   It's Connor's Fault
+  1     9950   Chen              Austin         AA     6    6    6    6     24   The Tangerines
+  1     9438   Cao               Claire         CC     6    6    6    6     24   MNCCS Hamooda Habibi
+  1     9951   Fu                Curtis         AA     6    6    6    6     24   His Accidency
+  6     9817   Powers            Tanner         LV     6    5    6    6     23   It's Connor's Fault
+  6     9914   Tang              Allen          CC     6    5    6    6     23   MNCCS Cheese
+  6     9840   Hazi              Henry          ME     5    6    6    6     23   Set on Winning
+  9     9915   Xie               Joshua         CC     6    6    6    4     22   MNCCS Cheese
+  9    10041   Williamson        Mina           DT     4    6    6    6     22   Det. Guardians of the Galaxy
+  9     9917   Xia               Avery          CC     5    6    5    6     22   MNCCS Hamooda Habibi
+  9     9938   Jackson           Lyric          DT     5    6    5    6     22   Det. Guardians of the Galaxy
+  9     9888   Schwartz          Reed           SV     6    6    4    6     22   Steel-n-City
+ 14    10288   Roch              Casen          ME     4    5    6    6     21   Set on Winning
+ 14     9960   Wu                Brayden        AA     6    6    6    3     21   1 Brain, 4 Problems
+ 14    10156   Sparacello        Mary Vivian    NO     6    4    6    5     21   Guardians of the Golden Thinker
+ 14    10361   Yim               Roy            AA     6    4    5    6     21   Haw Haw He
+ 14     9879   Sciaretta         Vincenzo       HI     6    4    6    5     21   It's Connor's Fault
+ 14     9948   Tan               Andy           AA     6    6    5    4     21   1 Brain, 4 Problems
+ 14     9961   Zheng             Sabrina        AA     6    6    5    4     21   1 Brain, 4 Problems
+ 14    10369   Zhu               Anna           AA     6    6    3    6     21   Ronal-Do Not Disturb
+ 14    10334   Wang              Ruiyi          AA     6    3    6    6     21   His Accidency
+ 23    10363   Li                Brayden        AA     4    6    4    6     20   Haw Haw He
+ 23    10035   Shreve            Dominick       SB     6    5    3    6     20   ╧Çrates
+ 23    10147   Heytens           Isaac          NO     3    5    6    6     20   NOLA Knowledge Krewe
+ 23    10495   Horne             Lyric          UM     4    4    6    6     20   Tiger Ambush
+ 23    10040   Williamson        Mila           DT     4    5    5    6     20   Det. Guardians of the Galaxy
+ 23    10148   Balash            Jacob          NO     5    5    4    6     20   NOLA Knowledge Krewe
+ 23    10389   Yu                Jasmine        AA     4    4    6    6     20   Haw Haw He
+ 23     9781   Johns             Ethan          WM     6    6    2    6     20   Double Set WM + WPAGL
+ 23    10233   Morimando         Reagan         HI     4    6    6    4     20   We're Not Required'
+ 23    10336   Lin               Christina      AA     6    3    5    6     20   Ronal-Do Not Disturb
+ 23    10498   Dorsey            Noah           UM     6    6    4    4     20   Tiger Ambush
+ 23     9944   Muthyala          Eli            AA     6    4    6    4     20   His Accidency
+ 23    10344   Yu                Emma           CC     3    6    5    6     20   MNCCS Dino Nuggets
+ 23     9983   Yendrapalli       Diya           NR     6    3    5    6     20   Northville Out 4 Redemption
+ 23    10146   Hasney            Juliette       NO     2    6    6    6     20   NOLA Knowledge Krewe
+ 38    10151   Wilensky          James          NO     6    3    6    4     19   NOLA Knowledge Krewe
+ 38    10345   Ye                Ange           CC     4    3    6    6     19   MNCCS Cheese
+ 38    10421   Polk              Windsor        DT     2    5    6    6     19   Bates The Avengers'
+ 38    10164   Scalise           Luke           NO     4    5    6    4     19   NOAGL Elementary All Stars
+ 38     9941   Berhanu           Joseph         AA     6    3    4    6     19   1 Brain, 4 Problems
+ 38    10294   Bshero            David          MO     6    5    3    5     19   We're Not Required'
+ 38    10149   Erhardt           Sarah          NO     6    6    3    4     19   Guardians of the Golden Thinker
+ 38    10155   Richard           Thomas         NO     6    6    4    3     19   Guardians of the Golden Thinker
+ 46     9913   Lou               Chelsea        CC     6    2    6    4     18   MNCCS Hamooda Habibi
+ 46    10239   Lane              Shane          LA     4    6    4    4     18   We're Not Required'
+ 46    10424   Ross              Christina      DT     6    6    2    4     18   Bates The Avengers'
+ 46    10150   Bartkowiak        Hudson         NO     5    4    5    4     18   NOLA Knowledge Krewe
+ 46    10358   Arasakumar        Varan          AA     5    5    6    2     18   1 Brain, 4 Problems
+ 46     9981   Gogna             Neil           NR     6    2    4    6     18   Northville Out 4 Redemption
+ 46     9982   Yan               Ethan          NR     6    6    2    4     18   Northville Out 4 Redemption
+ 46    10340   You               Victoria       CC     4    6    2    6     18   MNCCS Cheese
+ 46    10368   Tsan              Isaac          AA     4    4    6    4     18   Ronal-Do Not Disturb
+ 46    10335   Ihalaranaweera    Sahas          AA     3    4    6    5     18   The Tangerines
+ 46    10338   Xiao              Su             CC     4    5    3    6     18   MNCCS Meaws
+ 57    10497   Asberry           Slyvester      UM     4    5    4    4     17   Tiger Ambush
+ 57    10287   Courtney          Liam           ME     2    6    5    4     17   Set on Winning
+ 57     9908   Chen              Bizhen         CC     5    3    3    6     17   MNCCS Hamooda Habibi
+ 57    10346   Zhang             Baowen         CC     5    4    6    2     17   MNCCS Dino Nuggets
+ 57     9839   Madsen            James          ME     6    4    5    2     17   Set on Winning
+ 57     9916   Zhou              Michelle       CC     5    4    2    6     17   MNCCS Meaws
+ 57    10366   Hasan             Muhammad       AA     6    6    3    2     17   The Tangerines
+ 57    10371   Eom               Jeongwon       AA     4    5    6    2     17   Ronal-Do Not Disturb
+ 57    10341   Kou               Olivia         CC     6    4    3    4     17   MNCCS Cheese
+ 57     9299   Raatz             Connor         HI     3    6    2    6     17   It's Connor's Fault
+ 57    10295   Jones             Zachary        MO     3    4    4    6     17   We're Not Required'
+ 68     9883   Hewlett           Jack           SV     5    5    4    2     16   Mon U Allegheny
+ 68    10506   Bajaj             Veer           NR     6    3    5    2     16   Northville Thunder Blades
+ 68    10039   Thomas            Kacy           DT     2    4    6    4     16   Det. Guardians of the Galaxy
+ 68    10280   Chittock          Adam           SV     4    2    6    4     16   Mon U Allegheny
+ 68    10337   Pili├⌐            Iris           NO     4    2    6    4     16   Keep the Ball Rolling
+ 68    10343   Song              Brandon        CC     5    3    4    4     16   MNCCS Dino Nuggets
+ 68     9884   Estock            Hailey         SV     4    4    4    4     16   Steel-n-City
+                                                                                              Page 2 of 10
+                             2026 AGLOA National Tournament
+                         Elementary Division On-Sets Standings as of 4/25/2026 4:35:32PM
+ 68   10276   Montgomery       Maddie          SV     5    3    4    4     16   Pittsburgh U Power
+ 68   10272   Tunstall         Madison         SV     4    2    4    6     16   Steel-n-City
+ 68    9828   Mahl             Andrew          NO     4    2    4    6     16   NOAGL Elementary All Stars
+ 68   10296   Boyles           Brooks          MO     4    4    6    2     16   It's Connor's Fault
+ 68    9911   King             Kate            CC     3    3    6    4     16   MNCCS Meaws
+ 68   10362   Lee              Sunshin         AA     4    6    2    4     16   Haw Haw He
+ 68    9940   King             Carlos          DT     5    6    3    2     16   Detroit Goal Setters
+ 68   10420   Parks            Bailey          DT     4    2    6    4     16   Bates The Avengers'
+ 68   10274   Johns            Anna            SV     3    2    6    5     16   Steel-n-City
+ 84   10282   Brown            Liam            SV     6    2    2    5     15   Steel City Set
+ 84   10417   Anderson         Alyssa          DT     2    4    4    5     15   Bates The Avengers'
+ 84    9943   Pierne           Leo             AA     6    4    3    2     15   His Accidency
+ 84    9891   Jacobs           Josh            SV     2    6    3    4     15   Mon U Allegheny
+ 84   10510   Kuthiala         Shiv            NR     2    4    4    5     15   Northville Out 4 Redemption
+ 84   10184   Krishna          Satvik          ML     6    4    3    2     15   The Empty Netters
+ 84   10339   Lu               Anna            CC     4    3    4    4     15   MNCCS Meaws
+ 84   10286   Ashley           Steven          NO     3    4    6    2     15   NOAGL Elementary All Stars
+ 84   10511   Tiruveedhula     Aaravsai        NR     2    6    3    4     15   Northville Out 4 Redemption
+ 84   10152   Velander         Alice           NO     4    3    3    5     15   NOAGL Elementary All Stars
+ 84   10238   Chiodo           Noah            LA     2    4    5    4     15   We're Not Required'
+ 84    9740   Dutta            Aadit           ML     3    4    6    2     15   Mon U Allegheny
+ 96   10370   Jeong            Jiwook          AA     2    6    2    4     14   Ronal-Do Not Disturb
+ 96   10425   Walker           Victoria        DT     2    6    4    2     14   Det. Guardians of the Galaxy
+ 96    9899   Grider           Nora            SV     2    6    4    2     14   Steel City Set
+ 96   10496   Parker           Jaiden          UM     5    5    2    2     14   Tiger Ambush
+ 96   10408   Gagnard          Luke            SB     2    6    4    2     14   ╧Çrates
+ 96   10281   Boopathi         Ruhan           SV     4    6    2    2     14   Steel-n-City
+ 96   10277   Morton           Eloise          SV     4    2    2    6     14   The Empty Netters
+ 96   10289   Rohac            Jolene          ME     5    2    3    4     14   Set on Winning
+104   10161   Gauthier         Luciana         NO     4    2    5    2     13   Keep the Ball Rolling
+104   10410   Caballero        Grayson         SB     6    2    2    3     13   ╧Çrates
+104   10279   Taquabo          Kaleb           SV     2    2    3    6     13   Pittsburgh U Power
+104   10232   Sciaretta        Elliana         HI     2    6    2    3     13   Golden Gamers OS
+104   10430   Coleman          Chase           DT     2    3    2    6     13   Detroit Goal Setters
+104   10509   Prescott         William         NR     3    4    4    2     13   Northville Thunder Blades
+104   10419   Dixon            Simone          DT     5    2    3    3     13   Bates The Avengers'
+104   10512   Patil            Nishika         NR     4    3    3    3     13   Northville Thunder Blades
+104   10285   Lillis           Claire Marie    NO     3    2    4    4     13   Keep the Ball Rolling
+104   10365   Wijesekara       Yehas           AA     2    4    5    2     13   The Tangerines
+104   10139   Patel            Tilak           NO     5    2    4    2     13   NOAGL Elementary All Stars
+115   10157   Davies           Trevor          NO     2    2    4    4     12   Guardians of the Golden Thinker
+115    9900   Vogan            Quinn           SV     2    4    4    2     12   Pittsburgh U Power
+115    9959   Lou              Adam            AA     2    2    3    5     12   His Accidency
+115   10342   Moerland         Henry           CC     4    2    2    4     12   MNCCS Dino Nuggets
+115   10409   Dali             Miriam          SB     4    2    2    4     12   ╧Çrates
+115   10364   Boopathi         Prasanna        AA     2    2    6    2     12   Haw Haw He
+115   10208   Kim              Kaitlin         MN     2    4    4    2     12   Steel City Set
+115   10508   Reddy            Gautham         NR     3    4    3    2     12   Northville Thunder Blades
+115    9506   Hackney          Tristan         PH     3    2    3    4     12   Golden Gamers OS
+115   10411   Acosta           Gracie          SB     2    2    2    6     12   ╧Çrates
+115   10386   Abraham          Reese           SV     2    6    2    2     12   The Empty Netters
+115   10273   Moulton          Lizzie          SV     3    2    3    4     12   Pittsburgh U Power
+115    9746   Stoner           Jack            ML     2    4    4    2     12   Steel City Set
+115    9747   Strauss          Fritz           ML     6    2    2    2     12   Double Set WM + WPAGL
+129   10440   Ashaur           Affan           IL     3    3    3    2     11   Double Set WM + WPAGL
+129    9909   Hu               Yunke (Lily)    CC     2    3    4    2     11   MNCCS Meaws
+129   10284   Panella          Antonio         LA     5    2    2    2     11   Golden Gamers OS
+129   10521   Vinson           Devon           DT     3    2    3    3     11   Detroit Goal Setters
+129   10367   Jung             Claire          AA     2    4    3    2     11   The Tangerines
+129   10158   Dickey           Kate            NO     4    3    2    2     11   Keep the Ball Rolling
+135   10249   Flowers          Rosalee         AV     2    2    2    4     10   Double Set WM + WPAGL
+135   10507   Venkatesh        Raghav          NR     2    2    3    3     10   Northville Thunder Blades
+135    9755   Dunbar           William         ML     2    2    2    4     10   Steel City Set
+135   10153   Meinen           Dermot          NO     2    4    2    2     10   Guardians of the Golden Thinker
+135    9745   Prosser          Liam            ML     2    4    2    2     10   The Empty Netters
+135    9831   Howat            Nathan          NO     2    4    2    2     10   Keep the Ball Rolling
+135   10359   Zurn             Annabelle       PH     2    2    2    4     10   Golden Gamers OS
+135    9889   Roth             Jace            SV     2    4    2    2     10   Mon U Allegheny
+143    9742   Lortz            Brody           ML     2    2    3    2      9   Double Set WM + WPAGL
+143    9748   Tedesco          Dominic         ML     2    2    2    3      9   The Empty Netters
+143   10428   Richards         Christian       DT     3    2    2    2      9   Detroit Goal Setters
+143   10347   Gonzalez         Eric            CC     2    2    3    2      9   MNCCS Dino Nuggets
+143    9115   Prather          Sarah           PH     3    2    2    2      9   Golden Gamers OS
+143   10499   Jones            Jackson         UM     2    2    2    3      9   Tiger Ambush
+149   10275   Perry            Danika          SV     2    2    2    2      8   Pittsburgh U Power
+                                                                                             Page 3 of 10
+                        2026 AGLOA National Tournament
+                      Elementary Division On-Sets Standings as of 4/25/2026 4:35:32PM
+ 149   10431 Joyner         Royce           DT     2    2    2    2      8   Detroit Goal Setters
+Section: A
+Rank     ID Team Name                                                  GEO      1        2    3       4 Total
+  1     243 It's Connor's Fault                                        IU      25       25   26      25   101
+  2     379 1 Brain, 4 Problems                                        AA      29       26   26      19   100
+  3     543 Det. Guardians of the Galaxy                               DT      17       27   26      24    94
+  4     242 Set on Winning                                             IU      22       23   25      22    92
+  5     382 Ronal-Do Not Disturb                                       AA      22       24   22      22    90
+  6     640 Northville Out 4 Redemption                                NR      22       21   18      25    86
+  7      66 MNCCS Meaws                                                CC      18       18   19      22    77
+  8      67 MNCCS Dino Nuggets                                         CC      19       17   20      18    74
+  9      60 Keep the Ball Rolling                                      NO      17       13   19      14    63
+ 10      25 Double Set WM + WPAGL                                      ZZ      19       15   12      16    62
+ 11      22 Pittsburgh U Power                                         WP      14       13   16      18    61
+ 12      24 The Empty Netters                                          WP      16       18   11      15    60
+
+Section: B
+Rank     ID Team Name                                                  GEO      1        2    3       4 Total
+  1      65 MNCCS Cheese                                               CC      26       24   23      26    99
+  2      61 NOLA Knowledge Krewe                                       NO      21       23   27      26    97
+  3     380 His Accidency                                              AA      26       19   24      23    92
+  4     244 We're Not Required'                                        IU      19       25   22      23    89
+  5      20 Steel-n-City                                               WP      21       20   20      23    84
+  6     381 The Tangerines                                             AA      19       24   23      17    83
+  7     641 Northville Thunder Blades                                  NR      18       16   18      12    64
+  8     619 Detroit Goal Setters                                       DT      15       15   12      15    57
+  9     659 Golden Gamers OS                                           ZZ      15       14   11      15    55
+
+Section: C
+Rank     ID Team Name                                                  GEO      1        2    3       4 Total
+  1      63 MNCCS Hamooda Habibi                                       CC      28       23   26      28   105
+  2     392 Haw Haw He                                                 AA      20       22   23      24    89
+  3      59 Guardians of the Golden Thinker                            NO      22       22   19      18    81
+  3     530 Bates The Avengers'                                        DT      19       19   21      22    81
+  5     522 Tiger Ambush                                               UM      21       22   18      19    80
+  6      62 NOAGL Elementary All Stars                                 NO      20       16   23      19    78
+  7      21 Mon U Allegheny                                            WP      16       21   21      14    72
+  8     485 ╧Çrates                                                    SB      20       17   13      21    71
+  9      23 Steel City Set                                             WP      14       18   16      15    63
+
+
+
+
+                                                                                             Page 4 of 10
+                                2026 AGLOA National Tournament
+                          Elementary Division On-Sets Standings as of 4/25/2026 4:35:32PM
+Rank     ID LAST               FIRST             GEO    1    2     3     4 Total Team
+  1     9910   Ji                Jason          CC     6    6    6    6     24   MNCCS Hamooda Habibi
+  1     9300   Gibb              Henry          HI     6    6    6    6     24   It's Connor's Fault
+  1     9950   Chen              Austin         AA     6    6    6    6     24   The Tangerines
+  1     9438   Cao               Claire         CC     6    6    6    6     24   MNCCS Hamooda Habibi
+  1     9951   Fu                Curtis         AA     6    6    6    6     24   His Accidency
+  6     9817   Powers            Tanner         LV     6    5    6    6     23   It's Connor's Fault
+  6     9914   Tang              Allen          CC     6    5    6    6     23   MNCCS Cheese
+  6     9840   Hazi              Henry          ME     5    6    6    6     23   Set on Winning
+  9     9915   Xie               Joshua         CC     6    6    6    4     22   MNCCS Cheese
+  9    10041   Williamson        Mina           DT     4    6    6    6     22   Det. Guardians of the Galaxy
+  9     9917   Xia               Avery          CC     5    6    5    6     22   MNCCS Hamooda Habibi
+  9     9938   Jackson           Lyric          DT     5    6    5    6     22   Det. Guardians of the Galaxy
+  9     9888   Schwartz          Reed           SV     6    6    4    6     22   Steel-n-City
+ 14    10288   Roch              Casen          ME     4    5    6    6     21   Set on Winning
+ 14     9960   Wu                Brayden        AA     6    6    6    3     21   1 Brain, 4 Problems
+ 14    10156   Sparacello        Mary Vivian    NO     6    4    6    5     21   Guardians of the Golden Thinker
+ 14    10361   Yim               Roy            AA     6    4    5    6     21   Haw Haw He
+ 14     9879   Sciaretta         Vincenzo       HI     6    4    6    5     21   It's Connor's Fault
+ 14     9948   Tan               Andy           AA     6    6    5    4     21   1 Brain, 4 Problems
+ 14     9961   Zheng             Sabrina        AA     6    6    5    4     21   1 Brain, 4 Problems
+ 14    10369   Zhu               Anna           AA     6    6    3    6     21   Ronal-Do Not Disturb
+ 14    10334   Wang              Ruiyi          AA     6    3    6    6     21   His Accidency
+ 23    10363   Li                Brayden        AA     4    6    4    6     20   Haw Haw He
+ 23    10035   Shreve            Dominick       SB     6    5    3    6     20   ╧Çrates
+ 23    10147   Heytens           Isaac          NO     3    5    6    6     20   NOLA Knowledge Krewe
+ 23    10495   Horne             Lyric          UM     4    4    6    6     20   Tiger Ambush
+ 23    10040   Williamson        Mila           DT     4    5    5    6     20   Det. Guardians of the Galaxy
+ 23    10148   Balash            Jacob          NO     5    5    4    6     20   NOLA Knowledge Krewe
+ 23    10389   Yu                Jasmine        AA     4    4    6    6     20   Haw Haw He
+ 23     9781   Johns             Ethan          WM     6    6    2    6     20   Double Set WM + WPAGL
+ 23    10233   Morimando         Reagan         HI     4    6    6    4     20   We're Not Required'
+ 23    10336   Lin               Christina      AA     6    3    5    6     20   Ronal-Do Not Disturb
+ 23    10498   Dorsey            Noah           UM     6    6    4    4     20   Tiger Ambush
+ 23     9944   Muthyala          Eli            AA     6    4    6    4     20   His Accidency
+ 23    10344   Yu                Emma           CC     3    6    5    6     20   MNCCS Dino Nuggets
+ 23     9983   Yendrapalli       Diya           NR     6    3    5    6     20   Northville Out 4 Redemption
+ 23    10146   Hasney            Juliette       NO     2    6    6    6     20   NOLA Knowledge Krewe
+ 38    10151   Wilensky          James          NO     6    3    6    4     19   NOLA Knowledge Krewe
+ 38    10345   Ye                Ange           CC     4    3    6    6     19   MNCCS Cheese
+ 38    10421   Polk              Windsor        DT     2    5    6    6     19   Bates The Avengers'
+ 38    10164   Scalise           Luke           NO     4    5    6    4     19   NOAGL Elementary All Stars
+ 38     9941   Berhanu           Joseph         AA     6    3    4    6     19   1 Brain, 4 Problems
+ 38    10294   Bshero            David          MO     6    5    3    5     19   We're Not Required'
+ 38    10149   Erhardt           Sarah          NO     6    6    3    4     19   Guardians of the Golden Thinker
+ 38    10155   Richard           Thomas         NO     6    6    4    3     19   Guardians of the Golden Thinker
+ 46     9913   Lou               Chelsea        CC     6    2    6    4     18   MNCCS Hamooda Habibi
+ 46    10239   Lane              Shane          LA     4    6    4    4     18   We're Not Required'
+ 46    10424   Ross              Christina      DT     6    6    2    4     18   Bates The Avengers'
+ 46    10150   Bartkowiak        Hudson         NO     5    4    5    4     18   NOLA Knowledge Krewe
+ 46    10358   Arasakumar        Varan          AA     5    5    6    2     18   1 Brain, 4 Problems
+ 46     9981   Gogna             Neil           NR     6    2    4    6     18   Northville Out 4 Redemption
+ 46     9982   Yan               Ethan          NR     6    6    2    4     18   Northville Out 4 Redemption
+ 46    10340   You               Victoria       CC     4    6    2    6     18   MNCCS Cheese
+ 46    10368   Tsan              Isaac          AA     4    4    6    4     18   Ronal-Do Not Disturb
+ 46    10335   Ihalaranaweera    Sahas          AA     3    4    6    5     18   The Tangerines
+ 46    10338   Xiao              Su             CC     4    5    3    6     18   MNCCS Meaws
+ 57    10497   Asberry           Slyvester      UM     4    5    4    4     17   Tiger Ambush
+ 57    10287   Courtney          Liam           ME     2    6    5    4     17   Set on Winning
+ 57     9908   Chen              Bizhen         CC     5    3    3    6     17   MNCCS Hamooda Habibi
+ 57    10346   Zhang             Baowen         CC     5    4    6    2     17   MNCCS Dino Nuggets
+ 57     9839   Madsen            James          ME     6    4    5    2     17   Set on Winning
+ 57     9916   Zhou              Michelle       CC     5    4    2    6     17   MNCCS Meaws
+ 57    10366   Hasan             Muhammad       AA     6    6    3    2     17   The Tangerines
+ 57    10371   Eom               Jeongwon       AA     4    5    6    2     17   Ronal-Do Not Disturb
+ 57    10341   Kou               Olivia         CC     6    4    3    4     17   MNCCS Cheese
+ 57     9299   Raatz             Connor         HI     3    6    2    6     17   It's Connor's Fault
+ 57    10295   Jones             Zachary        MO     3    4    4    6     17   We're Not Required'
+ 68     9883   Hewlett           Jack           SV     5    5    4    2     16   Mon U Allegheny
+ 68    10506   Bajaj             Veer           NR     6    3    5    2     16   Northville Thunder Blades
+ 68    10039   Thomas            Kacy           DT     2    4    6    4     16   Det. Guardians of the Galaxy
+ 68    10280   Chittock          Adam           SV     4    2    6    4     16   Mon U Allegheny
+ 68    10337   Pili├⌐            Iris           NO     4    2    6    4     16   Keep the Ball Rolling
+ 68    10343   Song              Brandon        CC     5    3    4    4     16   MNCCS Dino Nuggets
+ 68     9884   Estock            Hailey         SV     4    4    4    4     16   Steel-n-City
+                                                                                              Page 5 of 10
+                             2026 AGLOA National Tournament
+                         Elementary Division On-Sets Standings as of 4/25/2026 4:35:32PM
+ 68   10276   Montgomery       Maddie          SV     5    3    4    4     16   Pittsburgh U Power
+ 68   10272   Tunstall         Madison         SV     4    2    4    6     16   Steel-n-City
+ 68    9828   Mahl             Andrew          NO     4    2    4    6     16   NOAGL Elementary All Stars
+ 68   10296   Boyles           Brooks          MO     4    4    6    2     16   It's Connor's Fault
+ 68    9911   King             Kate            CC     3    3    6    4     16   MNCCS Meaws
+ 68   10362   Lee              Sunshin         AA     4    6    2    4     16   Haw Haw He
+ 68    9940   King             Carlos          DT     5    6    3    2     16   Detroit Goal Setters
+ 68   10420   Parks            Bailey          DT     4    2    6    4     16   Bates The Avengers'
+ 68   10274   Johns            Anna            SV     3    2    6    5     16   Steel-n-City
+ 84   10282   Brown            Liam            SV     6    2    2    5     15   Steel City Set
+ 84   10417   Anderson         Alyssa          DT     2    4    4    5     15   Bates The Avengers'
+ 84    9943   Pierne           Leo             AA     6    4    3    2     15   His Accidency
+ 84    9891   Jacobs           Josh            SV     2    6    3    4     15   Mon U Allegheny
+ 84   10510   Kuthiala         Shiv            NR     2    4    4    5     15   Northville Out 4 Redemption
+ 84   10184   Krishna          Satvik          ML     6    4    3    2     15   The Empty Netters
+ 84   10339   Lu               Anna            CC     4    3    4    4     15   MNCCS Meaws
+ 84   10286   Ashley           Steven          NO     3    4    6    2     15   NOAGL Elementary All Stars
+ 84   10511   Tiruveedhula     Aaravsai        NR     2    6    3    4     15   Northville Out 4 Redemption
+ 84   10152   Velander         Alice           NO     4    3    3    5     15   NOAGL Elementary All Stars
+ 84   10238   Chiodo           Noah            LA     2    4    5    4     15   We're Not Required'
+ 84    9740   Dutta            Aadit           ML     3    4    6    2     15   Mon U Allegheny
+ 96   10370   Jeong            Jiwook          AA     2    6    2    4     14   Ronal-Do Not Disturb
+ 96   10425   Walker           Victoria        DT     2    6    4    2     14   Det. Guardians of the Galaxy
+ 96    9899   Grider           Nora            SV     2    6    4    2     14   Steel City Set
+ 96   10496   Parker           Jaiden          UM     5    5    2    2     14   Tiger Ambush
+ 96   10408   Gagnard          Luke            SB     2    6    4    2     14   ╧Çrates
+ 96   10281   Boopathi         Ruhan           SV     4    6    2    2     14   Steel-n-City
+ 96   10277   Morton           Eloise          SV     4    2    2    6     14   The Empty Netters
+ 96   10289   Rohac            Jolene          ME     5    2    3    4     14   Set on Winning
+104   10161   Gauthier         Luciana         NO     4    2    5    2     13   Keep the Ball Rolling
+104   10410   Caballero        Grayson         SB     6    2    2    3     13   ╧Çrates
+104   10279   Taquabo          Kaleb           SV     2    2    3    6     13   Pittsburgh U Power
+104   10232   Sciaretta        Elliana         HI     2    6    2    3     13   Golden Gamers OS
+104   10430   Coleman          Chase           DT     2    3    2    6     13   Detroit Goal Setters
+104   10509   Prescott         William         NR     3    4    4    2     13   Northville Thunder Blades
+104   10419   Dixon            Simone          DT     5    2    3    3     13   Bates The Avengers'
+104   10512   Patil            Nishika         NR     4    3    3    3     13   Northville Thunder Blades
+104   10285   Lillis           Claire Marie    NO     3    2    4    4     13   Keep the Ball Rolling
+104   10365   Wijesekara       Yehas           AA     2    4    5    2     13   The Tangerines
+104   10139   Patel            Tilak           NO     5    2    4    2     13   NOAGL Elementary All Stars
+115   10157   Davies           Trevor          NO     2    2    4    4     12   Guardians of the Golden Thinker
+115    9900   Vogan            Quinn           SV     2    4    4    2     12   Pittsburgh U Power
+115    9959   Lou              Adam            AA     2    2    3    5     12   His Accidency
+115   10342   Moerland         Henry           CC     4    2    2    4     12   MNCCS Dino Nuggets
+115   10409   Dali             Miriam          SB     4    2    2    4     12   ╧Çrates
+115   10364   Boopathi         Prasanna        AA     2    2    6    2     12   Haw Haw He
+115   10208   Kim              Kaitlin         MN     2    4    4    2     12   Steel City Set
+115   10508   Reddy            Gautham         NR     3    4    3    2     12   Northville Thunder Blades
+115    9506   Hackney          Tristan         PH     3    2    3    4     12   Golden Gamers OS
+115   10411   Acosta           Gracie          SB     2    2    2    6     12   ╧Çrates
+115   10386   Abraham          Reese           SV     2    6    2    2     12   The Empty Netters
+115   10273   Moulton          Lizzie          SV     3    2    3    4     12   Pittsburgh U Power
+115    9746   Stoner           Jack            ML     2    4    4    2     12   Steel City Set
+115    9747   Strauss          Fritz           ML     6    2    2    2     12   Double Set WM + WPAGL
+129   10440   Ashaur           Affan           IL     3    3    3    2     11   Double Set WM + WPAGL
+129    9909   Hu               Yunke (Lily)    CC     2    3    4    2     11   MNCCS Meaws
+129   10284   Panella          Antonio         LA     5    2    2    2     11   Golden Gamers OS
+129   10521   Vinson           Devon           DT     3    2    3    3     11   Detroit Goal Setters
+129   10367   Jung             Claire          AA     2    4    3    2     11   The Tangerines
+129   10158   Dickey           Kate            NO     4    3    2    2     11   Keep the Ball Rolling
+135   10249   Flowers          Rosalee         AV     2    2    2    4     10   Double Set WM + WPAGL
+135   10507   Venkatesh        Raghav          NR     2    2    3    3     10   Northville Thunder Blades
+135    9755   Dunbar           William         ML     2    2    2    4     10   Steel City Set
+135   10153   Meinen           Dermot          NO     2    4    2    2     10   Guardians of the Golden Thinker
+135    9745   Prosser          Liam            ML     2    4    2    2     10   The Empty Netters
+135    9831   Howat            Nathan          NO     2    4    2    2     10   Keep the Ball Rolling
+135   10359   Zurn             Annabelle       PH     2    2    2    4     10   Golden Gamers OS
+135    9889   Roth             Jace            SV     2    4    2    2     10   Mon U Allegheny
+143    9742   Lortz            Brody           ML     2    2    3    2      9   Double Set WM + WPAGL
+143    9748   Tedesco          Dominic         ML     2    2    2    3      9   The Empty Netters
+143   10428   Richards         Christian       DT     3    2    2    2      9   Detroit Goal Setters
+143   10347   Gonzalez         Eric            CC     2    2    3    2      9   MNCCS Dino Nuggets
+143    9115   Prather          Sarah           PH     3    2    2    2      9   Golden Gamers OS
+143   10499   Jones            Jackson         UM     2    2    2    3      9   Tiger Ambush
+149   10275   Perry            Danika          SV     2    2    2    2      8   Pittsburgh U Power
+                                                                                             Page 6 of 10
+                        2026 AGLOA National Tournament
+                      Elementary Division On-Sets Standings as of 4/25/2026 4:35:32PM
+ 149   10431 Joyner         Royce           DT     2    2    2    2      8   Detroit Goal Setters
+Section: A
+Rank     ID Team Name                                                  GEO      1        2    3       4 Total
+  1     243 It's Connor's Fault                                        IU      25       25   26      25   101
+  2     379 1 Brain, 4 Problems                                        AA      29       26   26      19   100
+  3     543 Det. Guardians of the Galaxy                               DT      17       27   26      24    94
+  4     242 Set on Winning                                             IU      22       23   25      22    92
+  5     382 Ronal-Do Not Disturb                                       AA      22       24   22      22    90
+  6     640 Northville Out 4 Redemption                                NR      22       21   18      25    86
+  7      66 MNCCS Meaws                                                CC      18       18   19      22    77
+  8      67 MNCCS Dino Nuggets                                         CC      19       17   20      18    74
+  9      60 Keep the Ball Rolling                                      NO      17       13   19      14    63
+ 10      25 Double Set WM + WPAGL                                      ZZ      19       15   12      16    62
+ 11      22 Pittsburgh U Power                                         WP      14       13   16      18    61
+ 12      24 The Empty Netters                                          WP      16       18   11      15    60
+
+Section: B
+Rank     ID Team Name                                                  GEO      1        2    3       4 Total
+  1      65 MNCCS Cheese                                               CC      26       24   23      26    99
+  2      61 NOLA Knowledge Krewe                                       NO      21       23   27      26    97
+  3     380 His Accidency                                              AA      26       19   24      23    92
+  4     244 We're Not Required'                                        IU      19       25   22      23    89
+  5      20 Steel-n-City                                               WP      21       20   20      23    84
+  6     381 The Tangerines                                             AA      19       24   23      17    83
+  7     641 Northville Thunder Blades                                  NR      18       16   18      12    64
+  8     619 Detroit Goal Setters                                       DT      15       15   12      15    57
+  9     659 Golden Gamers OS                                           ZZ      15       14   11      15    55
+
+Section: C
+Rank     ID Team Name                                                  GEO      1        2    3       4 Total
+  1      63 MNCCS Hamooda Habibi                                       CC      28       23   26      28   105
+  2     392 Haw Haw He                                                 AA      20       22   23      24    89
+  3      59 Guardians of the Golden Thinker                            NO      22       22   19      18    81
+  3     530 Bates The Avengers'                                        DT      19       19   21      22    81
+  5     522 Tiger Ambush                                               UM      21       22   18      19    80
+  6      62 NOAGL Elementary All Stars                                 NO      20       16   23      19    78
+  7      21 Mon U Allegheny                                            WP      16       21   21      14    72
+  8     485 ╧Çrates                                                    SB      20       17   13      21    71
+  9      23 Steel City Set                                             WP      14       18   16      15    63
+
+
+
+
+                                                                                             Page 7 of 10
+                                2026 AGLOA National Tournament
+                          Elementary Division On-Sets Standings as of 4/25/2026 4:35:32PM
+Rank     ID LAST               FIRST             GEO    1    2     3     4 Total Team
+  1     9910   Ji                Jason          CC     6    6    6    6     24   MNCCS Hamooda Habibi
+  1     9300   Gibb              Henry          HI     6    6    6    6     24   It's Connor's Fault
+  1     9950   Chen              Austin         AA     6    6    6    6     24   The Tangerines
+  1     9438   Cao               Claire         CC     6    6    6    6     24   MNCCS Hamooda Habibi
+  1     9951   Fu                Curtis         AA     6    6    6    6     24   His Accidency
+  6     9817   Powers            Tanner         LV     6    5    6    6     23   It's Connor's Fault
+  6     9914   Tang              Allen          CC     6    5    6    6     23   MNCCS Cheese
+  6     9840   Hazi              Henry          ME     5    6    6    6     23   Set on Winning
+  9     9915   Xie               Joshua         CC     6    6    6    4     22   MNCCS Cheese
+  9    10041   Williamson        Mina           DT     4    6    6    6     22   Det. Guardians of the Galaxy
+  9     9917   Xia               Avery          CC     5    6    5    6     22   MNCCS Hamooda Habibi
+  9     9938   Jackson           Lyric          DT     5    6    5    6     22   Det. Guardians of the Galaxy
+  9     9888   Schwartz          Reed           SV     6    6    4    6     22   Steel-n-City
+ 14    10288   Roch              Casen          ME     4    5    6    6     21   Set on Winning
+ 14     9960   Wu                Brayden        AA     6    6    6    3     21   1 Brain, 4 Problems
+ 14    10156   Sparacello        Mary Vivian    NO     6    4    6    5     21   Guardians of the Golden Thinker
+ 14    10361   Yim               Roy            AA     6    4    5    6     21   Haw Haw He
+ 14     9879   Sciaretta         Vincenzo       HI     6    4    6    5     21   It's Connor's Fault
+ 14     9948   Tan               Andy           AA     6    6    5    4     21   1 Brain, 4 Problems
+ 14     9961   Zheng             Sabrina        AA     6    6    5    4     21   1 Brain, 4 Problems
+ 14    10369   Zhu               Anna           AA     6    6    3    6     21   Ronal-Do Not Disturb
+ 14    10334   Wang              Ruiyi          AA     6    3    6    6     21   His Accidency
+ 23    10363   Li                Brayden        AA     4    6    4    6     20   Haw Haw He
+ 23    10035   Shreve            Dominick       SB     6    5    3    6     20   ╧Çrates
+ 23    10147   Heytens           Isaac          NO     3    5    6    6     20   NOLA Knowledge Krewe
+ 23    10495   Horne             Lyric          UM     4    4    6    6     20   Tiger Ambush
+ 23    10040   Williamson        Mila           DT     4    5    5    6     20   Det. Guardians of the Galaxy
+ 23    10148   Balash            Jacob          NO     5    5    4    6     20   NOLA Knowledge Krewe
+ 23    10389   Yu                Jasmine        AA     4    4    6    6     20   Haw Haw He
+ 23     9781   Johns             Ethan          WM     6    6    2    6     20   Double Set WM + WPAGL
+ 23    10233   Morimando         Reagan         HI     4    6    6    4     20   We're Not Required'
+ 23    10336   Lin               Christina      AA     6    3    5    6     20   Ronal-Do Not Disturb
+ 23    10498   Dorsey            Noah           UM     6    6    4    4     20   Tiger Ambush
+ 23     9944   Muthyala          Eli            AA     6    4    6    4     20   His Accidency
+ 23    10344   Yu                Emma           CC     3    6    5    6     20   MNCCS Dino Nuggets
+ 23     9983   Yendrapalli       Diya           NR     6    3    5    6     20   Northville Out 4 Redemption
+ 23    10146   Hasney            Juliette       NO     2    6    6    6     20   NOLA Knowledge Krewe
+ 38    10151   Wilensky          James          NO     6    3    6    4     19   NOLA Knowledge Krewe
+ 38    10345   Ye                Ange           CC     4    3    6    6     19   MNCCS Cheese
+ 38    10421   Polk              Windsor        DT     2    5    6    6     19   Bates The Avengers'
+ 38    10164   Scalise           Luke           NO     4    5    6    4     19   NOAGL Elementary All Stars
+ 38     9941   Berhanu           Joseph         AA     6    3    4    6     19   1 Brain, 4 Problems
+ 38    10294   Bshero            David          MO     6    5    3    5     19   We're Not Required'
+ 38    10149   Erhardt           Sarah          NO     6    6    3    4     19   Guardians of the Golden Thinker
+ 38    10155   Richard           Thomas         NO     6    6    4    3     19   Guardians of the Golden Thinker
+ 46     9913   Lou               Chelsea        CC     6    2    6    4     18   MNCCS Hamooda Habibi
+ 46    10239   Lane              Shane          LA     4    6    4    4     18   We're Not Required'
+ 46    10424   Ross              Christina      DT     6    6    2    4     18   Bates The Avengers'
+ 46    10150   Bartkowiak        Hudson         NO     5    4    5    4     18   NOLA Knowledge Krewe
+ 46    10358   Arasakumar        Varan          AA     5    5    6    2     18   1 Brain, 4 Problems
+ 46     9981   Gogna             Neil           NR     6    2    4    6     18   Northville Out 4 Redemption
+ 46     9982   Yan               Ethan          NR     6    6    2    4     18   Northville Out 4 Redemption
+ 46    10340   You               Victoria       CC     4    6    2    6     18   MNCCS Cheese
+ 46    10368   Tsan              Isaac          AA     4    4    6    4     18   Ronal-Do Not Disturb
+ 46    10335   Ihalaranaweera    Sahas          AA     3    4    6    5     18   The Tangerines
+ 46    10338   Xiao              Su             CC     4    5    3    6     18   MNCCS Meaws
+ 57    10497   Asberry           Slyvester      UM     4    5    4    4     17   Tiger Ambush
+ 57    10287   Courtney          Liam           ME     2    6    5    4     17   Set on Winning
+ 57     9908   Chen              Bizhen         CC     5    3    3    6     17   MNCCS Hamooda Habibi
+ 57    10346   Zhang             Baowen         CC     5    4    6    2     17   MNCCS Dino Nuggets
+ 57     9839   Madsen            James          ME     6    4    5    2     17   Set on Winning
+ 57     9916   Zhou              Michelle       CC     5    4    2    6     17   MNCCS Meaws
+ 57    10366   Hasan             Muhammad       AA     6    6    3    2     17   The Tangerines
+ 57    10371   Eom               Jeongwon       AA     4    5    6    2     17   Ronal-Do Not Disturb
+ 57    10341   Kou               Olivia         CC     6    4    3    4     17   MNCCS Cheese
+ 57     9299   Raatz             Connor         HI     3    6    2    6     17   It's Connor's Fault
+ 57    10295   Jones             Zachary        MO     3    4    4    6     17   We're Not Required'
+ 68     9883   Hewlett           Jack           SV     5    5    4    2     16   Mon U Allegheny
+ 68    10506   Bajaj             Veer           NR     6    3    5    2     16   Northville Thunder Blades
+ 68    10039   Thomas            Kacy           DT     2    4    6    4     16   Det. Guardians of the Galaxy
+ 68    10280   Chittock          Adam           SV     4    2    6    4     16   Mon U Allegheny
+ 68    10337   Pili├⌐            Iris           NO     4    2    6    4     16   Keep the Ball Rolling
+ 68    10343   Song              Brandon        CC     5    3    4    4     16   MNCCS Dino Nuggets
+ 68     9884   Estock            Hailey         SV     4    4    4    4     16   Steel-n-City
+                                                                                              Page 8 of 10
+                             2026 AGLOA National Tournament
+                         Elementary Division On-Sets Standings as of 4/25/2026 4:35:32PM
+ 68   10276   Montgomery       Maddie          SV     5    3    4    4     16   Pittsburgh U Power
+ 68   10272   Tunstall         Madison         SV     4    2    4    6     16   Steel-n-City
+ 68    9828   Mahl             Andrew          NO     4    2    4    6     16   NOAGL Elementary All Stars
+ 68   10296   Boyles           Brooks          MO     4    4    6    2     16   It's Connor's Fault
+ 68    9911   King             Kate            CC     3    3    6    4     16   MNCCS Meaws
+ 68   10362   Lee              Sunshin         AA     4    6    2    4     16   Haw Haw He
+ 68    9940   King             Carlos          DT     5    6    3    2     16   Detroit Goal Setters
+ 68   10420   Parks            Bailey          DT     4    2    6    4     16   Bates The Avengers'
+ 68   10274   Johns            Anna            SV     3    2    6    5     16   Steel-n-City
+ 84   10282   Brown            Liam            SV     6    2    2    5     15   Steel City Set
+ 84   10417   Anderson         Alyssa          DT     2    4    4    5     15   Bates The Avengers'
+ 84    9943   Pierne           Leo             AA     6    4    3    2     15   His Accidency
+ 84    9891   Jacobs           Josh            SV     2    6    3    4     15   Mon U Allegheny
+ 84   10510   Kuthiala         Shiv            NR     2    4    4    5     15   Northville Out 4 Redemption
+ 84   10184   Krishna          Satvik          ML     6    4    3    2     15   The Empty Netters
+ 84   10339   Lu               Anna            CC     4    3    4    4     15   MNCCS Meaws
+ 84   10286   Ashley           Steven          NO     3    4    6    2     15   NOAGL Elementary All Stars
+ 84   10511   Tiruveedhula     Aaravsai        NR     2    6    3    4     15   Northville Out 4 Redemption
+ 84   10152   Velander         Alice           NO     4    3    3    5     15   NOAGL Elementary All Stars
+ 84   10238   Chiodo           Noah            LA     2    4    5    4     15   We're Not Required'
+ 84    9740   Dutta            Aadit           ML     3    4    6    2     15   Mon U Allegheny
+ 96   10370   Jeong            Jiwook          AA     2    6    2    4     14   Ronal-Do Not Disturb
+ 96   10425   Walker           Victoria        DT     2    6    4    2     14   Det. Guardians of the Galaxy
+ 96    9899   Grider           Nora            SV     2    6    4    2     14   Steel City Set
+ 96   10496   Parker           Jaiden          UM     5    5    2    2     14   Tiger Ambush
+ 96   10408   Gagnard          Luke            SB     2    6    4    2     14   ╧Çrates
+ 96   10281   Boopathi         Ruhan           SV     4    6    2    2     14   Steel-n-City
+ 96   10277   Morton           Eloise          SV     4    2    2    6     14   The Empty Netters
+ 96   10289   Rohac            Jolene          ME     5    2    3    4     14   Set on Winning
+104   10161   Gauthier         Luciana         NO     4    2    5    2     13   Keep the Ball Rolling
+104   10410   Caballero        Grayson         SB     6    2    2    3     13   ╧Çrates
+104   10279   Taquabo          Kaleb           SV     2    2    3    6     13   Pittsburgh U Power
+104   10232   Sciaretta        Elliana         HI     2    6    2    3     13   Golden Gamers OS
+104   10430   Coleman          Chase           DT     2    3    2    6     13   Detroit Goal Setters
+104   10509   Prescott         William         NR     3    4    4    2     13   Northville Thunder Blades
+104   10419   Dixon            Simone          DT     5    2    3    3     13   Bates The Avengers'
+104   10512   Patil            Nishika         NR     4    3    3    3     13   Northville Thunder Blades
+104   10285   Lillis           Claire Marie    NO     3    2    4    4     13   Keep the Ball Rolling
+104   10365   Wijesekara       Yehas           AA     2    4    5    2     13   The Tangerines
+104   10139   Patel            Tilak           NO     5    2    4    2     13   NOAGL Elementary All Stars
+115   10157   Davies           Trevor          NO     2    2    4    4     12   Guardians of the Golden Thinker
+115    9900   Vogan            Quinn           SV     2    4    4    2     12   Pittsburgh U Power
+115    9959   Lou              Adam            AA     2    2    3    5     12   His Accidency
+115   10342   Moerland         Henry           CC     4    2    2    4     12   MNCCS Dino Nuggets
+115   10409   Dali             Miriam          SB     4    2    2    4     12   ╧Çrates
+115   10364   Boopathi         Prasanna        AA     2    2    6    2     12   Haw Haw He
+115   10208   Kim              Kaitlin         MN     2    4    4    2     12   Steel City Set
+115   10508   Reddy            Gautham         NR     3    4    3    2     12   Northville Thunder Blades
+115    9506   Hackney          Tristan         PH     3    2    3    4     12   Golden Gamers OS
+115   10411   Acosta           Gracie          SB     2    2    2    6     12   ╧Çrates
+115   10386   Abraham          Reese           SV     2    6    2    2     12   The Empty Netters
+115   10273   Moulton          Lizzie          SV     3    2    3    4     12   Pittsburgh U Power
+115    9746   Stoner           Jack            ML     2    4    4    2     12   Steel City Set
+115    9747   Strauss          Fritz           ML     6    2    2    2     12   Double Set WM + WPAGL
+129   10440   Ashaur           Affan           IL     3    3    3    2     11   Double Set WM + WPAGL
+129    9909   Hu               Yunke (Lily)    CC     2    3    4    2     11   MNCCS Meaws
+129   10284   Panella          Antonio         LA     5    2    2    2     11   Golden Gamers OS
+129   10521   Vinson           Devon           DT     3    2    3    3     11   Detroit Goal Setters
+129   10367   Jung             Claire          AA     2    4    3    2     11   The Tangerines
+129   10158   Dickey           Kate            NO     4    3    2    2     11   Keep the Ball Rolling
+135   10249   Flowers          Rosalee         AV     2    2    2    4     10   Double Set WM + WPAGL
+135   10507   Venkatesh        Raghav          NR     2    2    3    3     10   Northville Thunder Blades
+135    9755   Dunbar           William         ML     2    2    2    4     10   Steel City Set
+135   10153   Meinen           Dermot          NO     2    4    2    2     10   Guardians of the Golden Thinker
+135    9745   Prosser          Liam            ML     2    4    2    2     10   The Empty Netters
+135    9831   Howat            Nathan          NO     2    4    2    2     10   Keep the Ball Rolling
+135   10359   Zurn             Annabelle       PH     2    2    2    4     10   Golden Gamers OS
+135    9889   Roth             Jace            SV     2    4    2    2     10   Mon U Allegheny
+143    9742   Lortz            Brody           ML     2    2    3    2      9   Double Set WM + WPAGL
+143    9748   Tedesco          Dominic         ML     2    2    2    3      9   The Empty Netters
+143   10428   Richards         Christian       DT     3    2    2    2      9   Detroit Goal Setters
+143   10347   Gonzalez         Eric            CC     2    2    3    2      9   MNCCS Dino Nuggets
+143    9115   Prather          Sarah           PH     3    2    2    2      9   Golden Gamers OS
+143   10499   Jones            Jackson         UM     2    2    2    3      9   Tiger Ambush
+149   10275   Perry            Danika          SV     2    2    2    2      8   Pittsburgh U Power
+                                                                                             Page 9 of 10
+                       2026 AGLOA National Tournament
+                     Elementary Division On-Sets Standings as of 4/25/2026 4:35:32PM
+149   10431 Joyner         Royce           DT     2    2    2    2      8   Detroit Goal Setters
+
+
+
+
+                                                                                         Page 10 of 10
+

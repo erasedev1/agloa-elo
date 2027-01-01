@@ -1,0 +1,94 @@
+                    2023 AGLOA National Tournament
+                  Senior Division LinguiSHTIK Standings as of 4/23/2023 12:22:28PM
+Section:
+Rank  ID Team Name                                                  GEO       1       2     3       4 Total
+  1 3049 1 PB Sr Ling                                               PB        6       2     6       2    16
+
+Section: A
+Rank  ID Team Name                                                  GEO      1        2    3       4 Total
+  1 2828 We Devour                                                  AA      30       25   29      29   113
+  2 2973 Red (Thinkers Version)                                     JF      26       30   26      22   104
+  3 2829 We Stay Hungry                                             AA      25       28   26      21   100
+  4 2803 Anne Harbor                                                PB      22       25   22      26    95
+  5 2871 Preposition 4 U + 3 BCAGL                                  WP      19       14   25      21    79
+  5 2820 Sparky and the Rat Pack                                    IU      26       18   17      18    79
+  7 3002 Detroit Renaissance The Lost Chapter                       DT      20       13   20      21    74
+  8 3045 grove city + lakeview + 2 JP + 1 NO                        IU      18       19   15      18    70
+  9 2870 De'Mands                                                   WP      16       19   16      18    69
+ 10 2989 Detroit Cass Endgame                                       DT      17       12   17      16    62
+ 11 3024 Mission Implausible                                        UP      12       20   14      12    58
+ 12 3004 Detroit Renaissance The X Factor                           DT       9       15   13      16    53
+
+
+
+
+                                                                                          Page 1 of 2
+                               2023 AGLOA National Tournament
+                          Senior Division LinguiSHTIK Standings as of 4/23/2023 12:22:28PM
+Rank    ID LAST              FIRST             GEO    1   2     3     4 Total Team
+  1    7210 Lee                David         AA     6     6    6    6     24   We Devour
+  1    2526 Meza               Alfredo       AA     6     6    6    6     24   We Devour
+  1    1791 Varkey             Tony          AA     6     6    6    6     24   We Devour
+  4    8436 Holst              Mason         AA     6     6    6    5     23   We Stay Hungry
+  5    2673 Grave de Peralta   Ava           PB     6     4    6    6     22   Anne Harbor
+  5    7048 Chakravarty        Unmesh        JF     6     6    6    4     22   Red (Thinkers Version)
+  5     790 Nafees             Farzeen       JF     4     6    6    6     22   Red (Thinkers Version)
+  8    8527 Tang               Jennifer      AA     6     4    5    6     21   We Devour
+  8    8914 Senzon             Makena        PB     6     6    3    6     21   Anne Harbor
+  8    8435 Garcia             Bruno         AA     5     6    6    4     21   We Stay Hungry
+ 11    7225 Chen               David         AA     6     4    6    4     20   We Stay Hungry
+ 11    2176 Patel              Drima         JF     4     6    6    4     20   Red (Thinkers Version)
+ 11     782 Mondal             Snehalata     JF     6     6    6    2     20   Red (Thinkers Version)
+ 11     705 Shavit             Simon         AA     6     3    6    5     20   We Devour
+ 11    8915 Villacrusis        Caitlin       PB     4     6    4    6     20   Anne Harbor
+ 11    8878 West               Jack          JF     6     6    2    6     20   Red (Thinkers Version)
+ 17     232 Brown              Justy         GC     6     4    6    3     19   Sparky and the Rat Pack
+ 17    8434 Chen               Ryan          AA     3     6    4    6     19   We Stay Hungry
+ 17    7659 DAWSON-HORN        KIAHNA        DT     6     3    4    6     19   Detroit Renaissance The Lost Chapter
+ 17    2253 McCracken          Cassidy       CV     6     4    4    5     19   Preposition 4 U + 3 BCAGL
+ 21    8201 Gordon             Tayshawn      DT     3     4    6    5     18   Detroit Renaissance The X Factor
+ 21    7505 Starr              Madison       MA     4     3    6    5     18   Preposition 4 U + 3 BCAGL
+ 21    7882 Manteau            Andrew        HK     3     6    4    5     18   De'Mands
+ 24    7625 Wood               Callie        HK     4     6    2    5     17   De'Mands
+ 24    8468 Browning           Jaden         PB     3     6    6    2     17   Anne Harbor
+ 24    7671 Gopal              Aakash        AA     5     6    4    2     17   We Stay Hungry
+ 24    1099 Wang               Louise        JF     4     2    6    5     17   grove city + lakeview + 2 JP + 1 NO
+ 28    1106 Wu                 Victor        JF     4     6    2    4     16   grove city + lakeview + 2 JP + 1 NO
+ 28    1114 Hohmann            Molly         GC     5     2    4    5     16   Sparky and the Rat Pack
+ 28    8202 Dieng              Mafary        DT     3     2    6    5     16   Detroit Renaissance The Lost Chapter
+ 28    8913 Ouyang             Theodore      PB     6     2    6    2     16   1 PB Sr Ling
+ 28    7043 Motter             Carlito       FK     6     3    3    4     16   Sparky and the Rat Pack
+ 33    8516 Wakil              Mohammad      DT     4     2    4    5     15   Detroit Cass Endgame
+ 33    8051 Morrison           Kade          OC     6     3    2    4     15   Sparky and the Rat Pack
+ 33    8645 Pletcher           Ethan         HW     3     2    4    6     15   Preposition 4 U + 3 BCAGL
+ 33    7134 LEWIS              ISAIAH        DT     3     2    4    6     15   Detroit Renaissance The Lost Chapter
+ 33    2498 Weinberg           Jessica       PB     3     3    3    6     15   Anne Harbor
+ 33    8520 Butler-Dawson      Azar          DT     3     3    4    5     15   Detroit Cass Endgame
+ 39    8292 Hatfield           Alex          HK     2     3    6    3     14   Preposition 4 U + 3 BCAGL
+ 39    9087 Woodall-Brown      Kaedynce      UH     3     6    3    2     14   Mission Implausible
+ 41    8515 Walker             Arielle       DT     4     3    4    2     13   Detroit Cass Endgame
+ 41    1865 Amon               Carly         LV     3     6    2    2     13   Sparky and the Rat Pack
+ 41    9050 Dermody            Alexander     NO     3     4    2    4     13   grove city + lakeview + 2 JP + 1 NO
+ 41    2230 Laderer            Matthew       BF     4     2    5    2     13   Preposition 4 U + 3 BCAGL
+ 41    2102 Grim               Joshua        LV     5     4    2    2     13   grove city + lakeview + 2 JP + 1 NO
+ 41    9089 Anderson           Caris         UH     3     4    2    4     13   Mission Implausible
+ 41    9047 Lindsey-Lacey      Antonio       DT     2     4    3    4     13   Detroit Renaissance The X Factor
+ 48    7179 Gregory            Antonio       DT     6     2    2    2     12   Detroit Renaissance The Lost Chapter
+ 48    8263 Ellis              Savannah      MA     2     3    4    3     12   De'Mands
+ 48    1985 Bailey             Karlie        HK     4     2    3    3     12   De'Mands
+ 48    8200 Harrison           Marlin        DT     2     4    4    2     12   Detroit Renaissance The Lost Chapter
+ 52    7521 Tkacik             Sierra        GC     2     3    3    3     11   grove city + lakeview + 2 JP + 1 NO
+ 52    9086 Rucker             Shyla         UH     2     4    3    2     11   Mission Implausible
+ 52    7129 Holman             Byron         DT     2     4    2    3     11   Detroit Renaissance The X Factor
+ 52    9038 Allen              Jayden        DT     2     3    2    4     11   Detroit Renaissance The X Factor
+ 56    9085 Hines              Jeniya        UH     2     4    2    2     10   Mission Implausible
+ 56    9088 Myrick             Mya           UH     2     2    4    2     10   Mission Implausible
+ 56    8291 Schwer             Leila         HK     3     2    3    2     10   De'Mands
+ 56    9017 Lane               Zania         DT     4     2    2    2     10   Detroit Cass Endgame
+ 60    9013 Hardges            Jayla         DT     2     2    3    2      9   Detroit Cass Endgame
+
+
+
+
+                                                                                               Page 2 of 2
+

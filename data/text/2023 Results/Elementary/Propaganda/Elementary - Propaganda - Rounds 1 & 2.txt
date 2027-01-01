@@ -1,0 +1,275 @@
+                          2023 AGLOA National Tournament
+                      Elementary Division Propaganda Standings as of 4/22/2023 1:51:11PM
+Section: A
+Rank     ID Team Name                                                      GEO      1        2     3           4 Total
+   1   2679 Piece of Pi                                                    SB     128      150                     278
+   2   2981 Northville Legends                                             NR     126      136                     262
+   3   2897 PA Lollipops                                                   IU     112      122                     234
+   4   2642 SA Prop Panthers                                               CM      96      132                     228
+   5   2898 Deciphercons                                                   IU     110      112                     222
+   6   2638 MNCCS Detroyers                                                CC     108      108                     216
+   7   2912 Pittsburgh Post Hoc                                            WP     116       98                     214
+   8   2923 Iconic                                                         AA     108      104                     212
+   8   3017 SPXYZ Affairs                                                  NO     120       92                     212
+   8   2640 MNCCS Little Keeds                                             CC     110      102                     212
+  11   2643 SA Prop Big Brainers                                           CM      94      106                     200
+  12   2639 MNCCS Victors                                                  CC      76      116                     192
+  12   2761 Prop, Paper, Scissors                                          PB      92      100                     192
+  14   2899 PA Prop Pros                                                   IU      96       92                     188
+  15   2970 Maxes and the Crew                                             JF      90       96                     186
+  15   2900 Can't Stop Prop                                                IU     108       78                     186
+  17   2925 Nacho Average Team                                             AA      70      114                     184
+  18   2637 MNCCS Academic Memers                                          CC      86       94                     180
+  19   3019 St. Philip Neri - Hynes                                        NO      96       78                     174
+  20   2914 Monongahela Metaphors                                          WP      98       72                     170
+  21   2665 BCAGL No Technique                                             BV     102       66                     168
+  22   3018 Christian Brothers                                             NO     102       52                     154
+  23   2913 Allegheny Abstract Terms                                       WP      64       80                     144
+  24   2916 Youghiogheny Straw Men                                         WP      80       58                     138
+  25   2762 Difficulty                                                     PB      52       84                     136
+  26   2917 Carnegie Concurrency                                           WP      74       60                     134
+  27   2644 SA Prop Team 3                                                 CM      60       70                     130
+  28   2983 Northville Anonymous                                           NR      62       66                     128
+  29   2667 BCAGL Faulty Analogies                                         BV      72       46                     118
+  30   3020 Go BOLD or Go Home                                             NO      54       50                     104
+  31   2669 BCAGL Inconceivables                                           BV      66       36                     102
+  32   2666 BCAGL Non Sequitur                                             BV      62       38                     100
+  33   2672 BCAGL The Panel                                                BV      42       52                      94
+  34   2998 Detroit Mackenzie It's All About The Foo                       DT      48       38                      86
+  35   2668 BCAGL Tabloid Thinkers                                         BV      38       46                      84
+  36   2670 BCAGL Degrees and Titles                                       BV      66       16                      82
+  37   2671 2 BCAGL + 2 PB + 1 Detroit El Prop Indiv                       BV      50       24                      74
+  38   2978 Detroit Bates Little Birdies                                   DT      52        6                      58
+  39   2888 We Will Propably Lose                                          IU      22       19                      41
+  40   3003 PTC First Class                                                PH      20       20                      40
+  41   3059 3 PTC Superstars                                               PH       0       18                      18
+  42   2979 Detroit Bennett Eagles                                         DT      16        0                      16
+
+
+
+
+                                                                                                 Page 1 of 4
+                               2023 AGLOA National Tournament
+                           Elementary Division Propaganda Standings as of 4/22/2023 1:51:11PM
+Rank    ID LAST              FIRST              GEO    1    2     3     4 Total Team
+   1   8155 Wu               Tony             NR     34    36                70    Northville Legends
+   2   8111 McMullin         Jack             SB     30    36                66    Piece of Pi
+   2   8246 Sparacello       Lucy             NO     34    32                66    SPXYZ Affairs
+   4   8943 Ramesh           Vedant           JF     32    28                60    Maxes and the Crew
+   4   9067 Radish           Felix            NO     24    36                60    St. Philip Neri - Hynes
+   4   8667 Alphonso         Arabella         SB     30    30                60    Piece of Pi
+   4   8331 Sundar           Neil             CM     24    36                60    SA Prop Panthers
+   8   8157 Ishar            Harman           NR     26    32                58    Northville Legends
+   8   8788 Su               Justin           CC     30    28                58    MNCCS Academic Memers
+   8   8975 Cao              Ella             JF     32    26                58    Maxes and the Crew
+  11   8791 Wu               Brian            CC     32    24                56    MNCCS Little Keeds
+  11   8112 Watson           Bryce            SB     26    30                56    Piece of Pi
+  11   8424 Jayasundera      Nilshan          AA     30    26                56    Nacho Average Team
+  14   8253 Wever            James            NO     28    26                54    SPXYZ Affairs
+  14   8926 Sharma           Vihaan           AA     24    30                54    Iconic
+  14   8444 Patil            Arav             PB     26    28                54    Prop, Paper, Scissors
+  14   8670 Sibal            Ian              SB     18    36                54    Piece of Pi
+  14   8779 Chen             Daniel           CC     28    26                54    MNCCS Detroyers
+  19   8678 Brocklehurst     Penn             LV     22    30                52    Deciphercons
+  19   8136 Lowry            Kaleb            HI     24    28                52    Deciphercons
+  19   8102 Hoovler          Karissa          LV     28    24                52    Can't Stop Prop
+  19   8045 Donnelly         Abby             GC     22    30                52    PA Lollipops
+  23   8802 Vimal            Ashwath          CM     18    32                50    SA Prop Big Brainers
+  23   8790 Wang             Brian            CC     22    28                50    MNCCS Little Keeds
+  23   8766 acosta           violet           SV     22    28                50    Monongahela Metaphors
+  23   8784 Ma               George           CC     22    28                50    MNCCS Victors
+  23   8024 Neal             Zachary          KC     22    28                50    PA Lollipops
+  23   8924 Wang             Kate             AA     20    30                50    Iconic
+  23   8617 DeCola           Charlotte        MN     28    22                50    Pittsburgh Post Hoc
+  30   8661 Murphy           Lincoln          FR     26    22                48    BCAGL No Technique
+  30   8805 Kumaresan        Yakshitha        CM     26    22                48    SA Prop Big Brainers
+  30   8786 Liu              Andrew           CC     20    28                48    MNCCS Detroyers
+  30   8772 browne           emily            SV     22    26                48    Allegheny Abstract Terms
+  30   8224 Hodgdon          Hannah           NO     28    20                48    SPXYZ Affairs
+  30   8781 Jin              Yiheng           CC     26    22                48    MNCCS Little Keeds
+  30   8710 Smith            Sophia           KC     24    24                48    Deciphercons
+  37   8069 Tennant          Patrick          WM     24    22                46    PA Prop Pros
+  37   8925 Lee              Jaeyoung         AA     32    14                46    Iconic
+  37   8156 Mahngar          Navraj           NR     16    30                46    Northville Legends
+  37   8768 zimmerman        breanna          SV     28    18                46    Pittsburgh Post Hoc
+  37   8642 Haag             Elli             GC     24    22                46    PA Lollipops
+  37   8336 Pradeep          Adhvik           CM     22    24                46    SA Prop Panthers
+  37   8785 Li               Dandy            CC     20    26                46    MNCCS Detroyers
+  37   8152 Jin              Eric             NR     24    22                46    Northville Legends
+  45   8619 Hawk             Kaitlynn         MN     24    20                44    Pittsburgh Post Hoc
+  45   8793 Wu               Jayden           CC     20    24                44    MNCCS Victors
+  45   8046 Hatfield         Graham           GC     20    24                44    PA Lollipops
+  45   8681 Becki            Quinten          LV     20    24                44    Can't Stop Prop
+  45   8801 Jaganathan       Aayush           CM     24    20                44    SA Prop Team 3
+  45   8714 Serafine         Andrew           KC     26    18                44    Can't Stop Prop
+  51   8339 Ma               Bryce            CM     12    30                42    SA Prop Panthers
+  51   8799 Dasu             Vani             CM     18    24                42    SA Prop Panthers
+  51   8720 Giocondo         Blake            BU     22    20                42    PA Prop Pros
+  51   8206 Bartlett         Lucie            NO     22    20                42    St. Philip Neri - Hynes
+  51   8621 Strickland       Jonah            MN     18    24                42    Monongahela Metaphors
+  51   8639 Douds            Aaron            GC     20    22                42    PA Prop Pros
+  51   8995 He               Heidi            NR     26    16                42    Northville Legends
+  51   8809 Hauser           Trisha           LA     24    18                42    PA Lollipops
+  51   8669 Mitchell         Karter           SB     24    18                42    Piece of Pi
+  60   8890 Chan             Katherine        PB     12    28                40    Difficulty
+  60   8931 He               Andy             AA     18    22                40    Nacho Average Team
+  60   8796 Dasu             Gita             CM     16    24                40    SA Prop Big Brainers
+  60   8446 Rajesh           Ashwath          PB     16    24                40    Prop, Paper, Scissors
+  60   8311 Fontaine         Michael          BE     34     6                40    BCAGL No Technique
+  60   8285 Kopchinsky       Eli              SV     20    20                40    Pittsburgh Post Hoc
+  66   8240 Petrov           Evangelina       NO     18    20                38    St. Philip Neri - Hynes
+  66   8220 Ferreras         Connor           NO     22    16                38    Christian Brothers
+  66   8794 Xie              Ella             CC     22    16                38    MNCCS Academic Memers
+  66   8421 Chen             Varick           AA      8    30                38    Nacho Average Team
+  66   8215 Dimm             Henry            NO     20    18                38    Christian Brothers
+  66   8338 Vemuganti        Srithan          CM     20    18                38    SA Prop Panthers
+  66   8789 Tang             Sophie           CC     14    24                38    MNCCS Victors
+  66   8749 Sambol           Rohn             MO     24    14                38    PA Prop Pros
+  66   8615 Jack             Denton           MN     28    10                38    Youghiogheny Straw Men
+                                                                                                    Page 2 of 4
+                                  2023 AGLOA National Tournament
+                              Elementary Division Propaganda Standings as of 4/22/2023 1:51:11PM
+ 66   8701 Yuhasz               Corbin           CV     16    22                38    BCAGL Faulty Analogies
+ 76   8891 Chen                 Zean             PB     20    16                36    Difficulty
+ 76   8889 Chacon               Zoe              PB     16    20                36    Prop, Paper, Scissors
+ 76   8693 Yungwirth            Jonathan         AV     24    12                36    Monongahela Metaphors
+ 76   8770 jacisin              ella anne        SV     10    26                36    Carnegie Concurrency
+ 76   8980 Brown                Jaiden           DT     22    14                36    Detroit Bates Little Birdies
+ 76   8997 Liang                Andrew           NR     20    16                36    Northville Anonymous
+ 76   8718 Haug                 Maverick         KC     20    16                36    Deciphercons
+ 76   8792 Wu                   Eric             CC     26    10                36    MNCCS Detroyers
+ 76   9029 Campbell             Ja'Mya           DT     26    10                36    Detroit Mackenzie It's All About The Foo
+ 76   8783 Li                   Arthur           CC     12    24                36    MNCCS Academic Memers
+ 86   8437 Akbulut              Zeynep           PB     16    18                34    Prop, Paper, Scissors
+ 86   8927 Sivaramakrishnan     Siddharth        AA     20    14                34    Iconic
+ 86   8848 McGraw               Jamie            BE     18    16                34    BCAGL No Technique
+ 86   8214 Delbert              Holden           NO     24    10                34    Christian Brothers
+ 86   9000 Babichev             Artem            NR     10    24                34    Northville Anonymous
+ 86   8133 Neilson              Joe              MN     20    14                34    Carnegie Concurrency
+ 86   8135 Malhi                Kabir            HI     20    14                34    Deciphercons
+ 86   8173 Harpine              Tyler            AV     22    12                34    Youghiogheny Straw Men
+ 86   8281 Esni                 Rahdin           SV     16    18                34    Pittsburgh Post Hoc
+ 86   9068 Hinrichs             Rachel           NO     14    20                34    Go BOLD or Go Home
+ 86   8780 Gu                   Jasper           CC     18    16                34    MNCCS Little Keeds
+ 97   8771 padgelek             lila rebecca     SV     16    16                32    Allegheny Abstract Terms
+ 97   8898 Perez                Jasmine          PB     12    20                32    Difficulty
+ 97   8787 Luo                  Katie            CC     14    18                32    MNCCS Detroyers
+ 97   8334 Chowdhary            Rishi            CM     16    16                32    SA Prop Team 3
+ 97   8945 Triplett             Max              JF      8    24                32    Maxes and the Crew
+ 97   8775 Bai                  Chloe            CC     12    20                32    MNCCS Victors
+ 97   8618 Conley               Allison          MN     14    18                32    Allegheny Abstract Terms
+ 97   8803 Vignesh              Kavin            CM     16    16                32    SA Prop Big Brainers
+105   8420 Wang                 Benjamin         AA     12    18                30    Nacho Average Team
+105   8251 Truxillo             Jude             NO     24     6                30    Christian Brothers
+105   8807 Sridhar              Krish            CM     18    12                30    SA Prop Big Brainers
+105   8316 Boser                Amelia           BE     14    16                30    BCAGL Inconceivables
+105   8849 Farmer               Julian           BE     20    10                30    BCAGL Non Sequitur
+110   9063 Denning              Mercie           NO      8    20                28    SPXYZ Affairs
+110   8694 PaterGriggle         Tony             AV     14    14                28    Youghiogheny Straw Men
+110   8928 Chowdhury            Priyam           AA     12    16                28    Iconic
+110   8323 Sutter               Cooper           BE     18    10                28    2 BCAGL + 2 PB + 1 Detroit El Prop Indiv
+110   8721 Floris               Easton           BU     16    12                28    SA Prop Team 3
+110   8449 Sundaram             Anishaa          PB     18    10                28    Prop, Paper, Scissors
+110   8315 Keber                Mikenna          BE     18    10                28    BCAGL Non Sequitur
+110   8782 Kou                  Jessica          CC      8    20                28    MNCCS Victors
+118   8858 Peabody              Mason            BE     12    14                26    BCAGL The Panel
+118   8777 Cao                  Callie           CC     12    14                26    MNCCS Academic Memers
+118   8845 Bragg                Gabe             BE     18     8                26    BCAGL Inconceivables
+118   8896 Muvuti               Zane             PB     12    14                26    Difficulty
+118   8984 Parks                Raymond          DT     18     8                26    Detroit Bates Little Birdies
+118   8874 Milburn              Brett            ML     18     8                26    Carnegie Concurrency
+118   8769 takac                kathryn          SV     10    16                26    Youghiogheny Straw Men
+118   8309 Eastman              Molly            BE     18     8                26    BCAGL Faulty Analogies
+126   8716 Saylor               Xander           KC     14    11                25    We Will Propably Lose
+127   8810 Kickasola            Micah            BX     22     2                24    BCAGL Faulty Analogies
+127   8853 Gutierrez            Marisol          BE     18     6                24    BCAGL Degrees and Titles
+127   8817 Weir                 Lincoln          BL     14    10                24    BCAGL Faulty Analogies
+127   8844 O'Neill              Emmett           BE     20     4                24    BCAGL Tabloid Thinkers
+127   8865 Schoenberger         Alexander        BE     12    12                24    BCAGL The Panel
+127   8862 O'Leary              Owen             BE      8    16                24    BCAGL Tabloid Thinkers
+127   8086 Fisher               Peyton           ME     14    10                24    Can't Stop Prop
+127   8726 Adelee               Akin             BX     14    10                24    BCAGL Inconceivables
+127   8778 Cao                  Rosie            CC     12    12                24    MNCCS Little Keeds
+127   8870 Taylor               Luke             NB     16     8                24    BCAGL No Technique
+137   8836 Childers             Lila             ME     20     2                22    Can't Stop Prop
+137   9030 Davis                Justice          DT     12    10                22    Detroit Mackenzie It's All About The Foo
+137   8312 Berenbrok            Jack             BE      8    14                22    BCAGL No Technique
+137   8897 Park                 Mason            PB     24    -2                22    2 BCAGL + 2 PB + 1 Detroit El Prop Indiv
+137   8795 Zhou                 Jolena           CC     10    12                22    MNCCS Academic Memers
+137   8761 meeder               alexander        SV     18     4                22    Monongahela Metaphors
+137   8998 Patel                Vindhya          NR     12    10                22    Northville Anonymous
+137   8895 Mishra               Aadiv            PB      6    16                22    2 BCAGL + 2 PB + 1 Detroit El Prop Indiv
+137   9069 Morice               Monticello       NO      8    14                22    Go BOLD or Go Home
+146   8806 Radeev               Mahathi          CM      4    16                20    SA Prop Team 3
+146   9065 Bertucci             Lily             NO     18     2                20    St. Philip Neri - Hynes
+146   8750 Bshero               Molly            MO      6    14                20    PA Prop Pros
+146   8765 kaye                 brennan          SV     16     4                20    Monongahela Metaphors
+                                                                                                       Page 3 of 4
+                                 2023 AGLOA National Tournament
+                             Elementary Division Propaganda Standings as of 4/22/2023 1:51:11PM
+146   8861 Hannah              Natalie          BE      4    16                20    BCAGL Tabloid Thinkers
+146   8767 morley              eliza            SV     16     4                20    Carnegie Concurrency
+146   9071 Wiggins             Trip             NO     16     4                20    Go BOLD or Go Home
+146   8425 Iyer                Arjun            AA      2    18                20    Nacho Average Team
+154   8695 Innocent            Rania            AV     10     8                18    Carnegie Concurrency
+154   8946 Troung              Lucas            JF      0    18                18    Maxes and the Crew
+154   8763 sloan               luke             SV      4    14                18    Allegheny Abstract Terms
+154   8999 Geng                Landen           NR      8    10                18    Northville Anonymous
+154   8996 Luan                Tim              NR     12     6                18    Northville Anonymous
+154   8847 Rodgers             Henry            BE     14     4                18    BCAGL Degrees and Titles
+154   8944 Cardinale           Max              JF     18     0                18    Maxes and the Crew
+154   9035 Perry               Alyssa           DT      8    10                18    Detroit Mackenzie It's All About The Foo
+162   8852 Honey               Logan            BE     10     6                16    BCAGL The Panel
+162   8850 Kudritz             Lila             BE      4    12                16    BCAGL The Panel
+162   9046 Slinin              Ellie            PH      2    14                16    PTC First Class
+162   8310 Selepec             Jackson          BE     14     2                16    BCAGL Non Sequitur
+162   9031 Horne               Michelle         DT      8     8                16    Detroit Mackenzie It's All About The Foo
+162   9070 Spreen              Aubrey           NO      8     8                16    Go BOLD or Go Home
+162   9040 Barber              Clark            PH     12     4                16    PTC First Class
+162   9062 Bertucci            Andrew           NO     22    -6                16    SPXYZ Affairs
+162   8322 Anderson            Daniel           BE      4    12                16    BCAGL Non Sequitur
+162   8751 Smith               Kase             MO      8     8                16    We Will Propably Lose
+172   8846 Daskalakis          Gia              BE     10     4                14    BCAGL Degrees and Titles
+172   8764 sbrolla             alexander        SV      8     6                14    Allegheny Abstract Terms
+172   9066 Piazza              Nicholas         NO     14     0                14    St. Philip Neri - Hynes
+172   9064 Balash              Jeffrey          NO     12     2                14    Christian Brothers
+172   8842 Jurick              Charlotte        BE     12     2                14    BCAGL Degrees and Titles
+177   8041 Woods               Christian        BL      4     8                12    BCAGL The Panel
+177   9045 Craig               Jules            PH      6     6                12    3 PTC Superstars
+177   9072 Gubert              Cameron          NO      8     4                12    Go BOLD or Go Home
+177   8916 Maharajan           Moorthy          SV      6     6                12    Youghiogheny Straw Men
+177   8854 Kuntz               Micah            BE     12                      12    BCAGL Degrees and Titles
+177   8859 Ornelas             Carmelita        BE      6     6                12    BCAGL Inconceivables
+183   8704 Wallace             Brookelyn        CV      6     4                10    BCAGL Non Sequitur
+183   8989 Angeles             Dayana           DT     10     0                10    Detroit Bennett Eagles
+183   8314 Rader               Ryland           BE     14    -4                10    BCAGL Inconceivables
+183   9041 Tonda               Mara             PH      4     6                10    3 PTC Superstars
+187   8851 Bixler              Liliana          BE      2     6                 8    BCAGL Tabloid Thinkers
+187   8992 Montaivo            Angel            DT      0     8                 8    Detroit Bennett Eagles
+187   8747 Paladino            Brayden          MO      6     2                 8    We Will Propably Lose
+187   8703 Harcar              Lina             CV      4     4                 8    BCAGL Tabloid Thinkers
+187   9042 Tonda               Sara             PH      2     6                 8    3 PTC Superstars
+192   8804 Byadagi             Anagha           CM      0     6                 6    SA Prop Team 3
+192   9039 Prather             Jonethan         PH      6     0                 6    PTC First Class
+192   8818 Hill                Madi             BL      2     4                 6    BCAGL Faulty Analogies
+192   8990 McCoy               Michael          DT      2     4                 6    Detroit Bennett Eagles
+196   8838 Ahmad               Idris            DT     12    -8                 4    Detroit Bates Little Birdies
+197   9044 White               Allie            PH      2     0                 2    PTC First Class
+197   8819 Martin              Layla            BL      2     0                 2    2 BCAGL + 2 PB + 1 Detroit El Prop Indiv
+197   8899 Sambangi            Poojit           PB     -4     6                 2    Difficulty
+197   8979 Alva-Wies           Emmanuel         DT      6    -4                 2    Detroit Bates Little Birdies
+201   8559 Gutierrez           Edgar            DT      2    -2                 0    Detroit Bennett Eagles
+201   8993 Fuerte Gonzalez     Sherlin          DT      0     0                 0    2 BCAGL + 2 PB + 1 Detroit El Prop Indiv
+201   9043 Brantley            Morgan           PH     -2     2                 0    PTC First Class
+204   8746 Stratton            Luke             MO     -2     0                -2    We Will Propably Lose
+205   8821 Leckwart            Jacob            MO     -4    -2                -6    We Will Propably Lose
+205   9036 Tate                Ladell           DT     -6     0                -6    Detroit Mackenzie It's All About The Foo
+207   8991 Ramirez-Mas         Darlene          DT      2   -10                -8    Detroit Bennett Eagles
+208   8981 Glenn               Wesley           DT     -6    -4               -10    Detroit Bates Little Birdies
+209   9115 Sarah               Prather          PH    -12     0               -12    3 PTC Superstars
+
+
+
+
+                                                                                                      Page 4 of 4
+

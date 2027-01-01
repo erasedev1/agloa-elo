@@ -1,0 +1,102 @@
+                    2023 AGLOA National Tournament
+                    Senior Division Theme Standings as of 4/23/2023 8:45:34PM
+Section: A
+Rank  ID Team Name                                                GEO  1   2      3       4 Total
+  1 2828 We Devour                                                AA 312 138                  450
+  2 2820 Sparky and the Rat Pack                                  IU 304 128                  432
+  3 2806 The Soviet Union                                         PB 284 120                  404
+  4 2876 Stalin Grads                                             WP 258 144                  402
+  5 2829 We Stay Hungry                                           AA 286 78                   364
+  6 2713 BCAGLThrill Riders                                       BV 300 60                   360
+  7 2807 The United States                                        PB 278 53                   331
+  8 2877 FE Curtain                                               WP 242 57                   299
+  9 2878 Death Strip                                              WP 214 52                   266
+ 10 2714 BCAGL Cold Warriors                                      BV 216 48                   264
+ 11 2879 Stogies of Churchill                                     WP 176 65                   241
+ 12 3002 Detroit Renaissance The Lost Chapter                     DT 228   9                  237
+ 13 2715 BCAGL Meltdown                                           BV 166 24                   190
+ 14 2989 Detroit Cass Endgame                                     DT 156 -30                  126
+ 15 3004 Detroit Renaissance The X Factor                         DT 126 -10                  116
+
+
+
+
+                                                                                Page 1 of 2
+                               2023 AGLOA National Tournament
+                               Senior Division Theme Standings as of 4/23/2023 8:45:34PM
+Rank    ID LAST                FIRST             GEO   1    2    3      4 Total Team
+  1    8912 Narayanan          Aditya          PB    64    57             121   The Soviet Union
+  2    1114 Hohmann            Molly           GC    58    51             109   Sparky and the Rat Pack
+  3    1985 Bailey             Karlie          HK    42    63             105   Stalin Grads
+  4    8527 Tang               Jennifer        AA    62    42             104   We Devour
+  5    1791 Varkey             Tony            AA    64    33              97   We Devour
+  6    8436 Holst              Mason           AA    64    30              94   We Stay Hungry
+  7    7043 Motter             Carlito         FK    70    21              91   Sparky and the Rat Pack
+  8    8051 Morrison           Kade            OC    66    24              90   Sparky and the Rat Pack
+  8    7210 Lee                David           AA    66    24              90   We Devour
+ 10     232 Brown              Justy           GC    56    33              89   Sparky and the Rat Pack
+ 11    8911 Morales            Piero           PB    64    24              88   The Soviet Union
+ 11    6816 Woods              Andrew          BL    64    24              88   BCAGLThrill Riders
+ 13    1722 Osborne            Brandon         BE    66    21              87   BCAGL Cold Warriors
+ 13    7461 Sapp               Caleb           KC    60    27              87   Stogies of Churchill
+ 15    8434 Chen               Ryan            AA    64    21              85   We Stay Hungry
+ 16    8914 Senzon             Makena          PB    52    32              84   The United States
+ 16    2526 Meza               Alfredo         AA    60    24              84   We Devour
+ 18    8711 Codispot           Trey            KC    62    20              82   Stogies of Churchill
+ 18    2673 Grave de Peralta   Ava             PB    64    18              82   The Soviet Union
+ 20    7108 Khazanchi          Ria             MA    56    24              80   Stalin Grads
+ 21    7104 Bhanushali         Krushna         MA    54    21              75   Stalin Grads
+ 21     705 Shavit             Simon           AA    60    15              75   We Devour
+ 23    8709 Yu                 Christian       CV    66     8              74   BCAGLThrill Riders
+ 24    7107 D'Aniello          Meghan          MA    58    15              73   Stalin Grads
+ 24    7225 Chen               David           AA    58    15              73   We Stay Hungry
+ 26    8712 Hiles              Tyler           KC    54    18              72   Stogies of Churchill
+ 27    7610 Garrett            Reed            BE    58    13              71   BCAGLThrill Riders
+ 28    8266 Raghavan           Anish           MA    48    21              69   Stalin Grads
+ 28    2291 Guduru             Kaveri          MA    54    15              69   FE Curtain
+ 30    2498 Weinberg           Jessica         PB    50    18              68   The United States
+ 30    7531 Eicholtz           Dominic         BL    56    12              68   BCAGLThrill Riders
+ 30    7612 Wooley             Olivia          BE    54    14              68   BCAGL Cold Warriors
+ 33    8435 Garcia             Bruno           AA    64     3              67   We Stay Hungry
+ 34    7882 Manteau            Andrew          HK    54    12              66   FE Curtain
+ 34    8645 Pletcher           Ethan           HW    46    20              66   BCAGL Meltdown
+ 36    7105 Surapaneni         Aarav           MA    40    24              64   Death Strip
+ 36    8909 Casal              Alex            PB    58     6              64   The United States
+ 36    6913 Kindig             Dennis          MN    52    12              64   FE Curtain
+ 39    8292 Hatfield           Alex            HK    48    14              62   Death Strip
+ 39    7505 Starr              Madison         MA    44    18              62   Death Strip
+ 41    1298 McGee              Nathan          HW    48    12              60   BCAGL Meltdown
+ 42    8915 Villacrusis        Caitlin         PB    68    -9              59   The United States
+ 42    7659 DAWSON-HORN        KIAHNA          DT    56     3              59   Detroit Renaissance The Lost Chapter
+ 42    8017 Cunning            Travis          BF    56     3              59   BCAGLThrill Riders
+ 45    8469 Levy               Nate            PB    52     6              58   The Soviet Union
+ 46    8910 Dorcelus-Cetoute   Samuel          PB    50     6              56   The United States
+ 47    7403 King               Cameron         PB    40    15              55   The Soviet Union
+ 48    7625 Wood               Callie          HK    42    12              54   FE Curtain
+ 49    1865 Amon               Carly           LV    54    -1              53   Sparky and the Rat Pack
+ 50    7179 Gregory            Antonio         DT    52     0              52   Detroit Renaissance The Lost Chapter
+ 51    8200 Harrison           Marlin          DT    38    12              50   Detroit Renaissance The Lost Chapter
+ 52    8263 Ellis              Savannah        MA    40     6              46   FE Curtain
+ 53    7671 Gopal              Aakash          AA    36     9              45   We Stay Hungry
+ 54    8698 Pulivarthi         Srita           MA    52    -8              44   Death Strip
+ 54    9047 Lindsey-Lacey      Antonio         DT    40     4              44   Detroit Renaissance The X Factor
+ 56    8515 Walker             Arielle         DT    34     9              43   Detroit Cass Endgame
+ 56    7129 Holman             Byron           DT    46    -3              43   Detroit Renaissance The X Factor
+ 56    7134 LEWIS              ISAIAH          DT    34     9              43   Detroit Renaissance The Lost Chapter
+ 59    6847 Turyan             Gracie          BE    30    12              42   BCAGL Cold Warriors
+ 60    8722 Stroupe            Aleaya          BX    44    -3              41   BCAGL Cold Warriors
+ 61    8291 Schwer             Leila           HK    30     4              34   Death Strip
+ 62    6855 Maize              Audrey          BE    42    -9              33   BCAGL Meltdown
+ 62    8202 Dieng              Mafary          DT    48   -15              33   Detroit Renaissance The Lost Chapter
+ 64    8201 Gordon             Tayshawn        DT    32     0              32   Detroit Renaissance The X Factor
+ 65    6861 Rice               Nora            BX    30     1              31   BCAGL Meltdown
+ 65    9017 Lane               Zania           DT    48   -17              31   Detroit Cass Endgame
+ 67    2006 Michalik           Audrey          BX    22     4              26   BCAGL Cold Warriors
+ 68    9013 Hardges            Jayla           DT    30   -12              18   Detroit Cass Endgame
+ 69    8516 Wakil              Mohammad        DT    24    -7              17   Detroit Cass Endgame
+ 69    8520 Butler-Dawson      Azar            DT    20    -3              17   Detroit Cass Endgame
+ 71    9038 Allen              Jayden          DT     8   -11              -3   Detroit Renaissance The X Factor
+
+
+                                                                                                Page 2 of 2
+

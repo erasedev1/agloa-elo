@@ -1,0 +1,42 @@
+                                                 Academic Games National Championships
+             Elementary DIVISION SWEEPTAKES RESULTS
+#Teams Playing Each game: E(44) O(35) L(29) P(49) M(42) A(28) W(0) C(34)
+
+Place ID       GEO   Team Name(s)                            Math (Score)    LA (Score)   SS (Score)   4th (Score)   Total
+    1 3968    (CC) MNCCS Kec Outs                            E(1)            L(1)         A(2)         O(2)            6.0
+                    Emma Liu
+                    Annie Xu
+                    Leo Xia
+                    Leo Tu
+                    Gavin Shi
+    2 3954    (AA) Butter Chicken Curie                      O(1)            L(2.5)       M(7)         E(2)           12.5
+                    Alexander Lu
+                    Alex Chen
+                    Olivia Yim
+                    Shaun Zhu
+                    Jyothsana Subbu Arumugam
+    3 3614    (NO) NOAGL Appeal to Victory                   O(4.5)          P(2)         M(1)         E(6)           13.5
+                    Langston Jones
+                    Charles Kirchem
+                    Nicolo Morice
+                    Elliot Stein
+                    Marie Rivenburgh
+    4 3996    (NR) Northville Six Sevennn                    E(4)            L(4)         A(9)         O(7)           24.0
+    5 3969    (CC) MNCCS Overweight Donuts                   O(3)            L(7)         M(13)        P(8)           31.0
+    6 4002    (SB) Team Name                                 E(5)            P(7)         M(12)        O(16.5)        40.5
+    7 3997    (NR) Northville Sigma Alphas                   O(9)            L(11)        A(11)        E(12)          43.0
+    8 3960    (AA) Chicken Sigma Masala                      E(9)            L(12.5)      M(9)         P(14)          44.5
+    9 3955    (AA) The Albert Finesteins                     O(6)            L(10)        M(21)        E(8)           45.0
+   10 3661    (NO) I'll Think About It                       O(14)           P(5)         M(3)         E(24.5)        46.5
+   11 4013    (DT) Bunche/Chrysler The Mathematicians
+                                                   O(16.5)                   P(24)        A(6)         C(3)           49.5
+   12 3970    (CC) MNCCS Factorials                          O(12)           P(10)        M(18)        L(12.5)        52.5
+   13 3958    (AA) Steam Supreme                             E(13.5)         P(18)        M(15)        C(12)          58.5
+   14 4001    (CM) Scholars GOAT                             E(26.5)         P(9)         M(11)        C(17.5)        64.0
+   15 3616    (NO) Atomic Bombs                              O(14)           P(23)        M(10)        E(21.5)        68.5
+   16 3957    (AA) Get Your Pi On                            E(10)           L(15.5)      M(27)        O(18.5)        71.0
+   17 4031    (PH) A Minor Vibe                              O(23.5)         P(37)        M(20)        C(15)          95.5
+   18 4010    (DT) Bunche/Chrysler Lightning Bolts O(27)                     P(38)        A(25)        C(7.5)         97.5
+   19 4032    (PH) No Cap, All Rizz                          E(33.5)         P(45)        M(37)        C(26)         141.5
+   20 4033    (PH) Lowkey Legends                            O(35)           P(48)        M(42)        E(41.5)       166.5
+

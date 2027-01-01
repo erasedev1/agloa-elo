@@ -1,0 +1,34 @@
+                                              Academic Games National Championships
+              Junior DIVISION SWEEPTAKES RESULTS
+#Teams Playing Each game: E(22) O(19) L(13) P(28) M(20) A(19) W(0) C(20)
+
+Place ID     GEO   Team Name(s)                           Math (Score)    LA (Score)   SS (Score)   4th (Score)   Total
+    1 2831   (AA) One Jennifer Short                      O(1)            L(2)         A(1)         P(2)           6.0
+                   Andy Xu
+                   Rogan Geyer
+                   Jessica Wu
+                   Lucas Long
+                   Jayeun Lee
+    2 3000   (JF) DR. WAC                                 O(2)            L(1)         M(2)         E(4)           9.0
+                   David Russo
+                   Amr Mohieldin
+                   Riya Reddy
+                   Christine Tseng
+                   Will Triplett
+    3 2663   (CC) MNCCS Elliptical Clause                 E(1)            L(3)         A(5)         O(4)          13.0
+                   Ada Gong
+                   Ella Zhang
+                   Huawei Ye
+                   Shenhao Deng
+                   Haochen Tian
+    4 3001   (JF) Think It Off                            O(5)            P(3)         M(5)         L(5)          18.0
+    5 2656   (SB) Kim's Cabinet                           O(3)            P(5)         M(3)         E(13.5)       24.5
+    6 3012   (NO) Negative Octuple Set                    E(2)            P(4)         M(10)        O(10)         26.0
+    7 2972   (JF) Prop is an Opp                          E(6.5)          L(6)         M(9)         O(7)          28.5
+    8 3011   (NO) Sacred Heart                            O(6)            P(8)         M(7)         E(11.5)       32.5
+    9 2984   (NR) Northville Bongos                       E(3)            P(13)        A(6)         O(11.5)       33.5
+   10 2990   (DT) Detroit Cass No Way Home                E(5)            L(8)         M(15)        O(14)         42.0
+   11 3006   (DT) Detroit Renaissance The Next Chapter
+                                                  E(11.5)                 L(7)         A(17)        C(7)          42.5
+   12 2991   (DT) Detroit Cass Far From Home              O(15.5)         L(11.5)      A(19)        C(14)         60.0
+

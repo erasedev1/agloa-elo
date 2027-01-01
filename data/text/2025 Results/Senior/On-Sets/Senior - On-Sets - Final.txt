@@ -1,0 +1,284 @@
+                         2025 AGLOA National Tournament
+                         Senior Division On-Sets Standings as of 4/27/2025 8:12:11AM
+Section: A
+Rank     ID Team Name                                                      GEO          1    2     3       4 Total
+   1   3995 NBA Bryce Youngboys                                            AA          25   30    28      26   109
+   2   3604 NOAGL SR                                                       NO          23   23    27      24    97
+   3   3983 Appeal to Practical Lebronsequences                            JF          25   20    30      20    95
+   4   3790 Better Call Null                                               WP          21   20    17      26    84
+   5   3924 V-Jeff                                                         IU          18   21    15      21    75
+   5   4016 Cass Tech Multiple Opps                                        DT          17   19    18      21    75
+   7   4014 RRHS Justice League                                            RR          20   14    16      15    65
+   8   4029 3 MI + 1 Grove City OS Combo                                   DT          15   18    15      14    62
+   9   4015 RRHS Doom Patrol                                               RR          14   13    12      11    50
+
+Section: B
+Rank     ID Team Name                                                      GEO          1    2     3       4 Total
+   1   3982 Rod's Beard                                                    JF          23   28    28      29   108
+   2   3967 MNCCS Zhangerangs                                              CC          23   26    28      26   103
+   3   4012 Teddy's Rough Riders                                           SB          25   24    22      26    97
+   4   3994 Quad Aces, Jack Kicker                                         AA          29   24    19      20    92
+   5   3972 Northville LeBongo                                             NR          22   23    26      19    90
+   6   4027 Renaissance Goooooooaaaall Set!!!                              DT          17   20    22      26    85
+   7   3925 The Frame Shifters                                             IU          22   20    18      19    79
+   8   3791 PA OS Senior Combo                                             WP          20   18    16      16    70
+   9   4019 Cass/Southeastern You good, Bro?                               DT          14   18    16      17    65
+   9   3998 Detroit UPAD Stay Out of It                                    UH          17   13    20      15    65
+  11   4005 RRHS Teen Titans                                               RR          15   15    14      16    60
+  12   4018 RRHS Infiity Inc                                               RR           7    4     5       5    21
+
+
+
+
+                                                                                                 Page 1 of 5
+                                 2025 AGLOA National Tournament
+                                 Senior Division On-Sets Standings as of 4/27/2025 8:12:11AM
+Rank     ID LAST                  FIRST              GEO     1     2      3    4 Total Team
+   1    8063   Meng               Xuncheng        CC       6    6     6    6     24   MNCCS Zhangerangs
+   2    7703   Reddy              Riya            JF       6    6     6    6     24   Rod's Beard
+   3    8426   Lee                Jayeun          AA       6    6     6    6     24   NBA Bryce Youngboys
+   4    7228   Xu                 Andy            AA       6    6     6    5     23   NBA Bryce Youngboys
+   4    7717   Zhang              Ella            CC       6    6     6    5     23   MNCCS Zhangerangs
+   4    7562   Kim                Timothy         JF       6    6     6    5     23   Rod's Beard
+   7    8232   McCammon           Cate            NO       5    5     6    6     22   NOAGL SR
+   7    7728   Lee                Victoria        CC       4    6     6    6     22   MNCCS Zhangerangs
+   7    6880   Sridhar            Akshita         NO       4    6     6    6     22   NOAGL SR
+   7    7670   Wu                 Jessica         AA       6    6     6    4     22   NBA Bryce Youngboys
+   7    9577   Wu                 Vincent         JA       5    6     5    6     22   3 MI + 1 Grove City OS Combo
+  12    8542   Lian               Winnie          JA       6    4     6    5     21   Quad Aces, Jack Kicker
+  12    7165   Lieu               Hanson          JF       5    4     6    6     21   Appeal to Practical Lebronsequences
+  12    8401   Tseng              Christine       JF       5    6     4    6     21   Rod's Beard
+  12    8527   Tang               Jennifer        AA       6    6     3    6     21   Quad Aces, Jack Kicker
+  12    7579   Meyers             Trey            SB       6    6     6    3     21   Teddy's Rough Riders
+  12    7889   Roussell           Kevin           SB       6    3     6    6     21   Teddy's Rough Riders
+  12    8978   Wen                Hannah          JF       4    6     6    5     21   Appeal to Practical Lebronsequences
+  19    7669   Geyer              Rogan           AA       2    6     6    6     20   NBA Bryce Youngboys
+  19    8930   Wang               Jeffrey         AA       5    6     4    5     20   NBA Bryce Youngboys
+  19    8982   Triplett           Will            JF       2    6     6    6     20   Rod's Beard
+  19    8507   Piper              Darius          DT       4    6     4    6     20   Renaissance Goooooooaaaall Set!!!
+  19    7349   Mohieldin          Amr             JF       4    4     6    6     20   Rod's Beard
+  24    8247   Stein              Amelia          NO       6    6     4    3     19   NOAGL SR
+  24    9177   Byrne              Owen            ML       6    6     4    3     19   Better Call Null
+  24    8380   Akinyemi           Iyi             NR       5    5     6    3     19   Northville LeBongo
+  24    7701   Gandhi             Arav            JF       6    2     6    5     19   Appeal to Practical Lebronsequences
+  24    7626   Wood               Maxwell         HK       3    4     6    6     19   Better Call Null
+  24    7580   Quintanilla        Kimberly        SB       4    6     3    6     19   Teddy's Rough Riders
+  24    7887   Miller             Christian       SB       5    6     2    6     19   Teddy's Rough Riders
+  31    7641   Budaraju           Ramya           NR       4    6     4    4     18   Northville LeBongo
+  31    7821   Rowles             Dominic         ML       4    5     4    5     18   PA OS Senior Combo
+  31    7465   Rodgers            Liam            KC       4    4     5    5     18   PA OS Senior Combo
+  31    8307   Reddy              Rohit           NR       4    4     6    4     18   Northville LeBongo
+  31    7449   Terk               Ezra            NO       4    2     6    6     18   NOAGL SR
+  31    9660   Clement            Olaoluwa        DT       4    5     3    6     18   Renaissance Goooooooaaaall Set!!!
+  31    8306   Chattopadhyay      Rehaan          NR       5    5     4    4     18   Northville LeBongo
+  31    9967   Manica             Kaivon          UH       6    2     4    6     18   Detroit UPAD Stay Out of It
+  31    7250   Ramage             Victoria        MO       6    3     5    4     18   The Frame Shifters
+  31    8528   McConico           Ava             DT       3    4     6    5     18   Renaissance Goooooooaaaall Set!!!
+  31    7927   Contreras          Connor          MO       6    5     3    4     18   The Frame Shifters
+  31    9016   Jacy               Onanna          DT       6    4     4    4     18   Cass Tech Multiple Opps
+  31    8736   Bischof            Jarod           HK       6    4     2    6     18   Better Call Null
+  31    7929   Gangone            Trey            MO       2    5     6    5     18   The Frame Shifters
+  31    8414   Tandon             Neal            JF       4    6     6    2     18   Appeal to Practical Lebronsequences
+  46    8299   Iyengar            Sanyog          NR       4    3     6    4     17   Northville LeBongo
+  46    9979   Richmond           Grant           AA       6    3     4    4     17   Quad Aces, Jack Kicker
+  46    7581   Thomas             Kristion        SB       4    3     5    5     17   Teddy's Rough Riders
+  46    8053   Cao                Iris            CC       2    6     4    5     17   MNCCS Zhangerangs
+  46    7718   Ye                 Huawei          CC       5    2     6    4     17   MNCCS Zhangerangs
+  46   10024   Yimer              Mike            AA       5    5     4    3     17   Quad Aces, Jack Kicker
+  52    7925   Freet              Taylor          MO       3    5     3    5     16   V-Jeff
+  52    9662   Meadows            Toluwaleyi      DT       4    3     4    5     16   Renaissance Goooooooaaaall Set!!!
+  52    7619   McKinney           Mark            MO       2    6     2    6     16   V-Jeff
+  52    7154   Pushpagiri         Ashrith         JF       6    2     6    2     16   Appeal to Practical Lebronsequences
+  52    9018   Saeed              Zahid           DT       2    2     6    6     16   Cass Tech Multiple Opps
+  52    8828   Nguyen             Ethan           NO       4    4     5    3     16   NOAGL SR
+  52    8015   Chen               Ethan           AA       6    6     2    2     16   Quad Aces, Jack Kicker
+  52    9302   Moschillo          Grant           HI       4    4     4    4     16   V-Jeff
+  60    7487   Shaw               Christopher     GC       6    4     2    3     15   V-Jeff
+  60    8493   Caldwell           Jyon            RR       6    2     4    3     15   RRHS Justice League
+  60    8634   Krenzer            Brayden         GC       4    6     2    3     15   3 MI + 1 Grove City OS Combo
+  60    8176   Maxim              Sam             ML       2    4     3    6     15   Better Call Null
+  64    9999   Hawkins            Kobe            DT       2    4     4    4     14   Cass/Southeastern You good, Bro?
+  64    8504   Kimbrough          Nadia           DT       6    2     4    2     14   Cass/Southeastern You good, Bro?
+  64    8494   Williams-Watson    Trevarus        RR       4    2     4    4     14   RRHS Justice League
+  64    9111   Williams-Watson    Tabyius         RR       5    3     2    4     14   RRHS Teen Titans
+  64    9629   Rafa               Jannathul       DT       4    5     2    3     14   Cass Tech Multiple Opps
+  64    9019   Young              Morgan          DT       3    3     4    4     14   Cass Tech Multiple Opps
+  64    9080   Nelson             Aiden           UH       3    3     6    2     14   Detroit UPAD Stay Out of It
+  64    8132   Yorns              Peyton          MO       6    3     2    3     14   The Frame Shifters
+  64    8503   Horne              Shaun           DT       4    3     4    3     14   3 MI + 1 Grove City OS Combo
+  73    8293   Manteau            Clayton (Katie) HK       4    2     2    5     13   Better Call Null
+  73    9011   Gomez              Keiry           DT       2    3     2    6     13   Cass/Southeastern You good, Bro?
+                                                                                                    Page 2 of 5
+                                2025 AGLOA National Tournament
+                                Senior Division On-Sets Standings as of 4/27/2025 8:12:11AM
+  73     9010   Dallas           Brandee           DT      2     5    2     4      13   Cass Tech Multiple Opps
+  73     8537   McKinney         Donovan           RR      2     2    6     3      13   RRHS Teen Titans
+  73    10075   Steele           Sakari            RR      4     4    2     3      13   RRHS Teen Titans
+  73     8511   Ukomadu          Jeniffer          DT      2     2    5     4      13   Renaissance Goooooooaaaall Set!!!
+  73    10078   Gaddy            Dereck            RR      3     4    3     3      13   RRHS Justice League
+  73     7817   Lampus           Jack              KC      4     4    3     2      13   PA OS Senior Combo
+  81     9340   Shay             Reagan            MO      3     2    4     3      12   V-Jeff
+  81     9110   Dickerson        Carnell           RR      3     3    3     3      12   RRHS Justice League
+  81     9998   Crigler          Keyteana          DT      2     6    2     2      12   Cass/Southeastern You good, Bro?
+  81     9973   Sterling         Kenneth           UH      2     3    4     3      12   Detroit UPAD Stay Out of It
+  81    10000   Lillard          Malik             DT      2     3    4     3      12   Cass/Southeastern You good, Bro?
+  86     9576   Massey           Sarah             JA      2     3    4     2      11   3 MI + 1 Grove City OS Combo
+  86     9837   Shingledecker    Travis            FK      2     4    2     3      11   The Frame Shifters
+  86     9114   Smith            Dhondre           RR      3     3    3     2      11   RRHS Doom Patrol
+  86     9771   Wagner           Zane              HK      4     3    2     2      11   PA OS Senior Combo
+  86     9971   Kamps-Baker      Tajinee           UH      4     2    3     2      11   Detroit UPAD Stay Out of It
+  86    10068   Scott            Shanea            RR      4     3    2     2      11   RRHS Justice League
+  86    10071   Wiggins          Faith             RR      5     2    2     2      11   RRHS Infiity Inc
+  93     9145   Antol            Hunter            HK      4     2    2     2      10   PA OS Senior Combo
+  93     9109   Reese            Parris            RR      2     4    2     2      10   RRHS Teen Titans
+  93    10070   Harten           Tiye              RR      2     2    3     3      10   RRHS Infiity Inc
+  93    10076   Thomas           Tavion            RR      3     2    2     3      10   RRHS Doom Patrol
+  93    10077   Peoples          Amir              RR      4     2    2     2      10   RRHS Doom Patrol
+  93     9105   Pitts            Jaylen            RR      2     2    2     4      10   RRHS Teen Titans
+  93      351   Williams         Brandon           RR      2     4    2     2      10   RRHS Doom Patrol
+  93     9992   Williams         Vincent           UH      2     3    3     2      10   Detroit UPAD Stay Out of It
+ 101     9517   DeLoach          Christopher       RR      2     2    3     2       9   RRHS Doom Patrol
+Section: A
+Rank     ID Team Name                                                             GEO          1    2     3       4 Total
+   1   3995 NBA Bryce Youngboys                                                   AA          25   30    28      26   109
+   2   3604 NOAGL SR                                                              NO          23   23    27      24    97
+   3   3983 Appeal to Practical Lebronsequences                                   JF          25   20    30      20    95
+   4   3790 Better Call Null                                                      WP          21   20    17      26    84
+   5   3924 V-Jeff                                                                IU          18   21    15      21    75
+   5   4016 Cass Tech Multiple Opps                                               DT          17   19    18      21    75
+   7   4014 RRHS Justice League                                                   RR          20   14    16      15    65
+   8   4029 3 MI + 1 Grove City OS Combo                                          DT          15   18    15      14    62
+   9   4015 RRHS Doom Patrol                                                      RR          14   13    12      11    50
+
+Section: B
+Rank     ID Team Name                                                             GEO          1    2     3       4 Total
+   1   3982 Rod's Beard                                                           JF          23   28    28      29   108
+   2   3967 MNCCS Zhangerangs                                                     CC          23   26    28      26   103
+   3   4012 Teddy's Rough Riders                                                  SB          25   24    22      26    97
+   4   3994 Quad Aces, Jack Kicker                                                AA          29   24    19      20    92
+   5   3972 Northville LeBongo                                                    NR          22   23    26      19    90
+   6   4027 Renaissance Goooooooaaaall Set!!!                                     DT          17   20    22      26    85
+   7   3925 The Frame Shifters                                                    IU          22   20    18      19    79
+   8   3791 PA OS Senior Combo                                                    WP          20   18    16      16    70
+   9   4019 Cass/Southeastern You good, Bro?                                      DT          14   18    16      17    65
+   9   3998 Detroit UPAD Stay Out of It                                           UH          17   13    20      15    65
+  11   4005 RRHS Teen Titans                                                      RR          15   15    14      16    60
+  12   4018 RRHS Infiity Inc                                                      RR           7    4     5       5    21
+
+
+
+
+                                                                                                        Page 3 of 5
+                                 2025 AGLOA National Tournament
+                                 Senior Division On-Sets Standings as of 4/27/2025 8:12:11AM
+Rank     ID LAST                  FIRST              GEO     1     2      3    4 Total Team
+   1    8063   Meng               Xuncheng        CC       6    6     6    6     24   MNCCS Zhangerangs
+   2    7703   Reddy              Riya            JF       6    6     6    6     24   Rod's Beard
+   3    8426   Lee                Jayeun          AA       6    6     6    6     24   NBA Bryce Youngboys
+   4    7228   Xu                 Andy            AA       6    6     6    5     23   NBA Bryce Youngboys
+   4    7717   Zhang              Ella            CC       6    6     6    5     23   MNCCS Zhangerangs
+   4    7562   Kim                Timothy         JF       6    6     6    5     23   Rod's Beard
+   7    8232   McCammon           Cate            NO       5    5     6    6     22   NOAGL SR
+   7    7728   Lee                Victoria        CC       4    6     6    6     22   MNCCS Zhangerangs
+   7    6880   Sridhar            Akshita         NO       4    6     6    6     22   NOAGL SR
+   7    7670   Wu                 Jessica         AA       6    6     6    4     22   NBA Bryce Youngboys
+   7    9577   Wu                 Vincent         JA       5    6     5    6     22   3 MI + 1 Grove City OS Combo
+  12    8542   Lian               Winnie          JA       6    4     6    5     21   Quad Aces, Jack Kicker
+  12    7165   Lieu               Hanson          JF       5    4     6    6     21   Appeal to Practical Lebronsequences
+  12    8401   Tseng              Christine       JF       5    6     4    6     21   Rod's Beard
+  12    8527   Tang               Jennifer        AA       6    6     3    6     21   Quad Aces, Jack Kicker
+  12    7579   Meyers             Trey            SB       6    6     6    3     21   Teddy's Rough Riders
+  12    7889   Roussell           Kevin           SB       6    3     6    6     21   Teddy's Rough Riders
+  12    8978   Wen                Hannah          JF       4    6     6    5     21   Appeal to Practical Lebronsequences
+  19    7669   Geyer              Rogan           AA       2    6     6    6     20   NBA Bryce Youngboys
+  19    8930   Wang               Jeffrey         AA       5    6     4    5     20   NBA Bryce Youngboys
+  19    8982   Triplett           Will            JF       2    6     6    6     20   Rod's Beard
+  19    8507   Piper              Darius          DT       4    6     4    6     20   Renaissance Goooooooaaaall Set!!!
+  19    7349   Mohieldin          Amr             JF       4    4     6    6     20   Rod's Beard
+  24    8247   Stein              Amelia          NO       6    6     4    3     19   NOAGL SR
+  24    9177   Byrne              Owen            ML       6    6     4    3     19   Better Call Null
+  24    8380   Akinyemi           Iyi             NR       5    5     6    3     19   Northville LeBongo
+  24    7701   Gandhi             Arav            JF       6    2     6    5     19   Appeal to Practical Lebronsequences
+  24    7626   Wood               Maxwell         HK       3    4     6    6     19   Better Call Null
+  24    7580   Quintanilla        Kimberly        SB       4    6     3    6     19   Teddy's Rough Riders
+  24    7887   Miller             Christian       SB       5    6     2    6     19   Teddy's Rough Riders
+  31    7641   Budaraju           Ramya           NR       4    6     4    4     18   Northville LeBongo
+  31    7821   Rowles             Dominic         ML       4    5     4    5     18   PA OS Senior Combo
+  31    7465   Rodgers            Liam            KC       4    4     5    5     18   PA OS Senior Combo
+  31    8307   Reddy              Rohit           NR       4    4     6    4     18   Northville LeBongo
+  31    7449   Terk               Ezra            NO       4    2     6    6     18   NOAGL SR
+  31    9660   Clement            Olaoluwa        DT       4    5     3    6     18   Renaissance Goooooooaaaall Set!!!
+  31    8306   Chattopadhyay      Rehaan          NR       5    5     4    4     18   Northville LeBongo
+  31    9967   Manica             Kaivon          UH       6    2     4    6     18   Detroit UPAD Stay Out of It
+  31    7250   Ramage             Victoria        MO       6    3     5    4     18   The Frame Shifters
+  31    8528   McConico           Ava             DT       3    4     6    5     18   Renaissance Goooooooaaaall Set!!!
+  31    7927   Contreras          Connor          MO       6    5     3    4     18   The Frame Shifters
+  31    9016   Jacy               Onanna          DT       6    4     4    4     18   Cass Tech Multiple Opps
+  31    8736   Bischof            Jarod           HK       6    4     2    6     18   Better Call Null
+  31    7929   Gangone            Trey            MO       2    5     6    5     18   The Frame Shifters
+  31    8414   Tandon             Neal            JF       4    6     6    2     18   Appeal to Practical Lebronsequences
+  46    8299   Iyengar            Sanyog          NR       4    3     6    4     17   Northville LeBongo
+  46    9979   Richmond           Grant           AA       6    3     4    4     17   Quad Aces, Jack Kicker
+  46    7581   Thomas             Kristion        SB       4    3     5    5     17   Teddy's Rough Riders
+  46    8053   Cao                Iris            CC       2    6     4    5     17   MNCCS Zhangerangs
+  46    7718   Ye                 Huawei          CC       5    2     6    4     17   MNCCS Zhangerangs
+  46   10024   Yimer              Mike            AA       5    5     4    3     17   Quad Aces, Jack Kicker
+  52    7925   Freet              Taylor          MO       3    5     3    5     16   V-Jeff
+  52    9662   Meadows            Toluwaleyi      DT       4    3     4    5     16   Renaissance Goooooooaaaall Set!!!
+  52    7619   McKinney           Mark            MO       2    6     2    6     16   V-Jeff
+  52    7154   Pushpagiri         Ashrith         JF       6    2     6    2     16   Appeal to Practical Lebronsequences
+  52    9018   Saeed              Zahid           DT       2    2     6    6     16   Cass Tech Multiple Opps
+  52    8828   Nguyen             Ethan           NO       4    4     5    3     16   NOAGL SR
+  52    8015   Chen               Ethan           AA       6    6     2    2     16   Quad Aces, Jack Kicker
+  52    9302   Moschillo          Grant           HI       4    4     4    4     16   V-Jeff
+  60    7487   Shaw               Christopher     GC       6    4     2    3     15   V-Jeff
+  60    8493   Caldwell           Jyon            RR       6    2     4    3     15   RRHS Justice League
+  60    8634   Krenzer            Brayden         GC       4    6     2    3     15   3 MI + 1 Grove City OS Combo
+  60    8176   Maxim              Sam             ML       2    4     3    6     15   Better Call Null
+  64    9999   Hawkins            Kobe            DT       2    4     4    4     14   Cass/Southeastern You good, Bro?
+  64    8504   Kimbrough          Nadia           DT       6    2     4    2     14   Cass/Southeastern You good, Bro?
+  64    8494   Williams-Watson    Trevarus        RR       4    2     4    4     14   RRHS Justice League
+  64    9111   Williams-Watson    Tabyius         RR       5    3     2    4     14   RRHS Teen Titans
+  64    9629   Rafa               Jannathul       DT       4    5     2    3     14   Cass Tech Multiple Opps
+  64    9019   Young              Morgan          DT       3    3     4    4     14   Cass Tech Multiple Opps
+  64    9080   Nelson             Aiden           UH       3    3     6    2     14   Detroit UPAD Stay Out of It
+  64    8132   Yorns              Peyton          MO       6    3     2    3     14   The Frame Shifters
+  64    8503   Horne              Shaun           DT       4    3     4    3     14   3 MI + 1 Grove City OS Combo
+  73    8293   Manteau            Clayton (Katie) HK       4    2     2    5     13   Better Call Null
+  73    9011   Gomez              Keiry           DT       2    3     2    6     13   Cass/Southeastern You good, Bro?
+                                                                                                    Page 4 of 5
+                              2025 AGLOA National Tournament
+                              Senior Division On-Sets Standings as of 4/27/2025 8:12:11AM
+ 73    9010   Dallas           Brandee           DT      2     5    2     4      13   Cass Tech Multiple Opps
+ 73    8537   McKinney         Donovan           RR      2     2    6     3      13   RRHS Teen Titans
+ 73   10075   Steele           Sakari            RR      4     4    2     3      13   RRHS Teen Titans
+ 73    8511   Ukomadu          Jeniffer          DT      2     2    5     4      13   Renaissance Goooooooaaaall Set!!!
+ 73   10078   Gaddy            Dereck            RR      3     4    3     3      13   RRHS Justice League
+ 73    7817   Lampus           Jack              KC      4     4    3     2      13   PA OS Senior Combo
+ 81    9340   Shay             Reagan            MO      3     2    4     3      12   V-Jeff
+ 81    9110   Dickerson        Carnell           RR      3     3    3     3      12   RRHS Justice League
+ 81    9998   Crigler          Keyteana          DT      2     6    2     2      12   Cass/Southeastern You good, Bro?
+ 81    9973   Sterling         Kenneth           UH      2     3    4     3      12   Detroit UPAD Stay Out of It
+ 81   10000   Lillard          Malik             DT      2     3    4     3      12   Cass/Southeastern You good, Bro?
+ 86    9576   Massey           Sarah             JA      2     3    4     2      11   3 MI + 1 Grove City OS Combo
+ 86    9837   Shingledecker    Travis            FK      2     4    2     3      11   The Frame Shifters
+ 86    9114   Smith            Dhondre           RR      3     3    3     2      11   RRHS Doom Patrol
+ 86    9771   Wagner           Zane              HK      4     3    2     2      11   PA OS Senior Combo
+ 86    9971   Kamps-Baker      Tajinee           UH      4     2    3     2      11   Detroit UPAD Stay Out of It
+ 86   10068   Scott            Shanea            RR      4     3    2     2      11   RRHS Justice League
+ 86   10071   Wiggins          Faith             RR      5     2    2     2      11   RRHS Infiity Inc
+ 93    9145   Antol            Hunter            HK      4     2    2     2      10   PA OS Senior Combo
+ 93    9109   Reese            Parris            RR      2     4    2     2      10   RRHS Teen Titans
+ 93   10070   Harten           Tiye              RR      2     2    3     3      10   RRHS Infiity Inc
+ 93   10076   Thomas           Tavion            RR      3     2    2     3      10   RRHS Doom Patrol
+ 93   10077   Peoples          Amir              RR      4     2    2     2      10   RRHS Doom Patrol
+ 93    9105   Pitts            Jaylen            RR      2     2    2     4      10   RRHS Teen Titans
+ 93     351   Williams         Brandon           RR      2     4    2     2      10   RRHS Doom Patrol
+ 93    9992   Williams         Vincent           UH      2     3    3     2      10   Detroit UPAD Stay Out of It
+101    9517   DeLoach          Christopher       RR      2     2    3     2       9   RRHS Doom Patrol
+
+
+
+
+                                                                                                    Page 5 of 5
+

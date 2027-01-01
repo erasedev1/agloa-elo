@@ -1,0 +1,292 @@
+                         2024 AGLOA National Tournament
+                         Middle Division Theme Standings as of 4/21/2024 8:38:28PM
+Section: A
+Rank     ID Team Name                                                     GEO      1     2     3           4 Total
+   1   3479 MNCCS The Who                                                 CC     242   289                     531
+   2   3350 Andrew and the Minions                                        PB     240   203                     443
+   3   3518 DPSCD Bates T Rex                                             DT     190   195                     385
+   4   3309 BCAGL Black Parade                                            BV     230   108                     338
+   5   3481 MNCCS The What                                                CC     224    83                     307
+   6   3480 MNCCS The Why                                                 CC     194   111                     305
+   7   3436 Jackson Jawline                                               IU     178   110                     288
+   8   3153 Hotel Californians                                            WP     170    97                     267
+   9   3310 BCAGL Back in Black                                           BV     136   118                     254
+  10   3528 Bates Velociraptor                                            DT     140    82                     222
+  11   3351 The Moon Walkers                                              PB     142    76                     218
+  12   3437 Whoppers                                                      IU     160    51                     211
+  13   3152 Don't Pressly your luck                                       WP     144    65                     209
+  14   3177 4 WPAGL + 1 St. Monica Mid Theme Combo                        WP     158    47                     205
+  15   3521 DPSCD Bates Brontosaurus                                      DT     150    47                     197
+  16   3438 Jesse & the Rippers                                           IU     148    43                     191
+  16   3312 BCAGL Seven Nation Army                                       BV     166    25                     191
+  18   3520 Bates Triceratop                                              DT     156    24                     180
+  19   3175 Steely City Dans                                              WP     158    -8                     150
+  20   3176 oh mammas                                                     WP     102    34                     136
+  21   3532 DPSCD Clippert Southwest Gurus                                DT     116    16                     132
+  22   3579 3 Beaver + 2 Mohawk Middle Theme Combo                        ZZ     108    11                     119
+
+
+
+
+                                                                                             Page 1 of 5
+                                 2024 AGLOA National Tournament
+                                 Middle Division Theme Standings as of 4/21/2024 8:38:28PM
+Rank    ID LAST                FIRST              GEO   1     2     3      4 Total Team
+   1   8090 Wang               Alice            CC     56   63                119   MNCCS The Who
+   2   8066 Mou                Aiden            CC     46   72                118   MNCCS The Who
+   3   8061 Wen                Nathan           CC     48   63                111   MNCCS The Who
+   4   9481 Hoffman            Cole             PB     56   51                107   Andrew and the Minions
+   5   8449 Sundaram           Anishaa          PB     52   54                106   The Moon Walkers
+   6   8979 Alva-Wies          Emmanuel         DT     46   57                103   DPSCD Bates T Rex
+   7   8786 Liu                Andrew           CC     50   48                 98   MNCCS The Why
+   8   8078 Xie                Ryan             CC     48   49                 97   MNCCS The Who
+   9   8984 Parks              Raymond          DT     40   54                 94   DPSCD Bates T Rex
+  10   9307 Tran               Nathaniel        CC     58   33                 91   MNCCS The What
+  11   8660 Collins            Pepper           BF     56   33                 89   BCAGL Black Parade
+  11   7402 DellaVecchia       Andrew           PB     50   39                 89   Andrew and the Minions
+  11   9478 Arra               Anvith           PB     50   39                 89   Andrew and the Minions
+  14   8062 Hong               Andrew           CC     44   42                 86   MNCCS The Who
+  15   9604 Daniels            Shannon          DT     40   44                 84   Bates Velociraptor
+  16   9618 Toussaint          Vivica           DT     36   45                 81   DPSCD Bates T Rex
+  17   8440 Delos Reyes        Conchessa        PB     50   29                 79   Andrew and the Minions
+  17   8441 Grave de Peralta   Eli              PB     34   45                 79   Andrew and the Minions
+  19   8094 Barnes             Chloe            SM     48   25                 73   BCAGL Black Parade
+  20   8059 Mui                Alisa            CC     46   25                 71   MNCCS The Why
+  21   8779 Chen               Daniel           CC     48   22                 70   MNCCS The What
+  22   9441 Pate               Addison          NB     44   25                 69   BCAGL Black Parade
+  23   8171 Mansour            Aleah            AV     38   30                 68   Hotel Californians
+  24   8044 Jackson            Caroline         GC     30   36                 66   Jackson Jawline
+  25   9169 Kodic              Jovan            SV     36   29                 65   Hotel Californians
+  26   9613 Mills              Logan            DT     40   24                 64   Bates Triceratop
+  27   8820 Gardner            Liam             BL     32   30                 62   BCAGL Back in Black
+  27   9391 Scott              Caleb            BL     26   36                 62   BCAGL Back in Black
+  29   7485 Shaw               Julia            GC     30   31                 61   Jackson Jawline
+  29   9612 Miller             Marsaun          DT     36   25                 61   DPSCD Bates Brontosaurus
+  29   9233 Pangikas-Miller    Persephone       BF     42   19                 61   BCAGL Black Parade
+  32   9031 Horne              Michelle         DT     36   24                 60   DPSCD Bates T Rex
+  32   8065 Lee                Alaina           CC     46   14                 60   MNCCS The Why
+  32   8637 Plummer            Samantha         GC     38   22                 60   Jackson Jawline
+  35   8785 Li                 Dandy            CC     46   13                 59   MNCCS The What
+  36   9213 Smith              Oscar            RW     40   18                 58   Don't Pressly your luck
+  36   8124 Jack               William          MN     46   12                 58   4 WPAGL + 1 St. Monica Mid Theme Combo
+  38   8024 Neal               Zachary          KC     38   17                 55   Jesse & the Rippers
+  39   8787 Luo                Katie            CC     40   14                 54   MNCCS The What
+  40   8180 Girish             Nithin           ML     30   21                 51   Hotel Californians
+  40   8636 Jenny              Miles            GC     40   11                 51   Jackson Jawline
+  40   9485 Yu                 Emily            PB     36   15                 51   The Moon Walkers
+  40   9608 Johnson            Peyton           DT     38   13                 51   DPSCD Bates Brontosaurus
+  44   8046 Hatfield           Graham           GC     40   10                 50   Jackson Jawline
+  44   8055 Kalani             Tejas            CC     28   22                 50   MNCCS The Why
+  44   8258 Dhar               Praytush         MA     22   28                 50   Don't Pressly your luck
+  44   8743 Cromwell           Preston          HK     38   12                 50   Steely City Dans
+  44   8860 Davison            Logan            BE     34   16                 50   BCAGL Seven Nation Army
+  49   8370 Smith              Graham           ML     34   15                 49   Hotel Californians
+  50   9426 Jeffers            Cash             BE     28   20                 48   BCAGL Back in Black
+  50   9297 Krupp              Alexander        SM     32   16                 48   4 WPAGL + 1 St. Monica Mid Theme Combo
+  50   8315 Keber              Mikenna          BE     48    0                 48   BCAGL Seven Nation Army
+  50   8278 Biertempfel        Kyla             SV     44    4                 48   Steely City Dans
+  54   8980 Brown              Jaiden           DT     32   15                 47   DPSCD Bates T Rex
+  54   8758 Maharajan          Maya             SV     32   15                 47   oh mammas
+  54   8173 Harpine            Tyler            AV     42    5                 47   Steely City Dans
+  57   8020 Dittman            Brock            KC     28   18                 46   Whoppers
+  57   9392 Shaffer            Jesse            BL     40    6                 46   BCAGL Black Parade
+  59   9603 Clement            Heru             DT     36    9                 45   DPSCD Bates Brontosaurus
+  60   9022 Martin             Sierra           DT     44    0                 44   DPSCD Clippert Southwest Gurus
+  60   8747 Paladino           Brayden          MO     30   14                 44   Whoppers
+  60   9614 Murphy             Kamryn           DT     28   16                 44   Bates Velociraptor
+  63   8019 Peterson           Ellie            KC     38    5                 43   Whoppers
+  64   8021 Weckerly           Dmitri           KC     34    8                 42   Whoppers
+  64   9372 McKinney           Aiden            SR     32   10                 42   Jesse & the Rippers
+  64   8844 O'Neill            Emmett           BE     28   14                 42   BCAGL Back in Black
+  64   8990 McCoy              Michael          DT     28   14                 42   DPSCD Clippert Southwest Gurus
+  68   8691 Fancella           Caleb            AV     26   15                 41   Don't Pressly your luck
+  69   8738 Mick               Ellis            LP     28   12                 40   Don't Pressly your luck
+  69   8710 Smith              Sophia           KC     20   20                 40   Jesse & the Rippers
+  69   9232 Bertolo            Abrianna         BF     22   18                 40   BCAGL Back in Black
+  72   8746 Stratton           Luke             MO     32    6                 38   3 Beaver + 2 Mohawk Middle Theme Combo
+  72   9147 Drosdow            Alexandra        HK     26   12                 38   oh mammas
+  72   9611 Lewis              KaCi'            DT     38    0                 38   Bates Triceratop
+                                                                                                     Page 2 of 5
+                                  2024 AGLOA National Tournament
+                                  Middle Division Theme Standings as of 4/21/2024 8:38:28PM
+  75   8857 Enos                Kelton           BE    30     7                 37    3 Beaver + 2 Mohawk Middle Theme Combo
+  75   9360 Blyzwick            Abby             MA    44    -7                 37    oh mammas
+  77   9479 Bertrand            Berlens          PB    32     4                 36    The Moon Walkers
+  77   8023 King                Cambryn          KC    30     6                 36    Whoppers
+  77   8621 Strickland          Jonah            MN    32     4                 36    4 WPAGL + 1 St. Monica Mid Theme Combo
+  77   8702 Taylor              Ian              CV    34     2                 36    BCAGL Seven Nation Army
+  77   8041 Woods               Christian        BL    38    -2                 36    BCAGL Seven Nation Army
+  82   9605 Franklin            Niah             DT    26     9                 35    Bates Velociraptor
+  82   9609 Leggs               Carly            DT    30     5                 35    Bates Triceratop
+  84   9419 Foster              Jack             BE    22    12                 34    3 Beaver + 2 Mohawk Middle Theme Combo
+  84   8761 meeder              alexander        SV    32     2                 34    Hotel Californians
+  86   9306 Ly                  Suri             CC    32     1                 33    MNCCS The What
+  86   8918 Tsambis             Anthony          RW    26     7                 33    4 WPAGL + 1 St. Monica Mid Theme Combo
+  86   9607 Johnson             Anisa            DT    24     9                 33    Bates Velociraptor
+  89   9211 Vasquez             Kellen           MS    22     8                 30    4 WPAGL + 1 St. Monica Mid Theme Combo
+  89   8751 Smith               Kase             MO    34    -4                 30    Jesse & the Rippers
+  91   9616 Taylor              Keyirrah         DT    24     4                 28    Bates Triceratop
+  92   9617 Tobe                Syncere          DT    22     5                 27    DPSCD Bates Brontosaurus
+  93   8058 Wu                  Amira            CC    24     2                 26    MNCCS The Why
+  93   9619 Williams            Kelsi            DT    22     4                 26    Bates Velociraptor
+  95   8893 Karthik             Riya             PB    22     3                 25    The Moon Walkers
+  96   8022 McFarland           Ty               KC    24                       24    Jesse & the Rippers
+  97   9634 Urbina              Matthew          DT    18     5                 23    DPSCD Clippert Southwest Gurus
+  97   8992 Montaivo            Angel            DT    26    -3                 23    DPSCD Clippert Southwest Gurus
+  99   8705 Doerschner          Avery            CV    12     9                 21    BCAGL Seven Nation Army
+ 100   9179 Carney              James            ML    28    -8                 20    Don't Pressly your luck
+ 101   9615 Singleton           Sha'Niyah        DT    24    -9                 15    Bates Triceratop
+ 102   8309 Eastman             Molly            BE    10     4                 14    3 Beaver + 2 Mohawk Middle Theme Combo
+ 102   9178 Novosat-Clark       Liam             ML          14                 14    oh mammas
+ 104   8981 Glenn               Wesley           DT    18    -5                 13    DPSCD Bates Brontosaurus
+ 105   9162 Newbrough           Emily            HK    22   -10                 12    Steely City Dans
+ 106   8821 Leckwart            Jacob            MO    14   -18                 -4    3 Beaver + 2 Mohawk Middle Theme Combo
+ 107   1737 Sukiennik-Carelle   Jacob            MS    12   -19                 -7    Steely City Dans
+Section: A
+Rank     ID Team Name                                                                GEO     1     2     3           4 Total
+   1   3479 MNCCS The Who                                                            CC    242   289                     531
+   2   3350 Andrew and the Minions                                                   PB    240   203                     443
+   3   3518 DPSCD Bates T Rex                                                        DT    190   195                     385
+   4   3309 BCAGL Black Parade                                                       BV    230   108                     338
+   5   3481 MNCCS The What                                                           CC    224    83                     307
+   6   3480 MNCCS The Why                                                            CC    194   111                     305
+   7   3436 Jackson Jawline                                                          IU    178   110                     288
+   8   3153 Hotel Californians                                                       WP    170    97                     267
+   9   3310 BCAGL Back in Black                                                      BV    136   118                     254
+  10   3528 Bates Velociraptor                                                       DT    140    82                     222
+  11   3351 The Moon Walkers                                                         PB    142    76                     218
+  12   3437 Whoppers                                                                 IU    160    51                     211
+  13   3152 Don't Pressly your luck                                                  WP    144    65                     209
+  14   3177 4 WPAGL + 1 St. Monica Mid Theme Combo                                   WP    158    47                     205
+  15   3521 DPSCD Bates Brontosaurus                                                 DT    150    47                     197
+  16   3438 Jesse & the Rippers                                                      IU    148    43                     191
+  16   3312 BCAGL Seven Nation Army                                                  BV    166    25                     191
+  18   3520 Bates Triceratop                                                         DT    156    24                     180
+  19   3175 Steely City Dans                                                         WP    158    -8                     150
+  20   3176 oh mammas                                                                WP    102    34                     136
+  21   3532 DPSCD Clippert Southwest Gurus                                           DT    116    16                     132
+  22   3579 3 Beaver + 2 Mohawk Middle Theme Combo                                   ZZ    108    11                     119
+
+
+
+
+                                                                                                       Page 3 of 5
+                                 2024 AGLOA National Tournament
+                                 Middle Division Theme Standings as of 4/21/2024 8:38:28PM
+Rank    ID LAST                FIRST              GEO   1     2     3      4 Total Team
+   1   8090 Wang               Alice            CC     56   63                119   MNCCS The Who
+   2   8066 Mou                Aiden            CC     46   72                118   MNCCS The Who
+   3   8061 Wen                Nathan           CC     48   63                111   MNCCS The Who
+   4   9481 Hoffman            Cole             PB     56   51                107   Andrew and the Minions
+   5   8449 Sundaram           Anishaa          PB     52   54                106   The Moon Walkers
+   6   8979 Alva-Wies          Emmanuel         DT     46   57                103   DPSCD Bates T Rex
+   7   8786 Liu                Andrew           CC     50   48                 98   MNCCS The Why
+   8   8078 Xie                Ryan             CC     48   49                 97   MNCCS The Who
+   9   8984 Parks              Raymond          DT     40   54                 94   DPSCD Bates T Rex
+  10   9307 Tran               Nathaniel        CC     58   33                 91   MNCCS The What
+  11   8660 Collins            Pepper           BF     56   33                 89   BCAGL Black Parade
+  11   7402 DellaVecchia       Andrew           PB     50   39                 89   Andrew and the Minions
+  11   9478 Arra               Anvith           PB     50   39                 89   Andrew and the Minions
+  14   8062 Hong               Andrew           CC     44   42                 86   MNCCS The Who
+  15   9604 Daniels            Shannon          DT     40   44                 84   Bates Velociraptor
+  16   9618 Toussaint          Vivica           DT     36   45                 81   DPSCD Bates T Rex
+  17   8440 Delos Reyes        Conchessa        PB     50   29                 79   Andrew and the Minions
+  17   8441 Grave de Peralta   Eli              PB     34   45                 79   Andrew and the Minions
+  19   8094 Barnes             Chloe            SM     48   25                 73   BCAGL Black Parade
+  20   8059 Mui                Alisa            CC     46   25                 71   MNCCS The Why
+  21   8779 Chen               Daniel           CC     48   22                 70   MNCCS The What
+  22   9441 Pate               Addison          NB     44   25                 69   BCAGL Black Parade
+  23   8171 Mansour            Aleah            AV     38   30                 68   Hotel Californians
+  24   8044 Jackson            Caroline         GC     30   36                 66   Jackson Jawline
+  25   9169 Kodic              Jovan            SV     36   29                 65   Hotel Californians
+  26   9613 Mills              Logan            DT     40   24                 64   Bates Triceratop
+  27   8820 Gardner            Liam             BL     32   30                 62   BCAGL Back in Black
+  27   9391 Scott              Caleb            BL     26   36                 62   BCAGL Back in Black
+  29   7485 Shaw               Julia            GC     30   31                 61   Jackson Jawline
+  29   9612 Miller             Marsaun          DT     36   25                 61   DPSCD Bates Brontosaurus
+  29   9233 Pangikas-Miller    Persephone       BF     42   19                 61   BCAGL Black Parade
+  32   9031 Horne              Michelle         DT     36   24                 60   DPSCD Bates T Rex
+  32   8065 Lee                Alaina           CC     46   14                 60   MNCCS The Why
+  32   8637 Plummer            Samantha         GC     38   22                 60   Jackson Jawline
+  35   8785 Li                 Dandy            CC     46   13                 59   MNCCS The What
+  36   9213 Smith              Oscar            RW     40   18                 58   Don't Pressly your luck
+  36   8124 Jack               William          MN     46   12                 58   4 WPAGL + 1 St. Monica Mid Theme Combo
+  38   8024 Neal               Zachary          KC     38   17                 55   Jesse & the Rippers
+  39   8787 Luo                Katie            CC     40   14                 54   MNCCS The What
+  40   8180 Girish             Nithin           ML     30   21                 51   Hotel Californians
+  40   8636 Jenny              Miles            GC     40   11                 51   Jackson Jawline
+  40   9485 Yu                 Emily            PB     36   15                 51   The Moon Walkers
+  40   9608 Johnson            Peyton           DT     38   13                 51   DPSCD Bates Brontosaurus
+  44   8046 Hatfield           Graham           GC     40   10                 50   Jackson Jawline
+  44   8055 Kalani             Tejas            CC     28   22                 50   MNCCS The Why
+  44   8258 Dhar               Praytush         MA     22   28                 50   Don't Pressly your luck
+  44   8743 Cromwell           Preston          HK     38   12                 50   Steely City Dans
+  44   8860 Davison            Logan            BE     34   16                 50   BCAGL Seven Nation Army
+  49   8370 Smith              Graham           ML     34   15                 49   Hotel Californians
+  50   9426 Jeffers            Cash             BE     28   20                 48   BCAGL Back in Black
+  50   9297 Krupp              Alexander        SM     32   16                 48   4 WPAGL + 1 St. Monica Mid Theme Combo
+  50   8315 Keber              Mikenna          BE     48    0                 48   BCAGL Seven Nation Army
+  50   8278 Biertempfel        Kyla             SV     44    4                 48   Steely City Dans
+  54   8980 Brown              Jaiden           DT     32   15                 47   DPSCD Bates T Rex
+  54   8758 Maharajan          Maya             SV     32   15                 47   oh mammas
+  54   8173 Harpine            Tyler            AV     42    5                 47   Steely City Dans
+  57   8020 Dittman            Brock            KC     28   18                 46   Whoppers
+  57   9392 Shaffer            Jesse            BL     40    6                 46   BCAGL Black Parade
+  59   9603 Clement            Heru             DT     36    9                 45   DPSCD Bates Brontosaurus
+  60   9022 Martin             Sierra           DT     44    0                 44   DPSCD Clippert Southwest Gurus
+  60   8747 Paladino           Brayden          MO     30   14                 44   Whoppers
+  60   9614 Murphy             Kamryn           DT     28   16                 44   Bates Velociraptor
+  63   8019 Peterson           Ellie            KC     38    5                 43   Whoppers
+  64   8021 Weckerly           Dmitri           KC     34    8                 42   Whoppers
+  64   9372 McKinney           Aiden            SR     32   10                 42   Jesse & the Rippers
+  64   8844 O'Neill            Emmett           BE     28   14                 42   BCAGL Back in Black
+  64   8990 McCoy              Michael          DT     28   14                 42   DPSCD Clippert Southwest Gurus
+  68   8691 Fancella           Caleb            AV     26   15                 41   Don't Pressly your luck
+  69   8738 Mick               Ellis            LP     28   12                 40   Don't Pressly your luck
+  69   8710 Smith              Sophia           KC     20   20                 40   Jesse & the Rippers
+  69   9232 Bertolo            Abrianna         BF     22   18                 40   BCAGL Back in Black
+  72   8746 Stratton           Luke             MO     32    6                 38   3 Beaver + 2 Mohawk Middle Theme Combo
+  72   9147 Drosdow            Alexandra        HK     26   12                 38   oh mammas
+  72   9611 Lewis              KaCi'            DT     38    0                 38   Bates Triceratop
+                                                                                                     Page 4 of 5
+                                 2024 AGLOA National Tournament
+                                 Middle Division Theme Standings as of 4/21/2024 8:38:28PM
+ 75   8857 Enos                Kelton           BE    30     7                 37   3 Beaver + 2 Mohawk Middle Theme Combo
+ 75   9360 Blyzwick            Abby             MA    44    -7                 37   oh mammas
+ 77   9479 Bertrand            Berlens          PB    32     4                 36   The Moon Walkers
+ 77   8023 King                Cambryn          KC    30     6                 36   Whoppers
+ 77   8621 Strickland          Jonah            MN    32     4                 36   4 WPAGL + 1 St. Monica Mid Theme Combo
+ 77   8702 Taylor              Ian              CV    34     2                 36   BCAGL Seven Nation Army
+ 77   8041 Woods               Christian        BL    38    -2                 36   BCAGL Seven Nation Army
+ 82   9605 Franklin            Niah             DT    26     9                 35   Bates Velociraptor
+ 82   9609 Leggs               Carly            DT    30     5                 35   Bates Triceratop
+ 84   9419 Foster              Jack             BE    22    12                 34   3 Beaver + 2 Mohawk Middle Theme Combo
+ 84   8761 meeder              alexander        SV    32     2                 34   Hotel Californians
+ 86   9306 Ly                  Suri             CC    32     1                 33   MNCCS The What
+ 86   8918 Tsambis             Anthony          RW    26     7                 33   4 WPAGL + 1 St. Monica Mid Theme Combo
+ 86   9607 Johnson             Anisa            DT    24     9                 33   Bates Velociraptor
+ 89   9211 Vasquez             Kellen           MS    22     8                 30   4 WPAGL + 1 St. Monica Mid Theme Combo
+ 89   8751 Smith               Kase             MO    34    -4                 30   Jesse & the Rippers
+ 91   9616 Taylor              Keyirrah         DT    24     4                 28   Bates Triceratop
+ 92   9617 Tobe                Syncere          DT    22     5                 27   DPSCD Bates Brontosaurus
+ 93   8058 Wu                  Amira            CC    24     2                 26   MNCCS The Why
+ 93   9619 Williams            Kelsi            DT    22     4                 26   Bates Velociraptor
+ 95   8893 Karthik             Riya             PB    22     3                 25   The Moon Walkers
+ 96   8022 McFarland           Ty               KC    24                       24   Jesse & the Rippers
+ 97   9634 Urbina              Matthew          DT    18     5                 23   DPSCD Clippert Southwest Gurus
+ 97   8992 Montaivo            Angel            DT    26    -3                 23   DPSCD Clippert Southwest Gurus
+ 99   8705 Doerschner          Avery            CV    12     9                 21   BCAGL Seven Nation Army
+100   9179 Carney              James            ML    28    -8                 20   Don't Pressly your luck
+101   9615 Singleton           Sha'Niyah        DT    24    -9                 15   Bates Triceratop
+102   8309 Eastman             Molly            BE    10     4                 14   3 Beaver + 2 Mohawk Middle Theme Combo
+102   9178 Novosat-Clark       Liam             ML          14                 14   oh mammas
+104   8981 Glenn               Wesley           DT    18    -5                 13   DPSCD Bates Brontosaurus
+105   9162 Newbrough           Emily            HK    22   -10                 12   Steely City Dans
+106   8821 Leckwart            Jacob            MO    14   -18                 -4   3 Beaver + 2 Mohawk Middle Theme Combo
+107   1737 Sukiennik-Carelle   Jacob            MS    12   -19                 -7   Steely City Dans
+
+
+
+
+                                                                                                     Page 5 of 5
+

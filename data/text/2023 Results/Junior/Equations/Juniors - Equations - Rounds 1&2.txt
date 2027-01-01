@@ -1,0 +1,154 @@
+                          2023 AGLOA National Tournament
+                         Junior Division Equations Standings as of 4/23/2023 3:23:31PM
+Section: A
+Rank     ID Team Name                                                       GEO       1    2     3           4 Total
+   1   3011 Sacred Heart                                                    NO       26   22                      48
+   1   3000 DR. WAC                                                         JF       22   26                      48
+   3   3001 Think It Off                                                    JF       25   22                      47
+   3   2831 One Jennifer Short                                              AA       25   22                      47
+   5   2663 MNCCS Elliptical Clause                                         CC       20   24                      44
+   5   2835 Too Pretty to do Math                                           IU       25   19                      44
+   7   2793 Deadly Sines                                                    PB       18   25                      43
+   7   2656 Kim's Cabinet                                                   SB       23   20                      43
+   9   2865 Separate but Equations                                          WP       11   21                      32
+  10   3034 River Rouge Royals                                              RR       15   12                      27
+  10   2991 Detroit Cass Far From Home                                      DT       15   12                      27
+  12   3051 2 NO + 1 SV Jr Eq Individuals                                            11   11                      22
+
+Section: B
+Rank     ID Team Name                                                       GEO       1    2     3           4 Total
+   1   2984 Northville Bongos                                               NR       26   26                      52
+   1   3012 Negative Octuple Set                                            NO       24   28                      52
+   3   2972 Prop is an Opp                                                  JF       25   26                      51
+   4   2990 Detroit Cass No Way Home                                        DT       20   24                      44
+   5   2866 Ace of Base                                                     WP       19   22                      41
+   6   2825 Weapons of Math Destruction                                     IU       25   14                      39
+   6   3006 Detroit Renaissance The Next Chapter                            DT       21   18                      39
+   8   3035 River Rouge Ramblers                                            RR       18   19                      37
+   8   2867 Base Camp                                                       WP       17   20                      37
+  10   2701 3 BCAGL + 1 AA + 1 NO JrE                                       BV       19   17                      36
+
+
+
+
+                                                                                               Page 1 of 3
+                              2023 AGLOA National Tournament
+                             Junior Division Equations Standings as of 4/23/2023 3:23:31PM
+Rank    ID LAST             FIRST              GEO     1     2     3      4 Total Team
+   1   7641 Budaraju        Ramya            NR       6    6                 12    Northville Bongos
+   1   7449 Terk            Ezra             NO       6    6                 12    Negative Octuple Set
+   1   8978 Wen             Hannah           JF       6    6                 12    Prop is an Opp
+   1   8970 Cheema          Musa             JF       6    6                 12    Think It Off
+   1   7159 Lin             Jeremy           JF       6    6                 12    Prop is an Opp
+   1   8300 Karanth         Puneet           NR       6    6                 12    Northville Bongos
+   1   6880 Sridhar         Akshita          NO       6    6                 12    Negative Octuple Set
+   1   7669 Geyer           Rogan            AA       6    6                 12    One Jennifer Short
+   1   7716 Gong            Ada              CC       6    6                 12    MNCCS Elliptical Clause
+   1   7580 Quintanilla     Kimberly         SB       6    6                 12    Kim's Cabinet
+   1   8230 Langhetee       Callie           NO       6    6                 12    Sacred Heart
+   1   7562 Kim             Timothy          JF       6    6                 12    Think It Off
+   1   9018 Saeed           Zahid            DT       6    6                 12    Detroit Cass No Way Home
+  14   9051 Benoit          Charles          NO       5    6                 11    Negative Octuple Set
+  14   8306 Chattopadhyay   Rehaan           NR       6    5                 11    Northville Bongos
+  14   7425 jayaraman       Rohin            SV       5    6                 11    Ace of Base
+  14   8982 Triplett        Will             JF       5    6                 11    DR. WAC
+  14   8907 Hakkarainen     Mia              PB       6    5                 11    Deadly Sines
+  14   7250 Ramage          Victoria         MO       6    5                 11    Too Pretty to do Math
+  20   7698 Baig            Sumaiyya         JF       4    6                 10    Prop is an Opp
+  20   7701 Gandhi          Arav             JF       6    4                 10    Think It Off
+  20   8401 Tseng           Christine        JF       6    4                 10    DR. WAC
+  20   8511 Ukomadu         Jeniffer         DT       4    6                 10    Detroit Renaissance The Next Chapter
+  20   7670 Wu              Jessica          AA       5    5                 10    One Jennifer Short
+  20   7929 Gangone         Trey             MO       6    4                 10    Too Pretty to do Math
+  20   8406 Chen            Veronica         JF       6    4                 10    Prop is an Opp
+  20   8232 McCammon        Cate             NO       6    4                 10    Sacred Heart
+  20   8218 Farnsworth      Jane             NO       4    6                 10    Sacred Heart
+  20   8217 Estapa-Lorenz   Maximilian       NO       4    6                 10    Negative Octuple Set
+  20   8426 Lee             Jayeun           AA       6    4                 10    One Jennifer Short
+  20   2677 McDermott       Patrick          PB       4    6                 10    Deadly Sines
+  20   8493 Caldwell        Jyon             RR       6    4                 10    River Rouge Ramblers
+  20   7719 Deng            Shenhao          CC       6    4                 10    MNCCS Elliptical Clause
+  20   7927 Contreras       Connor           MO       4    6                 10    Too Pretty to do Math
+  20   7161 Russo           David            JF       4    6                 10    DR. WAC
+  20   7489 Hemmerlin       Deckoda          GC       6    4                 10    Base Camp
+  20   7908 Kravec          Michael          SV       4    6                 10    Ace of Base
+  20   8930 Wang            Jeffrey          AA       6    4                 10    3 BCAGL + 1 AA + 1 NO JrE
+  20   9014 Harris          Patricia         DT       4    6                 10    Detroit Cass No Way Home
+  40   7228 Xu              Andy             AA       6    3                  9    One Jennifer Short
+  40   8380 Akinyemi        Iyi              NR       6    3                  9    Northville Bongos
+  40   9109 Reese           Parris           RR       4    5                  9    River Rouge Ramblers
+  40   7581 Thomas          Kristion         SB       4    5                  9    Kim's Cabinet
+  40   7717 Zhang           Ella             CC       3    6                  9    MNCCS Elliptical Clause
+  40   7925 Freet           Taylor           MO       6    3                  9    Weapons of Math Destruction
+  40   7516 Alarcon         Ethan            MN       3    6                  9    Separate but Equations
+  40   7703 Reddy           Riya             JF       5    4                  9    DR. WAC
+  48   9010 Dallas          Brandee          DT       2    6                  8    Detroit Cass No Way Home
+  48   7349 Mohieldin       Amr              JF       2    6                  8    DR. WAC
+  48   7385 Tadiaman        Jana             PB       4    4                  8    Deadly Sines
+  48   8504 Kimbrough       Nadia            DT       6    2                  8    Detroit Cass No Way Home
+  48   8414 Tandon          Neal             JF       4    4                  8    Think It Off
+  48   7619 McKinney        Mark             MO       6    2                  8    Too Pretty to do Math
+  48   7887 Miller          Christian        SB       4    4                  8    Kim's Cabinet
+  48   7923 Whippo          Joey             MO       6    2                  8    Weapons of Math Destruction
+  48   8528 McConico        Ava              DT       6    2                  8    Detroit Renaissance The Next Chapter
+  48   8125 Caldarelli      Dustin           MN       2    6                  8    Base Camp
+  48   9048 Thomas          Chasiti          DT       4    4                  8    Detroit Renaissance The Next Chapter
+  48   7821 Rowles          Dominic          ML       2    6                  8    Ace of Base
+  48   7720 Tian            Haochen          CC       2    6                  8    MNCCS Elliptical Clause
+  48   7914 Lyon            Heath            SV       4    4                  8    2 NO + 1 SV Jr Eq Individuals
+  48   8132 Yorns           Peyton           MO       4    4                  8    Weapons of Math Destruction
+  48   7596 Childers        Luke             ME       5    3                  8    Weapons of Math Destruction
+  48   8209 Charles         Renee            NO       4    4                  8    Sacred Heart
+  48   7579 Meyers          Trey             SB       5    3                  8    Kim's Cabinet
+  48   7518 Arora-Jain      Divye            MN       2    6                  8    Separate but Equations
+  48   2675 Gao             Kai              PB       2    6                  8    Deadly Sines
+  48   8241 Pruitt          Grayson          NO       4    4                  8    2 NO + 1 SV Jr Eq Individuals
+  48   9105 Pitts           Jaylen           RR       4    4                  8    River Rouge Ramblers
+  48   8247 Stein           Amelia           NO       6    2                  8    Sacred Heart
+  48   8307 Reddy           Rohit            NR       2    6                  8    Northville Bongos
+  72   7844 Thompkins       Sa'Miyah         BF       3    4                  7    3 BCAGL + 1 AA + 1 NO JrE
+  72   7448 Ledet           Cruz             NO       3    4                  7    Negative Octuple Set
+  72   8827 Urda            Matthew          HI       3    4                  7    Base Camp
+                                                                                                    Page 2 of 3
+                                2023 AGLOA National Tournament
+                               Junior Division Equations Standings as of 4/23/2023 3:23:31PM
+ 72   8882 Bond               Mason            JF      3     4                   7   Prop is an Opp
+ 72   8507 Piper              Darius           DT      5     2                   7   Detroit Renaissance The Next Chapter
+ 72   9011 Gomez              Keiry            DT      4     3                   7   Detroit Cass Far From Home
+ 72   9106 Pitts              Rayzaun          RR      4     3                   7   River Rouge Royals
+ 72   9052 Nguyen             Truc             NO      4     3                   7   3 BCAGL + 1 AA + 1 NO JrE
+ 80   7508 Altenhof           Ryan             MN      4     2                   6   Ace of Base
+ 80   8299 Iyengar            Sanyog           NR      4     2                   6   Base Camp
+ 80   7421 Chen               Eric             SV      2     4                   6   Separate but Equations
+ 80   9019 Young              Morgan           DT      3     3                   6   Detroit Cass Far From Home
+ 80   7919 Grupp              Maddox           SV      4     2                   6   Ace of Base
+ 80   7889 Roussell           Kevin            SB      4     2                   6   Kim's Cabinet
+ 80   7673 Long               Lucas            AA      2     4                   6   One Jennifer Short
+ 80   9112 Moore              Lamar            RR      4     2                   6   River Rouge Royals
+ 80   9016 Jacy               Onanna           DT      2     4                   6   Detroit Cass No Way Home
+ 80   9053 Rudloff            Jacob            NO      3     3                   6   2 NO + 1 SV Jr Eq Individuals
+ 80   8494 Williams-Watson    Trevarus         RR      2     4                   6   River Rouge Ramblers
+ 80   9015 Hunter             Celes            DT      4     2                   6   Detroit Cass Far From Home
+ 80   8659 McCaughtry         Jazmyne          BF      4     2                   6   3 BCAGL + 1 AA + 1 NO JrE
+ 80   8503 Horne              Shaun            DT      2     4                   6   Detroit Renaissance The Next Chapter
+ 80   8908 Spence             Ameera           PB      2     4                   6   Deadly Sines
+ 80   8699 Sahoo              Shivank          MA      2     4                   6   Base Camp
+ 80   8634 Krenzer            Brayden          GC      4     2                   6   Weapons of Math Destruction
+ 80   8646 Zito               Kylie            HW      2     4                   6   3 BCAGL + 1 AA + 1 NO JrE
+ 98   8267 Mandani            Samarth          MA      2     3                   5   Separate but Equations
+ 98   8129 Kauffman           Jared            MO      3     2                   5   Too Pretty to do Math
+ 98   7718 Ye                 Huawei           CC      3     2                   5   MNCCS Elliptical Clause
+ 98   9111 Williams-Watson    Tabyius          RR      3     2                   5   River Rouge Royals
+ 98   9108 Harris             Alivia           RR      2     3                   5   River Rouge Royals
+ 98   8971 Bhakta             Anurup           JF      3     2                   5   Think It Off
+104   9107 Smith              Lamoni           RR      2     2                   4   River Rouge Royals
+104   9012 Gonzales-Riviera   Brizait          DT      2     2                   4   Detroit Cass Far From Home
+104   8264 Kapoor             Shaurya          MA      2     2                   4   Separate but Equations
+104   8994 Ali                Fahima           DT      2     2                   4   Detroit Cass Far From Home
+104   9114 Smith              Dhondre          RR      2     2                   4   River Rouge Ramblers
+
+
+
+
+                                                                                                      Page 3 of 3
+

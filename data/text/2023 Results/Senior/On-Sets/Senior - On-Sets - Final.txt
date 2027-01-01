@@ -1,0 +1,117 @@
+                    2023 AGLOA National Tournament
+                    Senior Division On-Sets Standings as of 4/22/2023 3:29:34PM
+Section: A
+Rank  ID Team Name                                                  GEO      1     2    3       4 Total
+  1 3007 Nancy Reagan's Fan Club                                    NO      25    29   29      27   110
+  2 2828 We Devour                                                  AA      28    26   25      24   103
+  3 2657 Drawing the Line                                           SB      25    20   23      22    90
+  4 3009 NOAGL Sr Team 4                                            NO      20    23   19      21    83
+  5 2989 Detroit Cass Endgame                                       DT      24    15   18      18    75
+  6 3024 Mission Implausible                                        UP      16    19   18      17    70
+  7 3048 2JP + 1 Lakeview SR OS                                             10    15   17      15    57
+  8 3004 Detroit Renaissance The X Factor                           DT      16    14   12      12    54
+
+Section: B
+Rank  ID Team Name                                                  GEO      1     2    3       4 Total
+  1 2973 Red (Thinkers Version)                                     JF      26    28   29      25   108
+  2 2829 We Stay Hungry                                             AA      24    23   22      26    95
+  3 3002 Detroit Renaissance The Lost Chapter                       DT      19    23   26      24    92
+  4 3008 Challenge? Vetoed.                                         NO      26    22   20      22    90
+  5 3010 Brother Martin                                             NO      23    20   19      19    81
+  6 2658 Not Drawing the Line                                       SB      17    19   21      21    78
+  7 2875 The Universe is Wild                                       WP      24    16   13      14    67
+  8 3025 Silent Knights                                             UP      11    16   17      15    59
+
+
+
+
+                                                                                       Page 1 of 3
+                            2023 AGLOA National Tournament
+                            Senior Division On-Sets Standings as of 4/22/2023 3:29:34PM
+Rank    ID LAST              FIRST            GEO    1     2    3     4 Total Team
+  1    8878 West            Jack             JF     6    6    6    6     24   Red (Thinkers Version)
+  1    8434 Chen            Ryan             AA     6    6    6    6     24   We Stay Hungry
+  1    6876 Bartlett        Max              NO     6    6    6    6     24   Nancy Reagan's Fan Club
+  4    2594 Smith           Christian        NO     6    6    5    6     23   Nancy Reagan's Fan Club
+  4    1807 Rogers          Wade             NO     6    5    6    6     23   Nancy Reagan's Fan Club
+  4    1791 Varkey          Tony             AA     5    6    6    6     23   We Devour
+  4    8245 Siegel          Samuel           NO     6    6    5    6     23   Brother Martin
+  8    8207 Becker          Mason            NO     5    6    6    5     22   Nancy Reagan's Fan Club
+  8     790 Nafees          Farzeen          JF     4    6    6    6     22   Red (Thinkers Version)
+  8    7179 Gregory         Antonio          DT     6    6    4    6     22   Detroit Renaissance The Lost Chapter
+ 11    6881 Xi              William          NO     6    6    3    6     21   Challenge? Vetoed.
+ 11    7225 Chen            David            AA     6    6    3    6     21   We Stay Hungry
+ 11    2176 Patel           Drima            JF     6    6    5    4     21   Red (Thinkers Version)
+ 11     705 Shavit          Simon            AA     6    6    5    4     21   We Devour
+ 11    1215 Barrow          Coby             SB     5    5    6    5     21   Drawing the Line
+ 11    1106 Wu              Victor           JF     4    5    6    6     21   2JP + 1 Lakeview SR OS
+ 11    7210 Lee             David            AA     6    3    6    6     21   We Devour
+ 11    2242 Wei             Andrew           NO     6    6    4    5     21   Brother Martin
+ 11    7048 Chakravarty     Unmesh           JF     6    6    6    3     21   Red (Thinkers Version)
+ 20    1811 McAvoy          Jack             NO     4    4    6    6     20   Challenge? Vetoed.
+ 20     782 Mondal          Snehalata        JF     4    4    6    6     20   Red (Thinkers Version)
+ 20    8239 Patel           Dylan            NO     4    6    4    6     20   NOAGL Sr Team 4
+ 23    8200 Harrison        Marlin           DT     2    5    6    6     19   Detroit Renaissance The Lost Chapter
+ 23    7882 Manteau         Andrew           HK     6    6    3    4     19   The Universe is Wild
+ 23    2526 Meza            Alfredo          AA     5    6    2    6     19   We Devour
+ 23    9050 Dermody         Alexander        NO     2    6    6    5     19   NOAGL Sr Team 4
+ 23    8527 Tang            Jennifer         AA     6    5    6    2     19   We Devour
+ 23    8673 Quach           Kenny            SB     4    6    5    4     19   Drawing the Line
+ 29    9047 Lindsey-Lacey   Antonio          DT     6    5    4    3     18   Detroit Renaissance The X Factor
+ 29    2102 Grim            Joshua           LV     2    6    6    4     18   2JP + 1 Lakeview SR OS
+ 29    6901 Gonzalez        Elmi             SB     3    4    5    6     18   Not Drawing the Line
+ 29    1217 Volante         Ava              SB     6    4    4    4     18   Drawing the Line
+ 29    1099 Wang            Louise           JF     4    4    5    5     18   2JP + 1 Lakeview SR OS
+ 29    8436 Holst           Mason            AA     6    6    2    4     18   We Stay Hungry
+ 29    8204 Alig            Parker           NO     2    6    6    4     18   Nancy Reagan's Fan Club
+ 36    1813 Truxillo        CC               NO     5    6    2    4     17   Challenge? Vetoed.
+ 36    7134 LEWIS           ISAIAH           DT     5    3    5    4     17   Detroit Renaissance The Lost Chapter
+ 36    2245 Li              Selina           SB     6    2    4    5     17   Drawing the Line
+ 36    1883 Powell          Erin             NO     5    2    6    4     17   Challenge? Vetoed.
+ 36    7659 DAWSON-HORN     KIAHNA           DT     2    5    5    5     17   Detroit Renaissance The Lost Chapter
+ 36    9017 Lane            Zania            DT     6    4    2    5     17   Detroit Cass Endgame
+ 36    9049 Bavido          Mia              NO     4    5    2    6     17   NOAGL Sr Team 4
+ 36    9087 Woodall-Brown   Kaedynce         UH     4    5    4    4     17   Mission Implausible
+ 36    8435 Garcia          Bruno            AA     3    2    6    6     17   We Stay Hungry
+ 36    8202 Dieng           Mafary           DT     4    4    6    3     17   Detroit Renaissance The Lost Chapter
+ 46    9013 Hardges         Jayla            DT     4    2    6    4     16   Detroit Cass Endgame
+ 47    6899 Maghirang       Mikylla          SB     2    4    5    4     15   Not Drawing the Line
+ 47    7671 Gopal           Aakash           AA     3    3    5    4     15   We Stay Hungry
+ 47    8515 Walker          Arielle          DT     6    2    5    2     15   Detroit Cass Endgame
+ 47    8674 Dalmado         Haley            SB     4    5    3    3     15   Not Drawing the Line
+ 47    7892 Kahla           Najeeha          SB     3    2    4    6     15   Not Drawing the Line
+ 47    2617 Anderson        Isabelle         NO     6    4    3    2     15   Challenge? Vetoed.
+ 47    2244 White           Tania            SB     4    3    4    4     15   Drawing the Line
+ 47    7583 Espiritu        Reia             SB     5    4    4    2     15   Not Drawing the Line
+ 55    8516 Wakil           Mohammad         DT     2    4    3    5     14   Detroit Cass Endgame
+ 55    9104 Baugh           Recardo          UH     2    4    4    4     14   Silent Knights
+ 55    9088 Myrick          Mya              UH     4    3    4    3     14   Mission Implausible
+ 55    1810 Wilkes          Roy              NO     6    3    3    2     14   NOAGL Sr Team 4
+ 55    9086 Rucker          Shyla            UH     4    4    4    2     14   Mission Implausible
+ 55    8292 Hatfield        Alex             HK     6    2    4    2     14   The Universe is Wild
+ 61    9113 Baker           Tess             NO     4    3    4    2     13   NOAGL Sr Team 4
+ 61    8249 Taulli          Peter            NO     4    2    5    2     13   Brother Martin
+ 61    8520 Butler-Dawson   Azar             DT     6    3    2    2     13   Detroit Cass Endgame
+ 61    9092 Wiggins         Javari           UH     3    4    2    4     13   Silent Knights
+ 61    9090 Shaw            Dakota           UH     2    4    5    2     13   Silent Knights
+ 61    9089 Anderson        Caris            UH     2    4    4    3     13   Mission Implausible
+ 67    9085 Hines           Jeniya           UH     2    3    2    5     12   Mission Implausible
+ 67    8201 Gordon          Tayshawn         DT     2    4    2    4     12   Detroit Renaissance The X Factor
+ 67    8291 Schwer          Leila            HK     4    4    2    2     12   The Universe is Wild
+ 67    8223 Hill            Colin            NO     3    2    3    4     12   Brother Martin
+ 67    8248 Taulli          Andrew           NO     4    4    2    2     12   Brother Martin
+ 67    1985 Bailey          Karlie           HK     4    2    2    4     12   The Universe is Wild
+ 67    9038 Allen           Jayden           DT     4    3    2    3     12   Detroit Renaissance The X Factor
+ 67    7129 Holman          Byron            DT     4    2    4    2     12   Detroit Renaissance The X Factor
+                                                                                              Page 2 of 3
+                   2023 AGLOA National Tournament
+                   Senior Division On-Sets Standings as of 4/22/2023 3:29:34PM
+75 7625 Wood       Callie           HK     4    2    2    2     10   The Universe is Wild
+75 9097 Muhammad   Nisa-Allah       UH     2    2    4    2     10   Silent Knights
+77 9091 Williams   Taylor           UH     2    2    2    3      9   Silent Knights
+
+
+
+
+                                                                                     Page 3 of 3
+

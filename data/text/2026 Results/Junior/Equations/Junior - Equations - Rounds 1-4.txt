@@ -1,0 +1,132 @@
+                             2026 AGLOA National Tournament
+                            Junior Division Equations Standings as of 4/27/2026 2:53:49PM
+Rank     ID LAST                 FIRST             GEO    1    2    3     4 Total Team
+  1     9597   Murali            Kavin           AA     6    6    6    6     24   Fishing For Nick
+  2     9275   Matthews          Christian       NO     6    6    6    6     24   Masters of the Universe
+  3     8078   Xie               Ryan            CC     6    6    6    6     24   MNCCS Cake bakes Aiden
+  4     8931   He                Andy            AA     6    6    5    6     23   Nick's Bubble Guppies
+  4    10469   Hossain           Sameen          JF     6    6    5    6     23   Why you gotta be Sameen?
+  4     8732   Lodha             Anay            MA     5    6    6    6     23   Baseballers
+  4     8066   Mou               Aiden           CC     6    5    6    6     23   MNCCS Cake bakes Aiden
+  8     9067   Radish            Felix           NO     6    6    4    6     22   Masters of the Universe
+  8     9538   Dong              Roy             JF     6    4    6    6     22   Why you gotta be Sameen?
+  8    10142   Sibal             Ian             NO     6    6    6    4     22   Redemption Arc
+  8    10031   Tran              Carter          SB     6    6    6    4     22   The Freshtastic Four + Carter
+  8     8786   Liu               Andrew          CC     6    6    4    6     22   MNCCS Cake bakes Aiden
+  8     8246   Sparacello        Lucy            NO     6    6    4    6     22   First Ladies
+ 14    10468   Henry             Jasmine         JF     5    4    6    6     21   Why you gotta be Sameen?
+ 14     9271   Rivenburgh        Augustin        NO     6    5    4    6     21   Masters of the Universe
+ 16     8228   Johnston          Avery           NO     6    4    4    6     20   First Ladies
+ 16     7402   DellaVecchia      Andrew          PB     6    6    4    4     20   Area 103 Base 8
+ 16     8214   Delbert           Holden          NO     6    6    5    3     20   Redemption Arc
+ 16     8975   Cao               Ella            JF     4    6    6    4     20   Sigh
+ 16     8681   Becki             Quinten         LV     2    6    6    6     20   800-588-2300 Empire Today
+ 16     8392   Bai               Allen           AA     6    6    6    2     20   Fishing For Nick
+ 16     8015   Chen              Ethan           AA     3    6    6    5     20   Fishing For Nick
+ 16    10451   Grant             Aven            DT     2    6    6    6     20   Renaissance Jelly
+ 16     8980   Brown             Jaiden          DT     4    6    6    4     20   Cass Norse Code
+ 16     9575   Lai               Sophie          AA     4    4    6    6     20   Nick's Bubble Guppies
+ 26     8061   Wen               Nathan          CC     4    5    6    4     19   MNCCS Cake bakes Aiden
+ 26     9564   Ward              Trenton         DT     3    6    6    4     19   Renaissance Jelly
+ 26     9536   Duvoisin          Abigail         JF     6    6    4    3     19   Why you gotta be Sameen?
+ 26     9272   Sithisomwong      Panu            NO     6    6    2    5     19   Masters of the Universe
+ 26     9603   Clement           Heru            DT     3    4    6    6     19   Cass Loki Cooked
+ 31     8221   Goertz            Reid            NO     4    4    6    4     18   Redemption Arc
+ 31     8341   Emerson           Anabell         NO     5    3    4    6     18   First Ladies
+ 31     9612   Miller            Marsaun         DT     2    6    6    4     18   Cass Norse Code
+ 31     8226   Hymel             Therese         NO     6    3    6    3     18   First Ladies
+ 31     8440   Delos Reyes       Conchessa       PB     4    4    4    6     18   Area 103 Base 8
+ 31    10443   Weje              Selena          DT     3    4    5    6     18   Cass Loki Cooked
+ 31     9966   Lu                Jason           AA     5    5    2    6     18   Nick's Bubble Guppies
+ 38     8476   Choi              Isabella        AA     3    6    6    2     17   Fishing For Nick
+ 38     8421   Chen              Varick          AA     2    6    4    5     17   Nick's Bubble Guppies
+ 38     9543   Chavez            Elbin           SB     5    5    3    4     17   The Freshtastic Four + Carter
+ 38    10026   Chan              Matthew         JF     6    4    5    2     17   Sigh
+ 38     8133   Neilson           Joe             MN     2    5    4    6     17   Baseballers
+ 38     9546   Jamhour           Jade            SB     6    5    2    4     17   The Freshtastic Four + Carter
+ 38     8225   Hymel             Camille         NO     6    2    5    4     17   First Ladies
+ 38     9614   Murphy            Kamryn          DT     6    2    4    5     17   Renaissance Jelly
+ 38     8253   Wever             James           NO     4    2    5    6     17   Redemption Arc
+ 38     8751   Smith             Kase            MO     6    3    4    4     17   Me=MCscared
+ 38     9618   Toussaint         Vivica          DT     3    3    6    5     17   Cass Loki Cooked
+ 49     8779   Chen              Daniel          CC     4    3    3    6     16   MNCCS Cake bakes Aiden
+ 49     8425   Iyer              Arjun           AA     6    3    5    2     16   Nick's Bubble Guppies
+ 49    10247   Whitfield         Isaac           GV     6    2    4    4     16   800-588-2300 Empire Today
+ 49    10480   Tandon            Dev             JF     6    4    2    4     16   Why you gotta be Sameen?
+ 49     8190   Garcia            Ivan            DT     5    3    6    2     16   Cass Loki Cooked
+ 49    10450   Beal              Cameron         DT     2    6    4    4     16   Renaissance Jelly
+ 49    10473   Manoj Kumar       Anjana          JF     4    2    6    4     16   Sigh
+ 49     8984   Parks             Raymond         DT     4    6    4    2     16   Cass Loki Cooked
+ 49     8761   meeder            alexander       SV     4    4    2    6     16   Tabula Rasas
+ 49     8713   Kiser             Cody            KC     4    4    4    4     16   800-588-2300 Empire Today
+ 49     8391   Kim               Chloe           AA     6    4    2    4     16   Fishing For Nick
+ 49     9611   Lewis             KaCi'           DT     6    4    2    4     16   Renaissance Jelly
+ 49     8437   Akbulut           Zeynep          PB     4    2    6    4     16   Area 103 Base 8
+ 49     8693   Yungwirth         Jonathan        AV     4    4    2    6     16   Tabula Rasas
+ 63    10143   Fallaha           Yousef          NO     4    2    5    4     15   Redemption Arc
+ 63     9274   Nguyen            David           NO     2    5    2    6     15   Masters of the Universe
+ 63    10319   Martin Verdecie   Enzo            PB     2    5    6    2     15   Area 103 Base 8
+ 63     8285   Kopchinsky        Eli             SV     4    3    4    4     15   Tabula Rasas
+ 63    10441   Rahman            Safiya          DT     3    4    6    2     15   Cass Norse Code
+ 63     8069   Tennant           Patrick         WM     6    4    2    3     15   800-588-2300 Empire Today
+ 69     8945   Triplett          Max             JF     2    2    4    6     14   Sigh
+ 69    10437   Phillips          Za'Layah        DT     4    4    4    2     14   Southeastern COPY
+ 69     8981   Glenn             Wesley          DT     6    2    4    2     14   Cass Norse Code
+ 69    10292   Frey              Jonathan        LV     4    2    4    4     14   Me=MCscared
+ 69     9332   Shannon           Jacob           MO     2    2    4    6     14   Me=MCscared
+ 69     9757   Singh             Jai             MA     2    6    4    2     14   Baseballers
+                                                                                               Page 2 of 7
+                             2026 AGLOA National Tournament
+                            Junior Division Equations Standings as of 4/27/2026 2:53:49PM
+  69   10293   Hawks             Miller          FK     2    4    2    6     14    Junior WPAGL EQ INDIVIDUALS
+  69   10413   Garcia            Genesis         SB     4    2    4    4     14    The Freshtastic Four + Carter
+  69    9336   Domitrovich       Landon          MO     4    4    2    4     14    Me=MCscared
+  78   10018   Chin              Tiffany         JF     3    3    2    5     13    Sigh
+  78    9809   Felder            Jonah           LP     2    4    5    2     13    Tabula Rasas
+  78    8370   Smith             Graham          ML     4    5    2    2     13    Junior WPAGL EQ INDIVIDUALS
+  78   10119   Wijegunawardana   Lithika         PB     3    4    4    2     13    Area 103 Base 8
+  78    8747   Paladino          Brayden         MO     4    2    4    3     13    800-588-2300 Empire Today
+  78   10442   Dixon             Summer          DT     4    5    2    2     13    Cass Norse Code
+  84    9481   Hoffman           Cole            PB     4    2    4    2     12    Junior WPAGL EQ INDIVIDUALS
+  84   10129   Eason             Leah            PB     3    3    4    2     12    1 PB + 4 Rounds = 24
+  84    9545   Higginbotham      Kenneth         SB     3    3    2    4     12    The Freshtastic Four + Carter
+  87    8768   zimmerman         breanna         SV     2    5    2    2     11    Tabula Rasas
+  87   10434   Bryant-Bailey     Jordyn          DT     3    4    2    2     11    Southeastern COPY
+  87    9179   Carney            Teddy           ML     3    2    2    4     11    Baseballers
+  87   10269   Stahlman          Jeric           OC     2    4    3    2     11    Me=MCscared
+  87   10320   Spett             Julia           PB     4    3    2    2     11    Junior WPAGL EQ INDIVIDUALS
+  92   10436   Echols            Mya             DT     2    2    3    3     10    Southeastern COPY
+  92   10435   Echols            Christopher     DT     2    2    4    2     10    Southeastern COPY
+  92   10438   Travis            Darjay          DT     3    3    2    2     10    Southeastern COPY
+  95   10204   Byrne             Patrick         ML     2    3    2    2      9    Baseballers
+Section: A
+Rank     ID Team Name                                                        GEO      1      2    3       4 Total
+  1     549 Why you gotta be Sameen?                                         JF      29     24   23      25   101
+  2     331 First Ladies                                                     NO      29     18   23      25    95
+  3     383 Nick's Bubble Guppies                                            AA      23     24   22      25    94
+  4      10 Redemption Arc                                                   NO      24     20   27      21    92
+  5     628 Renaissance Jelly                                                DT      19     24   22      23    88
+  6     573 Area 103 Base 8                                                  PB      19     21   24      18    82
+  7     623 Cass Norse Code                                                  DT      19     23   24      14    80
+  7     198 800-588-2300 Empire Today                                        IU      22     18   20      20    80
+  9     100 Baseballers                                                      ZZ      14     22   18      20    74
+ 10     158 Tabula Rasas                                                     WP      16     20   15      20    71
+ 11     159 Junior WPAGL EQ INDIVIDUALS                                      ZZ      14     14   10      12    50
+
+Section: B
+Rank     ID Team Name                                                        GEO      1      2    3       4 Total
+  1     393 MNCCS Cake bakes Aiden                                           CC      26     25   25      28   104
+  2       8 Masters of the Universe                                          NO      26     28   18      29   101
+  3     369 Fishing For Nick                                                 AA      24     28   26      19    97
+  4     622 Cass Loki Cooked                                                 DT      18     20   27      21    86
+  5     442 The Freshtastic Four + Carter                                    SB      24     21   17      20    82
+  6     551 Sigh                                                             JF      19     17   23      21    80
+  7     199 Me=MCscared                                                      IU      18     15   17      20    70
+  8     630 Southeastern COPY                                                DT      14     15   15      11    55
+  9     652 1 PB + 4 Rounds = 24                                             PB       3      3    4       2    12
+
+
+
+
+                                                                                                 Page 3 of 7
+

@@ -1,0 +1,44 @@
+                                              Academic Games National Championships
+              Middle DIVISION SWEEPTAKES RESULTS
+#Teams Playing Each game: E(37) O(31) L(27) P(43) M(32) A(30) W(0) C(31)
+
+Place ID     GEO   Team Name(s)                           Math (Score)    LA (Score)   SS (Score)   4th (Score)   Total
+    1 3964   (CC) MNCCS Sushi Samurais                    E(1)            P(1)         A(1)         O(1)            4.0
+                   Amira Wu
+                   Nathan Wen
+                   Alaina Lee
+                   Aiden Mou
+                   Andrew Liu
+    2 3921   (AA) Falling for Newton                      E(2)            L(1)         M(1)         P(2)            6.0
+                   Jaeyoung Lee
+                   Siddharth Sivaramakrishnan
+                   Priyam Chowdhury
+                   Andy He
+                   Boqian Li
+    3 3922   (AA) The 5 Bohr-ed Piggies                   E(3)            L(3)         M(4.5)       O(6.5)         17.0
+                   Andrew Long
+                   Leo Jovanovic
+                   Arjun Iyer
+                   Vihaan Sharma
+                   Sophie Lai
+    4 3966   (CC) MNCCS Noodle Ninjas                     O(2)            L(4)         A(7)         E(9)           22.0
+    5 3965   (CC) MNCCS Ramen Raiders                     O(3)            L(7)         A(8)         E(7)           25.0
+    6 3923   (AA) The Darwinners                          E(5)            L(9)         M(3)         O(10)          27.0
+    7 4003   (SB) Jiffy Carter                            O(6.5)          P(5)         M(2)         E(16)          29.5
+    8 4067   (NR) Northville We Like Cubes                O(9)            L(5)         M(7)         E(10)          31.0
+    8 3612   (NO) You Said That at Practice?              O(5)            P(6)         M(6)         E(14)          31.0
+   10 3989   (DT) Bates American Dreamers                 E(8)            L(21)        A(4)         C(3)           36.0
+   11 4113   (NR) Northville Ctrl-Shift-Q Cubes           E(5)            L(8)         M(17)        O(8)           38.0
+   12 3613   (NO) Harry TruWIN                            O(12)           P(7)         M(9)         E(19)          47.0
+   13 3981   (JF) Current(ly) losing                      E(12.5)         L(12)        M(15)        C(10)          49.5
+   14 4008   (DT) Bates The Democats                      O(18.5)         L(20)        A(17)        C(13)          68.5
+   15 3987   (JF) The Glasses Gang                        E(18)           L(24.5)      A(18)        M(20)          80.5
+   16 4006   (DT) Bates The Senators                      E(23)           L(22)        A(21)        C(17)          83.0
+   17 4023   (DT) Mackenzie President is a Black Job
+                                                  O(25)                   P(36)        M(31)        C(8)          100.0
+   18 3988   (JF) Cookie Byte                             E(25)           L(23)        A(27)        O(27)         102.0
+   19 4020   (DT) Clippert Southwest Einsteins            O(22)           P(43)        A(22)        C(19.5)       106.5
+   20 4036   (UP) Mustang Soldiers                        E(33)           P(38)        M(26)        C(11)         108.0
+   21 4021   (DT) Clippert Southwest Geniuses             O(22)           P(40)        M(27)        C(24)         113.0
+   22 4035   (UP) UPAD Mustangs                           E(30)           P(39)        A(25)        C(29)         123.0
+

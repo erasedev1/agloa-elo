@@ -1,0 +1,393 @@
+                          2025 AGLOA National Tournament
+                        Senior Division Propaganda Standings as of 4/28/2025 3:18:32PM
+Section: A
+Rank     ID Team Name                                                      GEO      1      2     3       4 Total
+   1   3604 NOAGL SR                                                       NO     138    136   150     106   530
+   2   3967 MNCCS Zhangerangs                                              CC     116    132   128     104   480
+   3   3995 NBA Bryce Youngboys                                            AA     140     84   126     120   470
+   4   3930 IU4 Ling Ma                                                    IU     150    114   126      78   468
+   5   3934 Four Large Lads                                                IU     120    130   108      94   452
+   6   3994 Quad Aces, Jack Kicker                                         AA     134    108   120      84   446
+   7   3792 Prop-O-Matic                                                   WP     142    108   106      88   444
+   8   3982 Rod's Beard                                                    JF     130    122   100      76   428
+   9   4119 Brother Neal Fan Club                                          PB     106    108   112      88   414
+  10   4012 Teddy's Rough Riders                                           SB     118    116   112      62   408
+  10   3983 Appeal to Practical Lebronsequences                            JF     138     96    86      88   408
+  12   3793 Prop-N-Go                                                      WP     118    108    92      84   402
+  13   3972 Northville LeBongo                                             NR     128     88    96      88   400
+  14   4027 Renaissance Goooooooaaaall Set!!!                              DT     128     98   108      64   398
+  15   4016 Cass Tech Multiple Opps                                        DT     144     88   100      60   392
+  16   3764 BCAGL Drawing the Liners                                       BV     118     74   100      70   362
+  17   3766 4 PA + 1 MI SR Prop Combo                                      BV     100     78   118      60   356
+  18   3794 Stop Rationalizing                                             WP     106     76    78      68   328
+  19   3931 RIP JEFF                                                       IU     106     64    98      54   322
+  19   4042 Detroit/PA SR Prop Combo                                       DT     114     82    86      40   322
+  21   4120 BroNeal Bandwagon Appeal                                       PB      92     56   106      62   316
+  22   3795 Prop Til You Drop                                              WP      82     80    98      50   310
+  23   3959 Detroit UPAD Why So Serious                                    UH      62     50    76      36   224
+  24   4005 RRHS Teen Titans                                               RR      28     26    62      42   158
+  25   3971 Detroit UPAD Brainstormers                                     UH      50     34    57      12   153
+  26   4019 Cass/Southeastern You good, Bro?                               DT      42     34    30      28   134
+  27   3978 Detroit UPAD Say Cheese                                        UH      50     30    38      10   128
+  28   4015 RRHS Doom Patrol                                               RR      12     20    40       8    80
+  29   4014 RRHS Justice League                                            RR      10      6    36      -6    46
+  30   4018 RRHS Infiity Inc                                               RR       8      6    14       4    32
+
+
+
+
+                                                                                               Page 1 of 6
+                                 2025 AGLOA National Tournament
+                               Senior Division Propaganda Standings as of 4/28/2025 3:18:32PM
+Rank     ID LAST                  FIRST              GEO     1    2     3      4 Total Team
+   1    8247   Stein              Amelia           NO     28   30    36    26    120   NOAGL SR
+   2    7669   Geyer              Rogan            AA     36   24    30    30    120   NBA Bryce Youngboys
+   3    8232   McCammon           Cate             NO     36   30    30    18    114   NOAGL SR
+   4    8982   Triplett           Will             JF     32   26    32    22    112   Rod's Beard
+   5    8527   Tang               Jennifer         AA     30   26    28    26    110   Quad Aces, Jack Kicker
+   5    7421   Chen               Eric             SV     30   24    30    26    110   Prop-O-Matic
+   5    7449   Terk               Ezra             NO     28   28    28    26    110   NOAGL SR
+   8    6880   Sridhar            Akshita          NO     30   26    28    24    108   NOAGL SR
+   8    7817   Lampus             Jack             KC     22   30    30    26    108   Four Large Lads
+  10    7718   Ye                 Huawei           CC     28   24    32    22    106   MNCCS Zhangerangs
+  10    7487   Shaw               Christopher      GC     36   22    32    16    106   IU4 Ling Ma
+  12    7465   Rodgers            Liam             KC     36   30    18    18    102   Four Large Lads
+  12    8063   Meng               Xuncheng         CC     30   30    24    18    102   MNCCS Zhangerangs
+  12    7469   Bell               Mason            KC     24   26    24    28    102   Four Large Lads
+  12    8843   Rodgers            Cora             BE     24   32    30    16    102   4 PA + 1 MI SR Prop Combo
+  16    7919   Grupp              Maddox           SV     26   24    22    26     98   Prop-N-Go
+  16    7670   Wu                 Jessica          AA     30   18    24    26     98   NBA Bryce Youngboys
+  18    7580   Quintanilla        Kimberly         SB     20   22    28    26     96   Teddy's Rough Riders
+  18    2675   Gao                Kai              PB     18   18    36    24     96   Brother Neal Fan Club
+  18    8401   Tseng              Christine        JF     24   30    24    18     96   Rod's Beard
+  18    9490   Lee                Alain            PB     30   30    24    12     96   Brother Neal Fan Club
+  18    9016   Jacy               Onanna           DT     30   26    28    12     96   Cass Tech Multiple Opps
+  23    7579   Meyers             Trey             SB     26   26    22    20     94   Teddy's Rough Riders
+  23    7515   Alarcon            Lindsay          MN     26   20    28    20     94   Prop-O-Matic
+  23    9979   Richmond           Grant            AA     30   24    24    16     94   Quad Aces, Jack Kicker
+  23    7717   Zhang              Ella             CC     22   28    22    22     94   MNCCS Zhangerangs
+  23    8528   McConico           Ava              DT     28   24    24    18     94   Renaissance Goooooooaaaall Set!!!
+  28    7250   Ramage             Victoria         MO     30   24    26    12     92   IU4 Ling Ma
+  28    8053   Cao                Iris             CC     24   18    26    24     92   MNCCS Zhangerangs
+  28    9577   Wu                 Vincent          JA     24   20    36    12     92   4 PA + 1 MI SR Prop Combo
+  28    7927   Contreras          Connor           MO     20   26    28    18     92   RIP JEFF
+  28    8426   Lee                Jayeun           AA     30   18    26    18     92   NBA Bryce Youngboys
+  28    7851   Jackson            Amelia           GC     30   24    20    18     92   IU4 Ling Ma
+  34    7619   McKinney           Mark             MO     24   20    24    22     90   RIP JEFF
+  34    8264   Kapoor             Shaurya          MA     32   18    20    20     90   Prop-O-Matic
+  34    9018   Saeed              Zahid            DT     30   18    28    14     90   Cass Tech Multiple Opps
+  34    7154   Pushpagiri         Ashrith          JF     34   16    18    22     90   Appeal to Practical Lebronsequences
+  34    7853   Cunningham         Abby             GC     26   24    26    14     90   IU4 Ling Ma
+  39    8176   Maxim              Sam              ML     30   26    20    12     88   Stop Rationalizing
+  39    8635   Mertz              Mia              GC     28   20    22    18     88   IU4 Ling Ma
+  41    7912   Lippert            Eli              SV     26   24    24    12     86   Prop Til You Drop
+  41    7598   Vinopal            Grace            BE     26   20    26    14     86   BCAGL Drawing the Liners
+  41    7821   Rowles             Dominic          ML     22   18    28    18     86   Prop Til You Drop
+  41    7728   Lee                Victoria         CC     12   32    24    18     86   MNCCS Zhangerangs
+  41    8380   Akinyemi           Iyi              NR     22   14    20    30     86   Northville LeBongo
+  46    9486   Ho                 Olivia           PB     18   18    28    20     84   Brother Neal Fan Club
+  46    7165   Lieu               Hanson           JF     30   18    18    18     84   Appeal to Practical Lebronsequences
+  46    7562   Kim                Timothy          JF     36   18    12    18     84   Rod's Beard
+  46    8908   Spence             Ameera           PB     24   10    30    20     84   BroNeal Bandwagon Appeal
+  46    8306   Chattopadhyay      Rehaan           NR     24   20    20    20     84   Northville LeBongo
+  46    7601   Noll               Julian           BE     24   24    18    18     84   4 PA + 1 MI SR Prop Combo
+  46    9662   Meadows            Toluwaleyi       DT     18   26    24    16     84   Renaissance Goooooooaaaall Set!!!
+  46    8414   Tandon             Neal             JF     30   18    24    12     84   Appeal to Practical Lebronsequences
+  46    9177   Byrne              Owen             ML     22   24    24    14     84   Prop-N-Go
+  55    8035   Howlett            Shayne           BL     28   12    18    24     82   BCAGL Drawing the Liners
+  55    8015   Chen               Ethan            AA     24   16    24    18     82   Quad Aces, Jack Kicker
+  55    7914   Lyon               Heath            SV     24   24    14    20     82   Prop-N-Go
+  58    8542   Lian               Winnie           JA     30   18    24     8     80   Quad Aces, Jack Kicker
+  58    7385   Tadiaman           Jana Belle       PB     24   24    16    16     80   Brother Neal Fan Club
+  58    7228   Xu                 Andy             AA     28   14    22    16     80   NBA Bryce Youngboys
+  58    7175   Walker             Nadia            UH     22   20    24    14     80   Detroit UPAD Brainstormers
+  58   10024   Yimer              Mike             AA     20   24    20    16     80   Quad Aces, Jack Kicker
+  58    9576   Massey             Sarah            JA     26   20    20    14     80   Detroit/PA SR Prop Combo
+  58    8930   Wang               Jeffrey          AA     16   10    24    30     80   NBA Bryce Youngboys
+  65    8307   Reddy              Rohit            NR     26   18    22    12     78   Northville LeBongo
+  65    7810   Chacon             Ethan            MN     30   18    18    12     78   Prop-N-Go
+  65    8299   Iyengar            Sanyog           NR     30   18    22     8     78   Northville LeBongo
+  65    8265   Kranyak            Nicholas         MA     24   24    18    12     78   Prop-O-Matic
+  65    7581   Thomas             Kristion         SB     26   20    28     4     78   Teddy's Rough Riders
+  65    7887   Miller             Christian        SB     24   24    18    12     78   Teddy's Rough Riders
+  65    8828   Nguyen             Ethan            NO     16   22    28    12     78   NOAGL SR
+  72    9010   Dallas             Brandee          DT     32   16    18    10     76   Cass Tech Multiple Opps
+  72    7349   Mohieldin          Amr              JF     24   26    18     8     76   Rod's Beard
+  72    9660   Clement            Olaoluwa         DT     30   20    14    12     76   Renaissance Goooooooaaaall Set!!!
+                                                                                                     Page 2 of 6
+                                  2025 AGLOA National Tournament
+                                Senior Division Propaganda Standings as of 4/28/2025 3:18:32PM
+ 72    9493   Winton               Olivia           PB     18    18   24    16      76   BroNeal Bandwagon Appeal
+ 72    9448   Miller               Isaac            BF     16    24   18    18      76   BCAGL Drawing the Liners
+ 72    8978   Wen                  Hannah           JF     20    20   12    24      76   Appeal to Practical Lebronsequences
+ 78    7791   Orozco               Benjamin         KC     22    20   12    20      74   Four Large Lads
+ 78    7641   Budaraju             Ramya            NR     26    18   12    18      74   Northville LeBongo
+ 78    7701   Gandhi               Arav             JF     24    24   14    12      74   Appeal to Practical Lebronsequences
+ 78    8507   Piper                Darius           DT     28     8   24    14      74   Renaissance Goooooooaaaall Set!!!
+ 82    7518   Arora-Jain           Divye            MN     30    22   10    10      72   Prop-O-Matic
+ 82    9765   Watt                 Kian             SV     24    18   24     6      72   Prop Til You Drop
+ 82    8503   Horne                Shaun            DT     26    16   28     2      72   Detroit/PA SR Prop Combo
+ 85    8262   Schmitz              Nicholas         MA     22    14   18    16      70   Stop Rationalizing
+ 85    8511   Ukomadu              Jeniffer         DT     24    20   22     4      70   Renaissance Goooooooaaaall Set!!!
+ 87    8467   Alondra              Jeremiah         PB     18    18   20    12      68   BroNeal Bandwagon Appeal
+ 88    9629   Rafa                 Jannathul        DT     24    12   14    16      66   Cass Tech Multiple Opps
+ 88    7466   Maurer               Ashley           KC     16    24   24     2      66   Four Large Lads
+ 88    9080   Nelson               Aiden            UH     24    16   18     8      66   Detroit UPAD Why So Serious
+ 91    9019   Young                Morgan           DT     28    16   12     8      64   Cass Tech Multiple Opps
+ 91    7929   Gangone              Trey             MO     14    22   18    10      64   Detroit/PA SR Prop Combo
+ 93    7889   Roussell             Kevin            SB     22    24   16     0      62   Teddy's Rough Riders
+ 93    7381   Oodal                Veenya           PB     24    12   14    12      62   BroNeal Bandwagon Appeal
+ 93    7597   Sutter               Ava              BE     24    12   22     4      62   BCAGL Drawing the Liners
+ 93    8537   McKinney             Donovan          RR     18     8   14    22      62   RRHS Teen Titans
+ 97    8267   Mandani              Samarth          MA     16    18   14    12      60   Prop-N-Go
+ 97    7703   Reddy                Riya             JF     14    22   14    10      60   Rod's Beard
+ 97    7425   jayaraman            Rohin            SV     22    16   14     8      60   Stop Rationalizing
+100    9340   Shay                 Reagan           MO     18     8   22    10      58   RIP JEFF
+100    7382   Robbert              Daniel           PB     16    18    8    16      58   Brother Neal Fan Club
+102    7600   Ziegler              Hailey           BE     24     6   16    10      56   BCAGL Drawing the Liners
+102    7516   Alarcon              Ethan            MN     18    14   12    12      56   Detroit/PA SR Prop Combo
+102    7908   Kravec               Michael          SV     12    14   12    18      56   Stop Rationalizing
+105    8132   Yorns                Peyton           MO     20    10   20     4      54   RIP JEFF
+105    7909   Esni                 Arvand           SV     20     6   14    14      54   Stop Rationalizing
+107    9967   Manica               Kaivon           UH     12    10   18    12      52   Detroit UPAD Why So Serious
+108    9972   Merriweather         Saniyah          UH     12    10   20     8      50   Detroit UPAD Why So Serious
+108    8478   Brown                Rocco            RW     30    10    8     2      50   Detroit/PA SR Prop Combo
+108   10000   Lillard              Malik            DT     22    16   10     2      50   Cass/Southeastern You good, Bro?
+111    7512   Braidic              Mitchell         MN      6    16   14    10      46   Prop Til You Drop
+112    1300   Vukovcan             Ryan             HO     12     6   20     6      44   4 PA + 1 MI SR Prop Combo
+112   10010   Taylor               Arlaesia         UH     16     4   24     0      44   Detroit UPAD Say Cheese
+114    9975   Crowder              Alona            UH     14     8   10     6      38   Detroit UPAD Say Cheese
+114    9976   Smith                Keyona           UH      6    16   16     0      38   Detroit UPAD Brainstormers
+116    9973   Sterling             Kenneth          UH      4    10   16     6      36   Detroit UPAD Why So Serious
+117    9837   Shingledecker        Travis           FK     16    -4   14     8      34   4 PA + 1 MI SR Prop Combo
+117    8504   Kimbrough            Nadia            DT     10    10    4    10      34   Cass/Southeastern You good, Bro?
+119   10076   Thomas               Tavion           RR     -2    18   12     4      32   RRHS Doom Patrol
+119    9105   Pitts                Jaylen           RR      2     8   12    10      32   RRHS Teen Titans
+121    9109   Reese                Parris           RR     10     4   16     0      30   RRHS Teen Titans
+121    9114   Smith                Dhondre          RR      4     2   20     4      30   RRHS Doom Patrol
+123    7925   Freet                Taylor           MO     24     0    4     0      28   RIP JEFF
+124   10130   Bogue                Parker           PB      8    -2   18     2      26   BroNeal Bandwagon Appeal
+125    9974   Crowder              Andrea           UH      8    10    2     2      22   Detroit UPAD Say Cheese
+125    9998   Crigler              Keyteana         DT      6     4    8     4      22   Cass/Southeastern You good, Bro?
+127    9971   Kamps-Baker          Tajinee          UH     10     4    4     2      20   Detroit UPAD Why So Serious
+127    9719   Novosel              Mirko            MN      4     4    8     4      20   Prop Til You Drop
+127    9991   Gentry               Samerah          UH      8     0    8     4      20   Detroit UPAD Brainstormers
+127   10075   Steele               Sakari           RR     -6     2   18     6      20   RRHS Teen Titans
+131   10070   Harten               Tiye             RR      8     2    6     2      18   RRHS Infiity Inc
+132    9968   Foster               Aniyah           UH      8     6    2     0      16   Detroit UPAD Say Cheese
+133    8493   Caldwell             Jyon             RR      2     6    8    -2      14   RRHS Justice League
+133    9111   Williams-Watson      Tabyius          RR      4     4    2     4      14   RRHS Teen Titans
+133    9999   Hawkins              Kobe             DT      6     2    0     6      14   Cass/Southeastern You good, Bro?
+133   10071   Wiggins              Faith            RR      0     4    8     2      14   RRHS Infiity Inc
+133    9011   Gomez                Keiry            DT     -2     2    8     6      14   Cass/Southeastern You good, Bro?
+138    9992   Williams             Vincent          UH      2     4    6     0      12   Detroit UPAD Brainstormers
+139   10077   Peoples              Amir             RR      0     2    2     6      10   RRHS Doom Patrol
+139   10078   Gaddy                Dereck           RR      4     4    6    -4      10   RRHS Justice League
+139     351   Williams             Brandon          RR      2     6    4    -2      10   RRHS Doom Patrol
+142    8494   Williams-Watson      Trevarus         RR     -4    -2   14     0       8   RRHS Justice League
+142    9110   Dickerson            Carnell          RR      4     0    2     2       8   RRHS Justice League
+142    9970   Carson               Xariah           UH      4     2    0     2       8   Detroit UPAD Say Cheese
+145   10068   Scott                Shanea           RR      4    -2    6    -2       6   RRHS Justice League
+146    9977   Bishop               Moriah           UH     12    -6    3    -6       3   Detroit UPAD Brainstormers
+147    9517   DeLoach              Christopher      RR      8    -8    2    -4      -2   RRHS Doom Patrol
+
+
+
+                                                                                                       Page 3 of 6
+                          2025 AGLOA National Tournament
+                        Senior Division Propaganda Standings as of 4/28/2025 3:18:32PM
+Section: A
+Rank     ID Team Name                                                      GEO      1      2     3       4 Total
+   1   3604 NOAGL SR                                                       NO     138    136   150     106   530
+   2   3967 MNCCS Zhangerangs                                              CC     116    132   128     104   480
+   3   3995 NBA Bryce Youngboys                                            AA     140     84   126     120   470
+   4   3930 IU4 Ling Ma                                                    IU     150    114   126      78   468
+   5   3934 Four Large Lads                                                IU     120    130   108      94   452
+   6   3994 Quad Aces, Jack Kicker                                         AA     134    108   120      84   446
+   7   3792 Prop-O-Matic                                                   WP     142    108   106      88   444
+   8   3982 Rod's Beard                                                    JF     130    122   100      76   428
+   9   4119 Brother Neal Fan Club                                          PB     106    108   112      88   414
+  10   4012 Teddy's Rough Riders                                           SB     118    116   112      62   408
+  10   3983 Appeal to Practical Lebronsequences                            JF     138     96    86      88   408
+  12   3793 Prop-N-Go                                                      WP     118    108    92      84   402
+  13   3972 Northville LeBongo                                             NR     128     88    96      88   400
+  14   4027 Renaissance Goooooooaaaall Set!!!                              DT     128     98   108      64   398
+  15   4016 Cass Tech Multiple Opps                                        DT     144     88   100      60   392
+  16   3764 BCAGL Drawing the Liners                                       BV     118     74   100      70   362
+  17   3766 4 PA + 1 MI SR Prop Combo                                      BV     100     78   118      60   356
+  18   3794 Stop Rationalizing                                             WP     106     76    78      68   328
+  19   3931 RIP JEFF                                                       IU     106     64    98      54   322
+  19   4042 Detroit/PA SR Prop Combo                                       DT     114     82    86      40   322
+  21   4120 BroNeal Bandwagon Appeal                                       PB      92     56   106      62   316
+  22   3795 Prop Til You Drop                                              WP      82     80    98      50   310
+  23   3959 Detroit UPAD Why So Serious                                    UH      62     50    76      36   224
+  24   4005 RRHS Teen Titans                                               RR      28     26    62      42   158
+  25   3971 Detroit UPAD Brainstormers                                     UH      50     34    57      12   153
+  26   4019 Cass/Southeastern You good, Bro?                               DT      42     34    30      28   134
+  27   3978 Detroit UPAD Say Cheese                                        UH      50     30    38      10   128
+  28   4015 RRHS Doom Patrol                                               RR      12     20    40       8    80
+  29   4014 RRHS Justice League                                            RR      10      6    36      -6    46
+  30   4018 RRHS Infiity Inc                                               RR       8      6    14       4    32
+
+
+
+
+                                                                                               Page 4 of 6
+                                 2025 AGLOA National Tournament
+                               Senior Division Propaganda Standings as of 4/28/2025 3:18:32PM
+Rank     ID LAST                  FIRST              GEO     1    2     3      4 Total Team
+   1    8247   Stein              Amelia           NO     28   30    36    26    120   NOAGL SR
+   2    7669   Geyer              Rogan            AA     36   24    30    30    120   NBA Bryce Youngboys
+   3    8232   McCammon           Cate             NO     36   30    30    18    114   NOAGL SR
+   4    8982   Triplett           Will             JF     32   26    32    22    112   Rod's Beard
+   5    8527   Tang               Jennifer         AA     30   26    28    26    110   Quad Aces, Jack Kicker
+   5    7421   Chen               Eric             SV     30   24    30    26    110   Prop-O-Matic
+   5    7449   Terk               Ezra             NO     28   28    28    26    110   NOAGL SR
+   8    6880   Sridhar            Akshita          NO     30   26    28    24    108   NOAGL SR
+   8    7817   Lampus             Jack             KC     22   30    30    26    108   Four Large Lads
+  10    7718   Ye                 Huawei           CC     28   24    32    22    106   MNCCS Zhangerangs
+  10    7487   Shaw               Christopher      GC     36   22    32    16    106   IU4 Ling Ma
+  12    7465   Rodgers            Liam             KC     36   30    18    18    102   Four Large Lads
+  12    8063   Meng               Xuncheng         CC     30   30    24    18    102   MNCCS Zhangerangs
+  12    7469   Bell               Mason            KC     24   26    24    28    102   Four Large Lads
+  12    8843   Rodgers            Cora             BE     24   32    30    16    102   4 PA + 1 MI SR Prop Combo
+  16    7919   Grupp              Maddox           SV     26   24    22    26     98   Prop-N-Go
+  16    7670   Wu                 Jessica          AA     30   18    24    26     98   NBA Bryce Youngboys
+  18    7580   Quintanilla        Kimberly         SB     20   22    28    26     96   Teddy's Rough Riders
+  18    2675   Gao                Kai              PB     18   18    36    24     96   Brother Neal Fan Club
+  18    8401   Tseng              Christine        JF     24   30    24    18     96   Rod's Beard
+  18    9490   Lee                Alain            PB     30   30    24    12     96   Brother Neal Fan Club
+  18    9016   Jacy               Onanna           DT     30   26    28    12     96   Cass Tech Multiple Opps
+  23    7579   Meyers             Trey             SB     26   26    22    20     94   Teddy's Rough Riders
+  23    7515   Alarcon            Lindsay          MN     26   20    28    20     94   Prop-O-Matic
+  23    9979   Richmond           Grant            AA     30   24    24    16     94   Quad Aces, Jack Kicker
+  23    7717   Zhang              Ella             CC     22   28    22    22     94   MNCCS Zhangerangs
+  23    8528   McConico           Ava              DT     28   24    24    18     94   Renaissance Goooooooaaaall Set!!!
+  28    7250   Ramage             Victoria         MO     30   24    26    12     92   IU4 Ling Ma
+  28    8053   Cao                Iris             CC     24   18    26    24     92   MNCCS Zhangerangs
+  28    9577   Wu                 Vincent          JA     24   20    36    12     92   4 PA + 1 MI SR Prop Combo
+  28    7927   Contreras          Connor           MO     20   26    28    18     92   RIP JEFF
+  28    8426   Lee                Jayeun           AA     30   18    26    18     92   NBA Bryce Youngboys
+  28    7851   Jackson            Amelia           GC     30   24    20    18     92   IU4 Ling Ma
+  34    7619   McKinney           Mark             MO     24   20    24    22     90   RIP JEFF
+  34    8264   Kapoor             Shaurya          MA     32   18    20    20     90   Prop-O-Matic
+  34    9018   Saeed              Zahid            DT     30   18    28    14     90   Cass Tech Multiple Opps
+  34    7154   Pushpagiri         Ashrith          JF     34   16    18    22     90   Appeal to Practical Lebronsequences
+  34    7853   Cunningham         Abby             GC     26   24    26    14     90   IU4 Ling Ma
+  39    8176   Maxim              Sam              ML     30   26    20    12     88   Stop Rationalizing
+  39    8635   Mertz              Mia              GC     28   20    22    18     88   IU4 Ling Ma
+  41    7912   Lippert            Eli              SV     26   24    24    12     86   Prop Til You Drop
+  41    7598   Vinopal            Grace            BE     26   20    26    14     86   BCAGL Drawing the Liners
+  41    7821   Rowles             Dominic          ML     22   18    28    18     86   Prop Til You Drop
+  41    7728   Lee                Victoria         CC     12   32    24    18     86   MNCCS Zhangerangs
+  41    8380   Akinyemi           Iyi              NR     22   14    20    30     86   Northville LeBongo
+  46    9486   Ho                 Olivia           PB     18   18    28    20     84   Brother Neal Fan Club
+  46    7165   Lieu               Hanson           JF     30   18    18    18     84   Appeal to Practical Lebronsequences
+  46    7562   Kim                Timothy          JF     36   18    12    18     84   Rod's Beard
+  46    8908   Spence             Ameera           PB     24   10    30    20     84   BroNeal Bandwagon Appeal
+  46    8306   Chattopadhyay      Rehaan           NR     24   20    20    20     84   Northville LeBongo
+  46    7601   Noll               Julian           BE     24   24    18    18     84   4 PA + 1 MI SR Prop Combo
+  46    9662   Meadows            Toluwaleyi       DT     18   26    24    16     84   Renaissance Goooooooaaaall Set!!!
+  46    8414   Tandon             Neal             JF     30   18    24    12     84   Appeal to Practical Lebronsequences
+  46    9177   Byrne              Owen             ML     22   24    24    14     84   Prop-N-Go
+  55    8035   Howlett            Shayne           BL     28   12    18    24     82   BCAGL Drawing the Liners
+  55    8015   Chen               Ethan            AA     24   16    24    18     82   Quad Aces, Jack Kicker
+  55    7914   Lyon               Heath            SV     24   24    14    20     82   Prop-N-Go
+  58    8542   Lian               Winnie           JA     30   18    24     8     80   Quad Aces, Jack Kicker
+  58    7385   Tadiaman           Jana Belle       PB     24   24    16    16     80   Brother Neal Fan Club
+  58    7228   Xu                 Andy             AA     28   14    22    16     80   NBA Bryce Youngboys
+  58    7175   Walker             Nadia            UH     22   20    24    14     80   Detroit UPAD Brainstormers
+  58   10024   Yimer              Mike             AA     20   24    20    16     80   Quad Aces, Jack Kicker
+  58    9576   Massey             Sarah            JA     26   20    20    14     80   Detroit/PA SR Prop Combo
+  58    8930   Wang               Jeffrey          AA     16   10    24    30     80   NBA Bryce Youngboys
+  65    8307   Reddy              Rohit            NR     26   18    22    12     78   Northville LeBongo
+  65    7810   Chacon             Ethan            MN     30   18    18    12     78   Prop-N-Go
+  65    8299   Iyengar            Sanyog           NR     30   18    22     8     78   Northville LeBongo
+  65    8265   Kranyak            Nicholas         MA     24   24    18    12     78   Prop-O-Matic
+  65    7581   Thomas             Kristion         SB     26   20    28     4     78   Teddy's Rough Riders
+  65    7887   Miller             Christian        SB     24   24    18    12     78   Teddy's Rough Riders
+  65    8828   Nguyen             Ethan            NO     16   22    28    12     78   NOAGL SR
+  72    9010   Dallas             Brandee          DT     32   16    18    10     76   Cass Tech Multiple Opps
+  72    7349   Mohieldin          Amr              JF     24   26    18     8     76   Rod's Beard
+  72    9660   Clement            Olaoluwa         DT     30   20    14    12     76   Renaissance Goooooooaaaall Set!!!
+                                                                                                     Page 5 of 6
+                                  2025 AGLOA National Tournament
+                                Senior Division Propaganda Standings as of 4/28/2025 3:18:32PM
+ 72    9493   Winton               Olivia           PB     18    18   24    16      76   BroNeal Bandwagon Appeal
+ 72    9448   Miller               Isaac            BF     16    24   18    18      76   BCAGL Drawing the Liners
+ 72    8978   Wen                  Hannah           JF     20    20   12    24      76   Appeal to Practical Lebronsequences
+ 78    7791   Orozco               Benjamin         KC     22    20   12    20      74   Four Large Lads
+ 78    7641   Budaraju             Ramya            NR     26    18   12    18      74   Northville LeBongo
+ 78    7701   Gandhi               Arav             JF     24    24   14    12      74   Appeal to Practical Lebronsequences
+ 78    8507   Piper                Darius           DT     28     8   24    14      74   Renaissance Goooooooaaaall Set!!!
+ 82    7518   Arora-Jain           Divye            MN     30    22   10    10      72   Prop-O-Matic
+ 82    9765   Watt                 Kian             SV     24    18   24     6      72   Prop Til You Drop
+ 82    8503   Horne                Shaun            DT     26    16   28     2      72   Detroit/PA SR Prop Combo
+ 85    8262   Schmitz              Nicholas         MA     22    14   18    16      70   Stop Rationalizing
+ 85    8511   Ukomadu              Jeniffer         DT     24    20   22     4      70   Renaissance Goooooooaaaall Set!!!
+ 87    8467   Alondra              Jeremiah         PB     18    18   20    12      68   BroNeal Bandwagon Appeal
+ 88    9629   Rafa                 Jannathul        DT     24    12   14    16      66   Cass Tech Multiple Opps
+ 88    7466   Maurer               Ashley           KC     16    24   24     2      66   Four Large Lads
+ 88    9080   Nelson               Aiden            UH     24    16   18     8      66   Detroit UPAD Why So Serious
+ 91    9019   Young                Morgan           DT     28    16   12     8      64   Cass Tech Multiple Opps
+ 91    7929   Gangone              Trey             MO     14    22   18    10      64   Detroit/PA SR Prop Combo
+ 93    7889   Roussell             Kevin            SB     22    24   16     0      62   Teddy's Rough Riders
+ 93    7381   Oodal                Veenya           PB     24    12   14    12      62   BroNeal Bandwagon Appeal
+ 93    7597   Sutter               Ava              BE     24    12   22     4      62   BCAGL Drawing the Liners
+ 93    8537   McKinney             Donovan          RR     18     8   14    22      62   RRHS Teen Titans
+ 97    8267   Mandani              Samarth          MA     16    18   14    12      60   Prop-N-Go
+ 97    7703   Reddy                Riya             JF     14    22   14    10      60   Rod's Beard
+ 97    7425   jayaraman            Rohin            SV     22    16   14     8      60   Stop Rationalizing
+100    9340   Shay                 Reagan           MO     18     8   22    10      58   RIP JEFF
+100    7382   Robbert              Daniel           PB     16    18    8    16      58   Brother Neal Fan Club
+102    7600   Ziegler              Hailey           BE     24     6   16    10      56   BCAGL Drawing the Liners
+102    7516   Alarcon              Ethan            MN     18    14   12    12      56   Detroit/PA SR Prop Combo
+102    7908   Kravec               Michael          SV     12    14   12    18      56   Stop Rationalizing
+105    8132   Yorns                Peyton           MO     20    10   20     4      54   RIP JEFF
+105    7909   Esni                 Arvand           SV     20     6   14    14      54   Stop Rationalizing
+107    9967   Manica               Kaivon           UH     12    10   18    12      52   Detroit UPAD Why So Serious
+108    9972   Merriweather         Saniyah          UH     12    10   20     8      50   Detroit UPAD Why So Serious
+108    8478   Brown                Rocco            RW     30    10    8     2      50   Detroit/PA SR Prop Combo
+108   10000   Lillard              Malik            DT     22    16   10     2      50   Cass/Southeastern You good, Bro?
+111    7512   Braidic              Mitchell         MN      6    16   14    10      46   Prop Til You Drop
+112    1300   Vukovcan             Ryan             HO     12     6   20     6      44   4 PA + 1 MI SR Prop Combo
+112   10010   Taylor               Arlaesia         UH     16     4   24     0      44   Detroit UPAD Say Cheese
+114    9975   Crowder              Alona            UH     14     8   10     6      38   Detroit UPAD Say Cheese
+114    9976   Smith                Keyona           UH      6    16   16     0      38   Detroit UPAD Brainstormers
+116    9973   Sterling             Kenneth          UH      4    10   16     6      36   Detroit UPAD Why So Serious
+117    9837   Shingledecker        Travis           FK     16    -4   14     8      34   4 PA + 1 MI SR Prop Combo
+117    8504   Kimbrough            Nadia            DT     10    10    4    10      34   Cass/Southeastern You good, Bro?
+119   10076   Thomas               Tavion           RR     -2    18   12     4      32   RRHS Doom Patrol
+119    9105   Pitts                Jaylen           RR      2     8   12    10      32   RRHS Teen Titans
+121    9109   Reese                Parris           RR     10     4   16     0      30   RRHS Teen Titans
+121    9114   Smith                Dhondre          RR      4     2   20     4      30   RRHS Doom Patrol
+123    7925   Freet                Taylor           MO     24     0    4     0      28   RIP JEFF
+124   10130   Bogue                Parker           PB      8    -2   18     2      26   BroNeal Bandwagon Appeal
+125    9974   Crowder              Andrea           UH      8    10    2     2      22   Detroit UPAD Say Cheese
+125    9998   Crigler              Keyteana         DT      6     4    8     4      22   Cass/Southeastern You good, Bro?
+127    9971   Kamps-Baker          Tajinee          UH     10     4    4     2      20   Detroit UPAD Why So Serious
+127    9719   Novosel              Mirko            MN      4     4    8     4      20   Prop Til You Drop
+127    9991   Gentry               Samerah          UH      8     0    8     4      20   Detroit UPAD Brainstormers
+127   10075   Steele               Sakari           RR     -6     2   18     6      20   RRHS Teen Titans
+131   10070   Harten               Tiye             RR      8     2    6     2      18   RRHS Infiity Inc
+132    9968   Foster               Aniyah           UH      8     6    2     0      16   Detroit UPAD Say Cheese
+133    8493   Caldwell             Jyon             RR      2     6    8    -2      14   RRHS Justice League
+133    9111   Williams-Watson      Tabyius          RR      4     4    2     4      14   RRHS Teen Titans
+133    9999   Hawkins              Kobe             DT      6     2    0     6      14   Cass/Southeastern You good, Bro?
+133   10071   Wiggins              Faith            RR      0     4    8     2      14   RRHS Infiity Inc
+133    9011   Gomez                Keiry            DT     -2     2    8     6      14   Cass/Southeastern You good, Bro?
+138    9992   Williams             Vincent          UH      2     4    6     0      12   Detroit UPAD Brainstormers
+139   10077   Peoples              Amir             RR      0     2    2     6      10   RRHS Doom Patrol
+139   10078   Gaddy                Dereck           RR      4     4    6    -4      10   RRHS Justice League
+139     351   Williams             Brandon          RR      2     6    4    -2      10   RRHS Doom Patrol
+142    8494   Williams-Watson      Trevarus         RR     -4    -2   14     0       8   RRHS Justice League
+142    9110   Dickerson            Carnell          RR      4     0    2     2       8   RRHS Justice League
+142    9970   Carson               Xariah           UH      4     2    0     2       8   Detroit UPAD Say Cheese
+145   10068   Scott                Shanea           RR      4    -2    6    -2       6   RRHS Justice League
+146    9977   Bishop               Moriah           UH     12    -6    3    -6       3   Detroit UPAD Brainstormers
+147    9517   DeLoach              Christopher      RR      8    -8    2    -4      -2   RRHS Doom Patrol
+
+
+
+                                                                                                       Page 6 of 6
+

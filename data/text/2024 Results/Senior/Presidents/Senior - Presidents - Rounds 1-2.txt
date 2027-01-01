@@ -1,0 +1,224 @@
+                         2024 AGLOA National Tournament
+                        Senior Division Presidents Standings as of 4/21/2024 4:56:39PM
+Section: A
+Rank     ID Team Name                                                       GEO      1     2     3           4 Total
+   1   3234 What's 4+4?                                                     NO     242   236                     478
+   2   3373 Rest in Power Jimmy Carter                                      PB     216   228                     444
+   3   3439 Don't Ask Don't Tell Our Scores                                 SB     212   206                     418
+   4   3444 Haynes SeniorA                                                  JF     226   164                     390
+   5   3398 Grant Us A Win                                                  IU     174   214                     388
+   6   3085 Early Bird State Dinners                                        WP     168   208                     376
+   7   3374 Jaden Missed the Meeting                                        PB     184   182                     366
+   8   3235 The Silly Geese (TM)                                            NO     148   198                     346
+   9   3307 BCAGL SR Peanut Farmers                                         BV     150   180                     330
+  10   3495 We Don't Talk About Bruno                                       AA     160   156                     316
+  11   3566 Fantastic 4                                                     ZZ     136   148                     284
+  12   3516 Northville Last Clause                                          NR     110   114                     224
+  13   3086 The high is in the 80's, today                                  WP      84   100                     184
+  14   3375 Name That Veep                                                  PB      60   110                     170
+  15   3087 The Good OLD Days                                               WP      62    86                     148
+  16   3088 Official Doctors Visits                                         WP      66    54                     120
+
+
+
+
+                                                                                               Page 1 of 5
+                                 2024 AGLOA National Tournament
+                                Senior Division Presidents Standings as of 4/21/2024 4:56:39PM
+Rank    ID LAST                FIRST              GEO      1    2     3      4 Total Team
+   1   9488 Green              Dante             PB     58   54                 112   Rest in Power Jimmy Carter
+   1   6880 Sridhar            Akshita           NO     60   52                 112   What's 4+4?
+   3   2055 Ash                Adam              ML     58   50                 108   Early Bird State Dinners
+   4   1813 Truxillo           CC                NO     52   52                 104   What's 4+4?
+   5   6816 Woods              Andrew            BL     38   64                 102   BCAGL SR Peanut Farmers
+   5   8204 Alig               Parker            NO     52   50                 102   What's 4+4?
+   5   9491 McLean             Evan              PB     52   50                 102   Rest in Power Jimmy Carter
+   5   7580 Quintanilla        Kimberly          SB     40   62                 102   Don't Ask Don't Tell Our Scores
+   9   2490 Song               Isaac             NR     48   52                 100   Northville Last Clause
+  10   7474 Seaman             Eli               ML     44   54                  98   Early Bird State Dinners
+  10   7579 Meyers             Trey              SB     48   50                  98   Don't Ask Don't Tell Our Scores
+  12   8912 Narayanan          Aditya            PB     32   60                  92   Rest in Power Jimmy Carter
+  13   2063 Pears              Haley             ME     34   56                  90   Grant Us A Win
+  13   8436 Holst              Mason             AA     48   42                  90   We Don't Talk About Bruno
+  15   8207 Becker             Mason             NO     40   48                  88   What's 4+4?
+  16   8468 Browning           Jaden             PB     52   34                  86   Jaden Missed the Meeting
+  17   7465 Rodgers            Liam              KC     38   46                  84   Grant Us A Win
+  17   8248 Taulli             Andrew            NO     30   54                  84   The Silly Geese (TM)
+  19   7382 Robbert            Daniel            PB     38   44                  82   Jaden Missed the Meeting
+  19   7558 Cheema             Musa              JF     52   30                  82   Haynes SeniorA
+  21   8414 Tandon             Neal              JF     48   32                  80   Haynes SeniorA
+  22   7562 Kim                Timothy           JF     42   36                  78   Haynes SeniorA
+  22   8249 Taulli             Peter             NO     30   48                  78   Fantastic 4
+  22   7466 Maurer             Ashley            KC     36   42                  78   Grant Us A Win
+  22   8245 Siegel             Samuel            NO     34   44                  78   The Silly Geese (TM)
+  26   8017 Cunning            Travis            BF     34   42                  76   BCAGL SR Peanut Farmers
+  26   7048 Chakravarty        Unmesh            JF     42   34                  76   Haynes SeniorA
+  26   2673 Grave de Peralta   Ava               PB     42   34                  76   Rest in Power Jimmy Carter
+  29   8971 Bhakta             Anurup            JF     42   32                  74   Haynes SeniorA
+  29   2675 Gao                Kai               PB     28   46                  74   Jaden Missed the Meeting
+  29   2244 White              Tania             SB     44   30                  74   Don't Ask Don't Tell Our Scores
+  29   8673 Quach              Kenny             SB     38   36                  74   Don't Ask Don't Tell Our Scores
+  33   2617 Anderson           Isabelle          NO     38   34                  72   What's 4+4?
+  34   7597 Sutter             Ava               BE     38   32                  70   BCAGL SR Peanut Farmers
+  34   2245 Li                 Selina            SB     42   28                  70   Don't Ask Don't Tell Our Scores
+  36   8711 Codispot           Trey              KC     28   40                  68   Grant Us A Win
+  36   9229 Gilmore            Abigail           KN     38   30                  68   Grant Us A Win
+  36   7228 Xu                 Andy              AA     34   34                  68   We Don't Talk About Bruno
+  39   2594 Smith              Christian         NO     34   32                  66   The Silly Geese (TM)
+  39   7225 Chen               David             AA     36   30                  66   We Don't Talk About Bruno
+  41   7626 Wood               Maxwell           HK     20   44                  64   Early Bird State Dinners
+  41   8712 Hiles              Tyler             KC     24   40                  64   Fantastic 4
+  43   8908 Spence             Ameera            PB     32   30                  62   Rest in Power Jimmy Carter
+  43   9489 Kakushadze         Mirabelle         PB     28   34                  62   Jaden Missed the Meeting
+  43   9493 Winton             Olivia            PB     38   24                  62   Jaden Missed the Meeting
+  46   7381 Oodal              Veenya            PB     30   30                  60   Name That Veep
+  46   9050 Dermody            Alexander         NO     30   30                  60   The Silly Geese (TM)
+  48   6876 Bartlett           Max               NO     20   38                  58   The Silly Geese (TM)
+  48   7425 jayaraman          Rohin             SV     26   32                  58   Early Bird State Dinners
+  50   8292 Hatfield           Alexander         HK     30   24                  54   The high is in the 80's, today
+  51   8434 Chen               Ryan              AA     22   30                  52   We Don't Talk About Bruno
+  51   8233 McGuire            Maddie            NO     32   20                  52   Fantastic 4
+  53   7482 Girish             Keerthi           ML     24   24                  48   The high is in the 80's, today
+  53   8266 Raghavan           Anish             MA     20   28                  48   Early Bird State Dinners
+  53   8239 Patel              Dylan             NO     20   28                  48   Fantastic 4
+  53   9492 Rajanala           Atharva           PB     14   34                  48   Name That Veep
+  57   7601 Noll               Julian            BE     20   26                  46   BCAGL SR Peanut Farmers
+  58   9113 Baker              Tess              NO     30   12                  42   Fantastic 4
+  59   9187 Koren              Josh              MA     12   28                  40   The Good OLD Days
+  59   8435 Garcia             Bruno             AA     20   20                  40   We Don't Talk About Bruno
+  61   9188 Lal                Krish             MA     16   22                  38   The Good OLD Days
+  62   6847 Turyan             Gracie            BE      8   28                  36   Name That Veep
+  62   7598 Vinopal            Grace             BE     20   16                  36   BCAGL SR Peanut Farmers
+  64   2380 Brie               Anda              NR     18   16                  34   Northville Last Clause
+  64   8262 Schmitz            Nicholas          MA     26    8                  34   Official Doctors Visits
+  66   7087 Tascioglu          Emir              NR     22   10                  32   Northville Last Clause
+  66   7882 Manteau            Andrew            HK     10   22                  32   The high is in the 80's, today
+  68   2491 Verma              Mahek             NR      8   22                  30   Northville Last Clause
+  69   7685 Rayathatha         Ayush             NR     14   14                  28   Northville Last Clause
+  70   8291 Schwer             Leila             HK      6   20                  26   The high is in the 80's, today
+  70   9420 Lovra              Graham            BE      8   18                  26   Name That Veep
+  72   9200 Pulivarthi         Vaishav           MA     16    8                  24   Official Doctors Visits
+  72   9199 Perdue             Brady             MA     12   12                  24   Official Doctors Visits
+  72   7483 Miller             Isaac             MA     12   12                  24   The Good OLD Days
+                                                                                                       Page 2 of 5
+                           2024 AGLOA National Tournament
+                         Senior Division Presidents Standings as of 4/21/2024 4:56:39PM
+  72   1985 Bailey       Karlie           HK     14   10                  24    The high is in the 80's, today
+  72   9189 McCullough   Lochlan          MA     12   12                  24    The Good OLD Days
+  77   9201 Tatala       Ben              MA     10   12                  22    The Good OLD Days
+  78   8699 Sahoo        Shivank          MA      8   12                  20    Official Doctors Visits
+  79   9186 Farabaugh    Michael          MA      4   14                  18    Official Doctors Visits
+Section: A
+Rank     ID Team Name                                                          GEO     1     2     3           4 Total
+   1   3234 What's 4+4?                                                        NO    242   236                     478
+   2   3373 Rest in Power Jimmy Carter                                         PB    216   228                     444
+   3   3439 Don't Ask Don't Tell Our Scores                                    SB    212   206                     418
+   4   3444 Haynes SeniorA                                                     JF    226   164                     390
+   5   3398 Grant Us A Win                                                     IU    174   214                     388
+   6   3085 Early Bird State Dinners                                           WP    168   208                     376
+   7   3374 Jaden Missed the Meeting                                           PB    184   182                     366
+   8   3235 The Silly Geese (TM)                                               NO    148   198                     346
+   9   3307 BCAGL SR Peanut Farmers                                            BV    150   180                     330
+  10   3495 We Don't Talk About Bruno                                          AA    160   156                     316
+  11   3566 Fantastic 4                                                        ZZ    136   148                     284
+  12   3516 Northville Last Clause                                             NR    110   114                     224
+  13   3086 The high is in the 80's, today                                     WP     84   100                     184
+  14   3375 Name That Veep                                                     PB     60   110                     170
+  15   3087 The Good OLD Days                                                  WP     62    86                     148
+  16   3088 Official Doctors Visits                                            WP     66    54                     120
+
+
+
+
+                                                                                                 Page 3 of 5
+                                 2024 AGLOA National Tournament
+                                Senior Division Presidents Standings as of 4/21/2024 4:56:39PM
+Rank    ID LAST                FIRST              GEO      1    2     3      4 Total Team
+   1   9488 Green              Dante             PB     58   54                 112   Rest in Power Jimmy Carter
+   1   6880 Sridhar            Akshita           NO     60   52                 112   What's 4+4?
+   3   2055 Ash                Adam              ML     58   50                 108   Early Bird State Dinners
+   4   1813 Truxillo           CC                NO     52   52                 104   What's 4+4?
+   5   6816 Woods              Andrew            BL     38   64                 102   BCAGL SR Peanut Farmers
+   5   8204 Alig               Parker            NO     52   50                 102   What's 4+4?
+   5   9491 McLean             Evan              PB     52   50                 102   Rest in Power Jimmy Carter
+   5   7580 Quintanilla        Kimberly          SB     40   62                 102   Don't Ask Don't Tell Our Scores
+   9   2490 Song               Isaac             NR     48   52                 100   Northville Last Clause
+  10   7474 Seaman             Eli               ML     44   54                  98   Early Bird State Dinners
+  10   7579 Meyers             Trey              SB     48   50                  98   Don't Ask Don't Tell Our Scores
+  12   8912 Narayanan          Aditya            PB     32   60                  92   Rest in Power Jimmy Carter
+  13   2063 Pears              Haley             ME     34   56                  90   Grant Us A Win
+  13   8436 Holst              Mason             AA     48   42                  90   We Don't Talk About Bruno
+  15   8207 Becker             Mason             NO     40   48                  88   What's 4+4?
+  16   8468 Browning           Jaden             PB     52   34                  86   Jaden Missed the Meeting
+  17   7465 Rodgers            Liam              KC     38   46                  84   Grant Us A Win
+  17   8248 Taulli             Andrew            NO     30   54                  84   The Silly Geese (TM)
+  19   7382 Robbert            Daniel            PB     38   44                  82   Jaden Missed the Meeting
+  19   7558 Cheema             Musa              JF     52   30                  82   Haynes SeniorA
+  21   8414 Tandon             Neal              JF     48   32                  80   Haynes SeniorA
+  22   7562 Kim                Timothy           JF     42   36                  78   Haynes SeniorA
+  22   8249 Taulli             Peter             NO     30   48                  78   Fantastic 4
+  22   7466 Maurer             Ashley            KC     36   42                  78   Grant Us A Win
+  22   8245 Siegel             Samuel            NO     34   44                  78   The Silly Geese (TM)
+  26   8017 Cunning            Travis            BF     34   42                  76   BCAGL SR Peanut Farmers
+  26   7048 Chakravarty        Unmesh            JF     42   34                  76   Haynes SeniorA
+  26   2673 Grave de Peralta   Ava               PB     42   34                  76   Rest in Power Jimmy Carter
+  29   8971 Bhakta             Anurup            JF     42   32                  74   Haynes SeniorA
+  29   2675 Gao                Kai               PB     28   46                  74   Jaden Missed the Meeting
+  29   2244 White              Tania             SB     44   30                  74   Don't Ask Don't Tell Our Scores
+  29   8673 Quach              Kenny             SB     38   36                  74   Don't Ask Don't Tell Our Scores
+  33   2617 Anderson           Isabelle          NO     38   34                  72   What's 4+4?
+  34   7597 Sutter             Ava               BE     38   32                  70   BCAGL SR Peanut Farmers
+  34   2245 Li                 Selina            SB     42   28                  70   Don't Ask Don't Tell Our Scores
+  36   8711 Codispot           Trey              KC     28   40                  68   Grant Us A Win
+  36   9229 Gilmore            Abigail           KN     38   30                  68   Grant Us A Win
+  36   7228 Xu                 Andy              AA     34   34                  68   We Don't Talk About Bruno
+  39   2594 Smith              Christian         NO     34   32                  66   The Silly Geese (TM)
+  39   7225 Chen               David             AA     36   30                  66   We Don't Talk About Bruno
+  41   7626 Wood               Maxwell           HK     20   44                  64   Early Bird State Dinners
+  41   8712 Hiles              Tyler             KC     24   40                  64   Fantastic 4
+  43   8908 Spence             Ameera            PB     32   30                  62   Rest in Power Jimmy Carter
+  43   9489 Kakushadze         Mirabelle         PB     28   34                  62   Jaden Missed the Meeting
+  43   9493 Winton             Olivia            PB     38   24                  62   Jaden Missed the Meeting
+  46   7381 Oodal              Veenya            PB     30   30                  60   Name That Veep
+  46   9050 Dermody            Alexander         NO     30   30                  60   The Silly Geese (TM)
+  48   6876 Bartlett           Max               NO     20   38                  58   The Silly Geese (TM)
+  48   7425 jayaraman          Rohin             SV     26   32                  58   Early Bird State Dinners
+  50   8292 Hatfield           Alexander         HK     30   24                  54   The high is in the 80's, today
+  51   8434 Chen               Ryan              AA     22   30                  52   We Don't Talk About Bruno
+  51   8233 McGuire            Maddie            NO     32   20                  52   Fantastic 4
+  53   7482 Girish             Keerthi           ML     24   24                  48   The high is in the 80's, today
+  53   8266 Raghavan           Anish             MA     20   28                  48   Early Bird State Dinners
+  53   8239 Patel              Dylan             NO     20   28                  48   Fantastic 4
+  53   9492 Rajanala           Atharva           PB     14   34                  48   Name That Veep
+  57   7601 Noll               Julian            BE     20   26                  46   BCAGL SR Peanut Farmers
+  58   9113 Baker              Tess              NO     30   12                  42   Fantastic 4
+  59   9187 Koren              Josh              MA     12   28                  40   The Good OLD Days
+  59   8435 Garcia             Bruno             AA     20   20                  40   We Don't Talk About Bruno
+  61   9188 Lal                Krish             MA     16   22                  38   The Good OLD Days
+  62   6847 Turyan             Gracie            BE      8   28                  36   Name That Veep
+  62   7598 Vinopal            Grace             BE     20   16                  36   BCAGL SR Peanut Farmers
+  64   2380 Brie               Anda              NR     18   16                  34   Northville Last Clause
+  64   8262 Schmitz            Nicholas          MA     26    8                  34   Official Doctors Visits
+  66   7087 Tascioglu          Emir              NR     22   10                  32   Northville Last Clause
+  66   7882 Manteau            Andrew            HK     10   22                  32   The high is in the 80's, today
+  68   2491 Verma              Mahek             NR      8   22                  30   Northville Last Clause
+  69   7685 Rayathatha         Ayush             NR     14   14                  28   Northville Last Clause
+  70   8291 Schwer             Leila             HK      6   20                  26   The high is in the 80's, today
+  70   9420 Lovra              Graham            BE      8   18                  26   Name That Veep
+  72   9200 Pulivarthi         Vaishav           MA     16    8                  24   Official Doctors Visits
+  72   9199 Perdue             Brady             MA     12   12                  24   Official Doctors Visits
+  72   7483 Miller             Isaac             MA     12   12                  24   The Good OLD Days
+                                                                                                       Page 4 of 5
+                         2024 AGLOA National Tournament
+                       Senior Division Presidents Standings as of 4/21/2024 4:56:39PM
+72   1985 Bailey       Karlie           HK     14   10                  24   The high is in the 80's, today
+72   9189 McCullough   Lochlan          MA     12   12                  24   The Good OLD Days
+77   9201 Tatala       Ben              MA     10   12                  22   The Good OLD Days
+78   8699 Sahoo        Shivank          MA      8   12                  20   Official Doctors Visits
+79   9186 Farabaugh    Michael          MA      4   14                  18   Official Doctors Visits
+
+
+
+
+                                                                                              Page 5 of 5
+

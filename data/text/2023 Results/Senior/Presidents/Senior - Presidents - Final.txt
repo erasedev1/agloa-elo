@@ -1,0 +1,120 @@
+                    2023 AGLOA National Tournament
+                   Senior Division Presidents Standings as of 4/23/2023 5:16:18PM
+Section: A
+Rank  ID Team Name                                                  GEO  1   2        3       4 Total
+  1 2657 Drawing the Line                                           SB 240 228                    468
+  2 3008 Challenge? Vetoed.                                         NO 204 190                    394
+  3 2828 We Devour                                                  AA 230 162                    392
+  4 2808 Dreyfoos at Prom (Yay!)                                    PB 190 196                    386
+  5 2973 Red (Thinkers Version)                                     JF 182 156                    338
+  6 3007 Nancy Reagan's Fan Club                                    NO 182 152                    334
+  7 2829 We Stay Hungry                                             AA 154 160                    314
+  8 3010 Brother Martin                                             NO 144 164                    308
+  9 2742 BCAGL Lincoln's Logs                                       BV 150 128                    278
+ 10 2658 Not Drawing the Line                                       SB 136 128                    264
+ 11 2744 2 BCAGL + 3 Karns City SR PRES IND                         BV 132 116                    248
+ 12 2819 Primary Opponents                                          WP 142 104                    246
+ 13 3009 Jefferstein Bears                                          NO 102 118                    220
+ 14 2821 Alternate Slate                                            WP 112 90                     202
+ 15 2822 House Party                                                WP  98 84                     182
+ 16 3038 Who's Running the USA?                                     PB  72 68                     140
+ 17 2989 Detroit Cass Endgame                                       DT  44 78                     122
+
+
+
+
+                                                                                    Page 1 of 3
+                               2023 AGLOA National Tournament
+                           Senior Division Presidents Standings as of 4/23/2023 5:16:18PM
+Rank    ID LAST              FIRST            GEO     1    2     3     4 Total Team
+  1    8912 Narayanan          Aditya        PB    62   60               122   Dreyfoos at Prom (Yay!)
+  2    6816 Woods              Andrew        BL    66   48               114   BCAGL Lincoln's Logs
+  3    8911 Morales            Piero         PB    52   60               112   Dreyfoos at Prom (Yay!)
+  4    1807 Rogers             Wade          NO    60   50               110   Nancy Reagan's Fan Club
+  5    6881 Xi                 William       NO    56   52               108   Challenge? Vetoed.
+  5    1217 Volante            Ava           SB    46   62               108   Drawing the Line
+  7    1810 Wilkes             Roy           NO    50   50               100   Jefferstein Bears
+  7    1791 Varkey             Tony          AA    54   46               100   We Devour
+  7    2244 White              Tania         SB    48   52               100   Drawing the Line
+  7    7461 Sapp               Caleb         KC    52   48               100   2 BCAGL + 3 Karns City SR PRES IND
+ 11    1215 Barrow             Coby          SB    60   36                96   Drawing the Line
+ 11    1813 Truxillo           CC            NO    46   50                96   Challenge? Vetoed.
+ 13     790 Nafees             Farzeen       JF    58   36                94   Red (Thinkers Version)
+ 14    8673 Quach              Kenny         SB    52   40                92   Drawing the Line
+ 15    8436 Holst              Mason         AA    46   44                90   We Stay Hungry
+ 16    7210 Lee                David         AA    50   36                86   We Devour
+ 17    8527 Tang               Jennifer      AA    50   32                82   We Devour
+ 17    2617 Anderson           Isabelle      NO    46   36                82   Challenge? Vetoed.
+ 19    2419 McCommons          Madylin       EL    36   38                74   House Party
+ 19    8248 Taulli             Andrew        NO    30   44                74   Brother Martin
+ 19    7048 Chakravarty        Unmesh        JF    48   26                74   Red (Thinkers Version)
+ 22    2245 Li                 Selina        SB    34   38                72   Drawing the Line
+ 23    8207 Becker             Mason         NO    40   30                70   Nancy Reagan's Fan Club
+ 23    7403 King               Cameron       PB    42   28                70   Dreyfoos at Prom (Yay!)
+ 25    8249 Taulli             Peter         NO    24   44                68   Brother Martin
+ 25     705 Shavit             Simon         AA    36   32                68   We Devour
+ 25    6899 Maghirang          Mikylla       SB    36   32                68   Not Drawing the Line
+ 25    7671 Gopal              Aakash        AA    36   32                68   We Stay Hungry
+ 25    7107 D'Aniello          Meghan        MA    40   28                68   Primary Opponents
+ 30    8434 Chen               Ryan          AA    32   34                66   We Stay Hungry
+ 30    7583 Espiritu           Reia          SB    34   32                66   Not Drawing the Line
+ 32    7104 Bhanushali         Krushna       MA    40   24                64   Alternate Slate
+ 32    1106 Wu                 Victor        JF    40   24                64   Who's Running the USA?
+ 32    8017 Cunning            Travis        BF    32   32                64   BCAGL Lincoln's Logs
+ 35    6901 Gonzalez           Elmi          SB    36   26                62   Not Drawing the Line
+ 36    8878 West               Jack          JF    38   22                60   Red (Thinkers Version)
+ 36    2242 Wei                Andrew        NO    32   28                60   Brother Martin
+ 36    8204 Alig               Parker        NO    32   28                60   Nancy Reagan's Fan Club
+ 39     782 Mondal             Snehalata     JF    26   32                58   Red (Thinkers Version)
+ 40    2526 Meza               Alfredo       AA    40   16                56   We Devour
+ 40    2291 Guduru             Kaveri        MA    28   28                56   Alternate Slate
+ 40    8245 Siegel             Samuel        NO    34   22                56   Brother Martin
+ 43    7105 Surapaneni         Aarav         MA    34   20                54   Primary Opponents
+ 43    7108 Khazanchi          Ria           MA    28   26                54   Primary Opponents
+ 43    1883 Powell             Erin          NO    20   34                54   Challenge? Vetoed.
+ 43    1811 McAvoy             Jack          NO    36   18                54   Challenge? Vetoed.
+ 47    8266 Raghavan           Anish         MA    38   14                52   Primary Opponents
+ 47    2176 Patel              Drima         JF    12   40                52   Red (Thinkers Version)
+ 49    8223 Hill               Colin         NO    24   26                50   Brother Martin
+ 50    7225 Chen               David         AA    16   32                48   We Stay Hungry
+ 50    2594 Smith              Christian     NO    26   22                48   Nancy Reagan's Fan Club
+ 52    8034 Farone             Caleb         BL    22   24                46   BCAGL Lincoln's Logs
+ 52    6876 Bartlett           Max           NO    24   22                46   Nancy Reagan's Fan Club
+ 54    8711 Codispot           Trey          KC    14   30                44   2 BCAGL + 3 Karns City SR PRES IND
+ 55    8291 Schwer             Leila         HK    24   18                42   House Party
+ 55    8698 Pulivarthi         Srita         MA    22   20                42   Alternate Slate
+ 55    8913 Ouyang             Theodore      PB    16   26                42   Who's Running the USA?
+ 55    8910 Dorcelus-Cetoute   Samuel        PB    18   24                42   Dreyfoos at Prom (Yay!)
+ 55    8435 Garcia             Bruno         AA    24   18                42   We Stay Hungry
+ 60    9050 Dermody            Alexander     NO    14   26                40   Jefferstein Bears
+ 60    8469 Levy               Nate          PB    16   24                40   Dreyfoos at Prom (Yay!)
+ 60    7892 Kahla              Najeeha       SB    20   20                40   Not Drawing the Line
+ 63    6913 Kindig             Dennis        MN    24   14                38   House Party
+ 63    9049 Bavido             Mia           NO    14   24                38   Jefferstein Bears
+ 63    7612 Wooley             Olivia        BE    12   26                38   2 BCAGL + 3 Karns City SR PRES IND
+ 66    8018 Knight             Julian        BF    36    0                36   2 BCAGL + 3 Karns City SR PRES IND
+ 66    9013 Hardges            Jayla         DT    10   26                36   Detroit Cass Endgame
+ 68    1099 Wang               Louise        JF    16   18                34   Who's Running the USA?
+ 68    8645 Pletcher           Ethan         HW    16   18                34   BCAGL Lincoln's Logs
+ 70    8712 Hiles              Tyler         KC    18   12                30   2 BCAGL + 3 Karns City SR PRES IND
+ 70    8239 Patel              Dylan         NO    12   18                30   Jefferstein Bears
+ 72    8674 Dalmado            Haley         SB    10   18                28   Not Drawing the Line
+ 72    9017 Lane               Zania         DT    10   18                28   Detroit Cass Endgame
+ 72    7882 Manteau            Andrew        HK    14   14                28   House Party
+                                                                                               Page 2 of 3
+                           2023 AGLOA National Tournament
+                          Senior Division Presidents Standings as of 4/23/2023 5:16:18PM
+75   8516 Wakil             Mohammad        DT    12   12                24   Detroit Cass Endgame
+75   1985 Bailey            Karlie          HK    12   12                24   Alternate Slate
+77   8515 Walker            Arielle         DT     6   16                22   Detroit Cass Endgame
+78   6847 Turyan            Gracie          BE    14    6                20   BCAGL Lincoln's Logs
+79   7625 Wood              Callie          HK     2   16                18   Primary Opponents
+80   8292 Hatfield          Alex            HK    10    6                16   Alternate Slate
+81   8520 Butler-Dawson     Azar            DT     6    6                12   Detroit Cass Endgame
+81   9113 Baker             Tess            NO    12    0                12   Jefferstein Bears
+
+
+
+
+                                                                                              Page 3 of 3
+

@@ -1,0 +1,41 @@
+                                                 Academic Games National Championships
+             Elementary DIVISION SWEEPTAKES RESULTS
+#Teams Playing Each game: E(40) O(26) L(26) P(42) M(35) A(21) W(0) C(22)
+
+Place ID       GEO   Team Name(s)                            Math (Score)    LA (Score)   SS (Score)   4th (Score)   Total
+    1 2641    (CC) MNCCS Bing Chilling Lovers                E(2)            L(2)         A(2)         O(2.5)          8.5
+                    Amira Wu
+                    Nathan Wen
+                    Alaina Lee
+                    Aiden Mou
+                    Alice Wang
+    1 2923    (AA) Iconic                                    O(2.5)          L(1)         M(2)         E(3)            8.5
+                    Kate Wang
+                    Jaeyoung Lee
+                    Vihaan Sharma
+                    Siddharth Sivaramakrishnan
+                    Priyam Chowdhury
+    3 2925    (AA) Nacho Average Team                        E(1)            L(3)         M(4)         O(1)            9.0
+                    Benjamin Wang
+                    Varick Chen
+                    Nilshan Jayasundera
+                    Arjun Iyer
+                    Andy He
+    4 2981    (NR) Northville Legends                        E(4.5)          P(2)         M(1)         L(4)           11.5
+    5 2639    (CC) MNCCS Victors                             E(6)            P(12)        A(7)         O(8)           33.0
+    6 2637    (CC) MNCCS Academic Memers                     E(4.5)          L(7)         A(16)        O(6)           33.5
+    7 2638    (CC) MNCCS Detroyers                           O(4)            P(9)         A(12)        E(11.5)        36.5
+    8 2679    (SB) Piece of Pi                               O(14.5)         P(1)         M(7)         E(17.5)        40.0
+    9 3017    (NO) SPXYZ Affairs                             O(9)            P(6)         M(10)        E(19.5)        44.5
+   10 2970    (JF) Maxes and the Crew                        O(10)           L(9)         M(15)        E(11.5)        45.5
+   11 2640    (CC) MNCCS Little Keeds                        O(7)            P(14.5)      A(8)         E(17.5)        47.0
+   12 2983    (NR) Northville Anonymous                      E(7.5)          L(15)        M(13)        O(12.5)        48.0
+   13 2978    (DT) Detroit Bates Little Birdies              O(21)           L(17)        A(14)        C(6)           58.0
+   14 3018    (NO) Christian Brothers                        O(12.5)         P(18)        M(22)        E(24)          76.5
+   15 3020    (NO) Go BOLD or Go Home                        O(17)           P(31)        M(19.5)      E(21)          88.5
+   15 3019    (NO) St. Philip Neri - Hynes                   O(24)           P(22)        M(13)        E(29.5)        88.5
+   17 2998    (DT) Detroit Mackenzie It's All AboutE(38)
+                                                    The Foo                  P(37)        A(13)        C(2)           90.0
+   18 3003    (PH) PTC First Class                           O(25)           P(39)        M(31)        C(20)         115.0
+   19 2979    (DT) Detroit Bennett Eagles                    O(23)           P(42)        M(35)        E(27)         127.0
+

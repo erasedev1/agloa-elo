@@ -1,0 +1,508 @@
+                       2026 AGLOA National Tournament
+                     Senior Division Propaganda Standings as of 4/26/2026 4:41:50PM
+Section: A
+Rank     ID Team Name                                                 GEO      1   2     3       4 Total
+  1     179 Prop Tarts                                                IU      84 124                 208
+  2     362 Ginnickgagap                                              AA      86 120                 206
+  3     644 Northville Odin Din Done                                  NR      70 112                 182
+  4     390 MNCCS Kaboom                                              CC      46 130                 176
+  5      90 Black & Bold                                              WP      74 100                 174
+  6      94 Prop Signs                                                WP      76 96                  172
+  6     180 Prop Dusters                                              IU      62 110                 172
+  8     621 Cass No Technique; All Skill                              DT      72 97                  169
+  9     438 Not Curious Anymore                                       SB      74 92                  166
+  9     295 BC Flattery Force                                         BE      52 114                 166
+ 11     552 The AvenGers                                              JF      52 112                 164
+ 12     563 Disproving a Muffin Point                                 PB      54 106                 160
+ 13     639 Northville Sonic No More Knuckles                         NR      58 100                 158
+ 14     391 Kablaow                                                   CC      36 114                 150
+ 15     553 EQ Tastes Better than Prop                                JF      42 102                 144
+ 16     633 Ren Flokirkenuinely                                       DT      54 86                  140
+ 17     363 Tarun Tarun Tarun Sahur                                   AA      38 96                  134
+ 18       6 Krewe de Cubes                                            NO      54 78                  132
+ 19      93 Doo Wop Prop                                              WP      34 92                  126
+ 20     618 High Cortisol                                             JA      50 66                  116
+ 20     656 Prop-pourri                                               ZZ      24 92                  116
+ 22     298 BC Senior Prop Individual                                 ZZ      42 70                  112
+ 23     668 River Rouge Roar Prop                                     RR      12 92                  104
+ 24     297 BC Ridicule Rangers                                       BE       6 94                  100
+ 25      91 Grumpy Bold Men                                           WP      14 70                   84
+
+
+
+
+                                                                                       Page 1 of 9
+                             2026 AGLOA National Tournament
+                           Senior Division Propaganda Standings as of 4/26/2026 4:41:50PM
+Rank     ID LAST                 FIRST            GEO    1    2    3     4 Total Team
+  1     7817   Lampus            Jack           KC    18   36               54   Prop Tarts
+  2    10439   Reason            Dante          DT    20   30               50   Cass No Technique; All Skill
+  3     7795   McFarland         Trinity        KC    18   30               48   Prop Dusters
+  3     8904   Liang Chen        Wenning        PB    24   24               48   Disproving a Muffin Point
+  3     8148   Akinyemi          Ayo            NR    30   18               48   Northville Sonic No More Knuckles
+  3    10132   Martin Verdecie   Dante          PB    12   36               48   Prop-pourri
+  3     8300   Karanth           Puneet         NR    22   26               48   Northville Odin Din Done
+  8     7487   Shaw              Christopher    GC    16   30               46   Prop Tarts
+  8     7716   Gong              Ada            CC    14   32               46   MNCCS Kaboom
+ 10    10244   Ladakos           Brooke         CV    16   28               44   BC Flattery Force
+ 10     7670   Wu                Jessica        AA    20   24               44   Ginnickgagap
+ 10    10471   Lieu              Hanson         JF    20   24               44   EQ Tastes Better than Prop
+ 10     8930   Wang              Jeffrey        AA    16   28               44   Ginnickgagap
+ 10     7718   Ye                Huawei         CC    14   30               44   MNCCS Kaboom
+ 10     8863   McCanna           Payton         BE    16   28               44   BC Flattery Force
+ 10     8176   Maxim             Sam            ML    20   24               44   Prop Signs
+ 10     8982   Triplett          Will           JF    20   24               44   The AvenGers
+ 10     7619   McKinney          Mark           MO    18   26               44   Prop Tarts
+ 19     7669   Geyer             Rogan          AA    18   24               42   Ginnickgagap
+ 19     8057   Bai               Yushi          CC    12   30               42   Kablaow
+ 19     7887   Miller            Christian      SB    24   18               42   Not Curious Anymore
+ 19     8186   Calderon          Gabriela       NR    18   24               42   Northville Odin Din Done
+ 19    10482   Tseng             Christine      JF    18   24               42   The AvenGers
+ 19     7810   Chacon            Ethan          MN    24   18               42   Black & Bold
+ 19     7919   Grupp             Maddox         SV    24   18               42   Black & Bold
+ 26     7928   Kauffman          Seth           MO    16   24               40   Prop Dusters
+ 26     8507   Piper             Darius         DT    18   22               40   Ren Flokirkenuinely
+ 26     8527   Tang              Jennifer       AA    16   24               40   Ginnickgagap
+ 26     8528   McConico          Ava            DT    18   22               40   Ren Flokirkenuinely
+ 26     7914   Lyon              Heath          SV    14   26               40   Black & Bold
+ 26     7469   Bell              Mason          KC    18   22               40   Prop Tarts
+ 26     7889   Roussell          Kevin          SB    18   22               40   Not Curious Anymore
+ 33     9019   Young             Morgan         DT    18   20               38   Cass No Technique; All Skill
+ 33     7641   Budaraju          Ramya          NR    14   24               38   Northville Odin Din Done
+ 33    10169   Burket            Jenna          HK    14   24               38   Doo Wop Prop
+ 33     8905   Rawlik            Tessa          PB     2   36               38   Disproving a Muffin Point
+ 33     8431   Jovanovic         Luka           AA     8   30               38   Tarun Tarun Tarun Sahur
+ 33     8547   Nguyen            Leo            JA    20   18               38   High Cortisol
+ 39     8366   Watterson         Ben            ML    18   18               36   Prop Signs
+ 39     8035   Howlett           Shayne         BL    18   18               36   BC Senior Prop Individual
+ 39     9003   Jamadagni         Pradyumna      NR     8   28               36   Northville Sonic No More Knuckles
+ 39     6823   Murtaugh          Roxanne        CV     4   32               36   BC Ridicule Rangers
+ 39     7821   Rowles            Dominic        ML    14   22               36   Prop Signs
+ 39     8426   Lee               Jayeun         AA    16   20               36   Ginnickgagap
+ 45    10414   Vu                Alvin          SB     4   30               34   Not Curious Anymore
+ 45     9016   Jacy              Onanna         DT    10   24               34   Cass No Technique; All Skill
+ 45    10475   Mohieldin         Amr            JF    10   24               34   The AvenGers
+ 48     7853   Cunningham        Abby           GC    18   14               32   Prop Dusters
+ 48     9633   Sarkar            Mrittika       DT    14   18               32   Cass No Technique; All Skill
+ 48     8808   Zhao              Diane          CC    14   18               32   Kablaow
+ 48     8082   Yu                Andy           CC     8   24               32   Kablaow
+ 48     8052   Li                Yitong         CC     2   30               32   Kablaow
+ 48     8232   McCammon          Cate           NO    18   14               32   Krewe de Cubes
+ 48     7159   Lin               Jeremy         JF    14   18               32   EQ Tastes Better than Prop
+ 48     9486   Ho                Olivia         PB    14   18               32   Disproving a Muffin Point
+ 56     7890   Dewey             Connor         SB    18   12               30   Not Curious Anymore
+ 56     8430   Iyer              Tarun          AA    10   20               30   Tarun Tarun Tarun Sahur
+ 56     9765   Watt              Kian           SV     4   26               30   Doo Wop Prop
+ 56    10399   Daniels-McNair    Autumn         RR     6   24               30   River Rouge Roar Prop
+ 56     9054   Matthews          Benjamin       NO    12   18               30   Krewe de Cubes
+ 56     8151   Rayathatha        Ashni          NR     8   22               30   Northville Sonic No More Knuckles
+ 56    10258   Nguyen            Chris          HO     4   26               30   BC Flattery Force
+ 56     7720   Tian              Haochen        CC     6   24               30   MNCCS Kaboom
+ 64    10174   Sikora            Andrew         HK     8   20               28   Prop Signs
+ 64     8247   Stein             Amelia         NO    10   18               28   Krewe de Cubes
+ 64     8147   Pochhareddy       Anvesh         NR    10   18               28   Northville Sonic No More Knuckles
+ 64     9660   Clement           Olaoluwa       DT     2   26               28   Ren Flokirkenuinely
+ 64     7728   Lee               Victoria       CC     0   28               28   MNCCS Kaboom
+ 64     7796   Hogan             Haylee         KC    12   16               28   Prop Dusters
+ 64     7717   Zhang             Ella           CC    12   16               28   MNCCS Kaboom
+ 64     8294   Prescott          Annelise       NR     2   26               28   Northville Odin Din Done
+ 64     9177   Byrne             Owen           ML    16   12               28   Prop Signs
+ 73     8306   Chattopadhyay     Rehaan         NR    14   12               26   Northville Odin Din Done
+ 73     9577   Wu                Vincent        JA    14   12               26   High Cortisol
+                                                                                              Page 2 of 9
+                            2026 AGLOA National Tournament
+                          Senior Division Propaganda Standings as of 4/26/2026 4:41:50PM
+ 73    9192   Portoulas         Felicity       LP     8   18               26   Black & Bold
+ 76    7908   Kravec            Michael        SV     4   20               24   Grumpy Bold Men
+ 76    7793   Rodgers           Jessica        KC    14   10               24   Prop Tarts
+ 76    7699   White             Caleb          JF     0   24               24   EQ Tastes Better than Prop
+ 76   10467   He                Keren          JF     6   18               24   EQ Tastes Better than Prop
+ 76    9602   Aricioglu         Burak          AA     6   18               24   Tarun Tarun Tarun Sahur
+ 76   10252   Zito              Kylie          HO     6   18               24   BC Ridicule Rangers
+ 76    9339   Conti             Angelo         MO    -2   26               24   Prop Dusters
+ 76    8690   Mator             Talon          AV     4   20               24   Black & Bold
+ 76    8503   Horne             Shaun          DT     0   24               24   BC Senior Prop Individual
+ 76    7843   Schriver          Lynndee        BF    10   14               24   BC Flattery Force
+ 76   10461   Chakravarty       Ujesh          JF     2   22               24   The AvenGers
+ 76    9402   Reinstadtler      Chloe          CV     6   18               24   BC Flattery Force
+ 76   10403   Turner            Jakari         RR     6   18               24   River Rouge Roar Prop
+ 89   10011   Krosuru           Ishaan         JA     2   20               22   High Cortisol
+ 89    8218   Farnsworth        Jane           NO     8   14               22   Krewe de Cubes
+ 89    7923   Whippo            Joey           MO     4   18               22   Prop-pourri
+ 89    2528   Lee               Caleb          AA     4   18               22   Tarun Tarun Tarun Sahur
+ 89   10322   Minacapelli-Smith Saphira        PB     6   16               22   Disproving a Muffin Point
+ 94   10479   Reddy             Riya           JF     2   18               20   The AvenGers
+ 94    8663   Reynolds          Calla          FR     8   12               20   BC Senior Prop Individual
+ 94   10172   Manteau           Clayton        HK     6   14               20   Doo Wop Prop
+ 94    9664   Roberts           Elise          DT     8   12               20   Ren Flokirkenuinely
+ 94    8114   Jamhour           Jenna          SB    10   10               20   Not Curious Anymore
+ 94    7912   Lippert           Eli            SV     0   20               20   Doo Wop Prop
+ 94    7448   Ledet             Cruz           NO     6   14               20   Krewe de Cubes
+ 94    7385   Tadiaman          Jana           PB     8   12               20   Disproving a Muffin Point
+ 94   10466   Gandhi            Arav           JF     2   18               20   EQ Tastes Better than Prop
+ 94   10251   Chen              Eileen         HO     0   20               20   BC Ridicule Rangers
+ 94   10401   Tolbert           Karhree        RR     0   20               20   River Rouge Roar Prop
+ 94    8841   Mateer            Anna           BE    -4   24               20   BC Ridicule Rangers
+ 94    8937   Zheng             Sophia         AA    10   10               20   Tarun Tarun Tarun Sahur
+ 94    9418   Schreibeis        Cara           BE    10   10               20   BC Senior Prop Individual
+108   10452   Lillard           Malik          DT     4   14               18   Prop-pourri
+108   10175   Cooper            Josh           HK     6   12               18   Grumpy Bold Men
+108   10402   Grant             Christian      RR     2   16               18   River Rouge Roar Prop
+108   10173   Wagner            Zane           HK    10    8               18   Doo Wop Prop
+108    8542   Lian              Winnie         JA     6   12               18   High Cortisol
+113    8132   Yorns             Peyton         MO     6   10               16   Prop-pourri
+113   10170   Bischof           Jarod          HK     2   14               16   Grumpy Bold Men
+113    9580   Saichandran       Vansh          NR     2   14               16   Northville Sonic No More Knuckles
+116    9018   Saeed             Zahid          DT    10    5               15   Cass No Technique; All Skill
+117    9791   Greene            Tony           AV     6    8               14   Grumpy Bold Men
+118   10171   Antol             Hunter         HK    -4   16               12   Grumpy Bold Men
+118    9578   Roy               Jayden         JA     8    4               12   High Cortisol
+118    8511   Ukomadu           Jeniffer       DT     8    4               12   Ren Flokirkenuinely
+118   10398   Young             Alaura         RR    -2   14               12   River Rouge Roar Prop
+118   10323   Storey            Geneveve       PB    -2   14               12   Prop-pourri
+118    8063   Meng              Xuncheng       CC     0   12               12   Kablaow
+118    9366   Blank             Colton         FR     6    6               12   BC Senior Prop Individual
+
+
+
+
+                                                                                             Page 3 of 9
+                       2026 AGLOA National Tournament
+                     Senior Division Propaganda Standings as of 4/26/2026 4:41:50PM
+Section: A
+Rank     ID Team Name                                                 GEO      1   2     3       4 Total
+  1     179 Prop Tarts                                                IU      84 124                 208
+  2     362 Ginnickgagap                                              AA      86 120                 206
+  3     644 Northville Odin Din Done                                  NR      70 112                 182
+  4     390 MNCCS Kaboom                                              CC      46 130                 176
+  5      90 Black & Bold                                              WP      74 100                 174
+  6      94 Prop Signs                                                WP      76 96                  172
+  6     180 Prop Dusters                                              IU      62 110                 172
+  8     621 Cass No Technique; All Skill                              DT      72 97                  169
+  9     438 Not Curious Anymore                                       SB      74 92                  166
+  9     295 BC Flattery Force                                         BE      52 114                 166
+ 11     552 The AvenGers                                              JF      52 112                 164
+ 12     563 Disproving a Muffin Point                                 PB      54 106                 160
+ 13     639 Northville Sonic No More Knuckles                         NR      58 100                 158
+ 14     391 Kablaow                                                   CC      36 114                 150
+ 15     553 EQ Tastes Better than Prop                                JF      42 102                 144
+ 16     633 Ren Flokirkenuinely                                       DT      54 86                  140
+ 17     363 Tarun Tarun Tarun Sahur                                   AA      38 96                  134
+ 18       6 Krewe de Cubes                                            NO      54 78                  132
+ 19      93 Doo Wop Prop                                              WP      34 92                  126
+ 20     618 High Cortisol                                             JA      50 66                  116
+ 20     656 Prop-pourri                                               ZZ      24 92                  116
+ 22     298 BC Senior Prop Individual                                 ZZ      42 70                  112
+ 23     668 River Rouge Roar Prop                                     RR      12 92                  104
+ 24     297 BC Ridicule Rangers                                       BE       6 94                  100
+ 25      91 Grumpy Bold Men                                           WP      14 70                   84
+
+
+
+
+                                                                                       Page 4 of 9
+                             2026 AGLOA National Tournament
+                           Senior Division Propaganda Standings as of 4/26/2026 4:41:50PM
+Rank     ID LAST                 FIRST            GEO    1    2    3     4 Total Team
+  1     7817   Lampus            Jack           KC    18   36               54   Prop Tarts
+  2    10439   Reason            Dante          DT    20   30               50   Cass No Technique; All Skill
+  3     7795   McFarland         Trinity        KC    18   30               48   Prop Dusters
+  3     8904   Liang Chen        Wenning        PB    24   24               48   Disproving a Muffin Point
+  3     8148   Akinyemi          Ayo            NR    30   18               48   Northville Sonic No More Knuckles
+  3    10132   Martin Verdecie   Dante          PB    12   36               48   Prop-pourri
+  3     8300   Karanth           Puneet         NR    22   26               48   Northville Odin Din Done
+  8     7487   Shaw              Christopher    GC    16   30               46   Prop Tarts
+  8     7716   Gong              Ada            CC    14   32               46   MNCCS Kaboom
+ 10    10244   Ladakos           Brooke         CV    16   28               44   BC Flattery Force
+ 10     7670   Wu                Jessica        AA    20   24               44   Ginnickgagap
+ 10    10471   Lieu              Hanson         JF    20   24               44   EQ Tastes Better than Prop
+ 10     8930   Wang              Jeffrey        AA    16   28               44   Ginnickgagap
+ 10     7718   Ye                Huawei         CC    14   30               44   MNCCS Kaboom
+ 10     8863   McCanna           Payton         BE    16   28               44   BC Flattery Force
+ 10     8176   Maxim             Sam            ML    20   24               44   Prop Signs
+ 10     8982   Triplett          Will           JF    20   24               44   The AvenGers
+ 10     7619   McKinney          Mark           MO    18   26               44   Prop Tarts
+ 19     7669   Geyer             Rogan          AA    18   24               42   Ginnickgagap
+ 19     8057   Bai               Yushi          CC    12   30               42   Kablaow
+ 19     7887   Miller            Christian      SB    24   18               42   Not Curious Anymore
+ 19     8186   Calderon          Gabriela       NR    18   24               42   Northville Odin Din Done
+ 19    10482   Tseng             Christine      JF    18   24               42   The AvenGers
+ 19     7810   Chacon            Ethan          MN    24   18               42   Black & Bold
+ 19     7919   Grupp             Maddox         SV    24   18               42   Black & Bold
+ 26     7928   Kauffman          Seth           MO    16   24               40   Prop Dusters
+ 26     8507   Piper             Darius         DT    18   22               40   Ren Flokirkenuinely
+ 26     8527   Tang              Jennifer       AA    16   24               40   Ginnickgagap
+ 26     8528   McConico          Ava            DT    18   22               40   Ren Flokirkenuinely
+ 26     7914   Lyon              Heath          SV    14   26               40   Black & Bold
+ 26     7469   Bell              Mason          KC    18   22               40   Prop Tarts
+ 26     7889   Roussell          Kevin          SB    18   22               40   Not Curious Anymore
+ 33     9019   Young             Morgan         DT    18   20               38   Cass No Technique; All Skill
+ 33     7641   Budaraju          Ramya          NR    14   24               38   Northville Odin Din Done
+ 33    10169   Burket            Jenna          HK    14   24               38   Doo Wop Prop
+ 33     8905   Rawlik            Tessa          PB     2   36               38   Disproving a Muffin Point
+ 33     8431   Jovanovic         Luka           AA     8   30               38   Tarun Tarun Tarun Sahur
+ 33     8547   Nguyen            Leo            JA    20   18               38   High Cortisol
+ 39     8366   Watterson         Ben            ML    18   18               36   Prop Signs
+ 39     8035   Howlett           Shayne         BL    18   18               36   BC Senior Prop Individual
+ 39     9003   Jamadagni         Pradyumna      NR     8   28               36   Northville Sonic No More Knuckles
+ 39     6823   Murtaugh          Roxanne        CV     4   32               36   BC Ridicule Rangers
+ 39     7821   Rowles            Dominic        ML    14   22               36   Prop Signs
+ 39     8426   Lee               Jayeun         AA    16   20               36   Ginnickgagap
+ 45    10414   Vu                Alvin          SB     4   30               34   Not Curious Anymore
+ 45     9016   Jacy              Onanna         DT    10   24               34   Cass No Technique; All Skill
+ 45    10475   Mohieldin         Amr            JF    10   24               34   The AvenGers
+ 48     7853   Cunningham        Abby           GC    18   14               32   Prop Dusters
+ 48     9633   Sarkar            Mrittika       DT    14   18               32   Cass No Technique; All Skill
+ 48     8808   Zhao              Diane          CC    14   18               32   Kablaow
+ 48     8082   Yu                Andy           CC     8   24               32   Kablaow
+ 48     8052   Li                Yitong         CC     2   30               32   Kablaow
+ 48     8232   McCammon          Cate           NO    18   14               32   Krewe de Cubes
+ 48     7159   Lin               Jeremy         JF    14   18               32   EQ Tastes Better than Prop
+ 48     9486   Ho                Olivia         PB    14   18               32   Disproving a Muffin Point
+ 56     7890   Dewey             Connor         SB    18   12               30   Not Curious Anymore
+ 56     8430   Iyer              Tarun          AA    10   20               30   Tarun Tarun Tarun Sahur
+ 56     9765   Watt              Kian           SV     4   26               30   Doo Wop Prop
+ 56    10399   Daniels-McNair    Autumn         RR     6   24               30   River Rouge Roar Prop
+ 56     9054   Matthews          Benjamin       NO    12   18               30   Krewe de Cubes
+ 56     8151   Rayathatha        Ashni          NR     8   22               30   Northville Sonic No More Knuckles
+ 56    10258   Nguyen            Chris          HO     4   26               30   BC Flattery Force
+ 56     7720   Tian              Haochen        CC     6   24               30   MNCCS Kaboom
+ 64    10174   Sikora            Andrew         HK     8   20               28   Prop Signs
+ 64     8247   Stein             Amelia         NO    10   18               28   Krewe de Cubes
+ 64     8147   Pochhareddy       Anvesh         NR    10   18               28   Northville Sonic No More Knuckles
+ 64     9660   Clement           Olaoluwa       DT     2   26               28   Ren Flokirkenuinely
+ 64     7728   Lee               Victoria       CC     0   28               28   MNCCS Kaboom
+ 64     7796   Hogan             Haylee         KC    12   16               28   Prop Dusters
+ 64     7717   Zhang             Ella           CC    12   16               28   MNCCS Kaboom
+ 64     8294   Prescott          Annelise       NR     2   26               28   Northville Odin Din Done
+ 64     9177   Byrne             Owen           ML    16   12               28   Prop Signs
+ 73     8306   Chattopadhyay     Rehaan         NR    14   12               26   Northville Odin Din Done
+ 73     9577   Wu                Vincent        JA    14   12               26   High Cortisol
+                                                                                              Page 5 of 9
+                            2026 AGLOA National Tournament
+                          Senior Division Propaganda Standings as of 4/26/2026 4:41:50PM
+ 73    9192   Portoulas         Felicity       LP     8   18               26   Black & Bold
+ 76    7908   Kravec            Michael        SV     4   20               24   Grumpy Bold Men
+ 76    7793   Rodgers           Jessica        KC    14   10               24   Prop Tarts
+ 76    7699   White             Caleb          JF     0   24               24   EQ Tastes Better than Prop
+ 76   10467   He                Keren          JF     6   18               24   EQ Tastes Better than Prop
+ 76    9602   Aricioglu         Burak          AA     6   18               24   Tarun Tarun Tarun Sahur
+ 76   10252   Zito              Kylie          HO     6   18               24   BC Ridicule Rangers
+ 76    9339   Conti             Angelo         MO    -2   26               24   Prop Dusters
+ 76    8690   Mator             Talon          AV     4   20               24   Black & Bold
+ 76    8503   Horne             Shaun          DT     0   24               24   BC Senior Prop Individual
+ 76    7843   Schriver          Lynndee        BF    10   14               24   BC Flattery Force
+ 76   10461   Chakravarty       Ujesh          JF     2   22               24   The AvenGers
+ 76    9402   Reinstadtler      Chloe          CV     6   18               24   BC Flattery Force
+ 76   10403   Turner            Jakari         RR     6   18               24   River Rouge Roar Prop
+ 89   10011   Krosuru           Ishaan         JA     2   20               22   High Cortisol
+ 89    8218   Farnsworth        Jane           NO     8   14               22   Krewe de Cubes
+ 89    7923   Whippo            Joey           MO     4   18               22   Prop-pourri
+ 89    2528   Lee               Caleb          AA     4   18               22   Tarun Tarun Tarun Sahur
+ 89   10322   Minacapelli-Smith Saphira        PB     6   16               22   Disproving a Muffin Point
+ 94   10479   Reddy             Riya           JF     2   18               20   The AvenGers
+ 94    8663   Reynolds          Calla          FR     8   12               20   BC Senior Prop Individual
+ 94   10172   Manteau           Clayton        HK     6   14               20   Doo Wop Prop
+ 94    9664   Roberts           Elise          DT     8   12               20   Ren Flokirkenuinely
+ 94    8114   Jamhour           Jenna          SB    10   10               20   Not Curious Anymore
+ 94    7912   Lippert           Eli            SV     0   20               20   Doo Wop Prop
+ 94    7448   Ledet             Cruz           NO     6   14               20   Krewe de Cubes
+ 94    7385   Tadiaman          Jana           PB     8   12               20   Disproving a Muffin Point
+ 94   10466   Gandhi            Arav           JF     2   18               20   EQ Tastes Better than Prop
+ 94   10251   Chen              Eileen         HO     0   20               20   BC Ridicule Rangers
+ 94   10401   Tolbert           Karhree        RR     0   20               20   River Rouge Roar Prop
+ 94    8841   Mateer            Anna           BE    -4   24               20   BC Ridicule Rangers
+ 94    8937   Zheng             Sophia         AA    10   10               20   Tarun Tarun Tarun Sahur
+ 94    9418   Schreibeis        Cara           BE    10   10               20   BC Senior Prop Individual
+108   10452   Lillard           Malik          DT     4   14               18   Prop-pourri
+108   10175   Cooper            Josh           HK     6   12               18   Grumpy Bold Men
+108   10402   Grant             Christian      RR     2   16               18   River Rouge Roar Prop
+108   10173   Wagner            Zane           HK    10    8               18   Doo Wop Prop
+108    8542   Lian              Winnie         JA     6   12               18   High Cortisol
+113    8132   Yorns             Peyton         MO     6   10               16   Prop-pourri
+113   10170   Bischof           Jarod          HK     2   14               16   Grumpy Bold Men
+113    9580   Saichandran       Vansh          NR     2   14               16   Northville Sonic No More Knuckles
+116    9018   Saeed             Zahid          DT    10    5               15   Cass No Technique; All Skill
+117    9791   Greene            Tony           AV     6    8               14   Grumpy Bold Men
+118   10171   Antol             Hunter         HK    -4   16               12   Grumpy Bold Men
+118    9578   Roy               Jayden         JA     8    4               12   High Cortisol
+118    8511   Ukomadu           Jeniffer       DT     8    4               12   Ren Flokirkenuinely
+118   10398   Young             Alaura         RR    -2   14               12   River Rouge Roar Prop
+118   10323   Storey            Geneveve       PB    -2   14               12   Prop-pourri
+118    8063   Meng              Xuncheng       CC     0   12               12   Kablaow
+118    9366   Blank             Colton         FR     6    6               12   BC Senior Prop Individual
+
+
+
+
+                                                                                             Page 6 of 9
+                       2026 AGLOA National Tournament
+                     Senior Division Propaganda Standings as of 4/26/2026 4:41:50PM
+Section: A
+Rank     ID Team Name                                                 GEO      1   2     3       4 Total
+  1     179 Prop Tarts                                                IU      84 124                 208
+  2     362 Ginnickgagap                                              AA      86 120                 206
+  3     644 Northville Odin Din Done                                  NR      70 112                 182
+  4     390 MNCCS Kaboom                                              CC      46 130                 176
+  5      90 Black & Bold                                              WP      74 100                 174
+  6      94 Prop Signs                                                WP      76 96                  172
+  6     180 Prop Dusters                                              IU      62 110                 172
+  8     621 Cass No Technique; All Skill                              DT      72 97                  169
+  9     438 Not Curious Anymore                                       SB      74 92                  166
+  9     295 BC Flattery Force                                         BE      52 114                 166
+ 11     552 The AvenGers                                              JF      52 112                 164
+ 12     563 Disproving a Muffin Point                                 PB      54 106                 160
+ 13     639 Northville Sonic No More Knuckles                         NR      58 100                 158
+ 14     391 Kablaow                                                   CC      36 114                 150
+ 15     553 EQ Tastes Better than Prop                                JF      42 102                 144
+ 16     633 Ren Flokirkenuinely                                       DT      54 86                  140
+ 17     363 Tarun Tarun Tarun Sahur                                   AA      38 96                  134
+ 18       6 Krewe de Cubes                                            NO      54 78                  132
+ 19      93 Doo Wop Prop                                              WP      34 92                  126
+ 20     618 High Cortisol                                             JA      50 66                  116
+ 20     656 Prop-pourri                                               ZZ      24 92                  116
+ 22     298 BC Senior Prop Individual                                 ZZ      42 70                  112
+ 23     668 River Rouge Roar Prop                                     RR      12 92                  104
+ 24     297 BC Ridicule Rangers                                       BE       6 94                  100
+ 25      91 Grumpy Bold Men                                           WP      14 70                   84
+
+
+
+
+                                                                                       Page 7 of 9
+                             2026 AGLOA National Tournament
+                           Senior Division Propaganda Standings as of 4/26/2026 4:41:50PM
+Rank     ID LAST                 FIRST            GEO    1    2    3     4 Total Team
+  1     7817   Lampus            Jack           KC    18   36               54   Prop Tarts
+  2    10439   Reason            Dante          DT    20   30               50   Cass No Technique; All Skill
+  3     7795   McFarland         Trinity        KC    18   30               48   Prop Dusters
+  3     8904   Liang Chen        Wenning        PB    24   24               48   Disproving a Muffin Point
+  3     8148   Akinyemi          Ayo            NR    30   18               48   Northville Sonic No More Knuckles
+  3    10132   Martin Verdecie   Dante          PB    12   36               48   Prop-pourri
+  3     8300   Karanth           Puneet         NR    22   26               48   Northville Odin Din Done
+  8     7487   Shaw              Christopher    GC    16   30               46   Prop Tarts
+  8     7716   Gong              Ada            CC    14   32               46   MNCCS Kaboom
+ 10    10244   Ladakos           Brooke         CV    16   28               44   BC Flattery Force
+ 10     7670   Wu                Jessica        AA    20   24               44   Ginnickgagap
+ 10    10471   Lieu              Hanson         JF    20   24               44   EQ Tastes Better than Prop
+ 10     8930   Wang              Jeffrey        AA    16   28               44   Ginnickgagap
+ 10     7718   Ye                Huawei         CC    14   30               44   MNCCS Kaboom
+ 10     8863   McCanna           Payton         BE    16   28               44   BC Flattery Force
+ 10     8176   Maxim             Sam            ML    20   24               44   Prop Signs
+ 10     8982   Triplett          Will           JF    20   24               44   The AvenGers
+ 10     7619   McKinney          Mark           MO    18   26               44   Prop Tarts
+ 19     7669   Geyer             Rogan          AA    18   24               42   Ginnickgagap
+ 19     8057   Bai               Yushi          CC    12   30               42   Kablaow
+ 19     7887   Miller            Christian      SB    24   18               42   Not Curious Anymore
+ 19     8186   Calderon          Gabriela       NR    18   24               42   Northville Odin Din Done
+ 19    10482   Tseng             Christine      JF    18   24               42   The AvenGers
+ 19     7810   Chacon            Ethan          MN    24   18               42   Black & Bold
+ 19     7919   Grupp             Maddox         SV    24   18               42   Black & Bold
+ 26     7928   Kauffman          Seth           MO    16   24               40   Prop Dusters
+ 26     8507   Piper             Darius         DT    18   22               40   Ren Flokirkenuinely
+ 26     8527   Tang              Jennifer       AA    16   24               40   Ginnickgagap
+ 26     8528   McConico          Ava            DT    18   22               40   Ren Flokirkenuinely
+ 26     7914   Lyon              Heath          SV    14   26               40   Black & Bold
+ 26     7469   Bell              Mason          KC    18   22               40   Prop Tarts
+ 26     7889   Roussell          Kevin          SB    18   22               40   Not Curious Anymore
+ 33     9019   Young             Morgan         DT    18   20               38   Cass No Technique; All Skill
+ 33     7641   Budaraju          Ramya          NR    14   24               38   Northville Odin Din Done
+ 33    10169   Burket            Jenna          HK    14   24               38   Doo Wop Prop
+ 33     8905   Rawlik            Tessa          PB     2   36               38   Disproving a Muffin Point
+ 33     8431   Jovanovic         Luka           AA     8   30               38   Tarun Tarun Tarun Sahur
+ 33     8547   Nguyen            Leo            JA    20   18               38   High Cortisol
+ 39     8366   Watterson         Ben            ML    18   18               36   Prop Signs
+ 39     8035   Howlett           Shayne         BL    18   18               36   BC Senior Prop Individual
+ 39     9003   Jamadagni         Pradyumna      NR     8   28               36   Northville Sonic No More Knuckles
+ 39     6823   Murtaugh          Roxanne        CV     4   32               36   BC Ridicule Rangers
+ 39     7821   Rowles            Dominic        ML    14   22               36   Prop Signs
+ 39     8426   Lee               Jayeun         AA    16   20               36   Ginnickgagap
+ 45    10414   Vu                Alvin          SB     4   30               34   Not Curious Anymore
+ 45     9016   Jacy              Onanna         DT    10   24               34   Cass No Technique; All Skill
+ 45    10475   Mohieldin         Amr            JF    10   24               34   The AvenGers
+ 48     7853   Cunningham        Abby           GC    18   14               32   Prop Dusters
+ 48     9633   Sarkar            Mrittika       DT    14   18               32   Cass No Technique; All Skill
+ 48     8808   Zhao              Diane          CC    14   18               32   Kablaow
+ 48     8082   Yu                Andy           CC     8   24               32   Kablaow
+ 48     8052   Li                Yitong         CC     2   30               32   Kablaow
+ 48     8232   McCammon          Cate           NO    18   14               32   Krewe de Cubes
+ 48     7159   Lin               Jeremy         JF    14   18               32   EQ Tastes Better than Prop
+ 48     9486   Ho                Olivia         PB    14   18               32   Disproving a Muffin Point
+ 56     7890   Dewey             Connor         SB    18   12               30   Not Curious Anymore
+ 56     8430   Iyer              Tarun          AA    10   20               30   Tarun Tarun Tarun Sahur
+ 56     9765   Watt              Kian           SV     4   26               30   Doo Wop Prop
+ 56    10399   Daniels-McNair    Autumn         RR     6   24               30   River Rouge Roar Prop
+ 56     9054   Matthews          Benjamin       NO    12   18               30   Krewe de Cubes
+ 56     8151   Rayathatha        Ashni          NR     8   22               30   Northville Sonic No More Knuckles
+ 56    10258   Nguyen            Chris          HO     4   26               30   BC Flattery Force
+ 56     7720   Tian              Haochen        CC     6   24               30   MNCCS Kaboom
+ 64    10174   Sikora            Andrew         HK     8   20               28   Prop Signs
+ 64     8247   Stein             Amelia         NO    10   18               28   Krewe de Cubes
+ 64     8147   Pochhareddy       Anvesh         NR    10   18               28   Northville Sonic No More Knuckles
+ 64     9660   Clement           Olaoluwa       DT     2   26               28   Ren Flokirkenuinely
+ 64     7728   Lee               Victoria       CC     0   28               28   MNCCS Kaboom
+ 64     7796   Hogan             Haylee         KC    12   16               28   Prop Dusters
+ 64     7717   Zhang             Ella           CC    12   16               28   MNCCS Kaboom
+ 64     8294   Prescott          Annelise       NR     2   26               28   Northville Odin Din Done
+ 64     9177   Byrne             Owen           ML    16   12               28   Prop Signs
+ 73     8306   Chattopadhyay     Rehaan         NR    14   12               26   Northville Odin Din Done
+ 73     9577   Wu                Vincent        JA    14   12               26   High Cortisol
+                                                                                              Page 8 of 9
+                            2026 AGLOA National Tournament
+                          Senior Division Propaganda Standings as of 4/26/2026 4:41:50PM
+ 73    9192   Portoulas         Felicity       LP     8   18               26   Black & Bold
+ 76    7908   Kravec            Michael        SV     4   20               24   Grumpy Bold Men
+ 76    7793   Rodgers           Jessica        KC    14   10               24   Prop Tarts
+ 76    7699   White             Caleb          JF     0   24               24   EQ Tastes Better than Prop
+ 76   10467   He                Keren          JF     6   18               24   EQ Tastes Better than Prop
+ 76    9602   Aricioglu         Burak          AA     6   18               24   Tarun Tarun Tarun Sahur
+ 76   10252   Zito              Kylie          HO     6   18               24   BC Ridicule Rangers
+ 76    9339   Conti             Angelo         MO    -2   26               24   Prop Dusters
+ 76    8690   Mator             Talon          AV     4   20               24   Black & Bold
+ 76    8503   Horne             Shaun          DT     0   24               24   BC Senior Prop Individual
+ 76    7843   Schriver          Lynndee        BF    10   14               24   BC Flattery Force
+ 76   10461   Chakravarty       Ujesh          JF     2   22               24   The AvenGers
+ 76    9402   Reinstadtler      Chloe          CV     6   18               24   BC Flattery Force
+ 76   10403   Turner            Jakari         RR     6   18               24   River Rouge Roar Prop
+ 89   10011   Krosuru           Ishaan         JA     2   20               22   High Cortisol
+ 89    8218   Farnsworth        Jane           NO     8   14               22   Krewe de Cubes
+ 89    7923   Whippo            Joey           MO     4   18               22   Prop-pourri
+ 89    2528   Lee               Caleb          AA     4   18               22   Tarun Tarun Tarun Sahur
+ 89   10322   Minacapelli-Smith Saphira        PB     6   16               22   Disproving a Muffin Point
+ 94   10479   Reddy             Riya           JF     2   18               20   The AvenGers
+ 94    8663   Reynolds          Calla          FR     8   12               20   BC Senior Prop Individual
+ 94   10172   Manteau           Clayton        HK     6   14               20   Doo Wop Prop
+ 94    9664   Roberts           Elise          DT     8   12               20   Ren Flokirkenuinely
+ 94    8114   Jamhour           Jenna          SB    10   10               20   Not Curious Anymore
+ 94    7912   Lippert           Eli            SV     0   20               20   Doo Wop Prop
+ 94    7448   Ledet             Cruz           NO     6   14               20   Krewe de Cubes
+ 94    7385   Tadiaman          Jana           PB     8   12               20   Disproving a Muffin Point
+ 94   10466   Gandhi            Arav           JF     2   18               20   EQ Tastes Better than Prop
+ 94   10251   Chen              Eileen         HO     0   20               20   BC Ridicule Rangers
+ 94   10401   Tolbert           Karhree        RR     0   20               20   River Rouge Roar Prop
+ 94    8841   Mateer            Anna           BE    -4   24               20   BC Ridicule Rangers
+ 94    8937   Zheng             Sophia         AA    10   10               20   Tarun Tarun Tarun Sahur
+ 94    9418   Schreibeis        Cara           BE    10   10               20   BC Senior Prop Individual
+108   10452   Lillard           Malik          DT     4   14               18   Prop-pourri
+108   10175   Cooper            Josh           HK     6   12               18   Grumpy Bold Men
+108   10402   Grant             Christian      RR     2   16               18   River Rouge Roar Prop
+108   10173   Wagner            Zane           HK    10    8               18   Doo Wop Prop
+108    8542   Lian              Winnie         JA     6   12               18   High Cortisol
+113    8132   Yorns             Peyton         MO     6   10               16   Prop-pourri
+113   10170   Bischof           Jarod          HK     2   14               16   Grumpy Bold Men
+113    9580   Saichandran       Vansh          NR     2   14               16   Northville Sonic No More Knuckles
+116    9018   Saeed             Zahid          DT    10    5               15   Cass No Technique; All Skill
+117    9791   Greene            Tony           AV     6    8               14   Grumpy Bold Men
+118   10171   Antol             Hunter         HK    -4   16               12   Grumpy Bold Men
+118    9578   Roy               Jayden         JA     8    4               12   High Cortisol
+118    8511   Ukomadu           Jeniffer       DT     8    4               12   Ren Flokirkenuinely
+118   10398   Young             Alaura         RR    -2   14               12   River Rouge Roar Prop
+118   10323   Storey            Geneveve       PB    -2   14               12   Prop-pourri
+118    8063   Meng              Xuncheng       CC     0   12               12   Kablaow
+118    9366   Blank             Colton         FR     6    6               12   BC Senior Prop Individual
+
+
+
+
+                                                                                             Page 9 of 9
+

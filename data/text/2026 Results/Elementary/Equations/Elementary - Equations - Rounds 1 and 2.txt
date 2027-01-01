@@ -1,0 +1,868 @@
+                       2026 AGLOA National Tournament
+                    Elementary Division Equations Standings as of 4/26/2026 4:31:53PM
+Section: A
+Rank     ID Team Name                                                  GEO     1         2     3       4 Total
+  1     379 1 Brain, 4 Problems                                        AA     26        27                  53
+  2     406 The 5 Opps                                                 PB     27        23                  50
+  3     641 Northville Thunder Blades                                  NR     25        21                  46
+  4     530 Bates The Avengers'                                        DT     24        19                  43
+  5      59 Guardians of the Golden Thinker                            NO     18        20                  38
+  6     480 BC Queen City Quotients                                    BE     19        18                  37
+  7      17 Three Rivers Radicals                                      WP     16        18                  34
+  8     316 BC Queen City Calculators                                  BE     11        19                  30
+  9      19 Elem EQ WPAGL Individuals                                  ZZ     12        13                  25
+
+Section: B
+Rank     ID Team Name                                                  GEO     1         2     3       4 Total
+  1     405 Mathademics                                                PB     27        27                  54
+  2     640 Northville Out 4 Redemption                                NR     22        27                  49
+  2     392 Haw Haw He                                                 AA     25        24                  49
+  4      15 Fourth-and-Factorial                                       WP     24        23                  47
+  5      67 MNCCS Dino Nuggets                                         CC     18        20                  38
+  6      62 NOAGL Elementary All Stars                                 NO     20        14                  34
+  7     479 BC Carolina Coefficient Crew                               BE     18        15                  33
+  8     322 BC Crown City Calculus Crew                                BE     14        16                  30
+  9     650 2 MO + 1 WM EL EQ Individuals                              IU      6        10                  16
+
+Section: C
+Rank     ID Team Name                                                  GEO     1         2     3       4 Total
+  1     380 His Accidency                                              AA     25        30                  55
+  2      14 PI-rates of the Three Rivers                               WP     25        26                  51
+  3     485 ╧Çrates                                                    SB     23        26                  49
+  3      66 MNCCS Meaws                                                CC     27        22                  49
+  5     554 U Can Run But U Can't Hide                                 UE     21        19                  40
+  6     236 The Math Magicians                                         IU     19        18                  37
+  7     321 BC Charlotte Solution Squad                                BE     13        19                  32
+  8     658 Golden Gamers EQ                                           ZZ     17        10                  27
+
+Section: D
+Rank     ID Team Name                                                  GEO     1         2     3       4 Total
+  1      65 MNCCS Cheese                                               CC     27        28                  55
+  2     381 The Tangerines                                             AA     28        24                  52
+  3     235 No Common Sense                                            IU     25        23                  48
+  4      16 The Allegheny Algorithms                                   WP     26        21                  47
+  5     543 Det. Guardians of the Galaxy                               DT     20        20                  40
+  6      60 Keep the Ball Rolling                                      NO     17        22                  39
+  7     613 CharMeck G.O.A.T                                           CM     17        18                  35
+  8     326 BC Crown Town PEMDAS Pros                                  BE     10        14                  24
+
+
+
+
+                                                                                             Page 1 of 15
+                       2026 AGLOA National Tournament
+                    Elementary Division Equations Standings as of 4/26/2026 4:31:53PM
+Section: E
+Rank     ID Team Name                                                  GEO     1         2     3       4 Total
+  1      63 MNCCS Hamooda Habibi                                       CC     28        29                  57
+  2      61 NOLA Knowledge Krewe                                       NO     26        25                  51
+  3     382 Ronal-Do Not Disturb                                       AA     26        22                  48
+  4     398 Math Munchers                                              IU     23        24                  47
+  5     416 Gram-Crackers                                              PB     16        22                  38
+  6     327 BC EL Equations Individual                                 ZZ     21        16                  37
+  7     324 BC Queen City Equalizers                                   BE     17        19                  36
+  8      18 Yinzer Integers                                            WP     13        13                  26
+
+
+
+
+                                                                                             Page 2 of 15
+                                2026 AGLOA National Tournament
+                          Elementary Division Equations Standings as of 4/26/2026 4:31:53PM
+Rank     ID LAST                FIRST            GEO     1     2    3     4 Total Team
+  1     9889   Roth              Jace            SV     6    6               12   PI-rates of the Three Rivers
+  1    10273   Moulton           Lizzie          SV     6    6               12   The Allegheny Algorithms
+  1    10231   Sutton            Oscar           GC     6    6               12   Math Munchers
+  1    10368   Tsan              Isaac           AA     6    6               12   Ronal-Do Not Disturb
+  1     9944   Muthyala          Eli             AA     6    6               12   His Accidency
+  1    10108   Nemzer            Joseph          PB     6    6               12   The 5 Opps
+  1     9438   Cao               Claire          CC     6    6               12   MNCCS Hamooda Habibi
+  1    10099   Bartolini         Micah           PB     6    6               12   Mathademics
+  1     9961   Zheng             Sabrina         AA     6    6               12   1 Brain, 4 Problems
+  1    10272   Tunstall          Madison         SV     6    6               12   PI-rates of the Three Rivers
+  1     9913   Lou               Chelsea         CC     6    6               12   MNCCS Hamooda Habibi
+  1     9951   Fu                Curtis          AA     6    6               12   His Accidency
+  1     9981   Gogna             Neil            NR     6    6               12   Northville Out 4 Redemption
+  1    10035   Shreve            Dominick        SB     6    6               12   ╧Çrates
+  1     9910   Ji                Jason           CC     6    6               12   MNCCS Hamooda Habibi
+  1    10389   Yu                Jasmine         AA     6    6               12   Haw Haw He
+  1    10345   Ye                Ange            CC     6    6               12   MNCCS Cheese
+  1    10367   Jung              Claire          AA     6    6               12   The Tangerines
+  1     9915   Xie               Joshua          CC     6    6               12   MNCCS Cheese
+  1    10506   Bajaj             Veer            NR     6    6               12   Northville Thunder Blades
+  1     9960   Wu                Brayden         AA     6    6               12   1 Brain, 4 Problems
+  1    10112   Ramallo           Renzo           PB     6    6               12   Mathademics
+  1    10411   Acosta            Gracie          SB     6    6               12   ╧Çrates
+  1    10420   Parks             Bailey          DT     6    6               12   Bates The Avengers'
+  1     9817   Powers            Tanner          LV     6    6               12   No Common Sense
+  1     9950   Chen              Austin          AA     6    6               12   The Tangerines
+  1    10151   Wilensky          James           NO     6    6               12   NOLA Knowledge Krewe
+  1     9959   Lou               Adam            AA     6    6               12   His Accidency
+ 29    10363   Li                Brayden         AA     6    5               11   Haw Haw He
+ 29    10303   Ved               Aarav           PB     5    6               11   The 5 Opps
+ 29    10147   Heytens           Isaac           NO     6    5               11   NOLA Knowledge Krewe
+ 29    10510   Kuthiala          Shiv            NR     6    5               11   Northville Out 4 Redemption
+ 29     9891   Jacobs            Josh            SV     6    5               11   Fourth-and-Factorial
+ 29    10274   Johns             Anna            SV     6    5               11   The Allegheny Algorithms
+ 29    10358   Arasakumar        Varan           AA     6    5               11   1 Brain, 4 Problems
+ 29     9911   King              Kate            CC     5    6               11   MNCCS Meaws
+ 29     9884   Estock            Hailey          SV     6    5               11   Fourth-and-Factorial
+ 29     9740   Dutta             Aadit           ML     6    5               11   Elem EQ WPAGL Individuals
+ 29     9471   Iyer              Jay             PB     6    5               11   The 5 Opps
+ 29    10346   Zhang             Baowen          CC     5    6               11   MNCCS Dino Nuggets
+ 29    10301   Thompson          Arnas           PB     6    5               11   Mathademics
+ 29    10336   Lin               Christina       AA     5    6               11   Ronal-Do Not Disturb
+ 29     9914   Tang              Allen           CC     5    6               11   MNCCS Cheese
+ 29     9917   Xia               Avery           CC     6    5               11   MNCCS Hamooda Habibi
+ 45    10296   Boyles            Brooks          MO     4    6               10   2 MO + 1 WM EL EQ Individuals
+ 45    10511   Tiruveedhula      Aaravsai        NR     4    6               10   Northville Out 4 Redemption
+ 45    10109   Orejarena         Christopher     PB     4    6               10   Mathademics
+ 45     9908   Chen              Bizhen          CC     4    6               10   MNCCS Hamooda Habibi
+ 45    10146   Hasney            Juliette        NO     4    6               10   NOLA Knowledge Krewe
+ 45     9941   Berhanu           Joseph          AA     6    4               10   1 Brain, 4 Problems
+ 45    10369   Zhu               Anna            AA     6    4               10   Ronal-Do Not Disturb
+ 45    10457   Hill              Mia             UE     6    4               10   U Can Run But U Can't Hide
+ 45    10161   Gauthier          Luciana         NO     6    4               10   Keep the Ball Rolling
+ 45     9909   Hu                Yunke (Lily)    CC     4    6               10   MNCCS Meaws
+ 45    10282   Brown             Liam            SV     4    6               10   Three Rivers Radicals
+ 45    10340   You               Victoria        CC     6    4               10   MNCCS Cheese
+ 45     9982   Yan               Ethan           NR     4    6               10   Northville Out 4 Redemption
+ 45    10148   Balash            Jacob           NO     4    6               10   NOLA Knowledge Krewe
+ 45    10338   Xiao              Su              CC     6    4               10   MNCCS Meaws
+ 45    10341   Kou               Olivia          CC     4    6               10   MNCCS Cheese
+ 45    10377   Fetrow            Austin          BE     4    6               10   BC Queen City Equalizers
+ 45    10229   Fabanich          Luca            AM     6    4               10   BC Queen City Equalizers
+ 45    10287   Courtney          Liam            ME     6    4               10   Math Munchers
+ 45    10512   Patil             Nishika         NR     4    6               10   Northville Thunder Blades
+ 45    10371   Eom               Jeongwon        AA     6    4               10   Ronal-Do Not Disturb
+ 45    10275   Perry             Danika          SV     6    4               10   The Allegheny Algorithms
+ 45     9943   Pierne            Leo             AA     4    6               10   His Accidency
+ 45    10335   Ihalaranaweera    Sahas           AA     6    4               10   The Tangerines
+ 45    10107   Maram             Hasya Reddy     PB     4    6               10   Gram-Crackers
+ 45     9299   Raatz             Connor          HI     6    4               10   No Common Sense
+ 45    10339   Lu                Anna            CC     6    4               10   MNCCS Meaws
+ 45     9900   Vogan             Quinn           SV     6    4               10   PI-rates of the Three Rivers
+ 45    10421   Polk              Windsor         DT     5    5               10   Bates The Avengers'
+ 45    10362   Lee               Sunshin         AA     5    5               10   Haw Haw He
+                                                                                               Page 3 of 15
+                              2026 AGLOA National Tournament
+                         Elementary Division Equations Standings as of 4/26/2026 4:31:53PM
+ 45    9995   Raval             Anshvi          CM     4    6               10   CharMeck G.O.A.T
+ 45   10304   Vishnuvardhan     Dhruv           PB     4    6               10   BC EL Equations Individual
+ 45   10366   Hasan             Muhammad        AA     5    5               10   The Tangerines
+ 45    9879   Sciaretta         Vincenzo        HI     4    6               10   No Common Sense
+ 79   10364   Boopathi          Prasanna        AA     6    3                9   Haw Haw He
+ 79    9921   Grimm             Dyer            BE     6    3                9   BC Carolina Coefficient Crew
+ 79   10281   Boopathi          Ruhan           SV     3    6                9   PI-rates of the Three Rivers
+ 79   10507   Venkatesh         Raghav          NR     5    4                9   Northville Thunder Blades
+ 79    9300   Gibb              Henry           HI     5    4                9   No Common Sense
+ 79   10110   Pandit            Kavya           PB     5    4                9   Mathademics
+ 79    9781   Johns             Ethan           WM     5    4                9   The Math Magicians
+ 79   10279   Taquabo           Kaleb           SV     5    4                9   Fourth-and-Factorial
+ 79   10454   Fulton            Carlei          UE     4    5                9   U Can Run But U Can't Hide
+ 79   10334   Wang              Ruiyi           AA     3    6                9   His Accidency
+ 79   10233   Morimando         Reagan          HI     3    6                9   The Math Magicians
+ 79   10408   Gagnard           Luke            SB     3    6                9   ╧Çrates
+ 79   10289   Rohac             Jolene          ME     5    4                9   Math Munchers
+ 79    9888   Schwartz          Reed            SV     5    4                9   Fourth-and-Factorial
+ 79   10238   Chiodo            Noah            LA     6    3                9   BC EL Equations Individual
+ 79   10158   Dickey            Kate            NO     3    6                9   Keep the Ball Rolling
+ 79   10354   Hough             Joseph          NB     6    3                9   BC Queen City Quotients
+ 79    9925   Kudritz           Jonah           BE     3    6                9   BC Queen City Calculators
+ 97   10149   Erhardt           Sarah           NO     4    4                8   Guardians of the Golden Thinker
+ 97   10288   Roch              Casen           ME     4    4                8   Math Munchers
+ 97   10424   Ross              Christina       DT     6    2                8   Bates The Avengers'
+ 97   10299   Santana           Lionel          PB     4    4                8   Gram-Crackers
+ 97   10284   Panella           Antonio         LA     6    2                8   The Math Magicians
+ 97   10164   Scalise           Luke            NO     6    2                8   NOAGL Elementary All Stars
+ 97   10155   Richard           Thomas          NO     2    6                8   Guardians of the Golden Thinker
+ 97   10286   Ashley            Steven          NO     4    4                8   NOAGL Elementary All Stars
+ 97    9746   Stoner            Jack            ML     4    4                8   Yinzer Integers
+ 97   10150   Bartkowiak        Hudson          NO     6    2                8   NOLA Knowledge Krewe
+ 97   10453   Callahan          Austin          UE     4    4                8   U Can Run But U Can't Hide
+ 97   10509   Prescott          William         NR     6    2                8   Northville Thunder Blades
+ 97    9938   Jackson           Lyric           DT     2    6                8   Det. Guardians of the Galaxy
+ 97    9818   Schriver          Dyllan          BF     2    6                8   BC Carolina Coefficient Crew
+ 97    9823   Baumgartel        Maddox          BF     4    4                8   BC Queen City Quotients
+ 97   10455   Buchanan          Sean            UE     4    4                8   U Can Run But U Can't Hide
+ 97   10410   Caballero         Grayson         SB     4    4                8   ╧Çrates
+ 97    9260   Goyal             Kabir           CM     2    6                8   CharMeck G.O.A.T
+ 97   10153   Meinen            Dermot          NO     4    4                8   Guardians of the Golden Thinker
+ 97   10104   Kamal             Fayyad          PB     4    4                8   Gram-Crackers
+ 97    9831   Howat             Nathan          NO     4    4                8   Keep the Ball Rolling
+ 97   10380   Voytko            Cordelia        BE     2    6                8   BC Queen City Quotients
+ 97   10356   Hough             Nathan          NB     4    4                8   BC Crown City Calculus Crew
+ 97   10277   Morton            Eloise          SV     4    4                8   The Allegheny Algorithms
+ 97   10276   Montgomery        Maddie          SV     4    4                8   Three Rivers Radicals
+ 97    9916   Zhou              Michelle        CC     6    2                8   MNCCS Meaws
+ 97    9924   Meyer             Jacoby          BE     4    4                8   BC Crown City Calculus Crew
+ 97   10156   Sparacello        Mary Vivian     NO     4    4                8   Guardians of the Golden Thinker
+ 97   10384   Mastrangelo       Penelope        BE     4    4                8   BC Charlotte Solution Squad
+ 97   10300   Tanen             Micah           PB     6    2                8   The 5 Opps
+ 97   10184   Krishna           Satvik          ML     4    4                8   Three Rivers Radicals
+ 97    9839   Madsen            James           ME     2    6                8   Math Munchers
+ 97   10039   Thomas            Kacy            DT     4    4                8   Det. Guardians of the Galaxy
+ 97   10365   Wijesekara        Yehas           AA     5    3                8   The Tangerines
+ 97   10115   Unnam             Shaurya         PB     4    4                8   The 5 Opps
+ 97    9948   Tan               Andy            AA     2    6                8   1 Brain, 4 Problems
+ 97   10409   Dali              Miriam          SB     4    4                8   ╧Çrates
+ 97   10040   Williamson        Mila            DT     6    2                8   Det. Guardians of the Galaxy
+ 97   10041   Williamson        Mina            DT     4    4                8   Det. Guardians of the Galaxy
+ 97   10280   Chittock          Adam            SV     4    4                8   PI-rates of the Three Rivers
+ 97   10425   Walker            Victoria        DT     4    4                8   Det. Guardians of the Galaxy
+138   10342   Moerland          Henry           CC     5    2                7   MNCCS Dino Nuggets
+138   10228   Pielin            Jimmy           AM     4    3                7   BC Queen City Quotients
+138   10139   Patel             Tilak           NO     4    3                7   NOAGL Elementary All Stars
+138   10419   Dixon             Simone          DT     5    2                7   Bates The Avengers'
+138   10343   Song              Brandon         CC     2    5                7   MNCCS Dino Nuggets
+138   10213   Gurney            Patrick         BF     2    5                7   BC Charlotte Solution Squad
+138   10508   Reddy             Gautham         NR     4    3                7   Northville Thunder Blades
+138   10295   Jones             Zachary         MO     4    3                7   No Common Sense
+138    9899   Grider            Nora            SV     2    5                7   Fourth-and-Factorial
+138   10361   Yim               Roy             AA     2    5                7   Haw Haw He
+138   10440   Ashaur            Affan           IL     4    3                7   BC EL Equations Individual
+138   10344   Yu                Emma            CC     2    5                7   MNCCS Dino Nuggets
+                                                                                              Page 4 of 15
+                               2026 AGLOA National Tournament
+                         Elementary Division Equations Standings as of 4/26/2026 4:31:53PM
+138   10355   Guzo              Lachlan         NB     3    4                7   BC Queen City Equalizers
+151   10200   Robinson          Jonah           GC     2    4                6   The Math Magicians
+151   10234   Tabora            Ashley          SM     2    4                6   BC Queen City Calculators
+151   10400   Rush              Micah           BE     2    4                6   BC Crown Town PEMDAS Pros
+151   10152   Velander          Alice           NO     4    2                6   NOAGL Elementary All Stars
+151   10379   Vassallo          Chase           BE     2    4                6   BC Queen City Calculators
+151   10337   Pili├⌐            Iris            NO     2    4                6   Keep the Ball Rolling
+151    8645   Williams          Airam           HO     4    2                6   BC Carolina Coefficient Crew
+151    9926   O'Leary           Liam            BE     4    2                6   BC Carolina Coefficient Crew
+151   10298   Oudadsse          Lina            PB     2    4                6   Gram-Crackers
+151   10347   Gonzalez          Eric            CC     4    2                6   MNCCS Dino Nuggets
+151   10297   Hammad            Dean            PB     2    4                6   Gram-Crackers
+151   10378   Swogger           Austin          BE     2    4                6   BC Crown Town PEMDAS Pros
+151   10359   Zurn              Annabelle       PH     4    2                6   Golden Gamers EQ
+151   10458   Woods             Madison         UE     4    2                6   Golden Gamers EQ
+151   10486   Chowdhary         Avik            CM     4    2                6   CharMeck G.O.A.T
+151   10382   Doughty           Jackson         BE     2    4                6   BC Crown City Calculus Crew
+151   10376   Martinez          Solomon         BE     2    4                6   BC Charlotte Solution Squad
+151   10485   Deepak            Laksh           CM     4    2                6   CharMeck G.O.A.T
+151   10157   Davies            Trevor          NO     4    2                6   Guardians of the Golden Thinker
+151    9755   Dunbar            William         ML     2    4                6   Elem EQ WPAGL Individuals
+151   10285   Lillis            Claire Marie    NO     2    4                6   Keep the Ball Rolling
+151   10375   Eaton             Luke            BE     2    4                6   BC Charlotte Solution Squad
+151   10302   Tirumala          Reyansh         PB     4    2                6   Golden Gamers EQ
+151   10254   Kelly             Alfie           HO     4    2                6   BC EL Equations Individual
+151   10417   Anderson          Alyssa          DT     2    4                6   Bates The Avengers'
+151    9883   Hewlett           Jack            SV     4    2                6   The Allegheny Algorithms
+151    9983   Yendrapalli       Diya            NR     2    4                6   Northville Out 4 Redemption
+151   10294   Bshero            David           MO     2    4                6   2 MO + 1 WM EL EQ Individuals
+179    9747   Strauss           Fritz           ML     2    3                5   Yinzer Integers
+179    9506   Hackney           Tristan         PH     3    2                5   Golden Gamers EQ
+179   10456   Kesington         Skylar          UE     3    2                5   U Can Run But U Can't Hide
+179   10214   Wolf              Ryker           BF     3    2                5   BC Queen City Quotients
+179    9927   Goerdt            Lilliana        BE     3    2                5   BC Charlotte Solution Squad
+179   10405   Curtis            Lucas           BE     2    3                5   BC Queen City Calculators
+179   10383   Cunningham        Miles           BE     3    2                5   BC EL Equations Individual
+179   10326   Carr              Alexa           FR     2    3                5   BC Queen City Equalizers
+179   10370   Jeong             Jiwook          AA     3    2                5   Ronal-Do Not Disturb
+179   10239   Lane              Shane           LA     3    2                5   The Math Magicians
+179    9742   Lortz             Brody           ML     3    2                5   Yinzer Integers
+179    9828   Mahl              Andrew          NO     2    3                5   NOAGL Elementary All Stars
+179    9259   Gokulakrishnan    Adithan         CM     3    2                5   CharMeck G.O.A.T
+192    9745   Prosser           Liam            ML     2    2                4   Yinzer Integers
+192   10381   Damesimo          Henry           BE     2    2                4   BC Crown Town PEMDAS Pros
+192   10243   Cutlip            Bryce           CV     2    2                4   BC Queen City Calculators
+192    9748   Tedesco           Dominic         ML     2    2                4   Yinzer Integers
+192   10349   Wistuk-Hirst      Alivia          NB     2    2                4   BC Crown Town PEMDAS Pros
+192    9819   Tate              Cameron         BF     2    2                4   BC Carolina Coefficient Crew
+192   10353   Felger            Hayden          NB     2    2                4   BC Crown Town PEMDAS Pros
+192   10350   Reitz             Avery           NB     2    2                4   BC Crown City Calculus Crew
+192   10328   Mikulski          Lucas           WM     2    2                4   Elem EQ WPAGL Individuals
+192    9115   Prather           Sarah           PH     2    2                4   Golden Gamers EQ
+192   10207   Dilla             Wiley           MN     2    2                4   Elem EQ WPAGL Individuals
+192   10386   Abraham           Reese           SV     2    2                4   Three Rivers Radicals
+192   10211   Baughman          Gage            RO     2    2                4   BC Crown City Calculus Crew
+192    9713   Zeiler            Vincent         MN     2    2                4   Three Rivers Radicals
+192    9855   Schweikert        Mason           AM     2    2                4   BC Queen City Equalizers
+
+
+
+
+                                                                                              Page 5 of 15
+                       2026 AGLOA National Tournament
+                    Elementary Division Equations Standings as of 4/26/2026 4:31:53PM
+Section: A
+Rank     ID Team Name                                                  GEO     1         2     3       4 Total
+  1     379 1 Brain, 4 Problems                                        AA     26        27                  53
+  2     406 The 5 Opps                                                 PB     27        23                  50
+  3     641 Northville Thunder Blades                                  NR     25        21                  46
+  4     530 Bates The Avengers'                                        DT     24        19                  43
+  5      59 Guardians of the Golden Thinker                            NO     18        20                  38
+  6     480 BC Queen City Quotients                                    BE     19        18                  37
+  7      17 Three Rivers Radicals                                      WP     16        18                  34
+  8     316 BC Queen City Calculators                                  BE     11        19                  30
+  9      19 Elem EQ WPAGL Individuals                                  ZZ     12        13                  25
+
+Section: B
+Rank     ID Team Name                                                  GEO     1         2     3       4 Total
+  1     405 Mathademics                                                PB     27        27                  54
+  2     640 Northville Out 4 Redemption                                NR     22        27                  49
+  2     392 Haw Haw He                                                 AA     25        24                  49
+  4      15 Fourth-and-Factorial                                       WP     24        23                  47
+  5      67 MNCCS Dino Nuggets                                         CC     18        20                  38
+  6      62 NOAGL Elementary All Stars                                 NO     20        14                  34
+  7     479 BC Carolina Coefficient Crew                               BE     18        15                  33
+  8     322 BC Crown City Calculus Crew                                BE     14        16                  30
+  9     650 2 MO + 1 WM EL EQ Individuals                              IU      6        10                  16
+
+Section: C
+Rank     ID Team Name                                                  GEO     1         2     3       4 Total
+  1     380 His Accidency                                              AA     25        30                  55
+  2      14 PI-rates of the Three Rivers                               WP     25        26                  51
+  3     485 ╧Çrates                                                    SB     23        26                  49
+  3      66 MNCCS Meaws                                                CC     27        22                  49
+  5     554 U Can Run But U Can't Hide                                 UE     21        19                  40
+  6     236 The Math Magicians                                         IU     19        18                  37
+  7     321 BC Charlotte Solution Squad                                BE     13        19                  32
+  8     658 Golden Gamers EQ                                           ZZ     17        10                  27
+
+Section: D
+Rank     ID Team Name                                                  GEO     1         2     3       4 Total
+  1      65 MNCCS Cheese                                               CC     27        28                  55
+  2     381 The Tangerines                                             AA     28        24                  52
+  3     235 No Common Sense                                            IU     25        23                  48
+  4      16 The Allegheny Algorithms                                   WP     26        21                  47
+  5     543 Det. Guardians of the Galaxy                               DT     20        20                  40
+  6      60 Keep the Ball Rolling                                      NO     17        22                  39
+  7     613 CharMeck G.O.A.T                                           CM     17        18                  35
+  8     326 BC Crown Town PEMDAS Pros                                  BE     10        14                  24
+
+
+
+
+                                                                                             Page 6 of 15
+                       2026 AGLOA National Tournament
+                    Elementary Division Equations Standings as of 4/26/2026 4:31:53PM
+Section: E
+Rank     ID Team Name                                                  GEO     1         2     3       4 Total
+  1      63 MNCCS Hamooda Habibi                                       CC     28        29                  57
+  2      61 NOLA Knowledge Krewe                                       NO     26        25                  51
+  3     382 Ronal-Do Not Disturb                                       AA     26        22                  48
+  4     398 Math Munchers                                              IU     23        24                  47
+  5     416 Gram-Crackers                                              PB     16        22                  38
+  6     327 BC EL Equations Individual                                 ZZ     21        16                  37
+  7     324 BC Queen City Equalizers                                   BE     17        19                  36
+  8      18 Yinzer Integers                                            WP     13        13                  26
+
+
+
+
+                                                                                             Page 7 of 15
+                                2026 AGLOA National Tournament
+                          Elementary Division Equations Standings as of 4/26/2026 4:31:53PM
+Rank     ID LAST                FIRST            GEO     1     2    3     4 Total Team
+  1     9889   Roth              Jace            SV     6    6               12   PI-rates of the Three Rivers
+  1    10273   Moulton           Lizzie          SV     6    6               12   The Allegheny Algorithms
+  1    10231   Sutton            Oscar           GC     6    6               12   Math Munchers
+  1    10368   Tsan              Isaac           AA     6    6               12   Ronal-Do Not Disturb
+  1     9944   Muthyala          Eli             AA     6    6               12   His Accidency
+  1    10108   Nemzer            Joseph          PB     6    6               12   The 5 Opps
+  1     9438   Cao               Claire          CC     6    6               12   MNCCS Hamooda Habibi
+  1    10099   Bartolini         Micah           PB     6    6               12   Mathademics
+  1     9961   Zheng             Sabrina         AA     6    6               12   1 Brain, 4 Problems
+  1    10272   Tunstall          Madison         SV     6    6               12   PI-rates of the Three Rivers
+  1     9913   Lou               Chelsea         CC     6    6               12   MNCCS Hamooda Habibi
+  1     9951   Fu                Curtis          AA     6    6               12   His Accidency
+  1     9981   Gogna             Neil            NR     6    6               12   Northville Out 4 Redemption
+  1    10035   Shreve            Dominick        SB     6    6               12   ╧Çrates
+  1     9910   Ji                Jason           CC     6    6               12   MNCCS Hamooda Habibi
+  1    10389   Yu                Jasmine         AA     6    6               12   Haw Haw He
+  1    10345   Ye                Ange            CC     6    6               12   MNCCS Cheese
+  1    10367   Jung              Claire          AA     6    6               12   The Tangerines
+  1     9915   Xie               Joshua          CC     6    6               12   MNCCS Cheese
+  1    10506   Bajaj             Veer            NR     6    6               12   Northville Thunder Blades
+  1     9960   Wu                Brayden         AA     6    6               12   1 Brain, 4 Problems
+  1    10112   Ramallo           Renzo           PB     6    6               12   Mathademics
+  1    10411   Acosta            Gracie          SB     6    6               12   ╧Çrates
+  1    10420   Parks             Bailey          DT     6    6               12   Bates The Avengers'
+  1     9817   Powers            Tanner          LV     6    6               12   No Common Sense
+  1     9950   Chen              Austin          AA     6    6               12   The Tangerines
+  1    10151   Wilensky          James           NO     6    6               12   NOLA Knowledge Krewe
+  1     9959   Lou               Adam            AA     6    6               12   His Accidency
+ 29    10363   Li                Brayden         AA     6    5               11   Haw Haw He
+ 29    10303   Ved               Aarav           PB     5    6               11   The 5 Opps
+ 29    10147   Heytens           Isaac           NO     6    5               11   NOLA Knowledge Krewe
+ 29    10510   Kuthiala          Shiv            NR     6    5               11   Northville Out 4 Redemption
+ 29     9891   Jacobs            Josh            SV     6    5               11   Fourth-and-Factorial
+ 29    10274   Johns             Anna            SV     6    5               11   The Allegheny Algorithms
+ 29    10358   Arasakumar        Varan           AA     6    5               11   1 Brain, 4 Problems
+ 29     9911   King              Kate            CC     5    6               11   MNCCS Meaws
+ 29     9884   Estock            Hailey          SV     6    5               11   Fourth-and-Factorial
+ 29     9740   Dutta             Aadit           ML     6    5               11   Elem EQ WPAGL Individuals
+ 29     9471   Iyer              Jay             PB     6    5               11   The 5 Opps
+ 29    10346   Zhang             Baowen          CC     5    6               11   MNCCS Dino Nuggets
+ 29    10301   Thompson          Arnas           PB     6    5               11   Mathademics
+ 29    10336   Lin               Christina       AA     5    6               11   Ronal-Do Not Disturb
+ 29     9914   Tang              Allen           CC     5    6               11   MNCCS Cheese
+ 29     9917   Xia               Avery           CC     6    5               11   MNCCS Hamooda Habibi
+ 45    10296   Boyles            Brooks          MO     4    6               10   2 MO + 1 WM EL EQ Individuals
+ 45    10511   Tiruveedhula      Aaravsai        NR     4    6               10   Northville Out 4 Redemption
+ 45    10109   Orejarena         Christopher     PB     4    6               10   Mathademics
+ 45     9908   Chen              Bizhen          CC     4    6               10   MNCCS Hamooda Habibi
+ 45    10146   Hasney            Juliette        NO     4    6               10   NOLA Knowledge Krewe
+ 45     9941   Berhanu           Joseph          AA     6    4               10   1 Brain, 4 Problems
+ 45    10369   Zhu               Anna            AA     6    4               10   Ronal-Do Not Disturb
+ 45    10457   Hill              Mia             UE     6    4               10   U Can Run But U Can't Hide
+ 45    10161   Gauthier          Luciana         NO     6    4               10   Keep the Ball Rolling
+ 45     9909   Hu                Yunke (Lily)    CC     4    6               10   MNCCS Meaws
+ 45    10282   Brown             Liam            SV     4    6               10   Three Rivers Radicals
+ 45    10340   You               Victoria        CC     6    4               10   MNCCS Cheese
+ 45     9982   Yan               Ethan           NR     4    6               10   Northville Out 4 Redemption
+ 45    10148   Balash            Jacob           NO     4    6               10   NOLA Knowledge Krewe
+ 45    10338   Xiao              Su              CC     6    4               10   MNCCS Meaws
+ 45    10341   Kou               Olivia          CC     4    6               10   MNCCS Cheese
+ 45    10377   Fetrow            Austin          BE     4    6               10   BC Queen City Equalizers
+ 45    10229   Fabanich          Luca            AM     6    4               10   BC Queen City Equalizers
+ 45    10287   Courtney          Liam            ME     6    4               10   Math Munchers
+ 45    10512   Patil             Nishika         NR     4    6               10   Northville Thunder Blades
+ 45    10371   Eom               Jeongwon        AA     6    4               10   Ronal-Do Not Disturb
+ 45    10275   Perry             Danika          SV     6    4               10   The Allegheny Algorithms
+ 45     9943   Pierne            Leo             AA     4    6               10   His Accidency
+ 45    10335   Ihalaranaweera    Sahas           AA     6    4               10   The Tangerines
+ 45    10107   Maram             Hasya Reddy     PB     4    6               10   Gram-Crackers
+ 45     9299   Raatz             Connor          HI     6    4               10   No Common Sense
+ 45    10339   Lu                Anna            CC     6    4               10   MNCCS Meaws
+ 45     9900   Vogan             Quinn           SV     6    4               10   PI-rates of the Three Rivers
+ 45    10421   Polk              Windsor         DT     5    5               10   Bates The Avengers'
+ 45    10362   Lee               Sunshin         AA     5    5               10   Haw Haw He
+                                                                                               Page 8 of 15
+                              2026 AGLOA National Tournament
+                         Elementary Division Equations Standings as of 4/26/2026 4:31:53PM
+ 45    9995   Raval             Anshvi          CM     4    6               10   CharMeck G.O.A.T
+ 45   10304   Vishnuvardhan     Dhruv           PB     4    6               10   BC EL Equations Individual
+ 45   10366   Hasan             Muhammad        AA     5    5               10   The Tangerines
+ 45    9879   Sciaretta         Vincenzo        HI     4    6               10   No Common Sense
+ 79   10364   Boopathi          Prasanna        AA     6    3                9   Haw Haw He
+ 79    9921   Grimm             Dyer            BE     6    3                9   BC Carolina Coefficient Crew
+ 79   10281   Boopathi          Ruhan           SV     3    6                9   PI-rates of the Three Rivers
+ 79   10507   Venkatesh         Raghav          NR     5    4                9   Northville Thunder Blades
+ 79    9300   Gibb              Henry           HI     5    4                9   No Common Sense
+ 79   10110   Pandit            Kavya           PB     5    4                9   Mathademics
+ 79    9781   Johns             Ethan           WM     5    4                9   The Math Magicians
+ 79   10279   Taquabo           Kaleb           SV     5    4                9   Fourth-and-Factorial
+ 79   10454   Fulton            Carlei          UE     4    5                9   U Can Run But U Can't Hide
+ 79   10334   Wang              Ruiyi           AA     3    6                9   His Accidency
+ 79   10233   Morimando         Reagan          HI     3    6                9   The Math Magicians
+ 79   10408   Gagnard           Luke            SB     3    6                9   ╧Çrates
+ 79   10289   Rohac             Jolene          ME     5    4                9   Math Munchers
+ 79    9888   Schwartz          Reed            SV     5    4                9   Fourth-and-Factorial
+ 79   10238   Chiodo            Noah            LA     6    3                9   BC EL Equations Individual
+ 79   10158   Dickey            Kate            NO     3    6                9   Keep the Ball Rolling
+ 79   10354   Hough             Joseph          NB     6    3                9   BC Queen City Quotients
+ 79    9925   Kudritz           Jonah           BE     3    6                9   BC Queen City Calculators
+ 97   10149   Erhardt           Sarah           NO     4    4                8   Guardians of the Golden Thinker
+ 97   10288   Roch              Casen           ME     4    4                8   Math Munchers
+ 97   10424   Ross              Christina       DT     6    2                8   Bates The Avengers'
+ 97   10299   Santana           Lionel          PB     4    4                8   Gram-Crackers
+ 97   10284   Panella           Antonio         LA     6    2                8   The Math Magicians
+ 97   10164   Scalise           Luke            NO     6    2                8   NOAGL Elementary All Stars
+ 97   10155   Richard           Thomas          NO     2    6                8   Guardians of the Golden Thinker
+ 97   10286   Ashley            Steven          NO     4    4                8   NOAGL Elementary All Stars
+ 97    9746   Stoner            Jack            ML     4    4                8   Yinzer Integers
+ 97   10150   Bartkowiak        Hudson          NO     6    2                8   NOLA Knowledge Krewe
+ 97   10453   Callahan          Austin          UE     4    4                8   U Can Run But U Can't Hide
+ 97   10509   Prescott          William         NR     6    2                8   Northville Thunder Blades
+ 97    9938   Jackson           Lyric           DT     2    6                8   Det. Guardians of the Galaxy
+ 97    9818   Schriver          Dyllan          BF     2    6                8   BC Carolina Coefficient Crew
+ 97    9823   Baumgartel        Maddox          BF     4    4                8   BC Queen City Quotients
+ 97   10455   Buchanan          Sean            UE     4    4                8   U Can Run But U Can't Hide
+ 97   10410   Caballero         Grayson         SB     4    4                8   ╧Çrates
+ 97    9260   Goyal             Kabir           CM     2    6                8   CharMeck G.O.A.T
+ 97   10153   Meinen            Dermot          NO     4    4                8   Guardians of the Golden Thinker
+ 97   10104   Kamal             Fayyad          PB     4    4                8   Gram-Crackers
+ 97    9831   Howat             Nathan          NO     4    4                8   Keep the Ball Rolling
+ 97   10380   Voytko            Cordelia        BE     2    6                8   BC Queen City Quotients
+ 97   10356   Hough             Nathan          NB     4    4                8   BC Crown City Calculus Crew
+ 97   10277   Morton            Eloise          SV     4    4                8   The Allegheny Algorithms
+ 97   10276   Montgomery        Maddie          SV     4    4                8   Three Rivers Radicals
+ 97    9916   Zhou              Michelle        CC     6    2                8   MNCCS Meaws
+ 97    9924   Meyer             Jacoby          BE     4    4                8   BC Crown City Calculus Crew
+ 97   10156   Sparacello        Mary Vivian     NO     4    4                8   Guardians of the Golden Thinker
+ 97   10384   Mastrangelo       Penelope        BE     4    4                8   BC Charlotte Solution Squad
+ 97   10300   Tanen             Micah           PB     6    2                8   The 5 Opps
+ 97   10184   Krishna           Satvik          ML     4    4                8   Three Rivers Radicals
+ 97    9839   Madsen            James           ME     2    6                8   Math Munchers
+ 97   10039   Thomas            Kacy            DT     4    4                8   Det. Guardians of the Galaxy
+ 97   10365   Wijesekara        Yehas           AA     5    3                8   The Tangerines
+ 97   10115   Unnam             Shaurya         PB     4    4                8   The 5 Opps
+ 97    9948   Tan               Andy            AA     2    6                8   1 Brain, 4 Problems
+ 97   10409   Dali              Miriam          SB     4    4                8   ╧Çrates
+ 97   10040   Williamson        Mila            DT     6    2                8   Det. Guardians of the Galaxy
+ 97   10041   Williamson        Mina            DT     4    4                8   Det. Guardians of the Galaxy
+ 97   10280   Chittock          Adam            SV     4    4                8   PI-rates of the Three Rivers
+ 97   10425   Walker            Victoria        DT     4    4                8   Det. Guardians of the Galaxy
+138   10342   Moerland          Henry           CC     5    2                7   MNCCS Dino Nuggets
+138   10228   Pielin            Jimmy           AM     4    3                7   BC Queen City Quotients
+138   10139   Patel             Tilak           NO     4    3                7   NOAGL Elementary All Stars
+138   10419   Dixon             Simone          DT     5    2                7   Bates The Avengers'
+138   10343   Song              Brandon         CC     2    5                7   MNCCS Dino Nuggets
+138   10213   Gurney            Patrick         BF     2    5                7   BC Charlotte Solution Squad
+138   10508   Reddy             Gautham         NR     4    3                7   Northville Thunder Blades
+138   10295   Jones             Zachary         MO     4    3                7   No Common Sense
+138    9899   Grider            Nora            SV     2    5                7   Fourth-and-Factorial
+138   10361   Yim               Roy             AA     2    5                7   Haw Haw He
+138   10440   Ashaur            Affan           IL     4    3                7   BC EL Equations Individual
+138   10344   Yu                Emma            CC     2    5                7   MNCCS Dino Nuggets
+                                                                                              Page 9 of 15
+                               2026 AGLOA National Tournament
+                         Elementary Division Equations Standings as of 4/26/2026 4:31:53PM
+138   10355   Guzo              Lachlan         NB     3    4                7   BC Queen City Equalizers
+151   10200   Robinson          Jonah           GC     2    4                6   The Math Magicians
+151   10234   Tabora            Ashley          SM     2    4                6   BC Queen City Calculators
+151   10400   Rush              Micah           BE     2    4                6   BC Crown Town PEMDAS Pros
+151   10152   Velander          Alice           NO     4    2                6   NOAGL Elementary All Stars
+151   10379   Vassallo          Chase           BE     2    4                6   BC Queen City Calculators
+151   10337   Pili├⌐            Iris            NO     2    4                6   Keep the Ball Rolling
+151    8645   Williams          Airam           HO     4    2                6   BC Carolina Coefficient Crew
+151    9926   O'Leary           Liam            BE     4    2                6   BC Carolina Coefficient Crew
+151   10298   Oudadsse          Lina            PB     2    4                6   Gram-Crackers
+151   10347   Gonzalez          Eric            CC     4    2                6   MNCCS Dino Nuggets
+151   10297   Hammad            Dean            PB     2    4                6   Gram-Crackers
+151   10378   Swogger           Austin          BE     2    4                6   BC Crown Town PEMDAS Pros
+151   10359   Zurn              Annabelle       PH     4    2                6   Golden Gamers EQ
+151   10458   Woods             Madison         UE     4    2                6   Golden Gamers EQ
+151   10486   Chowdhary         Avik            CM     4    2                6   CharMeck G.O.A.T
+151   10382   Doughty           Jackson         BE     2    4                6   BC Crown City Calculus Crew
+151   10376   Martinez          Solomon         BE     2    4                6   BC Charlotte Solution Squad
+151   10485   Deepak            Laksh           CM     4    2                6   CharMeck G.O.A.T
+151   10157   Davies            Trevor          NO     4    2                6   Guardians of the Golden Thinker
+151    9755   Dunbar            William         ML     2    4                6   Elem EQ WPAGL Individuals
+151   10285   Lillis            Claire Marie    NO     2    4                6   Keep the Ball Rolling
+151   10375   Eaton             Luke            BE     2    4                6   BC Charlotte Solution Squad
+151   10302   Tirumala          Reyansh         PB     4    2                6   Golden Gamers EQ
+151   10254   Kelly             Alfie           HO     4    2                6   BC EL Equations Individual
+151   10417   Anderson          Alyssa          DT     2    4                6   Bates The Avengers'
+151    9883   Hewlett           Jack            SV     4    2                6   The Allegheny Algorithms
+151    9983   Yendrapalli       Diya            NR     2    4                6   Northville Out 4 Redemption
+151   10294   Bshero            David           MO     2    4                6   2 MO + 1 WM EL EQ Individuals
+179    9747   Strauss           Fritz           ML     2    3                5   Yinzer Integers
+179    9506   Hackney           Tristan         PH     3    2                5   Golden Gamers EQ
+179   10456   Kesington         Skylar          UE     3    2                5   U Can Run But U Can't Hide
+179   10214   Wolf              Ryker           BF     3    2                5   BC Queen City Quotients
+179    9927   Goerdt            Lilliana        BE     3    2                5   BC Charlotte Solution Squad
+179   10405   Curtis            Lucas           BE     2    3                5   BC Queen City Calculators
+179   10383   Cunningham        Miles           BE     3    2                5   BC EL Equations Individual
+179   10326   Carr              Alexa           FR     2    3                5   BC Queen City Equalizers
+179   10370   Jeong             Jiwook          AA     3    2                5   Ronal-Do Not Disturb
+179   10239   Lane              Shane           LA     3    2                5   The Math Magicians
+179    9742   Lortz             Brody           ML     3    2                5   Yinzer Integers
+179    9828   Mahl              Andrew          NO     2    3                5   NOAGL Elementary All Stars
+179    9259   Gokulakrishnan    Adithan         CM     3    2                5   CharMeck G.O.A.T
+192    9745   Prosser           Liam            ML     2    2                4   Yinzer Integers
+192   10381   Damesimo          Henry           BE     2    2                4   BC Crown Town PEMDAS Pros
+192   10243   Cutlip            Bryce           CV     2    2                4   BC Queen City Calculators
+192    9748   Tedesco           Dominic         ML     2    2                4   Yinzer Integers
+192   10349   Wistuk-Hirst      Alivia          NB     2    2                4   BC Crown Town PEMDAS Pros
+192    9819   Tate              Cameron         BF     2    2                4   BC Carolina Coefficient Crew
+192   10353   Felger            Hayden          NB     2    2                4   BC Crown Town PEMDAS Pros
+192   10350   Reitz             Avery           NB     2    2                4   BC Crown City Calculus Crew
+192   10328   Mikulski          Lucas           WM     2    2                4   Elem EQ WPAGL Individuals
+192    9115   Prather           Sarah           PH     2    2                4   Golden Gamers EQ
+192   10207   Dilla             Wiley           MN     2    2                4   Elem EQ WPAGL Individuals
+192   10386   Abraham           Reese           SV     2    2                4   Three Rivers Radicals
+192   10211   Baughman          Gage            RO     2    2                4   BC Crown City Calculus Crew
+192    9713   Zeiler            Vincent         MN     2    2                4   Three Rivers Radicals
+192    9855   Schweikert        Mason           AM     2    2                4   BC Queen City Equalizers
+
+
+
+
+                                                                                              Page 10 of 15
+                       2026 AGLOA National Tournament
+                    Elementary Division Equations Standings as of 4/26/2026 4:31:53PM
+Section: A
+Rank     ID Team Name                                                  GEO     1         2     3       4 Total
+  1     379 1 Brain, 4 Problems                                        AA     26        27                  53
+  2     406 The 5 Opps                                                 PB     27        23                  50
+  3     641 Northville Thunder Blades                                  NR     25        21                  46
+  4     530 Bates The Avengers'                                        DT     24        19                  43
+  5      59 Guardians of the Golden Thinker                            NO     18        20                  38
+  6     480 BC Queen City Quotients                                    BE     19        18                  37
+  7      17 Three Rivers Radicals                                      WP     16        18                  34
+  8     316 BC Queen City Calculators                                  BE     11        19                  30
+  9      19 Elem EQ WPAGL Individuals                                  ZZ     12        13                  25
+
+Section: B
+Rank     ID Team Name                                                  GEO     1         2     3       4 Total
+  1     405 Mathademics                                                PB     27        27                  54
+  2     640 Northville Out 4 Redemption                                NR     22        27                  49
+  2     392 Haw Haw He                                                 AA     25        24                  49
+  4      15 Fourth-and-Factorial                                       WP     24        23                  47
+  5      67 MNCCS Dino Nuggets                                         CC     18        20                  38
+  6      62 NOAGL Elementary All Stars                                 NO     20        14                  34
+  7     479 BC Carolina Coefficient Crew                               BE     18        15                  33
+  8     322 BC Crown City Calculus Crew                                BE     14        16                  30
+  9     650 2 MO + 1 WM EL EQ Individuals                              IU      6        10                  16
+
+Section: C
+Rank     ID Team Name                                                  GEO     1         2     3       4 Total
+  1     380 His Accidency                                              AA     25        30                  55
+  2      14 PI-rates of the Three Rivers                               WP     25        26                  51
+  3     485 ╧Çrates                                                    SB     23        26                  49
+  3      66 MNCCS Meaws                                                CC     27        22                  49
+  5     554 U Can Run But U Can't Hide                                 UE     21        19                  40
+  6     236 The Math Magicians                                         IU     19        18                  37
+  7     321 BC Charlotte Solution Squad                                BE     13        19                  32
+  8     658 Golden Gamers EQ                                           ZZ     17        10                  27
+
+Section: D
+Rank     ID Team Name                                                  GEO     1         2     3       4 Total
+  1      65 MNCCS Cheese                                               CC     27        28                  55
+  2     381 The Tangerines                                             AA     28        24                  52
+  3     235 No Common Sense                                            IU     25        23                  48
+  4      16 The Allegheny Algorithms                                   WP     26        21                  47
+  5     543 Det. Guardians of the Galaxy                               DT     20        20                  40
+  6      60 Keep the Ball Rolling                                      NO     17        22                  39
+  7     613 CharMeck G.O.A.T                                           CM     17        18                  35
+  8     326 BC Crown Town PEMDAS Pros                                  BE     10        14                  24
+
+
+
+
+                                                                                             Page 11 of 15
+                       2026 AGLOA National Tournament
+                    Elementary Division Equations Standings as of 4/26/2026 4:31:53PM
+Section: E
+Rank     ID Team Name                                                  GEO     1         2     3      4 Total
+  1      63 MNCCS Hamooda Habibi                                       CC     28        29                 57
+  2      61 NOLA Knowledge Krewe                                       NO     26        25                 51
+  3     382 Ronal-Do Not Disturb                                       AA     26        22                 48
+  4     398 Math Munchers                                              IU     23        24                 47
+  5     416 Gram-Crackers                                              PB     16        22                 38
+  6     327 BC EL Equations Individual                                 ZZ     21        16                 37
+  7     324 BC Queen City Equalizers                                   BE     17        19                 36
+  8      18 Yinzer Integers                                            WP     13        13                 26
+
+
+
+
+                                                                                             Page 12 of 15
+                                2026 AGLOA National Tournament
+                          Elementary Division Equations Standings as of 4/26/2026 4:31:53PM
+Rank     ID LAST                FIRST            GEO     1     2    3     4 Total Team
+  1     9889   Roth              Jace            SV     6    6               12   PI-rates of the Three Rivers
+  1    10273   Moulton           Lizzie          SV     6    6               12   The Allegheny Algorithms
+  1    10231   Sutton            Oscar           GC     6    6               12   Math Munchers
+  1    10368   Tsan              Isaac           AA     6    6               12   Ronal-Do Not Disturb
+  1     9944   Muthyala          Eli             AA     6    6               12   His Accidency
+  1    10108   Nemzer            Joseph          PB     6    6               12   The 5 Opps
+  1     9438   Cao               Claire          CC     6    6               12   MNCCS Hamooda Habibi
+  1    10099   Bartolini         Micah           PB     6    6               12   Mathademics
+  1     9961   Zheng             Sabrina         AA     6    6               12   1 Brain, 4 Problems
+  1    10272   Tunstall          Madison         SV     6    6               12   PI-rates of the Three Rivers
+  1     9913   Lou               Chelsea         CC     6    6               12   MNCCS Hamooda Habibi
+  1     9951   Fu                Curtis          AA     6    6               12   His Accidency
+  1     9981   Gogna             Neil            NR     6    6               12   Northville Out 4 Redemption
+  1    10035   Shreve            Dominick        SB     6    6               12   ╧Çrates
+  1     9910   Ji                Jason           CC     6    6               12   MNCCS Hamooda Habibi
+  1    10389   Yu                Jasmine         AA     6    6               12   Haw Haw He
+  1    10345   Ye                Ange            CC     6    6               12   MNCCS Cheese
+  1    10367   Jung              Claire          AA     6    6               12   The Tangerines
+  1     9915   Xie               Joshua          CC     6    6               12   MNCCS Cheese
+  1    10506   Bajaj             Veer            NR     6    6               12   Northville Thunder Blades
+  1     9960   Wu                Brayden         AA     6    6               12   1 Brain, 4 Problems
+  1    10112   Ramallo           Renzo           PB     6    6               12   Mathademics
+  1    10411   Acosta            Gracie          SB     6    6               12   ╧Çrates
+  1    10420   Parks             Bailey          DT     6    6               12   Bates The Avengers'
+  1     9817   Powers            Tanner          LV     6    6               12   No Common Sense
+  1     9950   Chen              Austin          AA     6    6               12   The Tangerines
+  1    10151   Wilensky          James           NO     6    6               12   NOLA Knowledge Krewe
+  1     9959   Lou               Adam            AA     6    6               12   His Accidency
+ 29    10363   Li                Brayden         AA     6    5               11   Haw Haw He
+ 29    10303   Ved               Aarav           PB     5    6               11   The 5 Opps
+ 29    10147   Heytens           Isaac           NO     6    5               11   NOLA Knowledge Krewe
+ 29    10510   Kuthiala          Shiv            NR     6    5               11   Northville Out 4 Redemption
+ 29     9891   Jacobs            Josh            SV     6    5               11   Fourth-and-Factorial
+ 29    10274   Johns             Anna            SV     6    5               11   The Allegheny Algorithms
+ 29    10358   Arasakumar        Varan           AA     6    5               11   1 Brain, 4 Problems
+ 29     9911   King              Kate            CC     5    6               11   MNCCS Meaws
+ 29     9884   Estock            Hailey          SV     6    5               11   Fourth-and-Factorial
+ 29     9740   Dutta             Aadit           ML     6    5               11   Elem EQ WPAGL Individuals
+ 29     9471   Iyer              Jay             PB     6    5               11   The 5 Opps
+ 29    10346   Zhang             Baowen          CC     5    6               11   MNCCS Dino Nuggets
+ 29    10301   Thompson          Arnas           PB     6    5               11   Mathademics
+ 29    10336   Lin               Christina       AA     5    6               11   Ronal-Do Not Disturb
+ 29     9914   Tang              Allen           CC     5    6               11   MNCCS Cheese
+ 29     9917   Xia               Avery           CC     6    5               11   MNCCS Hamooda Habibi
+ 45    10296   Boyles            Brooks          MO     4    6               10   2 MO + 1 WM EL EQ Individuals
+ 45    10511   Tiruveedhula      Aaravsai        NR     4    6               10   Northville Out 4 Redemption
+ 45    10109   Orejarena         Christopher     PB     4    6               10   Mathademics
+ 45     9908   Chen              Bizhen          CC     4    6               10   MNCCS Hamooda Habibi
+ 45    10146   Hasney            Juliette        NO     4    6               10   NOLA Knowledge Krewe
+ 45     9941   Berhanu           Joseph          AA     6    4               10   1 Brain, 4 Problems
+ 45    10369   Zhu               Anna            AA     6    4               10   Ronal-Do Not Disturb
+ 45    10457   Hill              Mia             UE     6    4               10   U Can Run But U Can't Hide
+ 45    10161   Gauthier          Luciana         NO     6    4               10   Keep the Ball Rolling
+ 45     9909   Hu                Yunke (Lily)    CC     4    6               10   MNCCS Meaws
+ 45    10282   Brown             Liam            SV     4    6               10   Three Rivers Radicals
+ 45    10340   You               Victoria        CC     6    4               10   MNCCS Cheese
+ 45     9982   Yan               Ethan           NR     4    6               10   Northville Out 4 Redemption
+ 45    10148   Balash            Jacob           NO     4    6               10   NOLA Knowledge Krewe
+ 45    10338   Xiao              Su              CC     6    4               10   MNCCS Meaws
+ 45    10341   Kou               Olivia          CC     4    6               10   MNCCS Cheese
+ 45    10377   Fetrow            Austin          BE     4    6               10   BC Queen City Equalizers
+ 45    10229   Fabanich          Luca            AM     6    4               10   BC Queen City Equalizers
+ 45    10287   Courtney          Liam            ME     6    4               10   Math Munchers
+ 45    10512   Patil             Nishika         NR     4    6               10   Northville Thunder Blades
+ 45    10371   Eom               Jeongwon        AA     6    4               10   Ronal-Do Not Disturb
+ 45    10275   Perry             Danika          SV     6    4               10   The Allegheny Algorithms
+ 45     9943   Pierne            Leo             AA     4    6               10   His Accidency
+ 45    10335   Ihalaranaweera    Sahas           AA     6    4               10   The Tangerines
+ 45    10107   Maram             Hasya Reddy     PB     4    6               10   Gram-Crackers
+ 45     9299   Raatz             Connor          HI     6    4               10   No Common Sense
+ 45    10339   Lu                Anna            CC     6    4               10   MNCCS Meaws
+ 45     9900   Vogan             Quinn           SV     6    4               10   PI-rates of the Three Rivers
+ 45    10421   Polk              Windsor         DT     5    5               10   Bates The Avengers'
+ 45    10362   Lee               Sunshin         AA     5    5               10   Haw Haw He
+                                                                                               Page 13 of 15
+                              2026 AGLOA National Tournament
+                         Elementary Division Equations Standings as of 4/26/2026 4:31:53PM
+ 45    9995   Raval             Anshvi          CM     4    6               10   CharMeck G.O.A.T
+ 45   10304   Vishnuvardhan     Dhruv           PB     4    6               10   BC EL Equations Individual
+ 45   10366   Hasan             Muhammad        AA     5    5               10   The Tangerines
+ 45    9879   Sciaretta         Vincenzo        HI     4    6               10   No Common Sense
+ 79   10364   Boopathi          Prasanna        AA     6    3                9   Haw Haw He
+ 79    9921   Grimm             Dyer            BE     6    3                9   BC Carolina Coefficient Crew
+ 79   10281   Boopathi          Ruhan           SV     3    6                9   PI-rates of the Three Rivers
+ 79   10507   Venkatesh         Raghav          NR     5    4                9   Northville Thunder Blades
+ 79    9300   Gibb              Henry           HI     5    4                9   No Common Sense
+ 79   10110   Pandit            Kavya           PB     5    4                9   Mathademics
+ 79    9781   Johns             Ethan           WM     5    4                9   The Math Magicians
+ 79   10279   Taquabo           Kaleb           SV     5    4                9   Fourth-and-Factorial
+ 79   10454   Fulton            Carlei          UE     4    5                9   U Can Run But U Can't Hide
+ 79   10334   Wang              Ruiyi           AA     3    6                9   His Accidency
+ 79   10233   Morimando         Reagan          HI     3    6                9   The Math Magicians
+ 79   10408   Gagnard           Luke            SB     3    6                9   ╧Çrates
+ 79   10289   Rohac             Jolene          ME     5    4                9   Math Munchers
+ 79    9888   Schwartz          Reed            SV     5    4                9   Fourth-and-Factorial
+ 79   10238   Chiodo            Noah            LA     6    3                9   BC EL Equations Individual
+ 79   10158   Dickey            Kate            NO     3    6                9   Keep the Ball Rolling
+ 79   10354   Hough             Joseph          NB     6    3                9   BC Queen City Quotients
+ 79    9925   Kudritz           Jonah           BE     3    6                9   BC Queen City Calculators
+ 97   10149   Erhardt           Sarah           NO     4    4                8   Guardians of the Golden Thinker
+ 97   10288   Roch              Casen           ME     4    4                8   Math Munchers
+ 97   10424   Ross              Christina       DT     6    2                8   Bates The Avengers'
+ 97   10299   Santana           Lionel          PB     4    4                8   Gram-Crackers
+ 97   10284   Panella           Antonio         LA     6    2                8   The Math Magicians
+ 97   10164   Scalise           Luke            NO     6    2                8   NOAGL Elementary All Stars
+ 97   10155   Richard           Thomas          NO     2    6                8   Guardians of the Golden Thinker
+ 97   10286   Ashley            Steven          NO     4    4                8   NOAGL Elementary All Stars
+ 97    9746   Stoner            Jack            ML     4    4                8   Yinzer Integers
+ 97   10150   Bartkowiak        Hudson          NO     6    2                8   NOLA Knowledge Krewe
+ 97   10453   Callahan          Austin          UE     4    4                8   U Can Run But U Can't Hide
+ 97   10509   Prescott          William         NR     6    2                8   Northville Thunder Blades
+ 97    9938   Jackson           Lyric           DT     2    6                8   Det. Guardians of the Galaxy
+ 97    9818   Schriver          Dyllan          BF     2    6                8   BC Carolina Coefficient Crew
+ 97    9823   Baumgartel        Maddox          BF     4    4                8   BC Queen City Quotients
+ 97   10455   Buchanan          Sean            UE     4    4                8   U Can Run But U Can't Hide
+ 97   10410   Caballero         Grayson         SB     4    4                8   ╧Çrates
+ 97    9260   Goyal             Kabir           CM     2    6                8   CharMeck G.O.A.T
+ 97   10153   Meinen            Dermot          NO     4    4                8   Guardians of the Golden Thinker
+ 97   10104   Kamal             Fayyad          PB     4    4                8   Gram-Crackers
+ 97    9831   Howat             Nathan          NO     4    4                8   Keep the Ball Rolling
+ 97   10380   Voytko            Cordelia        BE     2    6                8   BC Queen City Quotients
+ 97   10356   Hough             Nathan          NB     4    4                8   BC Crown City Calculus Crew
+ 97   10277   Morton            Eloise          SV     4    4                8   The Allegheny Algorithms
+ 97   10276   Montgomery        Maddie          SV     4    4                8   Three Rivers Radicals
+ 97    9916   Zhou              Michelle        CC     6    2                8   MNCCS Meaws
+ 97    9924   Meyer             Jacoby          BE     4    4                8   BC Crown City Calculus Crew
+ 97   10156   Sparacello        Mary Vivian     NO     4    4                8   Guardians of the Golden Thinker
+ 97   10384   Mastrangelo       Penelope        BE     4    4                8   BC Charlotte Solution Squad
+ 97   10300   Tanen             Micah           PB     6    2                8   The 5 Opps
+ 97   10184   Krishna           Satvik          ML     4    4                8   Three Rivers Radicals
+ 97    9839   Madsen            James           ME     2    6                8   Math Munchers
+ 97   10039   Thomas            Kacy            DT     4    4                8   Det. Guardians of the Galaxy
+ 97   10365   Wijesekara        Yehas           AA     5    3                8   The Tangerines
+ 97   10115   Unnam             Shaurya         PB     4    4                8   The 5 Opps
+ 97    9948   Tan               Andy            AA     2    6                8   1 Brain, 4 Problems
+ 97   10409   Dali              Miriam          SB     4    4                8   ╧Çrates
+ 97   10040   Williamson        Mila            DT     6    2                8   Det. Guardians of the Galaxy
+ 97   10041   Williamson        Mina            DT     4    4                8   Det. Guardians of the Galaxy
+ 97   10280   Chittock          Adam            SV     4    4                8   PI-rates of the Three Rivers
+ 97   10425   Walker            Victoria        DT     4    4                8   Det. Guardians of the Galaxy
+138   10342   Moerland          Henry           CC     5    2                7   MNCCS Dino Nuggets
+138   10228   Pielin            Jimmy           AM     4    3                7   BC Queen City Quotients
+138   10139   Patel             Tilak           NO     4    3                7   NOAGL Elementary All Stars
+138   10419   Dixon             Simone          DT     5    2                7   Bates The Avengers'
+138   10343   Song              Brandon         CC     2    5                7   MNCCS Dino Nuggets
+138   10213   Gurney            Patrick         BF     2    5                7   BC Charlotte Solution Squad
+138   10508   Reddy             Gautham         NR     4    3                7   Northville Thunder Blades
+138   10295   Jones             Zachary         MO     4    3                7   No Common Sense
+138    9899   Grider            Nora            SV     2    5                7   Fourth-and-Factorial
+138   10361   Yim               Roy             AA     2    5                7   Haw Haw He
+138   10440   Ashaur            Affan           IL     4    3                7   BC EL Equations Individual
+138   10344   Yu                Emma            CC     2    5                7   MNCCS Dino Nuggets
+                                                                                              Page 14 of 15
+                               2026 AGLOA National Tournament
+                         Elementary Division Equations Standings as of 4/26/2026 4:31:53PM
+138   10355   Guzo              Lachlan         NB     3    4                7   BC Queen City Equalizers
+151   10200   Robinson          Jonah           GC     2    4                6   The Math Magicians
+151   10234   Tabora            Ashley          SM     2    4                6   BC Queen City Calculators
+151   10400   Rush              Micah           BE     2    4                6   BC Crown Town PEMDAS Pros
+151   10152   Velander          Alice           NO     4    2                6   NOAGL Elementary All Stars
+151   10379   Vassallo          Chase           BE     2    4                6   BC Queen City Calculators
+151   10337   Pili├⌐            Iris            NO     2    4                6   Keep the Ball Rolling
+151    8645   Williams          Airam           HO     4    2                6   BC Carolina Coefficient Crew
+151    9926   O'Leary           Liam            BE     4    2                6   BC Carolina Coefficient Crew
+151   10298   Oudadsse          Lina            PB     2    4                6   Gram-Crackers
+151   10347   Gonzalez          Eric            CC     4    2                6   MNCCS Dino Nuggets
+151   10297   Hammad            Dean            PB     2    4                6   Gram-Crackers
+151   10378   Swogger           Austin          BE     2    4                6   BC Crown Town PEMDAS Pros
+151   10359   Zurn              Annabelle       PH     4    2                6   Golden Gamers EQ
+151   10458   Woods             Madison         UE     4    2                6   Golden Gamers EQ
+151   10486   Chowdhary         Avik            CM     4    2                6   CharMeck G.O.A.T
+151   10382   Doughty           Jackson         BE     2    4                6   BC Crown City Calculus Crew
+151   10376   Martinez          Solomon         BE     2    4                6   BC Charlotte Solution Squad
+151   10485   Deepak            Laksh           CM     4    2                6   CharMeck G.O.A.T
+151   10157   Davies            Trevor          NO     4    2                6   Guardians of the Golden Thinker
+151    9755   Dunbar            William         ML     2    4                6   Elem EQ WPAGL Individuals
+151   10285   Lillis            Claire Marie    NO     2    4                6   Keep the Ball Rolling
+151   10375   Eaton             Luke            BE     2    4                6   BC Charlotte Solution Squad
+151   10302   Tirumala          Reyansh         PB     4    2                6   Golden Gamers EQ
+151   10254   Kelly             Alfie           HO     4    2                6   BC EL Equations Individual
+151   10417   Anderson          Alyssa          DT     2    4                6   Bates The Avengers'
+151    9883   Hewlett           Jack            SV     4    2                6   The Allegheny Algorithms
+151    9983   Yendrapalli       Diya            NR     2    4                6   Northville Out 4 Redemption
+151   10294   Bshero            David           MO     2    4                6   2 MO + 1 WM EL EQ Individuals
+179    9747   Strauss           Fritz           ML     2    3                5   Yinzer Integers
+179    9506   Hackney           Tristan         PH     3    2                5   Golden Gamers EQ
+179   10456   Kesington         Skylar          UE     3    2                5   U Can Run But U Can't Hide
+179   10214   Wolf              Ryker           BF     3    2                5   BC Queen City Quotients
+179    9927   Goerdt            Lilliana        BE     3    2                5   BC Charlotte Solution Squad
+179   10405   Curtis            Lucas           BE     2    3                5   BC Queen City Calculators
+179   10383   Cunningham        Miles           BE     3    2                5   BC EL Equations Individual
+179   10326   Carr              Alexa           FR     2    3                5   BC Queen City Equalizers
+179   10370   Jeong             Jiwook          AA     3    2                5   Ronal-Do Not Disturb
+179   10239   Lane              Shane           LA     3    2                5   The Math Magicians
+179    9742   Lortz             Brody           ML     3    2                5   Yinzer Integers
+179    9828   Mahl              Andrew          NO     2    3                5   NOAGL Elementary All Stars
+179    9259   Gokulakrishnan    Adithan         CM     3    2                5   CharMeck G.O.A.T
+192    9745   Prosser           Liam            ML     2    2                4   Yinzer Integers
+192   10381   Damesimo          Henry           BE     2    2                4   BC Crown Town PEMDAS Pros
+192   10243   Cutlip            Bryce           CV     2    2                4   BC Queen City Calculators
+192    9748   Tedesco           Dominic         ML     2    2                4   Yinzer Integers
+192   10349   Wistuk-Hirst      Alivia          NB     2    2                4   BC Crown Town PEMDAS Pros
+192    9819   Tate              Cameron         BF     2    2                4   BC Carolina Coefficient Crew
+192   10353   Felger            Hayden          NB     2    2                4   BC Crown Town PEMDAS Pros
+192   10350   Reitz             Avery           NB     2    2                4   BC Crown City Calculus Crew
+192   10328   Mikulski          Lucas           WM     2    2                4   Elem EQ WPAGL Individuals
+192    9115   Prather           Sarah           PH     2    2                4   Golden Gamers EQ
+192   10207   Dilla             Wiley           MN     2    2                4   Elem EQ WPAGL Individuals
+192   10386   Abraham           Reese           SV     2    2                4   Three Rivers Radicals
+192   10211   Baughman          Gage            RO     2    2                4   BC Crown City Calculus Crew
+192    9713   Zeiler            Vincent         MN     2    2                4   Three Rivers Radicals
+192    9855   Schweikert        Mason           AM     2    2                4   BC Queen City Equalizers
+
+
+
+
+                                                                                              Page 15 of 15
+

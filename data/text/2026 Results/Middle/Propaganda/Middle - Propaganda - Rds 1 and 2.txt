@@ -1,0 +1,793 @@
+                           2026 AGLOA National Tournament
+                         Middle Division Propaganda Standings as of 4/25/2026 10:14:28PM
+Section: A
+Rank      ID Team Name                                                       GEO      1      2     3        4 Total
+   1     436 Strawberry Prop Tarts                                           SB     156    150                  306
+   2     449 The Real Team A                                                 PB     156    148                  304
+   2      13 Adrian Owes Us 5 Bucks                                          NO     164    140                  304
+   2     230 Contrary to Propular Belief                                     IU     160    144                  304
+   5     448 Appeal to Katherine                                             PB     152    146                  298
+   6      11 What's the Worst That Could Happen?                             NO     150    140                  290
+   7     634 Northville Sea Pickles                                          NR     140    144                  284
+   8     376 LeAcademic James                                                AA     162    120                  282
+   9      12 Masters of the AG V                                             NO     154    126                  280
+  10     608 CharMeck Big Brainers                                           CM     134    140                  274
+  11     487 MNCCS Flubbery Five                                             CC     148    122                  270
+  12     231 Prop Hunt                                                       IU     144    122                  266
+  12     545 Team Zhang                                                      JF     122    144                  266
+  14      80 Prop Til You Drop                                               ZZ     132    132                  264
+  15     232 Propably Winners                                                IU     118    142                  260
+  15     560 Performative Prop Players                                       PB     134    126                  260
+  17     488 MNCCS Zesty Besties                                             CC     124    134                  258
+  17     547 Dubai Chewy Cookies                                             JF     118    140                  258
+  19     233 Appeal to Victory                                               IU     110    144                  254
+  20     450 Section W                                                       PB     126    126                  252
+  20     287 BC Repetition Regiment                                          BE     144    108                  252
+  22     516 Goat Tribe                                                      UM     108    138                  246
+  23     544 Red Jackets'                                                    DT     126    116                  242
+  23     377 AG Anunoby                                                      AA     124    118                  242
+  25     378 Genuine Team Name                                               AA     122    110                  232
+  25     508 Lions Pride                                                     UM     102    130                  232
+  27      82 Bold and the Beautiful                                          ZZ     100    128                  228
+  28     402 BC Prop Pride                                                   BE      86    136                  222
+  29     635 Northville Scubas                                               NR      84    136                  220
+  30     546 The Flying Pigs                                                 JF     102    114                  216
+  31      81 No Technique                                                    WP      96    100                  196
+  32     292 BC Slogan Overlords                                             BE      64    116                  180
+  33      83 IMproper                                                        ZZ      60    114                  174
+  34     515 Bates S.H.I.E.L.D                                               DT      48    120                  168
+  34     548 D-Jetz                                                          JF      42    126                  168
+  36     163 We Are Very Smart                                               PH      82     82                  164
+  37      84 Give Me Props                                                   ZZ      92     68                  160
+  38     646 Northville Loki Groot                                           ZZ      54    104                  158
+  39     294 BC Mid Prop Individual                                          ZZ      58     60                  118
+  39     385 The Unstoppables                                                PH      46     72                  118
+  41     624 Clippert Southwest Eagles                                       DT      22     64                   86
+
+
+
+
+                                                                                                 Page 1 of 12
+                                  2026 AGLOA National Tournament
+                              Middle Division Propaganda Standings as of 4/25/2026 10:14:28PM
+Rank     ID LAST                 FIRST              GEO     1    2      3     4 Total Team
+   1    9220   Verbois            Elise            GC     36   36                 72   Contrary to Propular Belief
+   1    9404   Roperti            Daniel           CV     36   36                 72   BC Repetition Regiment
+   1   10120   Vishakh            Rishik           PB     36   36                 72   The Real Team A
+   4   10330   Galey              Felix            NO     32   36                 68   Adrian Owes Us 5 Bucks
+   5   10331   Gibson             Adrian           NO     36   30                 66   Adrian Owes Us 5 Bucks
+   5    8784   Ma                 George           CC     36   30                 66   MNCCS Flubbery Five
+   5   10032   Capstick           Jonah            SB     36   30                 66   Strawberry Prop Tarts
+   5    8772   Browne             Emily            SV     36   30                 66   Prop Til You Drop
+   5    9726   Steger             Samantha         NO     36   30                 66   Adrian Owes Us 5 Bucks
+   5   10412   Kass               Curtis           SB     36   30                 66   Strawberry Prop Tarts
+   5    9625   Whitfield          Kayode           DT     36   30                 66   Red Jackets'
+   5    9500   Chen               Chloe!!          PH     36   30                 66   We Are Very Smart
+   5    9475   Shandalingam       Diya             PB     36   30                 66   Appeal to Katherine
+   5    8926   Sharma             Vihaan           AA     36   30                 66   LeAcademic James
+   5   10020   Rajesh             Ananya           JF     30   36                 66   Dubai Chewy Cookies
+   5    8111   McMullin           Jack             SB     30   36                 66   Strawberry Prop Tarts
+  17    9285   Jones              Langston         NO     32   32                 64   Masters of the AG V
+  18   10423   Porter             Dominic          DT     32   30                 62    Bates S.H.I.E.L.D
+  18    9311   Wu                 Joy              NR     26   36                 62   Northville Sea Pickles
+  18   10311   Lachireddy         Yash             PB     32   30                 62   Appeal to Katherine
+  18    9583   Nagoji             Eshaan           NR     32   30                 62   Northville Sea Pickles
+  18   10490   Raval              Hetvi            CM     32   30                 62   CharMeck Big Brainers
+  18    8890   Chan               Katherine        PB     30   32                 62   Appeal to Katherine
+  18    8998   Patel              Vindhya          NR     26   36                 62   Northville Sea Pickles
+  18   10117   Zulmar             Wiseline         PB     26   36                 62   Appeal to Katherine
+  18   10197   Pisano             John             GC     32   30                 62   Propably Winners
+  18   10317   Zurita             Aaron            PB     32   30                 62   The Real Team A
+  28    8694   PaterGriggle       Tony             AV     24   36                 60   Bold and the Beautiful
+  28    8666   Tustin             Alexander        SR     30   30                 60   Contrary to Propular Belief
+  28    9287   Kirchem            Charles          NO     30   30                 60   Masters of the AG V
+  28    8206   Bartlett           Lucie            NO     36   24                 60   What's the Worst That Could Happen?
+  28   10198   Robinson           Noah             GC     30   30                 60   Prop Hunt
+  28    9725   Neill              Claire           NO     24   36                 60   What's the Worst That Could Happen?
+  28   10114   Siddiqui           Arham            PB     30   30                 60   Performative Prop Players
+  28    8794   Xie                Ella             CC     36   24                 60   MNCCS Flubbery Five
+  28   10314   Shah               Raayan           PB     32   28                 60   The Real Team A
+  28    9744   Parekh             Rohan            ML     36   24                 60   Give Me Props
+  28    8789   Tang               Sophie           CC     30   30                 60   MNCCS Flubbery Five
+  28    8678   Brocklehurst       Penn             LV     36   24                 60   Contrary to Propular Belief
+  28    9071   Wiggins            Trip             NO     36   24                 60   Masters of the AG V
+  28    9153   Annreddy           Manasvik         MN     30   30                 60   Prop Til You Drop
+  28    9814   Connors            Aubrey           BU     30   30                 60   Appeal to Victory
+  28    9826   Collins            Ivy              BF     28   32                 60   BC Prop Pride
+  28   10007   Moss               Baleigh          UM     36   24                 60   Goat Tribe
+  28    9219   Guiney             Willa            GC     30   30                 60   Contrary to Propular Belief
+  28   10019   Muralidhar         Dhyuti           JF     30   30                 60   Team Zhang
+  28   10426   Hall               Elgin            DT     30   30                 60   Red Jackets'
+  28    8925   Lee                Jaeyoung         AA     36   24                 60   LeAcademic James
+  28    9290   Davis              Henry            NO     34   26                 60   What's the Worst That Could Happen?
+  28   10017   Paragi             Adhrit           JF     30   30                 60   Team Zhang
+  28   10332   Dietzway           Collin           NO     36   24                 60   Adrian Owes Us 5 Bucks
+  52    9723   Rivenburgh         Marie            NO     30   28                 58   What's the Worst That Could Happen?
+  52   10166   Summerville        Luke             KC     28   30                 58   Propably Winners
+  52   10470   Kumbala            Himani           JF     28   30                 58   Dubai Chewy Cookies
+  52    9804   Greleski           Ayla             GC     30   28                 58   Appeal to Victory
+  52   10488   Yeruva             Serena           CM     26   32                 58   CharMeck Big Brainers
+  57   10416   Barden Jr.         Charles          UM     30   26                 56   Lions Pride
+  57   10476   Paragi             Rutu             JF     28   28                 56   Dubai Chewy Cookies
+  57   10290   Stagnaro           Melia            BU     26   30                 56   Propably Winners
+  57   10418   Butler             Vernon           DT     26   30                 56    Bates S.H.I.E.L.D
+  57   10313   Sandoval           Dominic          PB     32   24                 56   Performative Prop Players
+  57    9460   Giddu              Rohit            AA     30   26                 56   Genuine Team Name
+  57    8802   Vimal              Ashwath          CM     24   32                 56   CharMeck Big Brainers
+  57   10305   Bobolia            Nicholas         PB     32   24                 56   Section W
+  57   10271   Harriett           Bella            OC     26   30                 56   Appeal to Victory
+  57    8136   Lowry              Kaleb            HI     26   30                 56   Prop Hunt
+  57   10406   Ashida             Daniel           AA     26   30                 56   AG Anunoby
+  57   10312   Le                 Max              PB     26   30                 56   The Real Team A
+  69   10513   Hassouna           Shadi            NR     28   26                 54   Northville Loki Groot
+  69    9319   Tu                 Leo              CC     30   24                 54   MNCCS Zesty Besties
+  69    9298   Raatz              Owen             HI     36   18                 54   Prop Hunt
+  69    8927   Sivaramakrishnan   Siddharth        AA     30   24                 54   LeAcademic James
+  69    9548   Bastoe             Micah            SB     24   30                 54   Strawberry Prop Tarts
+  69    8446   Rajesh             Ashwath          PB     30   24                 54   The Real Team A
+                                                                                                     Page 2 of 12
+                                 2026 AGLOA National Tournament
+                               Middle Division Propaganda Standings as of 4/25/2026 10:14:28PM
+ 69   10515   Kancharla           Yudhish           NR     30   24                 54    Northville Sea Pickles
+ 69   10315   Sharief             Zain              PB     24   30                 54    Section W
+ 69    9289   Stein               Elliot            NO     36   18                 54    Masters of the AG V
+ 69    9316   Xia                 Leo               CC     30   24                 54    MNCCS Zesty Besties
+ 69    9549   Bauer               Tyler             SB     30   24                 54    Strawberry Prop Tarts
+ 69    9406   Haugh               Liam              CV     28   26                 54    BC Repetition Regiment
+ 69    8334   Chowdhary           Rishi             CM     26   28                 54    CharMeck Big Brainers
+ 69    9806   Wolfe               Sarah             GC     36   18                 54    Prop Hunt
+ 69    8782   Kou                 Jessica           CC     30   24                 54    MNCCS Zesty Besties
+ 69    9356   Luster              Landin            MA     30   24                 54    Give Me Props
+ 69    9956   Subbu Arumugam      Jyothsana         AA     36   18                 54    LeAcademic James
+ 86    9621   Dinkins             Courtney          DT     28   24                 52    Red Jackets'
+ 86    9461   Fu                  Emma              AA     28   24                 52    AG Anunoby
+ 86    8790   Wang                Brian             CC     20   32                 52    MNCCS Zesty Besties
+ 86    9868   Akin                Aubrey            BX     26   26                 52    BC Mid Prop Individual
+ 86    9371   Phillips            Max               SR     28   24                 52    Contrary to Propular Belief
+ 86    9885   Johns               Lily              SV     18   34                 52    Bold and the Beautiful
+ 86    9849   Habel               Eva               MO     16   36                 52    Appeal to Victory
+ 86    9294   Saquet              Veronica          NO     26   26                 52    What's the Worst That Could Happen?
+ 86   10504   Little              Levi              UM     26   26                 52    Lions Pride
+ 86   10125   Nambiar             Jithin            PB     28   24                 52    Performative Prop Players
+ 86   10484   Yang                Vincent           JF     22   30                 52    The Flying Pigs
+ 86   10220   Kaur                Jairoop           MA     24   28                 52    IMproper
+ 98   10263   Paglia              Sylvan            LP     22   28                 50    No Technique
+ 98    9541   Xu                  Jennifer          JF     18   32                 50    Team Zhang
+ 98    9144   McElravy            Deklan            KC     20   30                 50    Propably Winners
+ 98    9964   Wasnik              Ishaan            AA     24   26                 50    AG Anunoby
+ 98   10481   Tender              Nicholas          JF     26   24                 50    The Flying Pigs
+ 98    9581   Saichandran         Sia               NR     20   30                 50    Northville Scubas
+104    9540   Ashad               Saffat            JF     26   22                 48    Team Zhang
+104   10003   Kesington           Sydney            UM     18   30                 48    Goat Tribe
+104    9465   Abrams              Micah             PB     24   24                 48    Section W
+104   10006   Galloway            Tristan           UM     18   30                 48    Goat Tribe
+104    9156   Kim                 Vincent           MN     24   24                 48    Prop Til You Drop
+104    9355   Ettiene             Athaliah          MA     24   24                 48    Prop Til You Drop
+104   10465   Edwards             Jasper            JF     20   28                 48    Dubai Chewy Cookies
+104    9953   Chen                Alex              AA     22   26                 48    AG Anunoby
+104   10310   Kamal               Ayaan             PB     24   24                 48    Section W
+104    8928   Chowdhury           Priyam            AA     24   24                 48    LeAcademic James
+104    9452   Palmer              Jayda             AM     30   18                 48    BC Repetition Regiment
+104   10316   Srivaths            Vishnu            PB     24   24                 48    Performative Prop Players
+104   10016   Pattam              Roshan            JF     18   30                 48    Team Zhang
+104    8661   Murphy              Lincoln           FR     26   22                 48    BC Repetition Regiment
+118   10206   Rigatti             Miles             ML     26   20                 46    Give Me Props
+118   10502   Granger             Aubrey            UM     16   30                 46    Lions Pride
+118    9361   Schomburg           Lucas             FR     18   28                 46    BC Slogan Overlords
+118    9466   Chowdhury           Mahd              PB     28   18                 46    Appeal to Katherine
+118   10307   Chen                Miya              PB     22   24                 46    Section W
+118   10518   Dommeti             Suraj             NR     16   30                 46    Northville Scubas
+118   10004   Dixon               Letron            UM     16   30                 46    Goat Tribe
+125   10491   Liu                 Phelia            CM     26   18                 44    CharMeck Big Brainers
+125    9590   Yang                Grace             NR     14   30                 44    Northville Scubas
+125   10329   Judge               Charlotte         NO     24   20                 44    Adrian Owes Us 5 Bucks
+125   10309   Jakubowski          Maksymilian       PB     20   24                 44    Performative Prop Players
+125    8777   Cao                 Callie            CC     14   30                 44    MNCCS Zesty Besties
+125    9952   Lu                  Alexander         AA     22   22                 44    Genuine Team Name
+125    8791   Wu                  Brian             CC     30   14                 44    MNCCS Flubbery Five
+125    9919   Ramsey              Alex              BE     16   28                 44    BC Slogan Overlords
+125   10373   Chen                Luca              AA     26   18                 44    Genuine Team Name
+125   10517   Parikh              Tirtha            NR     12   32                 44    Northville Loki Groot
+125   10374   Yuan                Audrey            AA     26   18                 44    Genuine Team Name
+125    8999   Geng                Landen            NR     26   18                 44    Northville Sea Pickles
+125   10372   Dong                Shuhao            AA     18   26                 44    Genuine Team Name
+125    9902   Donaldson           Landon            SV     20   24                 44    Bold and the Beautiful
+125   10459   Johnson             Alexandria        UM     20   24                 44    Goat Tribe
+125    8847   Rodgers             Henry             BE     14   30                 44    BC Slogan Overlords
+141    8846   Daskalakis          Gia               BE     16   26                 42    BC Prop Pride
+141   10503   Rosa                Ariel             UM     18   24                 42    Lions Pride
+141    9886   Kandikuppa          Anaya             SV     20   22                 42    No Technique
+141    8716   Saylor              Xander            KC     16   26                 42    Prop Hunt
+141    8765   kaye                brennan           SV     18   24                 42    Prop Til You Drop
+141    9718   Dombrowksi          Connor            MN     18   24                 42    No Technique
+141    9539   Henry               Samuel            JF     24   18                 42    The Flying Pigs
+141   10464   Dong                Valor             JF     14   28                 42    D-Jetz
+141    9727   Bergman             Raymond           NO     20   22                 42    Masters of the AG V
+                                                                                                       Page 3 of 12
+                                2026 AGLOA National Tournament
+                              Middle Division Propaganda Standings as of 4/25/2026 10:14:28PM
+141   10462   Chen               Ethan             JF     12   30                 42    D-Jetz
+141   10223   Faherty            Marie             MA     20   22                 42    Bold and the Beautiful
+152    9413   Cothen             Margie            BE     16   24                 40    BC Prop Pride
+152   10255   Kelly              Charlie           HO     16   24                 40    BC Prop Pride
+152   10519   Jakka              Risha             NR     20   20                 40    Northville Scubas
+152   10520   Liang              Jack              NR     14   26                 40    Northville Scubas
+152    9172   Swope              Cameron           SV     22   18                 40    No Technique
+152    8775   Bai                Chloe             CC     16   24                 40    MNCCS Flubbery Five
+152    9789   Santucci           Max               AV     12   28                 40    IMproper
+152   10217   Reeher             Aniela            BF     10   30                 40    BC Prop Pride
+160    9228   Schandelmeier      Paige             BU     18   20                 38    BC Mid Prop Individual
+160   10015   Pratt              Leo               JF     14   24                 38    The Flying Pigs
+160    9624   McCall             Brendan           DT     18   20                 38    Red Jackets'
+163    9594   Rawlings           Miles             UM     12   24                 36    Lions Pride
+163   10009   Wu                 Elaine            AA     24   12                 36    AG Anunoby
+163    9039   Prather            Jonethan          PH     14   22                 36    The Unstoppables
+166    9784   Tennant            Zachary           WM     12   22                 34    Propably Winners
+166   10014   Zhang              Aaron             JF     16   18                 34    The Flying Pigs
+168   10474   Mohieldin          Sayid             JF     12   18                 30    Dubai Chewy Cookies
+168    9430   Crefeld            Phillip           BX     24    6                 30    BC Repetition Regiment
+168   10514   Thomas             Daniel            NR     12   18                 30    Northville Loki Groot
+168    9935   Glasker            Jzar              DT      4   26                 30     Bates S.H.I.E.L.D
+168    8764   Sbrolla            Alexander         SV     18   12                 30    Bold and the Beautiful
+168   10181   Naughton           Keegan            HK     12   18                 30    IMproper
+168   10472   Liu                Tony              JF      0   30                 30    D-Jetz
+168   10516   Kaza               Guhan             NR      2   28                 30    Northville Loki Groot
+176    9501   Glover             Kennedy           PH     16   12                 28    We Are Very Smart
+176   10478   Rana               Zaenab            JF      8   20                 28    D-Jetz
+176    9043   Brantley           Morgan            PH      8   20                 28    We Are Very Smart
+176    9878   Collar             Xander            HI      8   20                 28    Appeal to Victory
+176    9834   Mattern            Isaac             FR     14   14                 28    BC Mid Prop Individual
+181    9622   Howard             Mekhi             DT     14   12                 26    Red Jackets'
+181   10021   Yu                 Zhiming           JF      8   18                 26    D-Jetz
+181    9046   Slinin             Ellie             PH      8   18                 26    We Are Very Smart
+181    8992   Montaivo           Angel             DT      4   22                 26    Clippert Southwest Eagles
+181   10210   Lewandoski         Connor            MN      2   24                 26    IMproper
+181    9835   Miller             Lucas             FR      6   20                 26    BC Slogan Overlords
+181   10182   Rujak              Layla             HK     10   16                 26    IMproper
+188   10429   Alduais            Faris             DT      8   16                 24    Clippert Southwest Eagles
+189   10360   Mudedla            Lipika            PH     10   12                 22    The Unstoppables
+189   10262   Sckena             Rudy              LP     14    8                 22    No Technique
+189    9041   Tonda              Mara              PH      4   18                 22    The Unstoppables
+192   10387   Nilsen             Elaina            BX     10   10                 20    BC Slogan Overlords
+192    9044   White              Allie             PH      8   12                 20    The Unstoppables
+194    9042   Tonda              Sara              PH     10    8                 18    The Unstoppables
+195    9937   Singletary         Nataliah          DT      0   16                 16     Bates S.H.I.E.L.D
+195    9503   Skott              Nathan?           PH     14    2                 16    We Are Very Smart
+197    8990   McCoy              Michael           DT      2   12                 14    Clippert Southwest Eagles
+198    9634   Urbina             Matthew           DT      6    6                 12    Clippert Southwest Eagles
+199    8559   Gutierrez          Edgar             DT      2    8                 10    Clippert Southwest Eagles
+200   10422   Pitts              Sarah             DT    -14   18                  4     Bates S.H.I.E.L.D
+
+
+
+
+                                                                                                      Page 4 of 12
+                           2026 AGLOA National Tournament
+                         Middle Division Propaganda Standings as of 4/25/2026 10:14:28PM
+Section: A
+Rank      ID Team Name                                                       GEO      1      2     3        4 Total
+   1     436 Strawberry Prop Tarts                                           SB     156    150                  306
+   2     449 The Real Team A                                                 PB     156    148                  304
+   2      13 Adrian Owes Us 5 Bucks                                          NO     164    140                  304
+   2     230 Contrary to Propular Belief                                     IU     160    144                  304
+   5     448 Appeal to Katherine                                             PB     152    146                  298
+   6      11 What's the Worst That Could Happen?                             NO     150    140                  290
+   7     634 Northville Sea Pickles                                          NR     140    144                  284
+   8     376 LeAcademic James                                                AA     162    120                  282
+   9      12 Masters of the AG V                                             NO     154    126                  280
+  10     608 CharMeck Big Brainers                                           CM     134    140                  274
+  11     487 MNCCS Flubbery Five                                             CC     148    122                  270
+  12     231 Prop Hunt                                                       IU     144    122                  266
+  12     545 Team Zhang                                                      JF     122    144                  266
+  14      80 Prop Til You Drop                                               ZZ     132    132                  264
+  15     232 Propably Winners                                                IU     118    142                  260
+  15     560 Performative Prop Players                                       PB     134    126                  260
+  17     488 MNCCS Zesty Besties                                             CC     124    134                  258
+  17     547 Dubai Chewy Cookies                                             JF     118    140                  258
+  19     233 Appeal to Victory                                               IU     110    144                  254
+  20     450 Section W                                                       PB     126    126                  252
+  20     287 BC Repetition Regiment                                          BE     144    108                  252
+  22     516 Goat Tribe                                                      UM     108    138                  246
+  23     544 Red Jackets'                                                    DT     126    116                  242
+  23     377 AG Anunoby                                                      AA     124    118                  242
+  25     378 Genuine Team Name                                               AA     122    110                  232
+  25     508 Lions Pride                                                     UM     102    130                  232
+  27      82 Bold and the Beautiful                                          ZZ     100    128                  228
+  28     402 BC Prop Pride                                                   BE      86    136                  222
+  29     635 Northville Scubas                                               NR      84    136                  220
+  30     546 The Flying Pigs                                                 JF     102    114                  216
+  31      81 No Technique                                                    WP      96    100                  196
+  32     292 BC Slogan Overlords                                             BE      64    116                  180
+  33      83 IMproper                                                        ZZ      60    114                  174
+  34     515 Bates S.H.I.E.L.D                                               DT      48    120                  168
+  34     548 D-Jetz                                                          JF      42    126                  168
+  36     163 We Are Very Smart                                               PH      82     82                  164
+  37      84 Give Me Props                                                   ZZ      92     68                  160
+  38     646 Northville Loki Groot                                           ZZ      54    104                  158
+  39     294 BC Mid Prop Individual                                          ZZ      58     60                  118
+  39     385 The Unstoppables                                                PH      46     72                  118
+  41     624 Clippert Southwest Eagles                                       DT      22     64                   86
+
+
+
+
+                                                                                                 Page 5 of 12
+                                  2026 AGLOA National Tournament
+                              Middle Division Propaganda Standings as of 4/25/2026 10:14:28PM
+Rank     ID LAST                 FIRST              GEO     1    2      3     4 Total Team
+   1    9220   Verbois            Elise            GC     36   36                 72   Contrary to Propular Belief
+   1    9404   Roperti            Daniel           CV     36   36                 72   BC Repetition Regiment
+   1   10120   Vishakh            Rishik           PB     36   36                 72   The Real Team A
+   4   10330   Galey              Felix            NO     32   36                 68   Adrian Owes Us 5 Bucks
+   5   10331   Gibson             Adrian           NO     36   30                 66   Adrian Owes Us 5 Bucks
+   5    8784   Ma                 George           CC     36   30                 66   MNCCS Flubbery Five
+   5   10032   Capstick           Jonah            SB     36   30                 66   Strawberry Prop Tarts
+   5    8772   Browne             Emily            SV     36   30                 66   Prop Til You Drop
+   5    9726   Steger             Samantha         NO     36   30                 66   Adrian Owes Us 5 Bucks
+   5   10412   Kass               Curtis           SB     36   30                 66   Strawberry Prop Tarts
+   5    9625   Whitfield          Kayode           DT     36   30                 66   Red Jackets'
+   5    9500   Chen               Chloe!!          PH     36   30                 66   We Are Very Smart
+   5    9475   Shandalingam       Diya             PB     36   30                 66   Appeal to Katherine
+   5    8926   Sharma             Vihaan           AA     36   30                 66   LeAcademic James
+   5   10020   Rajesh             Ananya           JF     30   36                 66   Dubai Chewy Cookies
+   5    8111   McMullin           Jack             SB     30   36                 66   Strawberry Prop Tarts
+  17    9285   Jones              Langston         NO     32   32                 64   Masters of the AG V
+  18   10423   Porter             Dominic          DT     32   30                 62    Bates S.H.I.E.L.D
+  18    9311   Wu                 Joy              NR     26   36                 62   Northville Sea Pickles
+  18   10311   Lachireddy         Yash             PB     32   30                 62   Appeal to Katherine
+  18    9583   Nagoji             Eshaan           NR     32   30                 62   Northville Sea Pickles
+  18   10490   Raval              Hetvi            CM     32   30                 62   CharMeck Big Brainers
+  18    8890   Chan               Katherine        PB     30   32                 62   Appeal to Katherine
+  18    8998   Patel              Vindhya          NR     26   36                 62   Northville Sea Pickles
+  18   10117   Zulmar             Wiseline         PB     26   36                 62   Appeal to Katherine
+  18   10197   Pisano             John             GC     32   30                 62   Propably Winners
+  18   10317   Zurita             Aaron            PB     32   30                 62   The Real Team A
+  28    8694   PaterGriggle       Tony             AV     24   36                 60   Bold and the Beautiful
+  28    8666   Tustin             Alexander        SR     30   30                 60   Contrary to Propular Belief
+  28    9287   Kirchem            Charles          NO     30   30                 60   Masters of the AG V
+  28    8206   Bartlett           Lucie            NO     36   24                 60   What's the Worst That Could Happen?
+  28   10198   Robinson           Noah             GC     30   30                 60   Prop Hunt
+  28    9725   Neill              Claire           NO     24   36                 60   What's the Worst That Could Happen?
+  28   10114   Siddiqui           Arham            PB     30   30                 60   Performative Prop Players
+  28    8794   Xie                Ella             CC     36   24                 60   MNCCS Flubbery Five
+  28   10314   Shah               Raayan           PB     32   28                 60   The Real Team A
+  28    9744   Parekh             Rohan            ML     36   24                 60   Give Me Props
+  28    8789   Tang               Sophie           CC     30   30                 60   MNCCS Flubbery Five
+  28    8678   Brocklehurst       Penn             LV     36   24                 60   Contrary to Propular Belief
+  28    9071   Wiggins            Trip             NO     36   24                 60   Masters of the AG V
+  28    9153   Annreddy           Manasvik         MN     30   30                 60   Prop Til You Drop
+  28    9814   Connors            Aubrey           BU     30   30                 60   Appeal to Victory
+  28    9826   Collins            Ivy              BF     28   32                 60   BC Prop Pride
+  28   10007   Moss               Baleigh          UM     36   24                 60   Goat Tribe
+  28    9219   Guiney             Willa            GC     30   30                 60   Contrary to Propular Belief
+  28   10019   Muralidhar         Dhyuti           JF     30   30                 60   Team Zhang
+  28   10426   Hall               Elgin            DT     30   30                 60   Red Jackets'
+  28    8925   Lee                Jaeyoung         AA     36   24                 60   LeAcademic James
+  28    9290   Davis              Henry            NO     34   26                 60   What's the Worst That Could Happen?
+  28   10017   Paragi             Adhrit           JF     30   30                 60   Team Zhang
+  28   10332   Dietzway           Collin           NO     36   24                 60   Adrian Owes Us 5 Bucks
+  52    9723   Rivenburgh         Marie            NO     30   28                 58   What's the Worst That Could Happen?
+  52   10166   Summerville        Luke             KC     28   30                 58   Propably Winners
+  52   10470   Kumbala            Himani           JF     28   30                 58   Dubai Chewy Cookies
+  52    9804   Greleski           Ayla             GC     30   28                 58   Appeal to Victory
+  52   10488   Yeruva             Serena           CM     26   32                 58   CharMeck Big Brainers
+  57   10416   Barden Jr.         Charles          UM     30   26                 56   Lions Pride
+  57   10476   Paragi             Rutu             JF     28   28                 56   Dubai Chewy Cookies
+  57   10290   Stagnaro           Melia            BU     26   30                 56   Propably Winners
+  57   10418   Butler             Vernon           DT     26   30                 56    Bates S.H.I.E.L.D
+  57   10313   Sandoval           Dominic          PB     32   24                 56   Performative Prop Players
+  57    9460   Giddu              Rohit            AA     30   26                 56   Genuine Team Name
+  57    8802   Vimal              Ashwath          CM     24   32                 56   CharMeck Big Brainers
+  57   10305   Bobolia            Nicholas         PB     32   24                 56   Section W
+  57   10271   Harriett           Bella            OC     26   30                 56   Appeal to Victory
+  57    8136   Lowry              Kaleb            HI     26   30                 56   Prop Hunt
+  57   10406   Ashida             Daniel           AA     26   30                 56   AG Anunoby
+  57   10312   Le                 Max              PB     26   30                 56   The Real Team A
+  69   10513   Hassouna           Shadi            NR     28   26                 54   Northville Loki Groot
+  69    9319   Tu                 Leo              CC     30   24                 54   MNCCS Zesty Besties
+  69    9298   Raatz              Owen             HI     36   18                 54   Prop Hunt
+  69    8927   Sivaramakrishnan   Siddharth        AA     30   24                 54   LeAcademic James
+  69    9548   Bastoe             Micah            SB     24   30                 54   Strawberry Prop Tarts
+  69    8446   Rajesh             Ashwath          PB     30   24                 54   The Real Team A
+                                                                                                     Page 6 of 12
+                                 2026 AGLOA National Tournament
+                               Middle Division Propaganda Standings as of 4/25/2026 10:14:28PM
+ 69   10515   Kancharla           Yudhish           NR     30   24                 54    Northville Sea Pickles
+ 69   10315   Sharief             Zain              PB     24   30                 54    Section W
+ 69    9289   Stein               Elliot            NO     36   18                 54    Masters of the AG V
+ 69    9316   Xia                 Leo               CC     30   24                 54    MNCCS Zesty Besties
+ 69    9549   Bauer               Tyler             SB     30   24                 54    Strawberry Prop Tarts
+ 69    9406   Haugh               Liam              CV     28   26                 54    BC Repetition Regiment
+ 69    8334   Chowdhary           Rishi             CM     26   28                 54    CharMeck Big Brainers
+ 69    9806   Wolfe               Sarah             GC     36   18                 54    Prop Hunt
+ 69    8782   Kou                 Jessica           CC     30   24                 54    MNCCS Zesty Besties
+ 69    9356   Luster              Landin            MA     30   24                 54    Give Me Props
+ 69    9956   Subbu Arumugam      Jyothsana         AA     36   18                 54    LeAcademic James
+ 86    9621   Dinkins             Courtney          DT     28   24                 52    Red Jackets'
+ 86    9461   Fu                  Emma              AA     28   24                 52    AG Anunoby
+ 86    8790   Wang                Brian             CC     20   32                 52    MNCCS Zesty Besties
+ 86    9868   Akin                Aubrey            BX     26   26                 52    BC Mid Prop Individual
+ 86    9371   Phillips            Max               SR     28   24                 52    Contrary to Propular Belief
+ 86    9885   Johns               Lily              SV     18   34                 52    Bold and the Beautiful
+ 86    9849   Habel               Eva               MO     16   36                 52    Appeal to Victory
+ 86    9294   Saquet              Veronica          NO     26   26                 52    What's the Worst That Could Happen?
+ 86   10504   Little              Levi              UM     26   26                 52    Lions Pride
+ 86   10125   Nambiar             Jithin            PB     28   24                 52    Performative Prop Players
+ 86   10484   Yang                Vincent           JF     22   30                 52    The Flying Pigs
+ 86   10220   Kaur                Jairoop           MA     24   28                 52    IMproper
+ 98   10263   Paglia              Sylvan            LP     22   28                 50    No Technique
+ 98    9541   Xu                  Jennifer          JF     18   32                 50    Team Zhang
+ 98    9144   McElravy            Deklan            KC     20   30                 50    Propably Winners
+ 98    9964   Wasnik              Ishaan            AA     24   26                 50    AG Anunoby
+ 98   10481   Tender              Nicholas          JF     26   24                 50    The Flying Pigs
+ 98    9581   Saichandran         Sia               NR     20   30                 50    Northville Scubas
+104    9540   Ashad               Saffat            JF     26   22                 48    Team Zhang
+104   10003   Kesington           Sydney            UM     18   30                 48    Goat Tribe
+104    9465   Abrams              Micah             PB     24   24                 48    Section W
+104   10006   Galloway            Tristan           UM     18   30                 48    Goat Tribe
+104    9156   Kim                 Vincent           MN     24   24                 48    Prop Til You Drop
+104    9355   Ettiene             Athaliah          MA     24   24                 48    Prop Til You Drop
+104   10465   Edwards             Jasper            JF     20   28                 48    Dubai Chewy Cookies
+104    9953   Chen                Alex              AA     22   26                 48    AG Anunoby
+104   10310   Kamal               Ayaan             PB     24   24                 48    Section W
+104    8928   Chowdhury           Priyam            AA     24   24                 48    LeAcademic James
+104    9452   Palmer              Jayda             AM     30   18                 48    BC Repetition Regiment
+104   10316   Srivaths            Vishnu            PB     24   24                 48    Performative Prop Players
+104   10016   Pattam              Roshan            JF     18   30                 48    Team Zhang
+104    8661   Murphy              Lincoln           FR     26   22                 48    BC Repetition Regiment
+118   10206   Rigatti             Miles             ML     26   20                 46    Give Me Props
+118   10502   Granger             Aubrey            UM     16   30                 46    Lions Pride
+118    9361   Schomburg           Lucas             FR     18   28                 46    BC Slogan Overlords
+118    9466   Chowdhury           Mahd              PB     28   18                 46    Appeal to Katherine
+118   10307   Chen                Miya              PB     22   24                 46    Section W
+118   10518   Dommeti             Suraj             NR     16   30                 46    Northville Scubas
+118   10004   Dixon               Letron            UM     16   30                 46    Goat Tribe
+125   10491   Liu                 Phelia            CM     26   18                 44    CharMeck Big Brainers
+125    9590   Yang                Grace             NR     14   30                 44    Northville Scubas
+125   10329   Judge               Charlotte         NO     24   20                 44    Adrian Owes Us 5 Bucks
+125   10309   Jakubowski          Maksymilian       PB     20   24                 44    Performative Prop Players
+125    8777   Cao                 Callie            CC     14   30                 44    MNCCS Zesty Besties
+125    9952   Lu                  Alexander         AA     22   22                 44    Genuine Team Name
+125    8791   Wu                  Brian             CC     30   14                 44    MNCCS Flubbery Five
+125    9919   Ramsey              Alex              BE     16   28                 44    BC Slogan Overlords
+125   10373   Chen                Luca              AA     26   18                 44    Genuine Team Name
+125   10517   Parikh              Tirtha            NR     12   32                 44    Northville Loki Groot
+125   10374   Yuan                Audrey            AA     26   18                 44    Genuine Team Name
+125    8999   Geng                Landen            NR     26   18                 44    Northville Sea Pickles
+125   10372   Dong                Shuhao            AA     18   26                 44    Genuine Team Name
+125    9902   Donaldson           Landon            SV     20   24                 44    Bold and the Beautiful
+125   10459   Johnson             Alexandria        UM     20   24                 44    Goat Tribe
+125    8847   Rodgers             Henry             BE     14   30                 44    BC Slogan Overlords
+141    8846   Daskalakis          Gia               BE     16   26                 42    BC Prop Pride
+141   10503   Rosa                Ariel             UM     18   24                 42    Lions Pride
+141    9886   Kandikuppa          Anaya             SV     20   22                 42    No Technique
+141    8716   Saylor              Xander            KC     16   26                 42    Prop Hunt
+141    8765   kaye                brennan           SV     18   24                 42    Prop Til You Drop
+141    9718   Dombrowksi          Connor            MN     18   24                 42    No Technique
+141    9539   Henry               Samuel            JF     24   18                 42    The Flying Pigs
+141   10464   Dong                Valor             JF     14   28                 42    D-Jetz
+141    9727   Bergman             Raymond           NO     20   22                 42    Masters of the AG V
+                                                                                                       Page 7 of 12
+                                2026 AGLOA National Tournament
+                              Middle Division Propaganda Standings as of 4/25/2026 10:14:28PM
+141   10462   Chen               Ethan             JF     12   30                 42    D-Jetz
+141   10223   Faherty            Marie             MA     20   22                 42    Bold and the Beautiful
+152    9413   Cothen             Margie            BE     16   24                 40    BC Prop Pride
+152   10255   Kelly              Charlie           HO     16   24                 40    BC Prop Pride
+152   10519   Jakka              Risha             NR     20   20                 40    Northville Scubas
+152   10520   Liang              Jack              NR     14   26                 40    Northville Scubas
+152    9172   Swope              Cameron           SV     22   18                 40    No Technique
+152    8775   Bai                Chloe             CC     16   24                 40    MNCCS Flubbery Five
+152    9789   Santucci           Max               AV     12   28                 40    IMproper
+152   10217   Reeher             Aniela            BF     10   30                 40    BC Prop Pride
+160    9228   Schandelmeier      Paige             BU     18   20                 38    BC Mid Prop Individual
+160   10015   Pratt              Leo               JF     14   24                 38    The Flying Pigs
+160    9624   McCall             Brendan           DT     18   20                 38    Red Jackets'
+163    9594   Rawlings           Miles             UM     12   24                 36    Lions Pride
+163   10009   Wu                 Elaine            AA     24   12                 36    AG Anunoby
+163    9039   Prather            Jonethan          PH     14   22                 36    The Unstoppables
+166    9784   Tennant            Zachary           WM     12   22                 34    Propably Winners
+166   10014   Zhang              Aaron             JF     16   18                 34    The Flying Pigs
+168   10474   Mohieldin          Sayid             JF     12   18                 30    Dubai Chewy Cookies
+168    9430   Crefeld            Phillip           BX     24    6                 30    BC Repetition Regiment
+168   10514   Thomas             Daniel            NR     12   18                 30    Northville Loki Groot
+168    9935   Glasker            Jzar              DT      4   26                 30     Bates S.H.I.E.L.D
+168    8764   Sbrolla            Alexander         SV     18   12                 30    Bold and the Beautiful
+168   10181   Naughton           Keegan            HK     12   18                 30    IMproper
+168   10472   Liu                Tony              JF      0   30                 30    D-Jetz
+168   10516   Kaza               Guhan             NR      2   28                 30    Northville Loki Groot
+176    9501   Glover             Kennedy           PH     16   12                 28    We Are Very Smart
+176   10478   Rana               Zaenab            JF      8   20                 28    D-Jetz
+176    9043   Brantley           Morgan            PH      8   20                 28    We Are Very Smart
+176    9878   Collar             Xander            HI      8   20                 28    Appeal to Victory
+176    9834   Mattern            Isaac             FR     14   14                 28    BC Mid Prop Individual
+181    9622   Howard             Mekhi             DT     14   12                 26    Red Jackets'
+181   10021   Yu                 Zhiming           JF      8   18                 26    D-Jetz
+181    9046   Slinin             Ellie             PH      8   18                 26    We Are Very Smart
+181    8992   Montaivo           Angel             DT      4   22                 26    Clippert Southwest Eagles
+181   10210   Lewandoski         Connor            MN      2   24                 26    IMproper
+181    9835   Miller             Lucas             FR      6   20                 26    BC Slogan Overlords
+181   10182   Rujak              Layla             HK     10   16                 26    IMproper
+188   10429   Alduais            Faris             DT      8   16                 24    Clippert Southwest Eagles
+189   10360   Mudedla            Lipika            PH     10   12                 22    The Unstoppables
+189   10262   Sckena             Rudy              LP     14    8                 22    No Technique
+189    9041   Tonda              Mara              PH      4   18                 22    The Unstoppables
+192   10387   Nilsen             Elaina            BX     10   10                 20    BC Slogan Overlords
+192    9044   White              Allie             PH      8   12                 20    The Unstoppables
+194    9042   Tonda              Sara              PH     10    8                 18    The Unstoppables
+195    9937   Singletary         Nataliah          DT      0   16                 16     Bates S.H.I.E.L.D
+195    9503   Skott              Nathan?           PH     14    2                 16    We Are Very Smart
+197    8990   McCoy              Michael           DT      2   12                 14    Clippert Southwest Eagles
+198    9634   Urbina             Matthew           DT      6    6                 12    Clippert Southwest Eagles
+199    8559   Gutierrez          Edgar             DT      2    8                 10    Clippert Southwest Eagles
+200   10422   Pitts              Sarah             DT    -14   18                  4     Bates S.H.I.E.L.D
+
+
+
+
+                                                                                                      Page 8 of 12
+                           2026 AGLOA National Tournament
+                         Middle Division Propaganda Standings as of 4/25/2026 10:14:28PM
+Section: A
+Rank      ID Team Name                                                       GEO      1      2     3        4 Total
+   1     436 Strawberry Prop Tarts                                           SB     156    150                  306
+   2     449 The Real Team A                                                 PB     156    148                  304
+   2      13 Adrian Owes Us 5 Bucks                                          NO     164    140                  304
+   2     230 Contrary to Propular Belief                                     IU     160    144                  304
+   5     448 Appeal to Katherine                                             PB     152    146                  298
+   6      11 What's the Worst That Could Happen?                             NO     150    140                  290
+   7     634 Northville Sea Pickles                                          NR     140    144                  284
+   8     376 LeAcademic James                                                AA     162    120                  282
+   9      12 Masters of the AG V                                             NO     154    126                  280
+  10     608 CharMeck Big Brainers                                           CM     134    140                  274
+  11     487 MNCCS Flubbery Five                                             CC     148    122                  270
+  12     231 Prop Hunt                                                       IU     144    122                  266
+  12     545 Team Zhang                                                      JF     122    144                  266
+  14      80 Prop Til You Drop                                               ZZ     132    132                  264
+  15     232 Propably Winners                                                IU     118    142                  260
+  15     560 Performative Prop Players                                       PB     134    126                  260
+  17     488 MNCCS Zesty Besties                                             CC     124    134                  258
+  17     547 Dubai Chewy Cookies                                             JF     118    140                  258
+  19     233 Appeal to Victory                                               IU     110    144                  254
+  20     450 Section W                                                       PB     126    126                  252
+  20     287 BC Repetition Regiment                                          BE     144    108                  252
+  22     516 Goat Tribe                                                      UM     108    138                  246
+  23     544 Red Jackets'                                                    DT     126    116                  242
+  23     377 AG Anunoby                                                      AA     124    118                  242
+  25     378 Genuine Team Name                                               AA     122    110                  232
+  25     508 Lions Pride                                                     UM     102    130                  232
+  27      82 Bold and the Beautiful                                          ZZ     100    128                  228
+  28     402 BC Prop Pride                                                   BE      86    136                  222
+  29     635 Northville Scubas                                               NR      84    136                  220
+  30     546 The Flying Pigs                                                 JF     102    114                  216
+  31      81 No Technique                                                    WP      96    100                  196
+  32     292 BC Slogan Overlords                                             BE      64    116                  180
+  33      83 IMproper                                                        ZZ      60    114                  174
+  34     515 Bates S.H.I.E.L.D                                               DT      48    120                  168
+  34     548 D-Jetz                                                          JF      42    126                  168
+  36     163 We Are Very Smart                                               PH      82     82                  164
+  37      84 Give Me Props                                                   ZZ      92     68                  160
+  38     646 Northville Loki Groot                                           ZZ      54    104                  158
+  39     294 BC Mid Prop Individual                                          ZZ      58     60                  118
+  39     385 The Unstoppables                                                PH      46     72                  118
+  41     624 Clippert Southwest Eagles                                       DT      22     64                   86
+
+
+
+
+                                                                                                 Page 9 of 12
+                                  2026 AGLOA National Tournament
+                              Middle Division Propaganda Standings as of 4/25/2026 10:14:28PM
+Rank     ID LAST                 FIRST              GEO     1    2      3     4 Total Team
+   1    9220   Verbois            Elise            GC     36   36                 72   Contrary to Propular Belief
+   1    9404   Roperti            Daniel           CV     36   36                 72   BC Repetition Regiment
+   1   10120   Vishakh            Rishik           PB     36   36                 72   The Real Team A
+   4   10330   Galey              Felix            NO     32   36                 68   Adrian Owes Us 5 Bucks
+   5   10331   Gibson             Adrian           NO     36   30                 66   Adrian Owes Us 5 Bucks
+   5    8784   Ma                 George           CC     36   30                 66   MNCCS Flubbery Five
+   5   10032   Capstick           Jonah            SB     36   30                 66   Strawberry Prop Tarts
+   5    8772   Browne             Emily            SV     36   30                 66   Prop Til You Drop
+   5    9726   Steger             Samantha         NO     36   30                 66   Adrian Owes Us 5 Bucks
+   5   10412   Kass               Curtis           SB     36   30                 66   Strawberry Prop Tarts
+   5    9625   Whitfield          Kayode           DT     36   30                 66   Red Jackets'
+   5    9500   Chen               Chloe!!          PH     36   30                 66   We Are Very Smart
+   5    9475   Shandalingam       Diya             PB     36   30                 66   Appeal to Katherine
+   5    8926   Sharma             Vihaan           AA     36   30                 66   LeAcademic James
+   5   10020   Rajesh             Ananya           JF     30   36                 66   Dubai Chewy Cookies
+   5    8111   McMullin           Jack             SB     30   36                 66   Strawberry Prop Tarts
+  17    9285   Jones              Langston         NO     32   32                 64   Masters of the AG V
+  18   10423   Porter             Dominic          DT     32   30                 62    Bates S.H.I.E.L.D
+  18    9311   Wu                 Joy              NR     26   36                 62   Northville Sea Pickles
+  18   10311   Lachireddy         Yash             PB     32   30                 62   Appeal to Katherine
+  18    9583   Nagoji             Eshaan           NR     32   30                 62   Northville Sea Pickles
+  18   10490   Raval              Hetvi            CM     32   30                 62   CharMeck Big Brainers
+  18    8890   Chan               Katherine        PB     30   32                 62   Appeal to Katherine
+  18    8998   Patel              Vindhya          NR     26   36                 62   Northville Sea Pickles
+  18   10117   Zulmar             Wiseline         PB     26   36                 62   Appeal to Katherine
+  18   10197   Pisano             John             GC     32   30                 62   Propably Winners
+  18   10317   Zurita             Aaron            PB     32   30                 62   The Real Team A
+  28    8694   PaterGriggle       Tony             AV     24   36                 60   Bold and the Beautiful
+  28    8666   Tustin             Alexander        SR     30   30                 60   Contrary to Propular Belief
+  28    9287   Kirchem            Charles          NO     30   30                 60   Masters of the AG V
+  28    8206   Bartlett           Lucie            NO     36   24                 60   What's the Worst That Could Happen?
+  28   10198   Robinson           Noah             GC     30   30                 60   Prop Hunt
+  28    9725   Neill              Claire           NO     24   36                 60   What's the Worst That Could Happen?
+  28   10114   Siddiqui           Arham            PB     30   30                 60   Performative Prop Players
+  28    8794   Xie                Ella             CC     36   24                 60   MNCCS Flubbery Five
+  28   10314   Shah               Raayan           PB     32   28                 60   The Real Team A
+  28    9744   Parekh             Rohan            ML     36   24                 60   Give Me Props
+  28    8789   Tang               Sophie           CC     30   30                 60   MNCCS Flubbery Five
+  28    8678   Brocklehurst       Penn             LV     36   24                 60   Contrary to Propular Belief
+  28    9071   Wiggins            Trip             NO     36   24                 60   Masters of the AG V
+  28    9153   Annreddy           Manasvik         MN     30   30                 60   Prop Til You Drop
+  28    9814   Connors            Aubrey           BU     30   30                 60   Appeal to Victory
+  28    9826   Collins            Ivy              BF     28   32                 60   BC Prop Pride
+  28   10007   Moss               Baleigh          UM     36   24                 60   Goat Tribe
+  28    9219   Guiney             Willa            GC     30   30                 60   Contrary to Propular Belief
+  28   10019   Muralidhar         Dhyuti           JF     30   30                 60   Team Zhang
+  28   10426   Hall               Elgin            DT     30   30                 60   Red Jackets'
+  28    8925   Lee                Jaeyoung         AA     36   24                 60   LeAcademic James
+  28    9290   Davis              Henry            NO     34   26                 60   What's the Worst That Could Happen?
+  28   10017   Paragi             Adhrit           JF     30   30                 60   Team Zhang
+  28   10332   Dietzway           Collin           NO     36   24                 60   Adrian Owes Us 5 Bucks
+  52    9723   Rivenburgh         Marie            NO     30   28                 58   What's the Worst That Could Happen?
+  52   10166   Summerville        Luke             KC     28   30                 58   Propably Winners
+  52   10470   Kumbala            Himani           JF     28   30                 58   Dubai Chewy Cookies
+  52    9804   Greleski           Ayla             GC     30   28                 58   Appeal to Victory
+  52   10488   Yeruva             Serena           CM     26   32                 58   CharMeck Big Brainers
+  57   10416   Barden Jr.         Charles          UM     30   26                 56   Lions Pride
+  57   10476   Paragi             Rutu             JF     28   28                 56   Dubai Chewy Cookies
+  57   10290   Stagnaro           Melia            BU     26   30                 56   Propably Winners
+  57   10418   Butler             Vernon           DT     26   30                 56    Bates S.H.I.E.L.D
+  57   10313   Sandoval           Dominic          PB     32   24                 56   Performative Prop Players
+  57    9460   Giddu              Rohit            AA     30   26                 56   Genuine Team Name
+  57    8802   Vimal              Ashwath          CM     24   32                 56   CharMeck Big Brainers
+  57   10305   Bobolia            Nicholas         PB     32   24                 56   Section W
+  57   10271   Harriett           Bella            OC     26   30                 56   Appeal to Victory
+  57    8136   Lowry              Kaleb            HI     26   30                 56   Prop Hunt
+  57   10406   Ashida             Daniel           AA     26   30                 56   AG Anunoby
+  57   10312   Le                 Max              PB     26   30                 56   The Real Team A
+  69   10513   Hassouna           Shadi            NR     28   26                 54   Northville Loki Groot
+  69    9319   Tu                 Leo              CC     30   24                 54   MNCCS Zesty Besties
+  69    9298   Raatz              Owen             HI     36   18                 54   Prop Hunt
+  69    8927   Sivaramakrishnan   Siddharth        AA     30   24                 54   LeAcademic James
+  69    9548   Bastoe             Micah            SB     24   30                 54   Strawberry Prop Tarts
+  69    8446   Rajesh             Ashwath          PB     30   24                 54   The Real Team A
+                                                                                                     Page 10 of 12
+                                 2026 AGLOA National Tournament
+                               Middle Division Propaganda Standings as of 4/25/2026 10:14:28PM
+ 69   10515   Kancharla           Yudhish           NR     30   24                 54    Northville Sea Pickles
+ 69   10315   Sharief             Zain              PB     24   30                 54    Section W
+ 69    9289   Stein               Elliot            NO     36   18                 54    Masters of the AG V
+ 69    9316   Xia                 Leo               CC     30   24                 54    MNCCS Zesty Besties
+ 69    9549   Bauer               Tyler             SB     30   24                 54    Strawberry Prop Tarts
+ 69    9406   Haugh               Liam              CV     28   26                 54    BC Repetition Regiment
+ 69    8334   Chowdhary           Rishi             CM     26   28                 54    CharMeck Big Brainers
+ 69    9806   Wolfe               Sarah             GC     36   18                 54    Prop Hunt
+ 69    8782   Kou                 Jessica           CC     30   24                 54    MNCCS Zesty Besties
+ 69    9356   Luster              Landin            MA     30   24                 54    Give Me Props
+ 69    9956   Subbu Arumugam      Jyothsana         AA     36   18                 54    LeAcademic James
+ 86    9621   Dinkins             Courtney          DT     28   24                 52    Red Jackets'
+ 86    9461   Fu                  Emma              AA     28   24                 52    AG Anunoby
+ 86    8790   Wang                Brian             CC     20   32                 52    MNCCS Zesty Besties
+ 86    9868   Akin                Aubrey            BX     26   26                 52    BC Mid Prop Individual
+ 86    9371   Phillips            Max               SR     28   24                 52    Contrary to Propular Belief
+ 86    9885   Johns               Lily              SV     18   34                 52    Bold and the Beautiful
+ 86    9849   Habel               Eva               MO     16   36                 52    Appeal to Victory
+ 86    9294   Saquet              Veronica          NO     26   26                 52    What's the Worst That Could Happen?
+ 86   10504   Little              Levi              UM     26   26                 52    Lions Pride
+ 86   10125   Nambiar             Jithin            PB     28   24                 52    Performative Prop Players
+ 86   10484   Yang                Vincent           JF     22   30                 52    The Flying Pigs
+ 86   10220   Kaur                Jairoop           MA     24   28                 52    IMproper
+ 98   10263   Paglia              Sylvan            LP     22   28                 50    No Technique
+ 98    9541   Xu                  Jennifer          JF     18   32                 50    Team Zhang
+ 98    9144   McElravy            Deklan            KC     20   30                 50    Propably Winners
+ 98    9964   Wasnik              Ishaan            AA     24   26                 50    AG Anunoby
+ 98   10481   Tender              Nicholas          JF     26   24                 50    The Flying Pigs
+ 98    9581   Saichandran         Sia               NR     20   30                 50    Northville Scubas
+104    9540   Ashad               Saffat            JF     26   22                 48    Team Zhang
+104   10003   Kesington           Sydney            UM     18   30                 48    Goat Tribe
+104    9465   Abrams              Micah             PB     24   24                 48    Section W
+104   10006   Galloway            Tristan           UM     18   30                 48    Goat Tribe
+104    9156   Kim                 Vincent           MN     24   24                 48    Prop Til You Drop
+104    9355   Ettiene             Athaliah          MA     24   24                 48    Prop Til You Drop
+104   10465   Edwards             Jasper            JF     20   28                 48    Dubai Chewy Cookies
+104    9953   Chen                Alex              AA     22   26                 48    AG Anunoby
+104   10310   Kamal               Ayaan             PB     24   24                 48    Section W
+104    8928   Chowdhury           Priyam            AA     24   24                 48    LeAcademic James
+104    9452   Palmer              Jayda             AM     30   18                 48    BC Repetition Regiment
+104   10316   Srivaths            Vishnu            PB     24   24                 48    Performative Prop Players
+104   10016   Pattam              Roshan            JF     18   30                 48    Team Zhang
+104    8661   Murphy              Lincoln           FR     26   22                 48    BC Repetition Regiment
+118   10206   Rigatti             Miles             ML     26   20                 46    Give Me Props
+118   10502   Granger             Aubrey            UM     16   30                 46    Lions Pride
+118    9361   Schomburg           Lucas             FR     18   28                 46    BC Slogan Overlords
+118    9466   Chowdhury           Mahd              PB     28   18                 46    Appeal to Katherine
+118   10307   Chen                Miya              PB     22   24                 46    Section W
+118   10518   Dommeti             Suraj             NR     16   30                 46    Northville Scubas
+118   10004   Dixon               Letron            UM     16   30                 46    Goat Tribe
+125   10491   Liu                 Phelia            CM     26   18                 44    CharMeck Big Brainers
+125    9590   Yang                Grace             NR     14   30                 44    Northville Scubas
+125   10329   Judge               Charlotte         NO     24   20                 44    Adrian Owes Us 5 Bucks
+125   10309   Jakubowski          Maksymilian       PB     20   24                 44    Performative Prop Players
+125    8777   Cao                 Callie            CC     14   30                 44    MNCCS Zesty Besties
+125    9952   Lu                  Alexander         AA     22   22                 44    Genuine Team Name
+125    8791   Wu                  Brian             CC     30   14                 44    MNCCS Flubbery Five
+125    9919   Ramsey              Alex              BE     16   28                 44    BC Slogan Overlords
+125   10373   Chen                Luca              AA     26   18                 44    Genuine Team Name
+125   10517   Parikh              Tirtha            NR     12   32                 44    Northville Loki Groot
+125   10374   Yuan                Audrey            AA     26   18                 44    Genuine Team Name
+125    8999   Geng                Landen            NR     26   18                 44    Northville Sea Pickles
+125   10372   Dong                Shuhao            AA     18   26                 44    Genuine Team Name
+125    9902   Donaldson           Landon            SV     20   24                 44    Bold and the Beautiful
+125   10459   Johnson             Alexandria        UM     20   24                 44    Goat Tribe
+125    8847   Rodgers             Henry             BE     14   30                 44    BC Slogan Overlords
+141    8846   Daskalakis          Gia               BE     16   26                 42    BC Prop Pride
+141   10503   Rosa                Ariel             UM     18   24                 42    Lions Pride
+141    9886   Kandikuppa          Anaya             SV     20   22                 42    No Technique
+141    8716   Saylor              Xander            KC     16   26                 42    Prop Hunt
+141    8765   kaye                brennan           SV     18   24                 42    Prop Til You Drop
+141    9718   Dombrowksi          Connor            MN     18   24                 42    No Technique
+141    9539   Henry               Samuel            JF     24   18                 42    The Flying Pigs
+141   10464   Dong                Valor             JF     14   28                 42    D-Jetz
+141    9727   Bergman             Raymond           NO     20   22                 42    Masters of the AG V
+                                                                                                       Page 11 of 12
+                                2026 AGLOA National Tournament
+                              Middle Division Propaganda Standings as of 4/25/2026 10:14:28PM
+141   10462   Chen               Ethan             JF     12   30                 42    D-Jetz
+141   10223   Faherty            Marie             MA     20   22                 42    Bold and the Beautiful
+152    9413   Cothen             Margie            BE     16   24                 40    BC Prop Pride
+152   10255   Kelly              Charlie           HO     16   24                 40    BC Prop Pride
+152   10519   Jakka              Risha             NR     20   20                 40    Northville Scubas
+152   10520   Liang              Jack              NR     14   26                 40    Northville Scubas
+152    9172   Swope              Cameron           SV     22   18                 40    No Technique
+152    8775   Bai                Chloe             CC     16   24                 40    MNCCS Flubbery Five
+152    9789   Santucci           Max               AV     12   28                 40    IMproper
+152   10217   Reeher             Aniela            BF     10   30                 40    BC Prop Pride
+160    9228   Schandelmeier      Paige             BU     18   20                 38    BC Mid Prop Individual
+160   10015   Pratt              Leo               JF     14   24                 38    The Flying Pigs
+160    9624   McCall             Brendan           DT     18   20                 38    Red Jackets'
+163    9594   Rawlings           Miles             UM     12   24                 36    Lions Pride
+163   10009   Wu                 Elaine            AA     24   12                 36    AG Anunoby
+163    9039   Prather            Jonethan          PH     14   22                 36    The Unstoppables
+166    9784   Tennant            Zachary           WM     12   22                 34    Propably Winners
+166   10014   Zhang              Aaron             JF     16   18                 34    The Flying Pigs
+168   10474   Mohieldin          Sayid             JF     12   18                 30    Dubai Chewy Cookies
+168    9430   Crefeld            Phillip           BX     24    6                 30    BC Repetition Regiment
+168   10514   Thomas             Daniel            NR     12   18                 30    Northville Loki Groot
+168    9935   Glasker            Jzar              DT      4   26                 30     Bates S.H.I.E.L.D
+168    8764   Sbrolla            Alexander         SV     18   12                 30    Bold and the Beautiful
+168   10181   Naughton           Keegan            HK     12   18                 30    IMproper
+168   10472   Liu                Tony              JF      0   30                 30    D-Jetz
+168   10516   Kaza               Guhan             NR      2   28                 30    Northville Loki Groot
+176    9501   Glover             Kennedy           PH     16   12                 28    We Are Very Smart
+176   10478   Rana               Zaenab            JF      8   20                 28    D-Jetz
+176    9043   Brantley           Morgan            PH      8   20                 28    We Are Very Smart
+176    9878   Collar             Xander            HI      8   20                 28    Appeal to Victory
+176    9834   Mattern            Isaac             FR     14   14                 28    BC Mid Prop Individual
+181    9622   Howard             Mekhi             DT     14   12                 26    Red Jackets'
+181   10021   Yu                 Zhiming           JF      8   18                 26    D-Jetz
+181    9046   Slinin             Ellie             PH      8   18                 26    We Are Very Smart
+181    8992   Montaivo           Angel             DT      4   22                 26    Clippert Southwest Eagles
+181   10210   Lewandoski         Connor            MN      2   24                 26    IMproper
+181    9835   Miller             Lucas             FR      6   20                 26    BC Slogan Overlords
+181   10182   Rujak              Layla             HK     10   16                 26    IMproper
+188   10429   Alduais            Faris             DT      8   16                 24    Clippert Southwest Eagles
+189   10360   Mudedla            Lipika            PH     10   12                 22    The Unstoppables
+189   10262   Sckena             Rudy              LP     14    8                 22    No Technique
+189    9041   Tonda              Mara              PH      4   18                 22    The Unstoppables
+192   10387   Nilsen             Elaina            BX     10   10                 20    BC Slogan Overlords
+192    9044   White              Allie             PH      8   12                 20    The Unstoppables
+194    9042   Tonda              Sara              PH     10    8                 18    The Unstoppables
+195    9937   Singletary         Nataliah          DT      0   16                 16     Bates S.H.I.E.L.D
+195    9503   Skott              Nathan?           PH     14    2                 16    We Are Very Smart
+197    8990   McCoy              Michael           DT      2   12                 14    Clippert Southwest Eagles
+198    9634   Urbina             Matthew           DT      6    6                 12    Clippert Southwest Eagles
+199    8559   Gutierrez          Edgar             DT      2    8                 10    Clippert Southwest Eagles
+200   10422   Pitts              Sarah             DT    -14   18                  4     Bates S.H.I.E.L.D
+
+
+
+
+                                                                                                      Page 12 of 12
+

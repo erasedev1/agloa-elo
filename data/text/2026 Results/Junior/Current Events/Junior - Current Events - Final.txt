@@ -1,0 +1,127 @@
+                             2026 AGLOA National Tournament
+                          Junior Division Current Events Standings as of 4/27/2026 12:49:42PM
+Rank     ID LAST                  FIRST            GEO     1    2    3     4 Total Team
+  1    10123   Scheffing         Isabella        PB     60   57              117    Not like Palm Beach
+  2     7402   DellaVecchia      Andrew          PB     56   57              113    Not like Palm Beach
+  3     8981   Glenn             Wesley          DT     52   57              109    Cass Norse Code
+  4     9478   Arra              Anvith          PB     54   54              108    Not like Palm Beach
+  5     8370   Smith             Graham          ML     56   51              107    Up For Grabs
+  6     8101   Kudiak            Cole            LV     48   54              102    Wooly Mice
+  7    10204   Byrne             Patrick         ML     38   63              101    Mid-Termers
+  8     8421   Chen              Varick          AA     36   64              100    Nick's Bubble Guppies
+  9     9763   Habib             Riad            GV     50   49               99    Rejected Again
+ 10     9481   Hoffman           Cole            PB     48   48               96    Not like Palm Beach
+ 10     7485   Shaw              Julia           GC     48   48               96    Wooly Mice
+ 12    10269   Stahlman          Jeric           OC     56   39               95    Wooly Mice
+ 13     8173   Harpine           Tyler           AV     46   48               94    Mid-Termers
+ 14    10394   Locke             Colin           RV     58   33               91    BC Quake Analysis
+ 15    10318   Lee               Alina           PB     44   45               89    Breaking News
+ 15     9800   Verbois           Katie           GC     50   39               89    Wooly Mice
+ 17     8945   Triplett          Max             JF     32   54               86    Sigh
+ 18     8228   Johnston          Avery           NO     46   38               84    Junior WPAGL CE INDIVIDUALS
+ 19     8425   Iyer              Arjun           AA     56   27               83    Nick's Bubble Guppies
+ 19    10179   Scott             Greyson         HK     40   43               83    Mid-Termers
+ 21    10450   Beal              Cameron         DT     52   30               82    Renaissance Jelly
+ 22     9966   Lu                Jason           AA     40   40               80    Nick's Bubble Guppies
+ 22    10441   Rahman            Safiya          DT     44   36               80    Cass Norse Code
+ 24     9612   Miller            Marsaun         DT     42   36               78    Cass Norse Code
+ 24     9603   Clement           Heru            DT     42   36               78    Cass Loki Cooked
+ 26     9179   Carney            Teddy           ML     46   30               76    Up For Grabs
+ 26    10407   Gu                Hariette        PB     34   42               76    Breaking News
+ 28     8440   Delos Reyes       Conchessa       PB     36   39               75    Not like Palm Beach
+ 29     8747   Paladino          Brayden         MO     38   36               74    Rejected Again
+ 30     9392   Shaffer           Jesse           BL     50   23               73    BC Quake Analysis
+ 31     9564   Ward              Trenton         DT     32   39               71    Renaissance Jelly
+ 31     8046   Hatfield          Graham          GC     38   33               71    Wooly Mice
+ 33     8980   Brown             Jaiden          DT     36   34               70    Cass Norse Code
+ 34     8703   Harcar            Lina            CV     38   30               68    BC Quake Analysis
+ 34     8923   Johnson           Ja'Laya         UM     40   28               68    Otters Raft
+ 34     8078   Xie               Ryan            CC     46   22               68    Junior WPAGL CE INDIVIDUALS
+ 37     8761   meeder            alexander       SV     40   27               67    Trade Warriors
+ 38     8922   Jones             Kaleb           UM     44   22               66    Otters Raft
+ 38    10261   Doerschner        Avery           LP     48   18               66    Up For Grabs
+ 40     8258   Dhar              Praytush        MA     36   27               63    Trade Warriors
+ 41    10443   Weje              Selena          DT     26   36               62    Cass Loki Cooked
+ 41     9809   Felder            Jonah           LP     40   22               62    Mid-Termers
+ 41    10260   Grooms            Hannah          LP     26   36               62    Trade Warriors
+ 44     8768   zimmerman         breanna         SV     34   27               61    Up For Grabs
+ 45     8920   Jemison           Nicole          UM     40   18               58    Otters Raft
+ 45    10129   Eason             Leah            PB     28   30               58    Breaking News
+ 47     9403   Russell           Zoe             CV     24   31               55    BC Quake Analysis
+ 47     9618   Toussaint         Vivica          DT     28   27               55    Cass Loki Cooked
+ 49     8392   Bai               Allen           AA     36   18               54    Fishing For Nick
+ 49     9575   Lai               Sophie          AA     42   12               54    Nick's Bubble Guppies
+ 51    10026   Chan              Matthew         JF     24   29               53    Sigh
+ 51     8931   He                Andy            AA     24   29               53    Nick's Bubble Guppies
+ 53     8226   Hymel             Therese         NO     34   18               52    Junior WPAGL CE INDIVIDUALS
+ 54     8015   Chen              Ethan           AA     24   27               51    Fishing For Nick
+ 54     8984   Parks             Raymond         DT     24   27               51    Cass Loki Cooked
+ 56    10118   Wijegunawardana   Nethuki         PB     22   27               49    Breaking News
+ 57     8476   Choi              Isabella        AA     32   16               48    Fishing For Nick
+ 58     8225   Hymel             Camille         NO     34   13               47    BC Individual JR Current
+ 58     9757   Singh             Jai             MA     30   17               47    Trade Warriors
+ 58     9922   Weaver            Elena           BE     20   27               47    BC Individual JR Current
+ 61     8738   Mick              Ellis           LP     36   10               46    Up For Grabs
+ 62    10259   Barnes            Chloe           LP     50   -5               45    Geopolitical Jokers
+ 63     8654   Rager             Brayden         BF     42    0               42    BC Quake Analysis
+ 63     9597   Murali            Kavin           AA     24   18               42    Fishing For Nick
+ 65    10501   Hutcherson        Tayvon          UM     24   16               40    Otters Raft
+ 65    10018   Chin              Tiffany         JF     36    4               40    Sigh
+ 65    10218   Harn              Luke            MA     44   -4               40    Mid-Termers
+ 68     8315   Keber             Mikenna         BE     28   11               39    BC Individual JR Current
+ 69     8190   Garcia            Ivan            DT     28   10               38    Cass Loki Cooked
+ 69    10176   Drosdow           Beau            HK     30    8               38    Geopolitical Jokers
+ 69     9611   Lewis             KaCi'           DT     20   18               38    Renaissance Jelly
+ 72    10435   Echols            Christopher     DT     32    5               37    Southeastern COPY
+ 72     8751   Smith             Kase            MO     34    3               37    Rejected Again
+ 74    10473   Manoj Kumar       Anjana          JF     22   13               35    Sigh
+                                                                                                 Page 2 of 7
+                               2026 AGLOA National Tournament
+                          Junior Division Current Events Standings as of 4/27/2026 12:49:42PM
+  75    9614   Murphy            Kamryn          DT     34   0                 34   Renaissance Jelly
+  75   10320   Spett             Julia           PB     28   6                 34   Breaking News
+  75   10500   Knight            Sunde           UM     34   0                 34   Otters Raft
+  75   10451   Grant             Aven            DT     32   2                 34   Renaissance Jelly
+  75    9811   Panella           Sophie          LP     34   0                 34   Trade Warriors
+  80   10178   Harris            Josh            HK     24   8                 32   Geopolitical Jokers
+  81   10180   Cromwell          Preston         HK     30   0                 30   Geopolitical Jokers
+  82   10442   Dixon             Summer          DT     16  13                 29   Cass Norse Code
+  83   10438   Travis            Darjay          DT     22   6                 28   Southeastern COPY
+  84   10177   Newbrough         Emily           HK     30  -3                 27   Geopolitical Jokers
+  85    8391   Kim               Chloe           AA     24   1                 25   Fishing For Nick
+  86    9733   Claypool          Peyton          KC     26  -5                 21   Rejected Again
+  87    8713   Kiser             Cody            KC     34 -14                 20   Rejected Again
+  88   10436   Echols            Mya             DT     18  -1                 17   Southeastern COPY
+  89    8437   Akbulut           Zeynep          PB     20  -4                 16   Junior WPAGL CE INDIVIDUALS
+  90    8975   Cao               Ella            JF     20  -6                 14   Sigh
+  91   10385   Zheng             Sophia          BE     20  -9                 11   BC Individual JR Current
+  92   10437   Phillips          Za'Layah        DT     18  -9                  9   Southeastern COPY
+  93   10434   Bryant-Bailey     Jordyn          DT     26 -18                  8   Southeastern COPY
+  94    8066   Mou               Aiden           CC                             0
+Section: A
+Rank     ID Team Name                                                         GEO  1   2           3       4 Total
+  1     584 Not like Palm Beach                                               PB 254 255                       509
+  2     200 Wooly Mice                                                        IU 240 213                       453
+  3     123 Mid-Termers                                                       ZZ 208 172                       380
+  4     383 Nick's Bubble Guppies                                             AA 198 172                       370
+  5     623 Cass Norse Code                                                   DT 190 176                       366
+  6     154 Up For Grabs                                                      WP 220 136                       356
+  7     353 BC Quake Analysis                                                 BE 212 117                       329
+  8     585 Breaking News                                                     PB 156 150                       306
+  9     622 Cass Loki Cooked                                                  DT 148 136                       284
+ 10     125 Trade Warriors                                                    ZZ 166 107                       273
+ 11     525 Otters Raft                                                       UM 182 84                        266
+ 12     628 Renaissance Jelly                                                 DT 170 89                        259
+ 13     201 Rejected Again                                                    IU 182 69                        251
+ 14     551 Sigh                                                              JF 134 94                        228
+ 15     155 Junior WPAGL CE INDIVIDUALS                                       ZZ 146 74                        220
+ 15     369 Fishing For Nick                                                  AA 140 80                        220
+ 17     124 Geopolitical Jokers                                               WP 164   8                       172
+ 18     347 BC Individual JR Current                                          ZZ 102 42                        144
+ 19     630 Southeastern COPY                                                 DT 116 -17                        99
+
+
+
+
+                                                                                                 Page 3 of 7
+

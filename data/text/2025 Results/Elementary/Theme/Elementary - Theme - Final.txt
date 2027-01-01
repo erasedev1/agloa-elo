@@ -1,0 +1,363 @@
+                          2025 AGLOA National Tournament
+                        Elementary Division Theme Standings as of 4/27/2025 9:33:18PM
+Section: A
+Rank     ID Team Name                                                     GEO       1     2     3           4 Total
+   1   4077 Home of the Brave                                             PB      174   258                     432
+   2   3968 MNCCS Kec Outs                                                CC      199   230                     429
+   3   4078 We the People                                                 PB      155   240                     395
+   4   3873 Living in the Blair House                                     IU      129   194                     323
+   5   3874 White House Winners                                           IU      114   192                     306
+   6   4013 Bunche/Chrysler The Mathematicians                            DT      117   172                     289
+   7   3844 Georgetown Greats                                             WP       74   214                     288
+   8   3712 BCAGL The Cherry Blossoms                                     BV       98   184                     282
+   9   3996 Northville Six Sevennn                                        NR       38   226                     264
+  10   3841 Logan Circle Crew                                             WP       61   200                     261
+  11   3997 Northville Sigma Alphas                                       NR       54   198                     252
+  12   3846 National Mall Marshalls                                       WP       70   172                     242
+  13   3713 BCAGL DC History Buffs                                        BV       69   162                     231
+  13   3842 Embassy Row Rulers                                            WP       64   167                     231
+  15   3837 PA Theme Combo                                                WP       47   182                     229
+  16   3843 Capitol Hill Hikers                                           WP       40   188                     228
+  17   4156 BCAGL The Federalists                                         BV       80   142                     222
+  18   3838 Foggy Bottom Friends                                          WP       64   156                     220
+  19   3709 BCAGL The Potomac Patriots                                    BV       51   162                     213
+  20   3840 Anacostia Army                                                WP       46   152                     198
+  21   3839 Adams Morgan Alliance                                         WP       13   178                     191
+  22   3847 Shaw Stewarts                                                 WP       54   132                     186
+  23   3999 U Snooze U Lose                                               UE       -7   186                     179
+  24   3716 BCAGL Independent EL Theme                                    BV       51   118                     169
+  25   4010 Bunche/Chrysler Lightning Bolts                               DT        7   146                     153
+  26   3706 BCAGL Monument Masters                                        BV       39   106                     145
+  27   3845 Dupont Circle Civilians                                       WP       14   104                     118
+  28   4079 DC Dudes                                                      PB       12    32                      44
+
+
+
+
+                                                                                              Page 1 of 6
+                                   2025 AGLOA National Tournament
+                                 Elementary Division Theme Standings as of 4/27/2025 9:33:18PM
+Rank     ID LAST                    FIRST              GEO    1    2      3     4 Total Team
+   1    8890   Chan                Katherine         PB    51    60               111   Home of the Brave
+   2    9321   Shi                 Gavin             CC    45    64               109   MNCCS Kec Outs
+   3    9219   Guiney              Willa             GC    47    56               103   Living in the Blair House
+   4   10107   Maram               Hasya Reddy       PB    36    64               100   Home of the Brave
+   5    9747   Strauss             Fritz             ML    41    54                95   Logan Circle Crew
+   6    9313   Liu                 Emma              CC    48    46                94   MNCCS Kec Outs
+   7   10102   Foldes              Alexander (AJ)    PB    38    54                92   We the People
+   7    9625   Whitfield           Kayode            DT    36    56                92   Bunche/Chrysler The Mathematicians
+   7    9929   Hendershot          Ethan             BE    52    40                92   BCAGL The Cherry Blossoms
+  10    9319   Tu                  Leo               CC    45    44                89   MNCCS Kec Outs
+  10   10110   Pandit              Kavya             PB    33    56                89   We the People
+  12    9315   Xu                  Annie             CC    43    44                87   MNCCS Kec Outs
+  13    9815   Keeling             Jackson           GV    33    52                85   White House Winners
+  13    9911   King                Kate              CC    23    62                85   BCAGL Independent EL Theme
+  15    9474   Sauveur             Matthew           PB    36    48                84   We the People
+  16    9742   Lortz               Brody             ML    45    34                79   Foggy Bottom Friends
+  17   10099   Bartolini           Micah             PB    39    38                77   We the People
+  18    9752   Workman             Henry             ML    24    52                76   Adams Morgan Alliance
+  19   10098   Barreca             Wyatt             PB    36    38                74   Home of the Brave
+  19   10106   Lubeski             Soleil            PB    30    44                74   Home of the Brave
+  21   10105   Kerper              Justin            PB    21    52                73   Home of the Brave
+  22    9907   Morrison            Kooper            NB    36    36                72   BCAGL DC History Buffs
+  23    9892   Kirchhof            Lillian           SV    21    50                71   Georgetown Greats
+  23    9443   Kwidis              Eleni             NB    19    52                71   BCAGL The Federalists
+  25    9790   Burks               Caden             AV    19    50                69   Georgetown Greats
+  26    9300   Gibb                Henry             HI    25    42                67   Living in the Blair House
+  26    9749   Tokarczyk           Stas              ML    21    46                67   PA Theme Combo
+  28    9982   Yan                 Ethan             NR    22    44                66   Northville Six Sevennn
+  28    9423   Jeffers             Grant             BE    28    38                66   BCAGL The Cherry Blossoms
+  28    9833   Kaskalavich         Naomi             FR    34    32                66   BCAGL The Federalists
+  31    9588   Jakka               Risha             NR    11    54                65   Northville Six Sevennn
+  32    9986   Kancharla           Yudhish           NR    14    50                64   Northville Sigma Alphas
+  32    9592   Ling                Beiyi             NR    14    50                64   Northville Six Sevennn
+  32    9788   Gassner             Wyatt             SH    36    28                64   BCAGL Independent EL Theme
+  35    9854   Patterson           Thomas            CV    15    48                63   BCAGL The Potomac Patriots
+  36    9899   Grider              Nora              SV    26    36                62   Embassy Row Rulers
+  36    9895   Hauck               Ella              SV    14    48                62   Capitol Hill Hikers
+  36    9902   Donaldson           Landon            SV    20    42                62   National Mall Marshalls
+  39    9781   Johns               Ethan             WM    29    32                61   White House Winners
+  39    9795   Joseph              Indigo            MS    29    32                61   Shaw Stewarts
+  41    9750   Webler              Charles           ML    14    46                60   Foggy Bottom Friends
+  41    9886   Kandipuppa          Anaya             SV    12    48                60   Logan Circle Crew
+  43    9717   Utz                 Isaiah            MN    14    44                58   National Mall Marshalls
+  44    9744   Parekh              Rohan             ML    13    44                57   PA Theme Combo
+  44    9768   Kramer              Diana             SR    21    36                57   White House Winners
+  46    9220   Verbois             Elise             GC    24    32                56   Living in the Blair House
+  46    9422   Bovalino            Evan              BE    18    38                56   BCAGL The Federalists
+  46    9621   Dinkins             Courtney          DT    30    26                56   Bunche/Chrysler The Mathematicians
+  46    9762   Sepos               Jacqueline        GV    20    36                56   Living in the Blair House
+  50    9984   Chitti              Shriyan           NR    13    42                55   Northville Sigma Alphas
+  51    9716   Elgohari            Adam              MN     6    48                54   Georgetown Greats
+  52   10113   Shah                Aria              PB     9    44                53   We the People
+  53    9903   Iesue               Lucas             SV     8    44                52   Capitol Hill Hikers
+  53    9983   Yendrapalli         Diya              NR    14    38                52   Northville Sigma Alphas
+  53    9180   Eshenbaugh          Dylan             ML    14    38                52   Anacostia Army
+  53    9827   Dengler             Jase              BF    16    36                52   BCAGL The Potomac Patriots
+  53   10040   Williamson          Mila              DT    18    34                52   Bunche/Chrysler The Mathematicians
+  53   10104   Kamal               Fayyad            PB    22    30                52   White House Winners
+  53    9898   Kazmarek            Ashlynn           SV     8    44                52   Capitol Hill Hikers
+  53    9866   Mayer               Luke              BX    16    36                52   BCAGL Monument Masters
+  61    9732   Bayer, Ella         NULL              KC     9    42                51   White House Winners
+  62    9841   Wilcox              Brentley          BL    10    40                50   BCAGL The Cherry Blossoms
+  62    9316   Xia                 Leo               CC    18    32                50   MNCCS Kec Outs
+  64    9796   Johnson             Xaria             MS    21    28                49   National Mall Marshalls
+  64    9737   Airuvelil           Roshan            ML    21    28                49   Foggy Bottom Friends
+  64   10041   Williamson          Mina              DT    21    28                49   Bunche/Chrysler The Mathematicians
+  64    9839   Madsen              James             ME     5    44                49   PA Theme Combo
+  68   10054   Asberry             Sylvester         UE     6    42                48   U Snooze U Lose
+  69    9890   Duggal              Japas             SV    13    34                47   Georgetown Greats
+  69    9718   Dombrowksi          Connor            MN    15    32                47   Georgetown Greats
+  71    9857   Jabaut-McDowell     Nora              AM    10    36                46   BCAGL DC History Buffs
+  72   10052   Parker              Jaiden            UE    12    32                44   U Snooze U Lose
+  72    9894   Komlos              Phoebe            SV    14    30                44   Embassy Row Rulers
+  72    9769   Violet              Rudy              HK    16    28                44   Dupont Circle Civilians
+                                                                                                      Page 2 of 6
+                               2025 AGLOA National Tournament
+                             Elementary Division Theme Standings as of 4/27/2025 9:33:18PM
+ 72   10109   Orejarena        Christopher       PB     12   32                 44   DC Dudes
+ 72    9904   Humphries        Addison           SV     14   30                 44   National Mall Marshalls
+ 72   10057   Knight           Jacob             UE     -6   50                 44   U Snooze U Lose
+ 78    9889   Roth             Jace              SV      8   35                 43   Embassy Row Rulers
+ 78    9738   Ding             Alexander         ML      7   36                 43   Anacostia Army
+ 78   10055   Able             Zoe               UE      9   34                 43   U Snooze U Lose
+ 81    9938   Jackson          Lyric             DT     20   22                 42   Bunche/Chrysler Lightning Bolts
+ 81    9985   Liu              Elaine            NR     12   30                 42   Northville Sigma Alphas
+ 83    9715   Johnson          Greta             MN      7   34                 41   Embassy Row Rulers
+ 83    9939   Johnson          Ameera            DT      3   38                 41   Bunche/Chrysler Lightning Bolts
+ 83    9753   Zhou             Jeffrey           ML      3   38                 41   Logan Circle Crew
+ 83    9897   Pattnaik         Adweta            SV      9   32                 41   Embassy Row Rulers
+ 83    9144   McElravy         Deklan            KC     13   28                 41   Living in the Blair House
+ 88    9774   Phillips         Austin            HK     18   22                 40   Shaw Stewarts
+ 88   10039   Thomas           Kacy              DT     12   28                 40   Bunche/Chrysler The Mathematicians
+ 90    9981   Gogna            Neil              NR      1   38                 39   Northville Sigma Alphas
+ 90    9745   Prosser          Liam              ML      9   30                 39   Anacostia Army
+ 92    9906   Godfrey          Connor            NB     10   28                 38   BCAGL DC History Buffs
+ 92    9834   Mattern          Isaac             FR      0   38                 38   BCAGL The Cherry Blossoms
+ 92    9919   Ramsey           Alex              BE      2   36                 38   BCAGL DC History Buffs
+ 95    9932   Sanders          Markus            RV      7   30                 37   BCAGL Monument Masters
+ 95    9442   Berger           Brooke            NB     11   26                 37   BCAGL DC History Buffs
+ 95    9741   Kadap            Jaden             ML     -3   40                 37   Adams Morgan Alliance
+ 98    9918   Baker            Addison           BX      8   28                 36   BCAGL The Cherry Blossoms
+ 98    9746   Stoner           Jack              ML     -4   40                 36   Adams Morgan Alliance
+100    9900   Vogan            Quinn             SV      5   30                 35   Capitol Hill Hikers
+100    9887   Mossor           Alyssa            SV     11   24                 35   Shaw Stewarts
+100    9581   Saichandran      Sia               NR     -1   36                 35   Northville Six Sevennn
+100    9751   Woodruff         James             ML      9   26                 35   Anacostia Army
+100    9148   Ewing            Teagan            HK      3   32                 35   Logan Circle Crew
+105    9590   Yang             Grace             NR     -8   42                 34   Northville Six Sevennn
+105    9885   Johns            Lily              SV      2   32                 34   Dupont Circle Civilians
+105    9713   Zeiler           Vincent           MN      2   32                 34   Dupont Circle Civilians
+108    9856   Harmon           Wyatt             AM      7   26                 33   BCAGL The Potomac Patriots
+108    9867   Brubaker         Lydia             BX      1   32                 33   BCAGL The Potomac Patriots
+110    9940   King             Carlos            DT     -6   38                 32   Bunche/Chrysler Lightning Bolts
+110    9409   Courteau         Brooklynn         BE     12   20                 32   BCAGL The Potomac Patriots
+112    9770   Perri            Rosalie           HK      9   22                 31   PA Theme Combo
+113    9888   Schwartz         Reed              SV      2   28                 30   Logan Circle Crew
+114    9748   Tedesco          Dominic           ML      7   22                 29   Anacostia Army
+114    9883   Hewlett          Jack              SV     -1   30                 29   Shaw Stewarts
+114    9862   Hustead          Johannah          AM     13   16                 29   BCAGL Monument Masters
+114    9896   Pallikkattil     Akshaye           SV      1   28                 29   National Mall Marshalls
+118    9901   Fleeher          Gavin             SV      5   22                 27   Capitol Hill Hikers
+118    9819   Tate             Cameron           BF      3   24                 27   BCAGL Monument Masters
+120    9739   Dobbins          Arthur            ML     -2   28                 26   Adams Morgan Alliance
+121    9882   Budney           Max               SV     -1   26                 25   PA Theme Combo
+122    9413   Cothen           Margie            BE     10   12                 22   BCAGL The Federalists
+123    9181   Evan             Garren            ML     -3   24                 21   Shaw Stewarts
+123    9743   Milburn          Kyle              ML     -5   26                 21   Foggy Bottom Friends
+125    9414   Hale             Xavier            BE     -8   28                 20   BCAGL Independent EL Theme
+126    9624   McCall           Brendan           DT     -5   24                 19   Bunche/Chrysler Lightning Bolts
+126   10042   Wilborn          Cayla             DT     -5   24                 19   Bunche/Chrysler Lightning Bolts
+128    9740   Dutta            Aadit             ML     -2   18                 16   Adams Morgan Alliance
+129    9755   Dunbar           William           ML    -11   22                 11   Foggy Bottom Friends
+130    9823   Baumgartel       Maddox            BF     -1    8                  7   BCAGL The Federalists
+131    9884   Estock           Hailey            SV     -6   12                  6   Dupont Circle Civilians
+132    9941   Berhanu          Joseph            AA                              0
+132   10056   Horne            Lyric             UE    -28   28                  0   U Snooze U Lose
+
+
+
+
+                                                                                                   Page 3 of 6
+                          2025 AGLOA National Tournament
+                        Elementary Division Theme Standings as of 4/27/2025 9:33:18PM
+Section: A
+Rank     ID Team Name                                                     GEO       1     2     3           4 Total
+   1   4077 Home of the Brave                                             PB      174   258                     432
+   2   3968 MNCCS Kec Outs                                                CC      199   230                     429
+   3   4078 We the People                                                 PB      155   240                     395
+   4   3873 Living in the Blair House                                     IU      129   194                     323
+   5   3874 White House Winners                                           IU      114   192                     306
+   6   4013 Bunche/Chrysler The Mathematicians                            DT      117   172                     289
+   7   3844 Georgetown Greats                                             WP       74   214                     288
+   8   3712 BCAGL The Cherry Blossoms                                     BV       98   184                     282
+   9   3996 Northville Six Sevennn                                        NR       38   226                     264
+  10   3841 Logan Circle Crew                                             WP       61   200                     261
+  11   3997 Northville Sigma Alphas                                       NR       54   198                     252
+  12   3846 National Mall Marshalls                                       WP       70   172                     242
+  13   3713 BCAGL DC History Buffs                                        BV       69   162                     231
+  13   3842 Embassy Row Rulers                                            WP       64   167                     231
+  15   3837 PA Theme Combo                                                WP       47   182                     229
+  16   3843 Capitol Hill Hikers                                           WP       40   188                     228
+  17   4156 BCAGL The Federalists                                         BV       80   142                     222
+  18   3838 Foggy Bottom Friends                                          WP       64   156                     220
+  19   3709 BCAGL The Potomac Patriots                                    BV       51   162                     213
+  20   3840 Anacostia Army                                                WP       46   152                     198
+  21   3839 Adams Morgan Alliance                                         WP       13   178                     191
+  22   3847 Shaw Stewarts                                                 WP       54   132                     186
+  23   3999 U Snooze U Lose                                               UE       -7   186                     179
+  24   3716 BCAGL Independent EL Theme                                    BV       51   118                     169
+  25   4010 Bunche/Chrysler Lightning Bolts                               DT        7   146                     153
+  26   3706 BCAGL Monument Masters                                        BV       39   106                     145
+  27   3845 Dupont Circle Civilians                                       WP       14   104                     118
+  28   4079 DC Dudes                                                      PB       12    32                      44
+
+
+
+
+                                                                                              Page 4 of 6
+                                   2025 AGLOA National Tournament
+                                 Elementary Division Theme Standings as of 4/27/2025 9:33:18PM
+Rank     ID LAST                    FIRST              GEO    1    2      3     4 Total Team
+   1    8890   Chan                Katherine         PB    51    60               111   Home of the Brave
+   2    9321   Shi                 Gavin             CC    45    64               109   MNCCS Kec Outs
+   3    9219   Guiney              Willa             GC    47    56               103   Living in the Blair House
+   4   10107   Maram               Hasya Reddy       PB    36    64               100   Home of the Brave
+   5    9747   Strauss             Fritz             ML    41    54                95   Logan Circle Crew
+   6    9313   Liu                 Emma              CC    48    46                94   MNCCS Kec Outs
+   7   10102   Foldes              Alexander (AJ)    PB    38    54                92   We the People
+   7    9625   Whitfield           Kayode            DT    36    56                92   Bunche/Chrysler The Mathematicians
+   7    9929   Hendershot          Ethan             BE    52    40                92   BCAGL The Cherry Blossoms
+  10    9319   Tu                  Leo               CC    45    44                89   MNCCS Kec Outs
+  10   10110   Pandit              Kavya             PB    33    56                89   We the People
+  12    9315   Xu                  Annie             CC    43    44                87   MNCCS Kec Outs
+  13    9815   Keeling             Jackson           GV    33    52                85   White House Winners
+  13    9911   King                Kate              CC    23    62                85   BCAGL Independent EL Theme
+  15    9474   Sauveur             Matthew           PB    36    48                84   We the People
+  16    9742   Lortz               Brody             ML    45    34                79   Foggy Bottom Friends
+  17   10099   Bartolini           Micah             PB    39    38                77   We the People
+  18    9752   Workman             Henry             ML    24    52                76   Adams Morgan Alliance
+  19   10098   Barreca             Wyatt             PB    36    38                74   Home of the Brave
+  19   10106   Lubeski             Soleil            PB    30    44                74   Home of the Brave
+  21   10105   Kerper              Justin            PB    21    52                73   Home of the Brave
+  22    9907   Morrison            Kooper            NB    36    36                72   BCAGL DC History Buffs
+  23    9892   Kirchhof            Lillian           SV    21    50                71   Georgetown Greats
+  23    9443   Kwidis              Eleni             NB    19    52                71   BCAGL The Federalists
+  25    9790   Burks               Caden             AV    19    50                69   Georgetown Greats
+  26    9300   Gibb                Henry             HI    25    42                67   Living in the Blair House
+  26    9749   Tokarczyk           Stas              ML    21    46                67   PA Theme Combo
+  28    9982   Yan                 Ethan             NR    22    44                66   Northville Six Sevennn
+  28    9423   Jeffers             Grant             BE    28    38                66   BCAGL The Cherry Blossoms
+  28    9833   Kaskalavich         Naomi             FR    34    32                66   BCAGL The Federalists
+  31    9588   Jakka               Risha             NR    11    54                65   Northville Six Sevennn
+  32    9986   Kancharla           Yudhish           NR    14    50                64   Northville Sigma Alphas
+  32    9592   Ling                Beiyi             NR    14    50                64   Northville Six Sevennn
+  32    9788   Gassner             Wyatt             SH    36    28                64   BCAGL Independent EL Theme
+  35    9854   Patterson           Thomas            CV    15    48                63   BCAGL The Potomac Patriots
+  36    9899   Grider              Nora              SV    26    36                62   Embassy Row Rulers
+  36    9895   Hauck               Ella              SV    14    48                62   Capitol Hill Hikers
+  36    9902   Donaldson           Landon            SV    20    42                62   National Mall Marshalls
+  39    9781   Johns               Ethan             WM    29    32                61   White House Winners
+  39    9795   Joseph              Indigo            MS    29    32                61   Shaw Stewarts
+  41    9750   Webler              Charles           ML    14    46                60   Foggy Bottom Friends
+  41    9886   Kandipuppa          Anaya             SV    12    48                60   Logan Circle Crew
+  43    9717   Utz                 Isaiah            MN    14    44                58   National Mall Marshalls
+  44    9744   Parekh              Rohan             ML    13    44                57   PA Theme Combo
+  44    9768   Kramer              Diana             SR    21    36                57   White House Winners
+  46    9220   Verbois             Elise             GC    24    32                56   Living in the Blair House
+  46    9422   Bovalino            Evan              BE    18    38                56   BCAGL The Federalists
+  46    9621   Dinkins             Courtney          DT    30    26                56   Bunche/Chrysler The Mathematicians
+  46    9762   Sepos               Jacqueline        GV    20    36                56   Living in the Blair House
+  50    9984   Chitti              Shriyan           NR    13    42                55   Northville Sigma Alphas
+  51    9716   Elgohari            Adam              MN     6    48                54   Georgetown Greats
+  52   10113   Shah                Aria              PB     9    44                53   We the People
+  53    9903   Iesue               Lucas             SV     8    44                52   Capitol Hill Hikers
+  53    9983   Yendrapalli         Diya              NR    14    38                52   Northville Sigma Alphas
+  53    9180   Eshenbaugh          Dylan             ML    14    38                52   Anacostia Army
+  53    9827   Dengler             Jase              BF    16    36                52   BCAGL The Potomac Patriots
+  53   10040   Williamson          Mila              DT    18    34                52   Bunche/Chrysler The Mathematicians
+  53   10104   Kamal               Fayyad            PB    22    30                52   White House Winners
+  53    9898   Kazmarek            Ashlynn           SV     8    44                52   Capitol Hill Hikers
+  53    9866   Mayer               Luke              BX    16    36                52   BCAGL Monument Masters
+  61    9732   Bayer, Ella         NULL              KC     9    42                51   White House Winners
+  62    9841   Wilcox              Brentley          BL    10    40                50   BCAGL The Cherry Blossoms
+  62    9316   Xia                 Leo               CC    18    32                50   MNCCS Kec Outs
+  64    9796   Johnson             Xaria             MS    21    28                49   National Mall Marshalls
+  64    9737   Airuvelil           Roshan            ML    21    28                49   Foggy Bottom Friends
+  64   10041   Williamson          Mina              DT    21    28                49   Bunche/Chrysler The Mathematicians
+  64    9839   Madsen              James             ME     5    44                49   PA Theme Combo
+  68   10054   Asberry             Sylvester         UE     6    42                48   U Snooze U Lose
+  69    9890   Duggal              Japas             SV    13    34                47   Georgetown Greats
+  69    9718   Dombrowksi          Connor            MN    15    32                47   Georgetown Greats
+  71    9857   Jabaut-McDowell     Nora              AM    10    36                46   BCAGL DC History Buffs
+  72   10052   Parker              Jaiden            UE    12    32                44   U Snooze U Lose
+  72    9894   Komlos              Phoebe            SV    14    30                44   Embassy Row Rulers
+  72    9769   Violet              Rudy              HK    16    28                44   Dupont Circle Civilians
+                                                                                                      Page 5 of 6
+                               2025 AGLOA National Tournament
+                             Elementary Division Theme Standings as of 4/27/2025 9:33:18PM
+ 72   10109   Orejarena        Christopher       PB     12   32                 44   DC Dudes
+ 72    9904   Humphries        Addison           SV     14   30                 44   National Mall Marshalls
+ 72   10057   Knight           Jacob             UE     -6   50                 44   U Snooze U Lose
+ 78    9889   Roth             Jace              SV      8   35                 43   Embassy Row Rulers
+ 78    9738   Ding             Alexander         ML      7   36                 43   Anacostia Army
+ 78   10055   Able             Zoe               UE      9   34                 43   U Snooze U Lose
+ 81    9938   Jackson          Lyric             DT     20   22                 42   Bunche/Chrysler Lightning Bolts
+ 81    9985   Liu              Elaine            NR     12   30                 42   Northville Sigma Alphas
+ 83    9715   Johnson          Greta             MN      7   34                 41   Embassy Row Rulers
+ 83    9939   Johnson          Ameera            DT      3   38                 41   Bunche/Chrysler Lightning Bolts
+ 83    9753   Zhou             Jeffrey           ML      3   38                 41   Logan Circle Crew
+ 83    9897   Pattnaik         Adweta            SV      9   32                 41   Embassy Row Rulers
+ 83    9144   McElravy         Deklan            KC     13   28                 41   Living in the Blair House
+ 88    9774   Phillips         Austin            HK     18   22                 40   Shaw Stewarts
+ 88   10039   Thomas           Kacy              DT     12   28                 40   Bunche/Chrysler The Mathematicians
+ 90    9981   Gogna            Neil              NR      1   38                 39   Northville Sigma Alphas
+ 90    9745   Prosser          Liam              ML      9   30                 39   Anacostia Army
+ 92    9906   Godfrey          Connor            NB     10   28                 38   BCAGL DC History Buffs
+ 92    9834   Mattern          Isaac             FR      0   38                 38   BCAGL The Cherry Blossoms
+ 92    9919   Ramsey           Alex              BE      2   36                 38   BCAGL DC History Buffs
+ 95    9932   Sanders          Markus            RV      7   30                 37   BCAGL Monument Masters
+ 95    9442   Berger           Brooke            NB     11   26                 37   BCAGL DC History Buffs
+ 95    9741   Kadap            Jaden             ML     -3   40                 37   Adams Morgan Alliance
+ 98    9918   Baker            Addison           BX      8   28                 36   BCAGL The Cherry Blossoms
+ 98    9746   Stoner           Jack              ML     -4   40                 36   Adams Morgan Alliance
+100    9900   Vogan            Quinn             SV      5   30                 35   Capitol Hill Hikers
+100    9887   Mossor           Alyssa            SV     11   24                 35   Shaw Stewarts
+100    9581   Saichandran      Sia               NR     -1   36                 35   Northville Six Sevennn
+100    9751   Woodruff         James             ML      9   26                 35   Anacostia Army
+100    9148   Ewing            Teagan            HK      3   32                 35   Logan Circle Crew
+105    9590   Yang             Grace             NR     -8   42                 34   Northville Six Sevennn
+105    9885   Johns            Lily              SV      2   32                 34   Dupont Circle Civilians
+105    9713   Zeiler           Vincent           MN      2   32                 34   Dupont Circle Civilians
+108    9856   Harmon           Wyatt             AM      7   26                 33   BCAGL The Potomac Patriots
+108    9867   Brubaker         Lydia             BX      1   32                 33   BCAGL The Potomac Patriots
+110    9940   King             Carlos            DT     -6   38                 32   Bunche/Chrysler Lightning Bolts
+110    9409   Courteau         Brooklynn         BE     12   20                 32   BCAGL The Potomac Patriots
+112    9770   Perri            Rosalie           HK      9   22                 31   PA Theme Combo
+113    9888   Schwartz         Reed              SV      2   28                 30   Logan Circle Crew
+114    9748   Tedesco          Dominic           ML      7   22                 29   Anacostia Army
+114    9883   Hewlett          Jack              SV     -1   30                 29   Shaw Stewarts
+114    9862   Hustead          Johannah          AM     13   16                 29   BCAGL Monument Masters
+114    9896   Pallikkattil     Akshaye           SV      1   28                 29   National Mall Marshalls
+118    9901   Fleeher          Gavin             SV      5   22                 27   Capitol Hill Hikers
+118    9819   Tate             Cameron           BF      3   24                 27   BCAGL Monument Masters
+120    9739   Dobbins          Arthur            ML     -2   28                 26   Adams Morgan Alliance
+121    9882   Budney           Max               SV     -1   26                 25   PA Theme Combo
+122    9413   Cothen           Margie            BE     10   12                 22   BCAGL The Federalists
+123    9181   Evan             Garren            ML     -3   24                 21   Shaw Stewarts
+123    9743   Milburn          Kyle              ML     -5   26                 21   Foggy Bottom Friends
+125    9414   Hale             Xavier            BE     -8   28                 20   BCAGL Independent EL Theme
+126    9624   McCall           Brendan           DT     -5   24                 19   Bunche/Chrysler Lightning Bolts
+126   10042   Wilborn          Cayla             DT     -5   24                 19   Bunche/Chrysler Lightning Bolts
+128    9740   Dutta            Aadit             ML     -2   18                 16   Adams Morgan Alliance
+129    9755   Dunbar           William           ML    -11   22                 11   Foggy Bottom Friends
+130    9823   Baumgartel       Maddox            BF     -1    8                  7   BCAGL The Federalists
+131    9884   Estock           Hailey            SV     -6   12                  6   Dupont Circle Civilians
+132    9941   Berhanu          Joseph            AA                              0
+132   10056   Horne            Lyric             UE    -28   28                  0   U Snooze U Lose
+
+
+
+
+                                                                                                   Page 6 of 6
+

@@ -1,0 +1,703 @@
+                      2026 AGLOA National Tournament
+                      Middle Division On-Sets Standings as of 4/26/2026 8:21:41AM
+Section: A
+Rank     ID Team Name                                                 GEO     1      2    3       4 Total
+  1     488 MNCCS Zesty Besties                                       CC     24     28   26      26   104
+  2      11 What's the Worst That Could Happen?                       NO     22     27   26      24    99
+  3     546 The Flying Pigs                                           JF     26     19   23      27    95
+  4     635 Northville Scubas                                         NR     27     24   20      23    94
+  5     508 Lions Pride                                               UM     21     21   24      21    87
+  6     625 FLICS Pop Rocks                                           DT     12     21   18      19    70
+  7     385 The Unstoppables                                          PH     16     19   14      12    61
+  8     147 On the Clock                                              ZZ     16     10   13      14    53
+  9     148 WPAGL MID OS INDIVIDUALS                                  ZZ     12      7   12      10    41
+
+Section: B
+Rank     ID Team Name                                                 GEO      1     2    3       4 Total
+  1     634 Northville Sea Pickles                                    NR      25    29   29      25   108
+  2     377 AG Anunoby                                                AA      25    27   25      24   101
+  3     545 Team Zhang                                                JF      24    23   28      22    97
+  4     150 Nulling Our Options                                       ZZ      25    16   17      19    77
+  5      13 Adrian Owes Us 5 Bucks                                    NO      15    20   24      16    75
+  6     217 Team Pencilvania                                          IU      22    16   14      19    71
+  7     624 Clippert Southwest Eagles                                 DT      16    19   13      22    70
+  8     626 FLICS Cinnamon Sticks                                     DT      12    17   13      22    64
+  9     163 We Are Very Smart                                         PH      16    13   17      11    57
+
+Section: C
+Rank     ID Team Name                                                 GEO      1     2    3       4 Total
+  1     376 LeAcademic James                                          AA      28    24   29      29   110
+  2     436 Strawberry Prop Tarts                                     SB      26    24   24      27   101
+  3     218 Uncrustables                                              IU      21    29   22      25    97
+  4     516 Goat Tribe                                                UM      22    21   21      24    88
+  5     118 State of the Unions                                       ZZ      21    19   15      20    75
+  6     547 Dubai Chewy Cookies                                       JF      20    17   22      14    73
+  6     627 Munger Ibuprofen                                          DT      21    20   18      14    73
+  8     515 Bates S.H.I.E.L.D                                         DT      11    16   16      17    60
+
+Section: D
+Rank     ID Team Name                                                 GEO      1     2    3       4 Total
+  1     487 MNCCS Flubbery Five                                       CC      28    29   23      29   109
+  2     378 Genuine Team Name                                         AA      25    22   26      24    97
+  3      12 Masters of the AG V                                       NO      23    25   26      22    96
+  4     216 Super Cool Onsets Name                                    IU      24    22   18      22    86
+  5     544 Red Jackets'                                              DT      20    16   25      18    79
+  6     646 Northville Loki Groot                                     ZZ      20    25   16      17    78
+  7     548 D-Jetz                                                    JF      15    16   17      19    67
+  8     149 Universal                                                 ZZ      15    15   14      18    62
+
+
+
+
+                                                                                         Page 1 of 12
+                             2026 AGLOA National Tournament
+                            Middle Division On-Sets Standings as of 4/26/2026 8:21:41AM
+Rank     ID LAST                FIRST            GEO    1    2     3     4 Total Team
+  1     8794   Xie                Ella          CC     6    6    6    6     24   MNCCS Flubbery Five
+  1     8777   Cao                Callie        CC     6    6    6    6     24   MNCCS Zesty Besties
+  1     9723   Rivenburgh         Marie         NO     6    6    6    6     24   What's the Worst That Could Happen?
+  1     8999   Geng               Landen        NR     6    6    6    6     24   Northville Sea Pickles
+  1     8927   Sivaramakrishnan   Siddharth     AA     6    6    6    6     24   LeAcademic James
+  1    10515   Kancharla          Yudhish       NR     6    6    6    6     24   Northville Sea Pickles
+  7    10032   Capstick           Jonah         SB     6    6    5    6     23   Strawberry Prop Tarts
+  7     8111   McMullin           Jack          SB     5    6    6    6     23   Strawberry Prop Tarts
+  7     8926   Sharma             Vihaan        AA     5    6    6    6     23   LeAcademic James
+  7     9311   Wu                 Joy           NR     6    5    6    6     23   Northville Sea Pickles
+  7     9541   Xu                 Jennifer      JF     5    6    6    6     23   Team Zhang
+ 12     8784   Ma                 George        CC     6    5    5    6     22   MNCCS Flubbery Five
+ 12    10484   Yang               Vincent       JF     6    4    6    6     22   The Flying Pigs
+ 12    10519   Jakka              Risha         NR     6    4    6    6     22   Northville Scubas
+ 12     8775   Bai                Chloe         CC     6    6    5    5     22   MNCCS Flubbery Five
+ 12    10003   Kesington          Sydney        UM     5    6    5    6     22   Goat Tribe
+ 12     8825   Wible              Matthew       HI     6    6    6    4     22   Uncrustables
+ 12     9590   Yang               Grace         NR     6    6    4    6     22   Northville Scubas
+ 12    10416   Barden Jr.         Charles       UM     6    6    6    4     22   Lions Pride
+ 12    10373   Chen               Luca          AA     4    6    6    6     22   Genuine Team Name
+ 12    10015   Pratt              Leo           JF     4    6    6    6     22   The Flying Pigs
+ 12     9319   Tu                 Leo           CC     6    6    6    4     22   MNCCS Zesty Besties
+ 23     8928   Chowdhury          Priyam        AA     6    3    6    6     21   LeAcademic James
+ 23     9289   Stein              Elliot        NO     6    6    5    4     21   Masters of the AG V
+ 23     8925   Lee                Jaeyoung      AA     6    4    5    6     21   LeAcademic James
+ 23     9956   Subbu Arumugam     Jyothsana     AA     5    5    6    5     21   LeAcademic James
+ 23     9540   Ashad              Saffat        JF     6    6    4    5     21   Team Zhang
+ 23     8791   Wu                 Brian         CC     4    6    5    6     21   MNCCS Flubbery Five
+ 23     9727   Bergman            Raymond       NO     6    5    6    4     21   Masters of the AG V
+ 23     8782   Kou                Jessica       CC     3    6    6    6     21   MNCCS Zesty Besties
+ 23     9725   Neill              Claire        NO     6    6    6    3     21   What's the Worst That Could Happen?
+ 23     9548   Bastoe             Micah         SB     6    5    6    4     21   Strawberry Prop Tarts
+ 23    10372   Dong               Shuhao        AA     5    4    6    6     21   Genuine Team Name
+ 23    10406   Ashida             Daniel        AA     5    6    6    4     21   AG Anunoby
+ 23    10009   Wu                 Elaine        AA     6    6    4    5     21   AG Anunoby
+ 36     9953   Chen               Alex          AA     5    6    5    4     20   AG Anunoby
+ 36     8790   Wang               Brian         CC     6    6    2    6     20   MNCCS Zesty Besties
+ 36     9964   Wasnik             Ishaan        AA     3    6    6    5     20   AG Anunoby
+ 36     8789   Tang               Sophie        CC     6    6    2    6     20   MNCCS Flubbery Five
+ 36     8206   Bartlett           Lucie         NO     4    4    6    6     20   What's the Worst That Could Happen?
+ 36     9581   Saichandran        Sia           NR     6    6    4    4     20   Northville Scubas
+ 36    10513   Hassouna           Shadi         NR     4    6    5    5     20   Northville Loki Groot
+ 36     9849   Habel              Eva           MO     6    4    4    6     20   Super Cool Onsets Name
+ 36     9287   Kirchem            Charles       NO     6    6    6    2     20   Masters of the AG V
+ 36     9594   Rawlings           Miles         UM     2    6    6    6     20   Lions Pride
+ 36     9294   Saquet             Veronica      NO     4    6    4    6     20   What's the Worst That Could Happen?
+ 36     9952   Lu                 Alexander     AA     6    6    6    2     20   Genuine Team Name
+ 36     8136   Lowry              Kaleb         HI     2    6    6    6     20   Uncrustables
+ 36     9371   Phillips           Max           SR     5    6    5    4     20   Super Cool Onsets Name
+ 50     8826   Wible              Ryan          HI     6    6    4    3     19   Uncrustables
+ 50    10520   Liang              Jack          NR     6    6    4    3     19   Northville Scubas
+ 50    10085   Posadas            Andrew        DT     4    6    6    3     19   Munger Ibuprofen
+ 50     9461   Fu                 Emma          AA     6    3    4    6     19   AG Anunoby
+ 50     9539   Henry              Samuel        JF     6    3    4    6     19   The Flying Pigs
+ 50    10426   Hall               Elgin         DT     4    4    6    5     19   Red Jackets'
+ 50     8559   Gutierrez          Edgar         DT     5    6    2    6     19   Clippert Southwest Eagles
+ 50     9652   Rodriguez          Sarai         DT     4    5    5    5     19   Munger Ibuprofen
+ 50     9583   Nagoji             Eshaan        NR     5    6    5    3     19   Northville Sea Pickles
+ 50    10017   Paragi             Adhrit        JF     4    5    6    4     19   Team Zhang
+ 60    10016   Pattam             Roshan        JF     5    2    6    5     18   Team Zhang
+ 60     9744   Parekh             Rohan         ML     6    5    2    5     18   Nulling Our Options
+ 60     9285   Jones              Langston      NO     2    6    4    6     18   Masters of the AG V
+ 60    10048   Pitt               Zendayah      DT     3    5    4    6     18   FLICS Pop Rocks
+ 60     9625   Whitfield          Kayode        DT     6    3    5    4     18   Red Jackets'
+ 60     8998   Patel              Vindhya       NR     2    6    6    4     18   Northville Sea Pickles
+ 60     9878   Collar             Xander        HI     2    6    4    6     18   Uncrustables
+ 60     9298   Raatz              Owen          HI     5    5    2    6     18   Uncrustables
+ 68    10462   Chen               Ethan         JF     3    4    4    6     17   D-Jetz
+ 68     9350   Fry-Stutzman       Cylas         LV     3    6    4    4     17   Super Cool Onsets Name
+ 68     9219   Guiney             Willa         GC     5    6    2    4     17   Team Pencilvania
+ 68    10459   Johnson            Alexandria    UM     4    4    5    4     17   Goat Tribe
+ 68    10465   Edwards            Jasper        JF     4    4    5    4     17   Dubai Chewy Cookies
+ 68     9355   Ettiene            Athaliah      MA     6    3    2    6     17   Nulling Our Options
+ 68    10006   Galloway           Tristan       UM     6    2    5    4     17   Goat Tribe
+                                                                                              Page 2 of 12
+                              2026 AGLOA National Tournament
+                              Middle Division On-Sets Standings as of 4/26/2026 8:21:41AM
+ 68    8765   kaye                brennan         SV     6    4    2    5     17   State of the Unions
+ 68   10412   Kass                Curtis          SB     4    5    2    6     17   Strawberry Prop Tarts
+ 68    9549   Bauer               Tyler           SB     5    2    5    5     17   Strawberry Prop Tarts
+ 68   10332   Dietzway            Collin          NO     5    6    4    2     17   Adrian Owes Us 5 Bucks
+ 68    9460   Giddu               Rohit           AA     4    2    6    5     17   Genuine Team Name
+ 68    9316   Xia                 Leo             CC     3    4    6    4     17   MNCCS Zesty Besties
+ 68   10374   Yuan                Audrey          AA     6    4    2    5     17   Genuine Team Name
+ 68    9228   Schandelmeier       Paige           BU     5    2    4    6     17   Team Pencilvania
+ 83   10504   Little              Levi            UM     4    2    6    4     16   Lions Pride
+ 83    8666   Tustin              Alexander       SR     5    4    3    4     16   Team Pencilvania
+ 83   10019   Muralidhar          Dhyuti          JF     4    4    6    2     16   Team Zhang
+ 83   10007   Moss                Baleigh         UM     3    5    2    6     16   Goat Tribe
+ 83   10474   Mohieldin           Sayid           JF     2    6    6    2     16   Dubai Chewy Cookies
+ 83    9071   Wiggins             Trip            NO     3    2    5    6     16   Masters of the AG V
+ 83   10472   Liu                 Tony            JF     2    3    6    5     16   D-Jetz
+ 83   10004   Dixon               Letron          UM     4    4    4    4     16   Goat Tribe
+ 83    9621   Dinkins             Courtney        DT     6    2    5    3     16   Red Jackets'
+ 83   10331   Gibson              Adrian          NO     4    3    5    4     16   Adrian Owes Us 5 Bucks
+ 83    9903   Iesue               Lucas           SV     6    4    4    2     16   Nulling Our Options
+ 83   10517   Parikh              Tirtha          NR     4    6    4    2     16   Northville Loki Groot
+ 83   10514   Thomas              Daniel          NR     3    3    4    6     16   Northville Loki Groot
+ 83    9726   Steger              Samantha        NO     2    3    6    5     16   Adrian Owes Us 5 Bucks
+ 83   10502   Granger             Aubrey          UM     6    4    3    3     16   Lions Pride
+ 83   10481   Tender              Nicholas        JF     4    4    3    5     16   The Flying Pigs
+ 83   10014   Zhang               Aaron           JF     6    2    4    4     16   The Flying Pigs
+ 83   10476   Paragi              Rutu            JF     6    2    4    4     16   Dubai Chewy Cookies
+101   10330   Galey               Felix           NO     2    4    6    3     15   Adrian Owes Us 5 Bucks
+101    9046   Slinin              Ellie           PH     5    3    5    2     15   We Are Very Smart
+101    8764   Sbrolla             Alexander       SV     6    2    3    4     15   State of the Unions
+101   10053   Bell                Aubrie          DT     3    4    2    6     15   FLICS Cinnamon Sticks
+101   10268   Beichner            Drake           SR     6    3    2    4     15   Super Cool Onsets Name
+101   10222   Muvvala             Modak           MA     5    4    2    4     15   State of the Unions
+101   10448   Johnson             Davon           DT     3    3    5    4     15   FLICS Pop Rocks
+101   10445   Jones               Emily           DT     3    4    2    6     15   FLICS Cinnamon Sticks
+101    9935   Glasker             Jzar            DT     3    4    4    4     15    Bates S.H.I.E.L.D
+101    9172   Swope               Cameron         SV     5    2    4    4     15   Nulling Our Options
+111   10181   Naughton            Keegan          HK     3    2    3    6     14   Universal
+111    9789   Santucci            Max             AV     6    2    4    2     14   WPAGL MID OS INDIVIDUALS
+111   10050   Muhammad            Samiyah         DT     2    5    4    3     14   FLICS Pop Rocks
+111   10516   Kaza                Guhan           NR     3    4    3    4     14   Northville Loki Groot
+111   10360   Mudedla             Lipika          PH     4    5    3    2     14   The Unstoppables
+111    8990   McCoy               Michael         DT     2    5    4    3     14   Clippert Southwest Eagles
+111   10020   Rajesh              Ananya          JF     4    3    5    2     14   Dubai Chewy Cookies
+111   10210   Lewandoski          Connor          MN     2    3    4    5     14   State of the Unions
+111    9622   Howard              Mekhi           DT     2    4    6    2     14   Red Jackets'
+111    8992   Montaivo            Angel           DT     4    2    3    5     14   Clippert Southwest Eagles
+111    9885   Johns               Lily            SV     2    6    4    2     14   State of the Unions
+111    9156   Kim                 Vincent         MN     2    4    4    4     14   Universal
+111    9814   Connors             Aubrey          BU     4    3    5    2     14   WPAGL MID OS INDIVIDUALS
+111    9290   Davis               Henry           NO     2    5    4    3     14   What's the Worst That Could Happen?
+111    9349   Becki               Anderson        LV     4    3    3    4     14   Super Cool Onsets Name
+111    9634   Urbina              Matthew         DT     3    4    2    5     14   Clippert Southwest Eagles
+111    9042   Tonda               Sara            PH     4    4    4    2     14   The Unstoppables
+128    9043   Brantley            Morgan          PH     4    2    5    2     13   We Are Very Smart
+128   10290   Stagnaro            Melia           BU     2    2    3    6     13   WPAGL MID OS INDIVIDUALS
+128   10447   Bronaugh            Ava             DT     2    2    3    6     13   FLICS Cinnamon Sticks
+128   10206   Rigatti             Miles           ML     2    2    4    5     13   On the Clock
+128   10503   Rosa                Ariel           UM     3    3    3    4     13   Lions Pride
+128   10418   Butler              Vernon          DT     2    4    2    5     13    Bates S.H.I.E.L.D
+128   10432   Parham              Jeremiah        DT     5    4    2    2     13   Munger Ibuprofen
+135   10422   Pitts               Sarah           DT     2    2    4    4     12    Bates S.H.I.E.L.D
+135    9624   McCall              Brendan         DT     2    3    3    4     12   Red Jackets'
+135    8778   Cao                 Rosie           CC     6    6               12   Northville Loki Groot
+135   10505   Mbah                Ava             DT     2    4    2    4     12   FLICS Pop Rocks
+135   10478   Rana                Zaenab          JF     3    4    3    2     12   D-Jetz
+135    9044   White               Allie           PH     3    4    2    3     12   The Unstoppables
+135   10021   Yu                  Zhiming         JF     3    3    2    4     12   D-Jetz
+135    9886   Kandikuppa          Anaya           SV     4    3    3    2     12   Universal
+143   10433   Reyes               Diego           DT     4    2    3    2     11   Munger Ibuprofen
+143   10283   Collingwood         Maxwell         LA     4    2    3    2     11   Team Pencilvania
+143   10083   Contreras           Ethan           DT     4    3    2    2     11   Munger Ibuprofen
+143   10329   Judge               Charlotte       NO     2    4    3    2     11   Adrian Owes Us 5 Bucks
+143   10221   Lodha               Navya           MA     4    3    2    2     11   Universal
+143   10446   McSwain             Khalif          DT     2    3    4    2     11   FLICS Cinnamon Sticks
+143    9041   Tonda               Mara            PH     3    2    3    3     11   The Unstoppables
+                                                                                                Page 3 of 12
+                           2026 AGLOA National Tournament
+                           Middle Division On-Sets Standings as of 4/26/2026 8:21:41AM
+143    9153   Annreddy         Manasvik        MN     2    3    2    4     11   Universal
+143   10220   Kaur             Jairoop         MA     4    2    2    3     11   On the Clock
+143   10219   Foltz            Samantha        MA     2    2    5    2     11   Nulling Our Options
+143   10051   Cooper           Shyne           DT     2    4    3    2     11   FLICS Pop Rocks
+143   10518   Dommeti          Suraj           NR     3    2    2    4     11   Northville Scubas
+155    9503   Skott            Nathan?         PH     2    4    2    2     10   We Are Very Smart
+155    9937   Singletary       Nataliah        DT     2    2    4    2     10    Bates S.H.I.E.L.D
+155   10262   Sckena           Rudy            LP     4    2    2    2     10   On the Clock
+155    9500   Chen             Chloe!!         PH     3    2    2    3     10   We Are Very Smart
+155   10423   Porter           Dominic         DT     2    4    2    2     10    Bates S.H.I.E.L.D
+155   10271   Harriett         Bella           OC     3    2    2    3     10   Team Pencilvania
+155   10444   Coleman          Elise           DT     2    4    2    2     10   FLICS Cinnamon Sticks
+155   10470   Kumbala          Himani          JF     4    2    2    2     10   Dubai Chewy Cookies
+155   10223   Faherty          Marie           MA     4    2    2    2     10   On the Clock
+155    9039   Prather          Jonethan        PH     2    4    2    2     10   The Unstoppables
+155   10464   Dong             Valor           JF     4    2    2    2     10   D-Jetz
+166   10182   Rujak            Layla           HK     2    2    3    2      9   On the Clock
+166    9501   Glover           Kennedy         PH     2    2    3    2      9   We Are Very Smart
+166   10429   Alduais          Faris           DT     2    2    2    3      9   Clippert Southwest Eagles
+
+
+
+
+                                                                                             Page 4 of 12
+                      2026 AGLOA National Tournament
+                      Middle Division On-Sets Standings as of 4/26/2026 8:21:41AM
+Section: A
+Rank     ID Team Name                                                 GEO     1      2    3       4 Total
+  1     488 MNCCS Zesty Besties                                       CC     24     28   26      26   104
+  2      11 What's the Worst That Could Happen?                       NO     22     27   26      24    99
+  3     546 The Flying Pigs                                           JF     26     19   23      27    95
+  4     635 Northville Scubas                                         NR     27     24   20      23    94
+  5     508 Lions Pride                                               UM     21     21   24      21    87
+  6     625 FLICS Pop Rocks                                           DT     12     21   18      19    70
+  7     385 The Unstoppables                                          PH     16     19   14      12    61
+  8     147 On the Clock                                              ZZ     16     10   13      14    53
+  9     148 WPAGL MID OS INDIVIDUALS                                  ZZ     12      7   12      10    41
+
+Section: B
+Rank     ID Team Name                                                 GEO      1     2    3       4 Total
+  1     634 Northville Sea Pickles                                    NR      25    29   29      25   108
+  2     377 AG Anunoby                                                AA      25    27   25      24   101
+  3     545 Team Zhang                                                JF      24    23   28      22    97
+  4     150 Nulling Our Options                                       ZZ      25    16   17      19    77
+  5      13 Adrian Owes Us 5 Bucks                                    NO      15    20   24      16    75
+  6     217 Team Pencilvania                                          IU      22    16   14      19    71
+  7     624 Clippert Southwest Eagles                                 DT      16    19   13      22    70
+  8     626 FLICS Cinnamon Sticks                                     DT      12    17   13      22    64
+  9     163 We Are Very Smart                                         PH      16    13   17      11    57
+
+Section: C
+Rank     ID Team Name                                                 GEO      1     2    3       4 Total
+  1     376 LeAcademic James                                          AA      28    24   29      29   110
+  2     436 Strawberry Prop Tarts                                     SB      26    24   24      27   101
+  3     218 Uncrustables                                              IU      21    29   22      25    97
+  4     516 Goat Tribe                                                UM      22    21   21      24    88
+  5     118 State of the Unions                                       ZZ      21    19   15      20    75
+  6     547 Dubai Chewy Cookies                                       JF      20    17   22      14    73
+  6     627 Munger Ibuprofen                                          DT      21    20   18      14    73
+  8     515 Bates S.H.I.E.L.D                                         DT      11    16   16      17    60
+
+Section: D
+Rank     ID Team Name                                                 GEO      1     2    3       4 Total
+  1     487 MNCCS Flubbery Five                                       CC      28    29   23      29   109
+  2     378 Genuine Team Name                                         AA      25    22   26      24    97
+  3      12 Masters of the AG V                                       NO      23    25   26      22    96
+  4     216 Super Cool Onsets Name                                    IU      24    22   18      22    86
+  5     544 Red Jackets'                                              DT      20    16   25      18    79
+  6     646 Northville Loki Groot                                     ZZ      20    25   16      17    78
+  7     548 D-Jetz                                                    JF      15    16   17      19    67
+  8     149 Universal                                                 ZZ      15    15   14      18    62
+
+
+
+
+                                                                                         Page 5 of 12
+                             2026 AGLOA National Tournament
+                            Middle Division On-Sets Standings as of 4/26/2026 8:21:41AM
+Rank     ID LAST                FIRST            GEO    1    2     3     4 Total Team
+  1     8794   Xie                Ella          CC     6    6    6    6     24   MNCCS Flubbery Five
+  1     8777   Cao                Callie        CC     6    6    6    6     24   MNCCS Zesty Besties
+  1     9723   Rivenburgh         Marie         NO     6    6    6    6     24   What's the Worst That Could Happen?
+  1     8999   Geng               Landen        NR     6    6    6    6     24   Northville Sea Pickles
+  1     8927   Sivaramakrishnan   Siddharth     AA     6    6    6    6     24   LeAcademic James
+  1    10515   Kancharla          Yudhish       NR     6    6    6    6     24   Northville Sea Pickles
+  7    10032   Capstick           Jonah         SB     6    6    5    6     23   Strawberry Prop Tarts
+  7     8111   McMullin           Jack          SB     5    6    6    6     23   Strawberry Prop Tarts
+  7     8926   Sharma             Vihaan        AA     5    6    6    6     23   LeAcademic James
+  7     9311   Wu                 Joy           NR     6    5    6    6     23   Northville Sea Pickles
+  7     9541   Xu                 Jennifer      JF     5    6    6    6     23   Team Zhang
+ 12     8784   Ma                 George        CC     6    5    5    6     22   MNCCS Flubbery Five
+ 12    10484   Yang               Vincent       JF     6    4    6    6     22   The Flying Pigs
+ 12    10519   Jakka              Risha         NR     6    4    6    6     22   Northville Scubas
+ 12     8775   Bai                Chloe         CC     6    6    5    5     22   MNCCS Flubbery Five
+ 12    10003   Kesington          Sydney        UM     5    6    5    6     22   Goat Tribe
+ 12     8825   Wible              Matthew       HI     6    6    6    4     22   Uncrustables
+ 12     9590   Yang               Grace         NR     6    6    4    6     22   Northville Scubas
+ 12    10416   Barden Jr.         Charles       UM     6    6    6    4     22   Lions Pride
+ 12    10373   Chen               Luca          AA     4    6    6    6     22   Genuine Team Name
+ 12    10015   Pratt              Leo           JF     4    6    6    6     22   The Flying Pigs
+ 12     9319   Tu                 Leo           CC     6    6    6    4     22   MNCCS Zesty Besties
+ 23     8928   Chowdhury          Priyam        AA     6    3    6    6     21   LeAcademic James
+ 23     9289   Stein              Elliot        NO     6    6    5    4     21   Masters of the AG V
+ 23     8925   Lee                Jaeyoung      AA     6    4    5    6     21   LeAcademic James
+ 23     9956   Subbu Arumugam     Jyothsana     AA     5    5    6    5     21   LeAcademic James
+ 23     9540   Ashad              Saffat        JF     6    6    4    5     21   Team Zhang
+ 23     8791   Wu                 Brian         CC     4    6    5    6     21   MNCCS Flubbery Five
+ 23     9727   Bergman            Raymond       NO     6    5    6    4     21   Masters of the AG V
+ 23     8782   Kou                Jessica       CC     3    6    6    6     21   MNCCS Zesty Besties
+ 23     9725   Neill              Claire        NO     6    6    6    3     21   What's the Worst That Could Happen?
+ 23     9548   Bastoe             Micah         SB     6    5    6    4     21   Strawberry Prop Tarts
+ 23    10372   Dong               Shuhao        AA     5    4    6    6     21   Genuine Team Name
+ 23    10406   Ashida             Daniel        AA     5    6    6    4     21   AG Anunoby
+ 23    10009   Wu                 Elaine        AA     6    6    4    5     21   AG Anunoby
+ 36     9953   Chen               Alex          AA     5    6    5    4     20   AG Anunoby
+ 36     8790   Wang               Brian         CC     6    6    2    6     20   MNCCS Zesty Besties
+ 36     9964   Wasnik             Ishaan        AA     3    6    6    5     20   AG Anunoby
+ 36     8789   Tang               Sophie        CC     6    6    2    6     20   MNCCS Flubbery Five
+ 36     8206   Bartlett           Lucie         NO     4    4    6    6     20   What's the Worst That Could Happen?
+ 36     9581   Saichandran        Sia           NR     6    6    4    4     20   Northville Scubas
+ 36    10513   Hassouna           Shadi         NR     4    6    5    5     20   Northville Loki Groot
+ 36     9849   Habel              Eva           MO     6    4    4    6     20   Super Cool Onsets Name
+ 36     9287   Kirchem            Charles       NO     6    6    6    2     20   Masters of the AG V
+ 36     9594   Rawlings           Miles         UM     2    6    6    6     20   Lions Pride
+ 36     9294   Saquet             Veronica      NO     4    6    4    6     20   What's the Worst That Could Happen?
+ 36     9952   Lu                 Alexander     AA     6    6    6    2     20   Genuine Team Name
+ 36     8136   Lowry              Kaleb         HI     2    6    6    6     20   Uncrustables
+ 36     9371   Phillips           Max           SR     5    6    5    4     20   Super Cool Onsets Name
+ 50     8826   Wible              Ryan          HI     6    6    4    3     19   Uncrustables
+ 50    10520   Liang              Jack          NR     6    6    4    3     19   Northville Scubas
+ 50    10085   Posadas            Andrew        DT     4    6    6    3     19   Munger Ibuprofen
+ 50     9461   Fu                 Emma          AA     6    3    4    6     19   AG Anunoby
+ 50     9539   Henry              Samuel        JF     6    3    4    6     19   The Flying Pigs
+ 50    10426   Hall               Elgin         DT     4    4    6    5     19   Red Jackets'
+ 50     8559   Gutierrez          Edgar         DT     5    6    2    6     19   Clippert Southwest Eagles
+ 50     9652   Rodriguez          Sarai         DT     4    5    5    5     19   Munger Ibuprofen
+ 50     9583   Nagoji             Eshaan        NR     5    6    5    3     19   Northville Sea Pickles
+ 50    10017   Paragi             Adhrit        JF     4    5    6    4     19   Team Zhang
+ 60    10016   Pattam             Roshan        JF     5    2    6    5     18   Team Zhang
+ 60     9744   Parekh             Rohan         ML     6    5    2    5     18   Nulling Our Options
+ 60     9285   Jones              Langston      NO     2    6    4    6     18   Masters of the AG V
+ 60    10048   Pitt               Zendayah      DT     3    5    4    6     18   FLICS Pop Rocks
+ 60     9625   Whitfield          Kayode        DT     6    3    5    4     18   Red Jackets'
+ 60     8998   Patel              Vindhya       NR     2    6    6    4     18   Northville Sea Pickles
+ 60     9878   Collar             Xander        HI     2    6    4    6     18   Uncrustables
+ 60     9298   Raatz              Owen          HI     5    5    2    6     18   Uncrustables
+ 68    10462   Chen               Ethan         JF     3    4    4    6     17   D-Jetz
+ 68     9350   Fry-Stutzman       Cylas         LV     3    6    4    4     17   Super Cool Onsets Name
+ 68     9219   Guiney             Willa         GC     5    6    2    4     17   Team Pencilvania
+ 68    10459   Johnson            Alexandria    UM     4    4    5    4     17   Goat Tribe
+ 68    10465   Edwards            Jasper        JF     4    4    5    4     17   Dubai Chewy Cookies
+ 68     9355   Ettiene            Athaliah      MA     6    3    2    6     17   Nulling Our Options
+ 68    10006   Galloway           Tristan       UM     6    2    5    4     17   Goat Tribe
+                                                                                              Page 6 of 12
+                              2026 AGLOA National Tournament
+                              Middle Division On-Sets Standings as of 4/26/2026 8:21:41AM
+ 68    8765   kaye                brennan         SV     6    4    2    5     17   State of the Unions
+ 68   10412   Kass                Curtis          SB     4    5    2    6     17   Strawberry Prop Tarts
+ 68    9549   Bauer               Tyler           SB     5    2    5    5     17   Strawberry Prop Tarts
+ 68   10332   Dietzway            Collin          NO     5    6    4    2     17   Adrian Owes Us 5 Bucks
+ 68    9460   Giddu               Rohit           AA     4    2    6    5     17   Genuine Team Name
+ 68    9316   Xia                 Leo             CC     3    4    6    4     17   MNCCS Zesty Besties
+ 68   10374   Yuan                Audrey          AA     6    4    2    5     17   Genuine Team Name
+ 68    9228   Schandelmeier       Paige           BU     5    2    4    6     17   Team Pencilvania
+ 83   10504   Little              Levi            UM     4    2    6    4     16   Lions Pride
+ 83    8666   Tustin              Alexander       SR     5    4    3    4     16   Team Pencilvania
+ 83   10019   Muralidhar          Dhyuti          JF     4    4    6    2     16   Team Zhang
+ 83   10007   Moss                Baleigh         UM     3    5    2    6     16   Goat Tribe
+ 83   10474   Mohieldin           Sayid           JF     2    6    6    2     16   Dubai Chewy Cookies
+ 83    9071   Wiggins             Trip            NO     3    2    5    6     16   Masters of the AG V
+ 83   10472   Liu                 Tony            JF     2    3    6    5     16   D-Jetz
+ 83   10004   Dixon               Letron          UM     4    4    4    4     16   Goat Tribe
+ 83    9621   Dinkins             Courtney        DT     6    2    5    3     16   Red Jackets'
+ 83   10331   Gibson              Adrian          NO     4    3    5    4     16   Adrian Owes Us 5 Bucks
+ 83    9903   Iesue               Lucas           SV     6    4    4    2     16   Nulling Our Options
+ 83   10517   Parikh              Tirtha          NR     4    6    4    2     16   Northville Loki Groot
+ 83   10514   Thomas              Daniel          NR     3    3    4    6     16   Northville Loki Groot
+ 83    9726   Steger              Samantha        NO     2    3    6    5     16   Adrian Owes Us 5 Bucks
+ 83   10502   Granger             Aubrey          UM     6    4    3    3     16   Lions Pride
+ 83   10481   Tender              Nicholas        JF     4    4    3    5     16   The Flying Pigs
+ 83   10014   Zhang               Aaron           JF     6    2    4    4     16   The Flying Pigs
+ 83   10476   Paragi              Rutu            JF     6    2    4    4     16   Dubai Chewy Cookies
+101   10330   Galey               Felix           NO     2    4    6    3     15   Adrian Owes Us 5 Bucks
+101    9046   Slinin              Ellie           PH     5    3    5    2     15   We Are Very Smart
+101    8764   Sbrolla             Alexander       SV     6    2    3    4     15   State of the Unions
+101   10053   Bell                Aubrie          DT     3    4    2    6     15   FLICS Cinnamon Sticks
+101   10268   Beichner            Drake           SR     6    3    2    4     15   Super Cool Onsets Name
+101   10222   Muvvala             Modak           MA     5    4    2    4     15   State of the Unions
+101   10448   Johnson             Davon           DT     3    3    5    4     15   FLICS Pop Rocks
+101   10445   Jones               Emily           DT     3    4    2    6     15   FLICS Cinnamon Sticks
+101    9935   Glasker             Jzar            DT     3    4    4    4     15    Bates S.H.I.E.L.D
+101    9172   Swope               Cameron         SV     5    2    4    4     15   Nulling Our Options
+111   10181   Naughton            Keegan          HK     3    2    3    6     14   Universal
+111    9789   Santucci            Max             AV     6    2    4    2     14   WPAGL MID OS INDIVIDUALS
+111   10050   Muhammad            Samiyah         DT     2    5    4    3     14   FLICS Pop Rocks
+111   10516   Kaza                Guhan           NR     3    4    3    4     14   Northville Loki Groot
+111   10360   Mudedla             Lipika          PH     4    5    3    2     14   The Unstoppables
+111    8990   McCoy               Michael         DT     2    5    4    3     14   Clippert Southwest Eagles
+111   10020   Rajesh              Ananya          JF     4    3    5    2     14   Dubai Chewy Cookies
+111   10210   Lewandoski          Connor          MN     2    3    4    5     14   State of the Unions
+111    9622   Howard              Mekhi           DT     2    4    6    2     14   Red Jackets'
+111    8992   Montaivo            Angel           DT     4    2    3    5     14   Clippert Southwest Eagles
+111    9885   Johns               Lily            SV     2    6    4    2     14   State of the Unions
+111    9156   Kim                 Vincent         MN     2    4    4    4     14   Universal
+111    9814   Connors             Aubrey          BU     4    3    5    2     14   WPAGL MID OS INDIVIDUALS
+111    9290   Davis               Henry           NO     2    5    4    3     14   What's the Worst That Could Happen?
+111    9349   Becki               Anderson        LV     4    3    3    4     14   Super Cool Onsets Name
+111    9634   Urbina              Matthew         DT     3    4    2    5     14   Clippert Southwest Eagles
+111    9042   Tonda               Sara            PH     4    4    4    2     14   The Unstoppables
+128    9043   Brantley            Morgan          PH     4    2    5    2     13   We Are Very Smart
+128   10290   Stagnaro            Melia           BU     2    2    3    6     13   WPAGL MID OS INDIVIDUALS
+128   10447   Bronaugh            Ava             DT     2    2    3    6     13   FLICS Cinnamon Sticks
+128   10206   Rigatti             Miles           ML     2    2    4    5     13   On the Clock
+128   10503   Rosa                Ariel           UM     3    3    3    4     13   Lions Pride
+128   10418   Butler              Vernon          DT     2    4    2    5     13    Bates S.H.I.E.L.D
+128   10432   Parham              Jeremiah        DT     5    4    2    2     13   Munger Ibuprofen
+135   10422   Pitts               Sarah           DT     2    2    4    4     12    Bates S.H.I.E.L.D
+135    9624   McCall              Brendan         DT     2    3    3    4     12   Red Jackets'
+135    8778   Cao                 Rosie           CC     6    6               12   Northville Loki Groot
+135   10505   Mbah                Ava             DT     2    4    2    4     12   FLICS Pop Rocks
+135   10478   Rana                Zaenab          JF     3    4    3    2     12   D-Jetz
+135    9044   White               Allie           PH     3    4    2    3     12   The Unstoppables
+135   10021   Yu                  Zhiming         JF     3    3    2    4     12   D-Jetz
+135    9886   Kandikuppa          Anaya           SV     4    3    3    2     12   Universal
+143   10433   Reyes               Diego           DT     4    2    3    2     11   Munger Ibuprofen
+143   10283   Collingwood         Maxwell         LA     4    2    3    2     11   Team Pencilvania
+143   10083   Contreras           Ethan           DT     4    3    2    2     11   Munger Ibuprofen
+143   10329   Judge               Charlotte       NO     2    4    3    2     11   Adrian Owes Us 5 Bucks
+143   10221   Lodha               Navya           MA     4    3    2    2     11   Universal
+143   10446   McSwain             Khalif          DT     2    3    4    2     11   FLICS Cinnamon Sticks
+143    9041   Tonda               Mara            PH     3    2    3    3     11   The Unstoppables
+                                                                                                Page 7 of 12
+                           2026 AGLOA National Tournament
+                           Middle Division On-Sets Standings as of 4/26/2026 8:21:41AM
+143    9153   Annreddy         Manasvik        MN     2    3    2    4     11   Universal
+143   10220   Kaur             Jairoop         MA     4    2    2    3     11   On the Clock
+143   10219   Foltz            Samantha        MA     2    2    5    2     11   Nulling Our Options
+143   10051   Cooper           Shyne           DT     2    4    3    2     11   FLICS Pop Rocks
+143   10518   Dommeti          Suraj           NR     3    2    2    4     11   Northville Scubas
+155    9503   Skott            Nathan?         PH     2    4    2    2     10   We Are Very Smart
+155    9937   Singletary       Nataliah        DT     2    2    4    2     10    Bates S.H.I.E.L.D
+155   10262   Sckena           Rudy            LP     4    2    2    2     10   On the Clock
+155    9500   Chen             Chloe!!         PH     3    2    2    3     10   We Are Very Smart
+155   10423   Porter           Dominic         DT     2    4    2    2     10    Bates S.H.I.E.L.D
+155   10271   Harriett         Bella           OC     3    2    2    3     10   Team Pencilvania
+155   10444   Coleman          Elise           DT     2    4    2    2     10   FLICS Cinnamon Sticks
+155   10470   Kumbala          Himani          JF     4    2    2    2     10   Dubai Chewy Cookies
+155   10223   Faherty          Marie           MA     4    2    2    2     10   On the Clock
+155    9039   Prather          Jonethan        PH     2    4    2    2     10   The Unstoppables
+155   10464   Dong             Valor           JF     4    2    2    2     10   D-Jetz
+166   10182   Rujak            Layla           HK     2    2    3    2      9   On the Clock
+166    9501   Glover           Kennedy         PH     2    2    3    2      9   We Are Very Smart
+166   10429   Alduais          Faris           DT     2    2    2    3      9   Clippert Southwest Eagles
+
+
+
+
+                                                                                             Page 8 of 12
+                      2026 AGLOA National Tournament
+                      Middle Division On-Sets Standings as of 4/26/2026 8:21:41AM
+Section: A
+Rank     ID Team Name                                                 GEO     1      2    3       4 Total
+  1     488 MNCCS Zesty Besties                                       CC     24     28   26      26   104
+  2      11 What's the Worst That Could Happen?                       NO     22     27   26      24    99
+  3     546 The Flying Pigs                                           JF     26     19   23      27    95
+  4     635 Northville Scubas                                         NR     27     24   20      23    94
+  5     508 Lions Pride                                               UM     21     21   24      21    87
+  6     625 FLICS Pop Rocks                                           DT     12     21   18      19    70
+  7     385 The Unstoppables                                          PH     16     19   14      12    61
+  8     147 On the Clock                                              ZZ     16     10   13      14    53
+  9     148 WPAGL MID OS INDIVIDUALS                                  ZZ     12      7   12      10    41
+
+Section: B
+Rank     ID Team Name                                                 GEO      1     2    3       4 Total
+  1     634 Northville Sea Pickles                                    NR      25    29   29      25   108
+  2     377 AG Anunoby                                                AA      25    27   25      24   101
+  3     545 Team Zhang                                                JF      24    23   28      22    97
+  4     150 Nulling Our Options                                       ZZ      25    16   17      19    77
+  5      13 Adrian Owes Us 5 Bucks                                    NO      15    20   24      16    75
+  6     217 Team Pencilvania                                          IU      22    16   14      19    71
+  7     624 Clippert Southwest Eagles                                 DT      16    19   13      22    70
+  8     626 FLICS Cinnamon Sticks                                     DT      12    17   13      22    64
+  9     163 We Are Very Smart                                         PH      16    13   17      11    57
+
+Section: C
+Rank     ID Team Name                                                 GEO      1     2    3       4 Total
+  1     376 LeAcademic James                                          AA      28    24   29      29   110
+  2     436 Strawberry Prop Tarts                                     SB      26    24   24      27   101
+  3     218 Uncrustables                                              IU      21    29   22      25    97
+  4     516 Goat Tribe                                                UM      22    21   21      24    88
+  5     118 State of the Unions                                       ZZ      21    19   15      20    75
+  6     547 Dubai Chewy Cookies                                       JF      20    17   22      14    73
+  6     627 Munger Ibuprofen                                          DT      21    20   18      14    73
+  8     515 Bates S.H.I.E.L.D                                         DT      11    16   16      17    60
+
+Section: D
+Rank     ID Team Name                                                 GEO      1     2    3       4 Total
+  1     487 MNCCS Flubbery Five                                       CC      28    29   23      29   109
+  2     378 Genuine Team Name                                         AA      25    22   26      24    97
+  3      12 Masters of the AG V                                       NO      23    25   26      22    96
+  4     216 Super Cool Onsets Name                                    IU      24    22   18      22    86
+  5     544 Red Jackets'                                              DT      20    16   25      18    79
+  6     646 Northville Loki Groot                                     ZZ      20    25   16      17    78
+  7     548 D-Jetz                                                    JF      15    16   17      19    67
+  8     149 Universal                                                 ZZ      15    15   14      18    62
+
+
+
+
+                                                                                         Page 9 of 12
+                             2026 AGLOA National Tournament
+                            Middle Division On-Sets Standings as of 4/26/2026 8:21:41AM
+Rank     ID LAST                FIRST            GEO    1    2     3     4 Total Team
+  1     8794   Xie                Ella          CC     6    6    6    6     24   MNCCS Flubbery Five
+  1     8777   Cao                Callie        CC     6    6    6    6     24   MNCCS Zesty Besties
+  1     9723   Rivenburgh         Marie         NO     6    6    6    6     24   What's the Worst That Could Happen?
+  1     8999   Geng               Landen        NR     6    6    6    6     24   Northville Sea Pickles
+  1     8927   Sivaramakrishnan   Siddharth     AA     6    6    6    6     24   LeAcademic James
+  1    10515   Kancharla          Yudhish       NR     6    6    6    6     24   Northville Sea Pickles
+  7    10032   Capstick           Jonah         SB     6    6    5    6     23   Strawberry Prop Tarts
+  7     8111   McMullin           Jack          SB     5    6    6    6     23   Strawberry Prop Tarts
+  7     8926   Sharma             Vihaan        AA     5    6    6    6     23   LeAcademic James
+  7     9311   Wu                 Joy           NR     6    5    6    6     23   Northville Sea Pickles
+  7     9541   Xu                 Jennifer      JF     5    6    6    6     23   Team Zhang
+ 12     8784   Ma                 George        CC     6    5    5    6     22   MNCCS Flubbery Five
+ 12    10484   Yang               Vincent       JF     6    4    6    6     22   The Flying Pigs
+ 12    10519   Jakka              Risha         NR     6    4    6    6     22   Northville Scubas
+ 12     8775   Bai                Chloe         CC     6    6    5    5     22   MNCCS Flubbery Five
+ 12    10003   Kesington          Sydney        UM     5    6    5    6     22   Goat Tribe
+ 12     8825   Wible              Matthew       HI     6    6    6    4     22   Uncrustables
+ 12     9590   Yang               Grace         NR     6    6    4    6     22   Northville Scubas
+ 12    10416   Barden Jr.         Charles       UM     6    6    6    4     22   Lions Pride
+ 12    10373   Chen               Luca          AA     4    6    6    6     22   Genuine Team Name
+ 12    10015   Pratt              Leo           JF     4    6    6    6     22   The Flying Pigs
+ 12     9319   Tu                 Leo           CC     6    6    6    4     22   MNCCS Zesty Besties
+ 23     8928   Chowdhury          Priyam        AA     6    3    6    6     21   LeAcademic James
+ 23     9289   Stein              Elliot        NO     6    6    5    4     21   Masters of the AG V
+ 23     8925   Lee                Jaeyoung      AA     6    4    5    6     21   LeAcademic James
+ 23     9956   Subbu Arumugam     Jyothsana     AA     5    5    6    5     21   LeAcademic James
+ 23     9540   Ashad              Saffat        JF     6    6    4    5     21   Team Zhang
+ 23     8791   Wu                 Brian         CC     4    6    5    6     21   MNCCS Flubbery Five
+ 23     9727   Bergman            Raymond       NO     6    5    6    4     21   Masters of the AG V
+ 23     8782   Kou                Jessica       CC     3    6    6    6     21   MNCCS Zesty Besties
+ 23     9725   Neill              Claire        NO     6    6    6    3     21   What's the Worst That Could Happen?
+ 23     9548   Bastoe             Micah         SB     6    5    6    4     21   Strawberry Prop Tarts
+ 23    10372   Dong               Shuhao        AA     5    4    6    6     21   Genuine Team Name
+ 23    10406   Ashida             Daniel        AA     5    6    6    4     21   AG Anunoby
+ 23    10009   Wu                 Elaine        AA     6    6    4    5     21   AG Anunoby
+ 36     9953   Chen               Alex          AA     5    6    5    4     20   AG Anunoby
+ 36     8790   Wang               Brian         CC     6    6    2    6     20   MNCCS Zesty Besties
+ 36     9964   Wasnik             Ishaan        AA     3    6    6    5     20   AG Anunoby
+ 36     8789   Tang               Sophie        CC     6    6    2    6     20   MNCCS Flubbery Five
+ 36     8206   Bartlett           Lucie         NO     4    4    6    6     20   What's the Worst That Could Happen?
+ 36     9581   Saichandran        Sia           NR     6    6    4    4     20   Northville Scubas
+ 36    10513   Hassouna           Shadi         NR     4    6    5    5     20   Northville Loki Groot
+ 36     9849   Habel              Eva           MO     6    4    4    6     20   Super Cool Onsets Name
+ 36     9287   Kirchem            Charles       NO     6    6    6    2     20   Masters of the AG V
+ 36     9594   Rawlings           Miles         UM     2    6    6    6     20   Lions Pride
+ 36     9294   Saquet             Veronica      NO     4    6    4    6     20   What's the Worst That Could Happen?
+ 36     9952   Lu                 Alexander     AA     6    6    6    2     20   Genuine Team Name
+ 36     8136   Lowry              Kaleb         HI     2    6    6    6     20   Uncrustables
+ 36     9371   Phillips           Max           SR     5    6    5    4     20   Super Cool Onsets Name
+ 50     8826   Wible              Ryan          HI     6    6    4    3     19   Uncrustables
+ 50    10520   Liang              Jack          NR     6    6    4    3     19   Northville Scubas
+ 50    10085   Posadas            Andrew        DT     4    6    6    3     19   Munger Ibuprofen
+ 50     9461   Fu                 Emma          AA     6    3    4    6     19   AG Anunoby
+ 50     9539   Henry              Samuel        JF     6    3    4    6     19   The Flying Pigs
+ 50    10426   Hall               Elgin         DT     4    4    6    5     19   Red Jackets'
+ 50     8559   Gutierrez          Edgar         DT     5    6    2    6     19   Clippert Southwest Eagles
+ 50     9652   Rodriguez          Sarai         DT     4    5    5    5     19   Munger Ibuprofen
+ 50     9583   Nagoji             Eshaan        NR     5    6    5    3     19   Northville Sea Pickles
+ 50    10017   Paragi             Adhrit        JF     4    5    6    4     19   Team Zhang
+ 60    10016   Pattam             Roshan        JF     5    2    6    5     18   Team Zhang
+ 60     9744   Parekh             Rohan         ML     6    5    2    5     18   Nulling Our Options
+ 60     9285   Jones              Langston      NO     2    6    4    6     18   Masters of the AG V
+ 60    10048   Pitt               Zendayah      DT     3    5    4    6     18   FLICS Pop Rocks
+ 60     9625   Whitfield          Kayode        DT     6    3    5    4     18   Red Jackets'
+ 60     8998   Patel              Vindhya       NR     2    6    6    4     18   Northville Sea Pickles
+ 60     9878   Collar             Xander        HI     2    6    4    6     18   Uncrustables
+ 60     9298   Raatz              Owen          HI     5    5    2    6     18   Uncrustables
+ 68    10462   Chen               Ethan         JF     3    4    4    6     17   D-Jetz
+ 68     9350   Fry-Stutzman       Cylas         LV     3    6    4    4     17   Super Cool Onsets Name
+ 68     9219   Guiney             Willa         GC     5    6    2    4     17   Team Pencilvania
+ 68    10459   Johnson            Alexandria    UM     4    4    5    4     17   Goat Tribe
+ 68    10465   Edwards            Jasper        JF     4    4    5    4     17   Dubai Chewy Cookies
+ 68     9355   Ettiene            Athaliah      MA     6    3    2    6     17   Nulling Our Options
+ 68    10006   Galloway           Tristan       UM     6    2    5    4     17   Goat Tribe
+                                                                                              Page 10 of 12
+                              2026 AGLOA National Tournament
+                              Middle Division On-Sets Standings as of 4/26/2026 8:21:41AM
+ 68    8765   kaye                brennan         SV     6    4    2    5     17   State of the Unions
+ 68   10412   Kass                Curtis          SB     4    5    2    6     17   Strawberry Prop Tarts
+ 68    9549   Bauer               Tyler           SB     5    2    5    5     17   Strawberry Prop Tarts
+ 68   10332   Dietzway            Collin          NO     5    6    4    2     17   Adrian Owes Us 5 Bucks
+ 68    9460   Giddu               Rohit           AA     4    2    6    5     17   Genuine Team Name
+ 68    9316   Xia                 Leo             CC     3    4    6    4     17   MNCCS Zesty Besties
+ 68   10374   Yuan                Audrey          AA     6    4    2    5     17   Genuine Team Name
+ 68    9228   Schandelmeier       Paige           BU     5    2    4    6     17   Team Pencilvania
+ 83   10504   Little              Levi            UM     4    2    6    4     16   Lions Pride
+ 83    8666   Tustin              Alexander       SR     5    4    3    4     16   Team Pencilvania
+ 83   10019   Muralidhar          Dhyuti          JF     4    4    6    2     16   Team Zhang
+ 83   10007   Moss                Baleigh         UM     3    5    2    6     16   Goat Tribe
+ 83   10474   Mohieldin           Sayid           JF     2    6    6    2     16   Dubai Chewy Cookies
+ 83    9071   Wiggins             Trip            NO     3    2    5    6     16   Masters of the AG V
+ 83   10472   Liu                 Tony            JF     2    3    6    5     16   D-Jetz
+ 83   10004   Dixon               Letron          UM     4    4    4    4     16   Goat Tribe
+ 83    9621   Dinkins             Courtney        DT     6    2    5    3     16   Red Jackets'
+ 83   10331   Gibson              Adrian          NO     4    3    5    4     16   Adrian Owes Us 5 Bucks
+ 83    9903   Iesue               Lucas           SV     6    4    4    2     16   Nulling Our Options
+ 83   10517   Parikh              Tirtha          NR     4    6    4    2     16   Northville Loki Groot
+ 83   10514   Thomas              Daniel          NR     3    3    4    6     16   Northville Loki Groot
+ 83    9726   Steger              Samantha        NO     2    3    6    5     16   Adrian Owes Us 5 Bucks
+ 83   10502   Granger             Aubrey          UM     6    4    3    3     16   Lions Pride
+ 83   10481   Tender              Nicholas        JF     4    4    3    5     16   The Flying Pigs
+ 83   10014   Zhang               Aaron           JF     6    2    4    4     16   The Flying Pigs
+ 83   10476   Paragi              Rutu            JF     6    2    4    4     16   Dubai Chewy Cookies
+101   10330   Galey               Felix           NO     2    4    6    3     15   Adrian Owes Us 5 Bucks
+101    9046   Slinin              Ellie           PH     5    3    5    2     15   We Are Very Smart
+101    8764   Sbrolla             Alexander       SV     6    2    3    4     15   State of the Unions
+101   10053   Bell                Aubrie          DT     3    4    2    6     15   FLICS Cinnamon Sticks
+101   10268   Beichner            Drake           SR     6    3    2    4     15   Super Cool Onsets Name
+101   10222   Muvvala             Modak           MA     5    4    2    4     15   State of the Unions
+101   10448   Johnson             Davon           DT     3    3    5    4     15   FLICS Pop Rocks
+101   10445   Jones               Emily           DT     3    4    2    6     15   FLICS Cinnamon Sticks
+101    9935   Glasker             Jzar            DT     3    4    4    4     15    Bates S.H.I.E.L.D
+101    9172   Swope               Cameron         SV     5    2    4    4     15   Nulling Our Options
+111   10181   Naughton            Keegan          HK     3    2    3    6     14   Universal
+111    9789   Santucci            Max             AV     6    2    4    2     14   WPAGL MID OS INDIVIDUALS
+111   10050   Muhammad            Samiyah         DT     2    5    4    3     14   FLICS Pop Rocks
+111   10516   Kaza                Guhan           NR     3    4    3    4     14   Northville Loki Groot
+111   10360   Mudedla             Lipika          PH     4    5    3    2     14   The Unstoppables
+111    8990   McCoy               Michael         DT     2    5    4    3     14   Clippert Southwest Eagles
+111   10020   Rajesh              Ananya          JF     4    3    5    2     14   Dubai Chewy Cookies
+111   10210   Lewandoski          Connor          MN     2    3    4    5     14   State of the Unions
+111    9622   Howard              Mekhi           DT     2    4    6    2     14   Red Jackets'
+111    8992   Montaivo            Angel           DT     4    2    3    5     14   Clippert Southwest Eagles
+111    9885   Johns               Lily            SV     2    6    4    2     14   State of the Unions
+111    9156   Kim                 Vincent         MN     2    4    4    4     14   Universal
+111    9814   Connors             Aubrey          BU     4    3    5    2     14   WPAGL MID OS INDIVIDUALS
+111    9290   Davis               Henry           NO     2    5    4    3     14   What's the Worst That Could Happen?
+111    9349   Becki               Anderson        LV     4    3    3    4     14   Super Cool Onsets Name
+111    9634   Urbina              Matthew         DT     3    4    2    5     14   Clippert Southwest Eagles
+111    9042   Tonda               Sara            PH     4    4    4    2     14   The Unstoppables
+128    9043   Brantley            Morgan          PH     4    2    5    2     13   We Are Very Smart
+128   10290   Stagnaro            Melia           BU     2    2    3    6     13   WPAGL MID OS INDIVIDUALS
+128   10447   Bronaugh            Ava             DT     2    2    3    6     13   FLICS Cinnamon Sticks
+128   10206   Rigatti             Miles           ML     2    2    4    5     13   On the Clock
+128   10503   Rosa                Ariel           UM     3    3    3    4     13   Lions Pride
+128   10418   Butler              Vernon          DT     2    4    2    5     13    Bates S.H.I.E.L.D
+128   10432   Parham              Jeremiah        DT     5    4    2    2     13   Munger Ibuprofen
+135   10422   Pitts               Sarah           DT     2    2    4    4     12    Bates S.H.I.E.L.D
+135    9624   McCall              Brendan         DT     2    3    3    4     12   Red Jackets'
+135    8778   Cao                 Rosie           CC     6    6               12   Northville Loki Groot
+135   10505   Mbah                Ava             DT     2    4    2    4     12   FLICS Pop Rocks
+135   10478   Rana                Zaenab          JF     3    4    3    2     12   D-Jetz
+135    9044   White               Allie           PH     3    4    2    3     12   The Unstoppables
+135   10021   Yu                  Zhiming         JF     3    3    2    4     12   D-Jetz
+135    9886   Kandikuppa          Anaya           SV     4    3    3    2     12   Universal
+143   10433   Reyes               Diego           DT     4    2    3    2     11   Munger Ibuprofen
+143   10283   Collingwood         Maxwell         LA     4    2    3    2     11   Team Pencilvania
+143   10083   Contreras           Ethan           DT     4    3    2    2     11   Munger Ibuprofen
+143   10329   Judge               Charlotte       NO     2    4    3    2     11   Adrian Owes Us 5 Bucks
+143   10221   Lodha               Navya           MA     4    3    2    2     11   Universal
+143   10446   McSwain             Khalif          DT     2    3    4    2     11   FLICS Cinnamon Sticks
+143    9041   Tonda               Mara            PH     3    2    3    3     11   The Unstoppables
+                                                                                                Page 11 of 12
+                           2026 AGLOA National Tournament
+                           Middle Division On-Sets Standings as of 4/26/2026 8:21:41AM
+143    9153   Annreddy         Manasvik        MN     2    3    2    4     11   Universal
+143   10220   Kaur             Jairoop         MA     4    2    2    3     11   On the Clock
+143   10219   Foltz            Samantha        MA     2    2    5    2     11   Nulling Our Options
+143   10051   Cooper           Shyne           DT     2    4    3    2     11   FLICS Pop Rocks
+143   10518   Dommeti          Suraj           NR     3    2    2    4     11   Northville Scubas
+155    9503   Skott            Nathan?         PH     2    4    2    2     10   We Are Very Smart
+155    9937   Singletary       Nataliah        DT     2    2    4    2     10    Bates S.H.I.E.L.D
+155   10262   Sckena           Rudy            LP     4    2    2    2     10   On the Clock
+155    9500   Chen             Chloe!!         PH     3    2    2    3     10   We Are Very Smart
+155   10423   Porter           Dominic         DT     2    4    2    2     10    Bates S.H.I.E.L.D
+155   10271   Harriett         Bella           OC     3    2    2    3     10   Team Pencilvania
+155   10444   Coleman          Elise           DT     2    4    2    2     10   FLICS Cinnamon Sticks
+155   10470   Kumbala          Himani          JF     4    2    2    2     10   Dubai Chewy Cookies
+155   10223   Faherty          Marie           MA     4    2    2    2     10   On the Clock
+155    9039   Prather          Jonethan        PH     2    4    2    2     10   The Unstoppables
+155   10464   Dong             Valor           JF     4    2    2    2     10   D-Jetz
+166   10182   Rujak            Layla           HK     2    2    3    2      9   On the Clock
+166    9501   Glover           Kennedy         PH     2    2    3    2      9   We Are Very Smart
+166   10429   Alduais          Faris           DT     2    2    2    3      9   Clippert Southwest Eagles
+
+
+
+
+                                                                                             Page 12 of 12
+

@@ -1,0 +1,115 @@
+                             2026 AGLOA National Tournament
+                           Junior Division LinguiSHTIK Standings as of 4/26/2026 9:39:43PM
+Rank     ID LAST                  FIRST            GEO    1    2    3     4 Total Team
+  1     8066   Mou               Aiden           CC     6    6    6    6     24   MNCCS Cake bakes Aiden
+  2     8421   Chen              Varick          AA     6    6    6    6     24   Nick's Bubble Guppies
+  3     9481   Hoffman           Cole            PB     6    6    6    6     24   A Gaggle of Geese
+  4     8476   Choi              Isabella        AA     5    6    6    6     23   Fishing For Nick
+  4     8437   Akbulut           Zeynep          PB     6    5    6    6     23   A Gaggle of Geese
+  6     8391   Kim               Chloe           AA     4    6    6    6     22   Fishing For Nick
+  6    10100   Bartolini         Mason           PB     5    5    6    6     22   Lingalingaling
+  6     8061   Wen               Nathan          CC     6    6    6    4     22   MNCCS Cake bakes Aiden
+  6    10483   Xie               Alyvia          JF     6    4    6    6     22   We have no EQuals
+  6     9757   Singh             Jai             MA     4    6    6    6     22   The Missing Lings
+  6     9538   Dong              Roy             JF     6    4    6    6     22   Why you gotta be Sameen?
+  6     9536   Duvoisin          Abigail         JF     6    6    6    4     22   Why you gotta be Sameen?
+  6     8786   Liu               Andrew          CC     4    6    6    6     22   MNCCS Cake bakes Aiden
+ 14     8931   He                Andy            AA     6    3    6    6     21   Nick's Bubble Guppies
+ 14    10319   Martin Verdecie   Enzo            PB     5    6    4    6     21   D'Mands
+ 14     8078   Xie               Ryan            CC     5    6    6    4     21   MNCCS Cake bakes Aiden
+ 17    10480   Tandon            Dev             JF     6    4    4    6     20   Why you gotta be Sameen?
+ 17    10460   Alsaba            Asfia           JF     2    6    6    6     20   We have no EQuals
+ 17     8425   Iyer              Arjun           AA     6    4    6    4     20   Nick's Bubble Guppies
+ 17     9546   Jamhour           Jade            SB     6    5    5    4     20   The Freshtastic Four + Carter
+ 17     8440   Delos Reyes       Conchessa       PB     5    6    6    3     20   Lingalingaling
+ 17     7402   DellaVecchia      Andrew          PB     6    6    6    2     20   Lingalingaling
+ 17    10031   Tran              Carter          SB     6    3    6    5     20   The Freshtastic Four + Carter
+ 24    10248   Wolfe             Ellie           GA     4    4    5    6     19   Letter Transfer L=W
+ 24    10468   Henry             Jasmine         JF     5    6    2    6     19   Why you gotta be Sameen?
+ 24     9597   Murali            Kavin           AA     3    6    4    6     19   Fishing For Nick
+ 24     8392   Bai               Allen           AA     5    4    6    4     19   Fishing For Nick
+ 24    10450   Beal              Cameron         DT     6    4    6    3     19   Renaissance Jelly
+ 24     9575   Lai               Sophie          AA     6    5    2    6     19   Nick's Bubble Guppies
+ 30    10407   Gu                Hariette        PB     4    6    4    4     18   A Gaggle of Geese
+ 30     9614   Murphy            Kamryn          DT     2    6    6    4     18   Renaissance Jelly
+ 30     8285   Kopchinsky        Eli             SV     4    6    4    4     18   Grammar Hammers
+ 30    10293   Hawks             Miller          FK     4    4    4    6     18   THE Ling Team
+ 30     8015   Chen              Ethan           AA     4    4    4    6     18   Fishing For Nick
+ 30     9543   Chavez            Elbin           SB     6    6    2    4     18   The Freshtastic Four + Carter
+ 36    10477   Parten            Leeland         JF     2    6    6    3     17   We have no EQuals
+ 36    10463   Davis             Bryce           JF     3    6    4    4     17   We have no EQuals
+ 36     8729   Vaseeharan        Viveshan        MA     6    3    6    2     17   The Missing Lings
+ 36     8779   Chen              Daniel          CC     5    6    2    4     17   MNCCS Cake bakes Aiden
+ 36    10177   Newbrough         Emily           HK     6    4    4    3     17   Ling Lings
+ 36     8133   Neilson           Joe             MN     4    3    4    6     17   Grammar Hammers
+ 36     8732   Lodha             Anay            MA     3    6    2    6     17   The Missing Lings
+ 43     8761   meeder            alexander       SV     6    5    3    2     16   Ling Lings
+ 43     8975   Cao               Ella            JF     4    2    6    4     16   Sigh
+ 43     8768   zimmerman         breanna         SV     5    6    3    2     16   The Missing Lings
+ 43     8681   Becki             Quinten         LV     2    4    4    6     16   Letter Transfer L=W
+ 43     9966   Lu                Jason           AA     2    4    4    6     16   Nick's Bubble Guppies
+ 43     9537   Pattam            Maya            JF     6    6    2    2     16   We have no EQuals
+ 43    10413   Garcia            Genesis         SB     2    4    4    6     16   The Freshtastic Four + Carter
+ 50     8733   Mandani           Samruddhi       MA     2    4    5    4     15   Ling Lings
+ 50     8259   Armstrong         Jacob           MA     2    4    3    6     15   Grammar Hammers
+ 50    10469   Hossain           Sameen          JF     6    3    2    4     15   Why you gotta be Sameen?
+ 50     8071   Krantz            Cooper          WM     3    3    4    5     15   Letter Transfer L=W
+ 50    10473   Manoj Kumar       Anjana          JF     5    2    3    5     15   Sigh
+ 55    10119   Wijegunawardana   Lithika         PB     2    4    6    2     14   Lingalingaling
+ 55    10269   Stahlman          Jeric           OC     6    2    2    4     14   D'Mands
+ 55    10129   Eason             Leah            PB     6    2    4    2     14   A Gaggle of Geese
+ 55    10292   Frey              Jonathan        LV     4    2    4    4     14   THE Ling Team
+ 55    10026   Chan              Matthew         JF     4    3    2    5     14   Sigh
+ 55     8713   Kiser             Cody            KC     4    2    4    4     14   THE Ling Team
+ 55     8809   Hauser            Trisha          LA     3    3    4    4     14   Letter Transfer L=W
+ 55    10218   Harn              Luke            MA     2    4    2    6     14   D'Mands
+ 55     9545   Higginbotham      Kenneth         SB     4    3    4    3     14   The Freshtastic Four + Carter
+ 55    10451   Grant             Aven            DT     4    4    3    3     14   Renaissance Jelly
+ 65     9360   Blyzwick          Abby            MA     4    2    4    3     13   Grammar Hammers
+ 65    10176   Drosdow           Beau            HK     4    2    3    4     13   The Missing Lings
+ 65     9336   Domitrovich       Landon          MO     3    3    5    2     13   THE Ling Team
+ 65     9358   Schneider         Maeve           MA     4    4    2    3     13   D'Mands
+ 65    10318   Lee               Alina           PB     4    3    4    2     13   Lingalingaling
+ 65     9611   Lewis             KaCi'           DT     4    5    2    2     13   Renaissance Jelly
+ 71    10270   Polonsky          Mary            OC     4    3    3    2     12   THE Ling Team
+ 71     9478   Arra              Anvith          PB     2    4    4    2     12   A Gaggle of Geese
+ 71     9564   Ward              Trenton         DT     2    4    4    2     12   Renaissance Jelly
+ 71    10180   Cromwell          Preston         HK     2    3    3    4     12   Ling Lings
+                                                                                               Page 2 of 7
+                             2026 AGLOA National Tournament
+                           Junior Division LinguiSHTIK Standings as of 4/26/2026 9:39:43PM
+  71   10247   Whitfield        Isaac            GV     2    4    3    3     12    Letter Transfer L=W
+  71    8945   Triplett         Max              JF     4    2    2    4     12    Sigh
+  77   10018   Chin             Tiffany          JF     4    2    3    2     11    Sigh
+  78    9809   Felder           Jonah            LP     2    2    4    2     10    D'Mands
+  78   10179   Scott            Greyson          HK     2    2    2    4     10    Ling Lings
+  78   10385   Zheng            Sophia           BE     2    3    2    3     10    BC JR LING Individual
+  78   10178   Harris           Josh             HK     2    2    4    2     10    Grammar Hammers
+Section: A
+Rank     ID Team Name                                                        GEO      1       2    3        4 Total
+  1     383 Nick's Bubble Guppies                                            AA      26      22   24       28   100
+  2     550 We have no EQuals                                                JF      19      28   24       21    92
+  3     582 A Gaggle of Geese                                                PB      24      23   24       20    91
+  4     442 The Freshtastic Four + Carter                                    SB      24      21   21       22    88
+  5      70 The Missing Lings                                                ZZ      22      23   20       20    85
+  6     203 Letter Transfer L=W                                              IU      14      18   20       24    76
+  6     628 Renaissance Jelly                                                DT      18      23   21       14    76
+  8     551 Sigh                                                             JF      21      11   16       20    68
+  9     328 BC JR LING Individual                                            BE       2       3    2        3    10
+
+Section: B
+Rank     ID Team Name                                                        GEO      1       2    3        4 Total
+  1     393 MNCCS Cake bakes Aiden                                           CC      26      30   26       24   106
+  2     369 Fishing For Nick                                                 AA      21      26   26       28   101
+  3     549 Why you gotta be Sameen?                                         JF      29      23   20       26    98
+  4     580 Lingalingaling                                                   PB      22      24   28       15    89
+  5     162 Grammar Hammers                                                  ZZ      16      17   19       21    73
+  6      72 D'Mands                                                          ZZ      19      18   14       21    72
+  7     191 THE Ling Team                                                    IU      19      14   20       18    71
+  8      71 Ling Lings                                                       ZZ      18      18   17       17    70
+
+
+
+
+                                                                                                  Page 3 of 7
+

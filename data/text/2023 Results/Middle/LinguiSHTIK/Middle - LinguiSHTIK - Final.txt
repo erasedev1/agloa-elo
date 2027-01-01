@@ -1,0 +1,179 @@
+                          2023 AGLOA National Tournament
+                        Middle Division LinguiSHTIK Standings as of 4/24/2023 8:18:56AM
+Section: A
+Rank     ID Team Name                                                       GEO       1    2     3       4 Total
+   1   2985 Oh snap! It's Northville!                                       NR       27   30    26      29   112
+   2   2929 Yeet the Cheese                                                 AA       27   27    22      21    97
+   3   2780 Trees                                                           PB       22   24    26      24    96
+   4   2971 The Logishtiks                                                  JF       24   17    24      19    84
+   5   2784 MNCCS Mini Wheats                                               CC       21   19    20      17    77
+   6   2999 Chair                                                           JF       19   20    16      17    72
+   7   2850 Undefined                                                       IU       15   16    19      20    70
+   8   2942 Noble Nouns                                                     WP       14   14    16      18    62
+   9   2735 3 BCAGL + 2 WP LingM                                            BV        9   11     9      13    42
+
+Section: B
+Rank     ID Team Name                                                       GEO       1    2     3       4 Total
+   1   2778 No hablo ingles                                                 PB       28   30    28      29   115
+   2   2779 MNCCS Milk Cartons                                              CC       28   26    28      28   110
+   3   2933 The Curd Nerds                                                  AA       26   22    25      20    93
+   4   2849 Must Contain Winning                                            IU       24   18    19      24    85
+   5   2941 Charming Conjunctions                                           WP       18   18    21      19    76
+   6   2995 Academic Weapons                                                JF       17   17    19      20    73
+   7   2733 BCAGL Movers and Shakers                                        BV       16   15    17      14    62
+   8   2977 Detroit Bates Bird Brains                                       DT       13   20    13      12    58
+   9   3054 1 AV + 1 GC Mid Ling Individuals                                          4    8     4       8    24
+
+Section: C
+Rank     ID Team Name                                                       GEO       1    2     3       4 Total
+   1   2924 Gouda Than You                                                  AA       26   29    30      30   115
+   2   2782 MNCCS Froot Loops                                               CC       28   24    27      22   101
+   3   2781 We Write It in Three                                            PB       22   24    25      19    90
+   4   2986 Northville Robber Duckies                                       NR       20   21    25      23    89
+   5   2974 Detroit Bates Birden of Proof                                   DT       18   20    18      20    76
+   5   2997 Smarties                                                        JF       23   18    16      19    76
+   7   2731 BCAGL Buy a Vowel                                               BV       12   21    16      18    67
+   8   2943 Athletic Adjectives                                             WP       21   13    13      19    66
+
+
+
+
+                                                                                               Page 1 of 3
+                                 2023 AGLOA National Tournament
+                               Middle Division LinguiSHTIK Standings as of 4/24/2023 8:18:56AM
+Rank    ID LAST                FIRST              GEO     1    2     3      4 Total Team
+   1   8458 Iyer               Rishi            PB       6    6     6     6     24   No hablo ingles
+   2   8430 Iyer               Tarun            AA       6    6     6     6     24   Gouda Than You
+   3   8147 Pochhareddy        Anvesh           NR       6    6     6     6     24   Oh snap! It's Northville!
+   4   8304 Gone               Varun            NR       6    6     6     6     24   Oh snap! It's Northville!
+   4   8902 Goldberg           Daniel           PB       6    6     6     6     24   Trees
+   4   8440 Delos Reyes        Conchessa        PB       6    6     6     6     24   No hablo ingles
+   7   8429 Chen               Angela           AA       6    6     6     6     24   Gouda Than You
+   7   8427 Wang               Thomas           AA       6    6     6     6     24   Gouda Than You
+   9   8391 Kim                Chloe            AA       6    6     6     5     23   Yeet the Cheese
+   9   8932 Zhou               Katherine        AA       6    5     6     6     23   Gouda Than You
+   9   8903 Karlapudi          Advaita          PB       6    6     5     6     23   No hablo ingles
+   9   8305 Sankepalle         Srihan           NR       5    6     6     6     23   Oh snap! It's Northville!
+   9   8063 Meng               Xuncheng         CC       6    6     5     6     23   MNCCS Milk Cartons
+   9   8052 Li                 Yitong           CC       6    6     5     6     23   MNCCS Milk Cartons
+   9   8459 Jain               Bhav             PB       6    6     5     6     23   No hablo ingles
+  16   8456 Balmuri            Vidush           PB       6    4     6     6     22   Trees
+  16   8410 Chakravarty        Ujesh            JF       6    6     6     4     22   The Logishtiks
+  16   8186 Calderon           Gabriela         NR       6    6     4     6     22   Oh snap! It's Northville!
+  16   8057 Bai                Yushi            CC       6    6     6     4     22   MNCCS Milk Cartons
+  16   8937 Zheng              Sophia           AA       6    6     6     4     22   The Curd Nerds
+  16   8935 Zhang              Liya             AA       6    6     4     6     22   The Curd Nerds
+  16   8053 Cao                Iris             CC       6    4     6     6     22   MNCCS Milk Cartons
+  16   8308 Patel              Rishan           NR       4    6     6     6     22   Northville Robber Duckies
+  16   8476 Choi               Isabella         AA       4    6     6     6     22   Yeet the Cheese
+  16   8064 Ji                 Lucas            CC       4    6     6     6     22   MNCCS Froot Loops
+  16   8077 Zhen               Evan             CC       6    6     6     4     22   MNCCS Froot Loops
+  27   8453 Alam               Mabruk           PB       4    6     6     5     21   No hablo ingles
+  28   8015 Chen               Ethan            AA       6    6     2     6     20   Yeet the Cheese
+  28   2528 Lee                Caleb            AA       2    6     6     6     20   Gouda Than You
+  28   8675 Cyrus              Adalyn           WX       6    6     2     6     20   Must Contain Winning
+  28   8078 Xie                Ryan             CC       6    5     6     3     20   MNCCS Froot Loops
+  28   8082 Yu                 Andy             CC       4    4     6     6     20   MNCCS Milk Cartons
+  28   8933 Lu                 Natalie          AA       6    6     6     2     20   Yeet the Cheese
+  28   7485 Shaw               Julia            GC       4    4     6     6     20   Must Contain Winning
+  28   8441 Grave de Peralta   Eli              PB       2    6     6     6     20   Trees
+  36   7402 DellaVecchia       Andrew           PB       2    6     6     5     19   We Write It in Three
+  36   8062 Hong               Andrew           CC       6    5     3     5     19   MNCCS Froot Loops
+  36   8464 Raj                Abhiram          PB       5    5     4     5     19   We Write It in Three
+  36   8055 Kalani             Tejas            CC       6    4     4     5     19   MNCCS Mini Wheats
+  36   7895 Kaltenbaugh        Anderson         LV       5    6     5     3     19   Undefined
+  36   8901 Babji Rao          Trisha           PB       5    4     6     4     19   We Write It in Three
+  36   8988 Vaughn             Londyn           DT       4    5     4     6     19   Detroit Bates Birden of Proof
+  36   8146 Jiang              Sophia           NR       4    6     4     5     19   Oh snap! It's Northville!
+  36   8963 Muhammad           Khan             JF       6    4     5     4     19   Chair
+  36   8318 Saulsberry         Niara            DT       6    3     4     6     19   Detroit Bates Birden of Proof
+  36   8938 Hwang              Gyurin           AA       6    4     5     4     19   The Curd Nerds
+  47   7810 Chacon             Ethan            MN       5    3     4     6     18   Athletic Adjectives
+  47   8808 Zhao               Diane            CC       6    2     6     4     18   MNCCS Froot Loops
+  47   8404 He                 Keren            JF       4    6     3     5     18   Smarties
+  47   8390 Tandon             Dev              JF       2    6     6     4     18   Academic Weapons
+  47   8259 Armstrong          Jacob            MA       4    4     4     6     18   Noble Nouns
+  47   8904 Liang Chen         Wenning          PB       6    4     6     2     18   Trees
+  47   9002 Sambatur           Vineeth          NR       6    4     6     2     18   Northville Robber Duckies
+  54   8840 Caton              Samuel           SR       6    4     3     4     17   Must Contain Winning
+  54   7699 White              Caleb            JF       4    3     4     6     17   The Logishtiks
+  54   8392 Bai                Allen            AA       4    3     6     4     17   The Curd Nerds
+  54   8728 Leah               Reaghan          MA       4    6     5     2     17   Charming Conjunctions
+  54   8398 Henry              Jasmine          JF       6    4     3     4     17   Smarties
+  54   8153 Pullalarevu        Hrudya           NR       4    3     4     6     17   Northville Robber Duckies
+  54   8328 Gedman             Vivian           BE       2    5     4     6     17   BCAGL Buy a Vowel
+  54   8905 Rawlik             Tessa            PB       6    3     5     3     17   We Write It in Three
+  62   8148 Akinyemi           Ayo              NR       4    6     3     3     16   Northville Robber Duckies
+  62   8138 Breit              Lincoln          HI       2    2     6     6     16   Must Contain Winning
+  62   8287 Sbrolla            Erin             SV       4    4     6     2     16   Charming Conjunctions
+  62   8079 Cook               Cecilia          CC       4    3     6     3     16   MNCCS Mini Wheats
+  62   8056 Hu                 Allen            CC       2    6     4     4     16   MNCCS Mini Wheats
+  62   8906 Shandalingam       Yuvan            PB       4    6     4     2     16   We Write It in Three
+  62   8405 Wu                 Yuhang           JF       4    2     6     4     16   The Logishtiks
+  62   9003 Jamadagni          Pradyumna        NR       2    2     6     6     16   Northville Robber Duckies
+  70   8393 Davis              Bryce            JF       4    3     4     4     15   Academic Weapons
+  70   8962 Smyk               Leonid           JF       4    2     6     3     15   The Logishtiks
+  70   8828 Nguyen             Ethan            HI       4    2     4     5     15   Undefined
+  70   8075 Nguyen             Christopher      HW       4    3     4     4     15   BCAGL Movers and Shakers
+  70   8416 Elsharkawy         Sanad            JF       3    4     4     4     15   Chair
+                                                                                                      Page 2 of 3
+                           2023 AGLOA National Tournament
+                         Middle Division LinguiSHTIK Standings as of 4/24/2023 8:18:56AM
+ 70   8279 Buchanan      Caelan           SV       4    2     4     5     15   Charming Conjunctions
+ 70   8737 Cromwell      Preston          HK       5    3     3     4     15   Athletic Adjectives
+ 77   8396 Manoj Kumar   Anjana           JF       6    2     3     3     14   Smarties
+ 77   6823 Murtaugh      Roxanne          CV       4    5     2     3     14   BCAGL Buy a Vowel
+ 77    568 Parteen       Leeland          JF       6    2     4     2     14   Academic Weapons
+ 77   8326 Churovia      Bella            BE       4    2     4     4     14   BCAGL Movers and Shakers
+ 77   8400 Muktadir      Junaid           JF       4    4     2     4     14   Chair
+ 77   8049 Gamble        Jordan           GC       2    6     2     4     14   1 AV + 1 GC Mid Ling Individuals
+ 77   8283 Gretz         Caleb            SV       2    4     2     6     14   Charming Conjunctions
+ 77   8499 Asomugha      Charles          DT       2    6     4     2     14   Detroit Bates Bird Brains
+ 77   8958 Jin           Philit           JF       6    4     2     2     14   The Logishtiks
+ 77   8729 Vaseeharan    Viveshan         MA       4    2     4     4     14   Charming Conjunctions
+ 77   7883 Burket        Jenna            HK       4    2     4     4     14   Noble Nouns
+ 77   7877 Benjamin      Andrew           BU       2    2     4     6     14   Undefined
+ 77   8397 Xie           Alyvia           JF       3    4     3     4     14   Smarties
+ 90   8936 Velivela      Amogh            AA       4    3     4     2     13   The Curd Nerds
+ 90   8060 Mui           Alex             CC       4    4     3     2     13   MNCCS Mini Wheats
+ 90   8987 Webb          Jevon            DT       4    4     3     2     13   Detroit Bates Bird Brains
+ 90   8394 Fallaha       Yousef           JF       3    4     2     4     13   Academic Weapons
+ 90   8286 LaGamba       Joey             SV       2    4     3     4     13   Noble Nouns
+ 90   8386 Hossain       Sameen           JF       2    2     3     6     13   Academic Weapons
+ 90   8395 Alsaba        Asfia            JF       4    2     4     3     13   Smarties
+ 90   8508 Powell        Christian        DT       2    4     3     4     13   Detroit Bates Birden of Proof
+ 90   8498 Akins         Karlton          DT       4    3     4     2     13   Detroit Bates Birden of Proof
+ 90   8059 Mui           Alisa            CC       5    2     3     3     13   MNCCS Mini Wheats
+ 90   8327 Churovia      Grace            BE       2    4     3     4     13   BCAGL Buy a Vowel
+101   8409 Cardinale     Luca             JF       2    6     2     2     12   Chair
+101   8462 Maddukuri     Pranav           PB       2    4     2     4     12   Trees
+101   8841 Mateer        Anna             BF       2    3     5     2     12   BCAGL Buy a Vowel
+101   8676 Miles         Carter           WX       6    2     2     2     12   Must Contain Winning
+101   8739 Mick          Emmett           HK       3    3     2     4     12   Athletic Adjectives
+101   8839 Akins         Chimere          DT       2    5     3     2     12   Detroit Bates Birden of Proof
+101   8325 Sutter        Bruce            BE       3    3     3     3     12   3 BCAGL + 2 WP LingM
+101   8857 Enos          Kelton           BE       4    4     2     2     12   BCAGL Movers and Shakers
+101   8986 Taylor        Leland           DT       2    4     2     4     12   Detroit Bates Bird Brains
+101   8706 Householder   Tarasa           CV       2    2     2     6     12   3 BCAGL + 2 WP LingM
+101   8967 Lieu          Thomas           JF       4    2     3     3     12   Chair
+101   8934 Sathe         Joell            AA       5    3     2     2     12   Yeet the Cheese
+113   8708 Fitzgerald    Alexis           CV       2    4     2     3     11   BCAGL Buy a Vowel
+113   8860 Davison       Logan            BE       2    4     3     2     11   BCAGL Movers and Shakers
+113   8738 Mick          Ellis            HK       4    2     2     3     11   Athletic Adjectives
+113   8985 Ross          Marc             DT       3    4     2     2     11   Detroit Bates Bird Brains
+113   8829 Veon          Jules            HI       2    2     4     3     11   Undefined
+113   8683 Johnson       Ethan            LV       2    4     2     3     11   Undefined
+119   8691 Fancella      Caleb            AV       4    2     2     2     10   Athletic Adjectives
+119   8730 Eubanks       Scarlet          MA       2    4     2     2     10   3 BCAGL + 2 WP LingM
+119   8855 Allison       Victoria         BE       2    2     4     2     10   BCAGL Movers and Shakers
+119   8689 Redman        Andrew           AV       2    2     2     4     10   1 AV + 1 GC Mid Ling Individuals
+123   7622 Bissett       Jamie            HK       2    2     3     2      9   Noble Nouns
+124   8274 Pimenov       Albert           SV       2    2     2     2      8   Noble Nouns
+124   8983 Mitchell      Noah             DT       2    2     2     2      8   Detroit Bates Bird Brains
+124   8103 Linta         Zachary          NB       2    2     2     2      8   3 BCAGL + 2 WP LingM
+
+
+
+
+                                                                                                Page 3 of 3
+

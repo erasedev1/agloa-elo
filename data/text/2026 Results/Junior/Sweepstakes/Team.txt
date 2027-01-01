@@ -1,0 +1,40 @@
+                                              Academic Games National Championships
+              Junior DIVISION SWEEPTAKES RESULTS
+#Teams Playing Each game: E(20) O(21) L(17) P(31) M(21) A(20) W(0) C(19)
+
+Place ID     GEO   Team Name(s)                           Math (Score)    LA (Score)   SS (Score)   4th (Score)   Total
+    1 393   (CC) MNCCS Cake bakes Aiden                   E(2)            L(1)         A(1)         O(7.5)        11.5
+                  Nathan Wen
+                  Aiden Mou
+                  Ryan Xie
+                  Daniel Chen
+                  Andrew Liu
+    2 383   (AA) Nick's Bubble Guppies                    O(4.5)          L(2)         M(2)         C(4)          12.5
+                  Varick Chen
+                  Arjun Iyer
+                  Andy He
+                  Sophie Lai
+                  Jason Lu
+    3 8     (NO) Masters of the Universe                  O(1)            P(6.5)       M(4)         E(3)          14.5
+                  Felix Radish
+                  Augustin Rivenburgh
+                  Panu Sithisomwong
+                  David Nguyen
+                  Christian Matthews
+    3 549   (JF) Why you gotta be Sameen?                 E(1)            L(4)         A(5)         O(4.5)        14.5
+                  Abigail Duvoisin
+                  Roy Dong
+                  Jasmine Henry
+                  Sameen Hossain
+                  Dev Tandon
+    5 331   (NO) First Ladies                             O(2)            P(3)         M(5)         E(5)          15.0
+    6 369   (AA) Fishing For Nick                         E(4)            L(3)         A(3)         O(6)          16.0
+    7 442   (SB) The Freshtastic Four + Carter            O(7.5)          L(8)         M(7)         P(9)          31.5
+    8 550   (JF) We have no EQuals                        O(9)            L(5)         A(8)         P(10)         32.0
+    9 623   (DT) Cass Norse Code                          E(13)           P(8)         A(9)         C(5)          35.0
+   10 10    (NO) Redemption Arc                           O(3)            P(15)        M(11)        E(7)          36.0
+   11 622   (DT) Cass Loki Cooked                         E(9)            P(18)        A(7)         C(9)          43.0
+   12 551   (JF) Sigh                                     O(10)           P(13.5)      M(15)        E(13)         51.5
+   13 525   (UM) Otters Raft                              O(12)           P(26)        A(18)        C(11)         67.0
+   14 630   (DT) Southeastern COPY                        E(18)           P(30)        M(18)        C(19)         85.0
+
